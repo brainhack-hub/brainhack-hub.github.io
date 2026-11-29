@@ -1,0 +1,623 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T08:30:00+07:00",
+  "headline": "Đọc báo 29/11/2026: Anthropic bác tin Claude ‘phá việc’, Black Friday online 13,1 tỷ USD, tổng thầu Chiết Giang công khai đề bài AI",
+  "digest": [
+    {
+      "title": "AI toàn cầu: niềm tin và mua sắm",
+      "text": "Anthropic bác tin Claude bị huấn luyện để làm hỏng việc, thừa nhận chất lượng giảm hai ngày sau khi ra Fable 5; Black Friday online ở Mỹ đạt 13,1 tỷ USD, lưu lượng từ trợ lý AI tăng mạnh; Samsung sắp có tính năng AI bố cục lại ảnh.",
+      "item_ids": [
+        "n-20261129-01-anthropic-claude-sabotage",
+        "n-20261129-03-adobe-black-friday",
+        "n-20261129-04-samsung-recompose"
+      ]
+    },
+    {
+      "title": "AI xây dựng: ghi lại quyết định và nối AI vào phần mềm dự án",
+      "text": "Brickanta – Klang ghi lại quyết định họp công trường, đối chiếu hợp đồng qua MCP; Buildern cho Claude/ChatGPT cập nhật dự án, phát sinh; Graebert cho tạo bản vẽ DWG bằng câu lệnh, chạy cục bộ.",
+      "item_ids": [
+        "n-20261129-08-brickanta-klang",
+        "n-20261129-10-buildern-mcp",
+        "n-20261129-09-graebert-ares-ai"
+      ]
+    },
+    {
+      "title": "Tổng thầu châu Á đặt đề bài AI có chỉ tiêu",
+      "text": "浙江建投 công bố 4 nhu cầu AI với chỉ tiêu bao phủ thông tin thầu ≥95%, nhận diện nguy cơ ≥90%; HDC dùng drone và QR đa ngôn ngữ; Element Group (Nga) dùng tác tử AI theo vai trò; BrightAI gọi 97 triệu USD.",
+      "item_ids": [
+        "n-20261129-07-zhejiang-jiantou-ai",
+        "n-20261129-11-hdc-ipark-safety",
+        "n-20261129-14-element-gigacowork",
+        "n-20261129-13-bricks-bytes-funding"
+      ]
+    },
+    {
+      "title": "Chuỗi cung ứng & giá thép",
+      "text": "Quặng sắt có tuần tăng đầu tiên sau 3 tuần, thép trong nước đi ngang, thép VN sang Mỹ tăng 136% trong tháng 10; Molson Coors, Primo phòng ngừa giá nhiên liệu khi diesel Mỹ 5,70 USD/gallon.",
+      "item_ids": [
+        "n-20261129-16-gia-thep-2811",
+        "n-20261129-15-fuel-hedging"
+      ]
+    },
+    {
+      "title": "Việt Nam: BĐS cuối năm, ga Hà Nội, pin lưu trữ",
+      "text": "VARS dự báo giao dịch quý 4 gấp đôi quý 3 khi Vinhomes, MIK, Sunshine tung ưu đãi; Bộ Xây dựng thống nhất nghiên cứu tạm chuyển ga Hà Nội, Giáp Bát về Phú Xuyên; chuyên gia đề nghị cơ chế trả tiền dịch vụ phụ trợ cho BESS.",
+      "item_ids": [
+        "n-20261129-17-vars-cuoi-nam",
+        "n-20261129-18-ga-phu-xuyen",
+        "n-20261129-19-bess-viet"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "n-20261129-01-anthropic-claude-sabotage",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "title_vi": "Anthropic bác tin Claude bị ‘huấn luyện để phá hỏng công việc’",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published": "2026-11-28T20:45:00+00:00",
+      "time_known": true,
+      "date_basis": "meta article:published_time của trang bài",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Một lập trình viên nổi tiếng trên mạng (Pietro Schirano) cáo buộc Claude cố tình làm kém một số việc; đại diện Anthropic Edwin Arbus phủ nhận việc mô hình được huấn luyện để phá hoại. Arbus thừa nhận chất lượng trả lời bị giảm trong hai ngày đầu sau khi ra Fable 5 và cho biết lỗi đã được sửa.",
+      "why_it_matters": "Người dùng Claude cho công việc nên theo dõi chất lượng sau mỗi lần cập nhật mô hình và giữ bộ kiểm thử riêng.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "chất lượng mô hình"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc, đọc toàn bộ chính văn.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "n-20261129-02-iran-starlink",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "title_vi": "Báo Mỹ: Iran được cho là dùng Starlink trong hoạt động quân sự chống Mỹ",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "published": "2026-11-28T22:28:00+00:00",
+      "time_known": true,
+      "date_basis": "meta article:published_time của trang bài",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "TechCrunch dẫn Washington Post về một báo cáo mật cho rằng Iran đã dùng thiết bị Starlink trong các hoạt động quân sự nhắm vào Mỹ. Lầu Năm Góc nói không nắm được thông tin này. SpaceX đã hạn chế bán hàng và tạm dừng chương trình đại lý bán lại gián tiếp.",
+      "why_it_matters": "Rủi ro kiểm soát xuất khẩu và bán lại thiết bị vệ tinh — liên quan doanh nghiệp phân phối thiết bị viễn thông.",
+      "tags": [
+        "Starlink",
+        "SpaceX",
+        "an ninh"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc, đọc toàn bộ chính văn.",
+      "accessed": "2026-11-29",
+      "note": "Thông tin gốc từ báo cáo mật do Washington Post đưa; chưa được xác nhận chính thức."
+    },
+    {
+      "id": "n-20261129-03-adobe-black-friday",
+      "title": "Adobe Holiday Shopping Report: Black Friday online spend",
+      "title_vi": "Black Friday ở Mỹ: chi tiêu online 13,1 tỷ USD, tăng 11,1%",
+      "source": {
+        "name": "Adobe",
+        "kind": "trang báo cáo doanh nghiệp"
+      },
+      "url": "https://business.adobe.com/resources/holiday-shopping-report.html",
+      "published": "2026-11-29",
+      "time_known": false,
+      "date_basis": "Trang cập nhật liên tục, không ghi ngày đăng; số liệu Black Friday 28/11 (giờ Mỹ) — dùng ngày truy cập 29/11",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo Adobe, người Mỹ chi 13,1 tỷ USD mua sắm online ngày Black Friday, tăng 11,1%; Cyber Monday dự báo đạt 15,1 tỷ USD. Lưu lượng từ trợ lý AI tới trang bán lẻ dự báo tăng 130% cả mùa (ngày Lễ Tạ ơn tăng 163%), và người mua qua trợ lý AI ít trả hàng hơn 69%.",
+      "why_it_matters": "Mua sắm qua trợ lý AI tăng nhanh — người bán online nên chuẩn bị dữ liệu sản phẩm để AI đọc được.",
+      "tags": [
+        "Black Friday",
+        "Adobe",
+        "AI mua sắm"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "curl bị chặn; đọc toàn bộ chính văn qua WebFetch.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "n-20261129-04-samsung-recompose",
+      "title": "Samsung’s Recompose AI camera feature leaks",
+      "title_vi": "Samsung sắp có ‘Recompose’: AI bố cục lại ảnh sau khi chụp",
+      "source": {
+        "name": "The Verge",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "published": "2026-11-28T18:54:00+00:00",
+      "time_known": true,
+      "date_basis": "meta article:published_time của trang bài",
+      "topic": "ai_toan_cau",
+      "region": "KR",
+      "summary_vi": "Mã trong bản thử One UI 9.5 (Android Authority phát hiện) cho thấy tính năng Recompose cho phép đổi bố cục ảnh sau khi chụp. Tính năng dùng bản đồ độ sâu của Spatial Core kết hợp lấp đầy bằng AI tạo sinh trên đám mây.",
+      "why_it_matters": "Chỉnh ảnh bằng AI ngay trên điện thoại tiếp tục phổ biến — ảnh sản phẩm bán hàng dễ làm hơn, nhưng cũng khó kiểm chứng ảnh thật.",
+      "tags": [
+        "Samsung",
+        "Galaxy AI",
+        "camera"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl bị chặn; đọc toàn bộ chính văn qua WebFetch.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "n-20261129-05-meta-india-protest",
+      "title": "Indian police reportedly turn water cannons on protesters outside Meta offices",
+      "title_vi": "Ấn Độ: cảnh sát dùng vòi rồng giải tán biểu tình trước văn phòng Meta",
+      "source": {
+        "name": "The Verge",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "published": "2026-11-28T16:04:00+00:00",
+      "time_known": true,
+      "date_basis": "meta article:published_time của trang bài",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "The Verge dẫn Reuters: cảnh sát bang Haryana dùng vòi rồng với nhóm thanh niên đảng Quốc đại biểu tình trước văn phòng Meta, cáo buộc nền tảng kiểm duyệt. Vụ việc diễn ra trong bối cảnh có tranh chấp pháp lý liên quan.",
+      "why_it_matters": "Rủi ro chính trị – quản lý nội dung với nền tảng lớn ở thị trường châu Á.",
+      "tags": [
+        "Meta",
+        "Ấn Độ",
+        "kiểm duyệt"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl bị chặn; đọc toàn bộ chính văn qua WebFetch.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "n-20261129-06-phung-ky-ai",
+      "title": "冯骥8000字长文：AI时代人该怎么办",
+      "title_vi": "Nhà sản xuất ‘Black Myth: Wukong’ viết 8.000 chữ về con người trong thời AI",
+      "source": {
+        "name": "新京报",
+        "kind": "báo điện tử"
+      },
+      "url": "https://www.bjnews.com.cn/detail/1795782978129535.html",
+      "published": "2026-11-27",
+      "time_known": false,
+      "date_basis": "Sự kiện ngày 27/11 theo Baidu; trang bài không có thẻ ngày đăng",
+      "topic": "ai_toan_cau",
+      "region": "CN",
+      "summary_vi": "Phùng Ký (冯骥) cho rằng AI làm công cụ sáng tạo trở nên bình đẳng nhưng phân phối, sức tính toán và thu nhập thì không. Ông dự đoán ngành giải trí sẽ phân hóa giữa siêu IP và giải trí cá nhân hóa, và đề xuất chia ‘cổ tức phổ quát’ từ của cải do AI tạo ra. Bài lên #10 Baidu sáng 29/11.",
+      "why_it_matters": "Góc nhìn từ người làm nội dung lớn ở TQ về việc AI làm giảm biên lợi nhuận của người làm sáng tạo tầm trung.",
+      "tags": [
+        "AI",
+        "giải trí",
+        "Trung Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc, đọc toàn bộ chính văn.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "n-20261129-07-zhejiang-jiantou-ai",
+      "title": "浙江建投发布AI应用场景需求",
+      "title_vi": "Tập đoàn xây dựng Chiết Giang công bố nhu cầu ứng dụng AI: trợ lý đấu thầu, nhận diện an toàn, robot lắp tấm ALC",
+      "source": {
+        "name": "杭州网",
+        "kind": "báo địa phương"
+      },
+      "url": "https://ori.hangzhou.com.cn/ornews/content/2026-11/28/content_9377962.htm",
+      "published": "2026-11-28",
+      "time_known": false,
+      "date_basis": "ngày trong URL/bản tin; trang không ghi giờ",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Ngày 27/11, 浙江建投 công bố 4 nhu cầu ứng dụng AI: trợ lý thông tin đấu thầu, quản lý công nhân, kho tri thức doanh nghiệp, thiết bị nhận diện an toàn – chất lượng; mục tiêu bao phủ thông tin thầu ≥95%, nhận diện nguy cơ ≥90%. Đơn vị sản xuất của tập đoàn cần robot lắp tấm tường ALC. Nền tảng của Hàng Châu đã đăng hơn 700 tình huống ứng dụng thực tế.",
+      "why_it_matters": "Một tổng thầu nhà nước lớn công khai ‘đề bài’ AI kèm chỉ tiêu đo được — mẫu tham khảo cho nhóm đấu thầu khi đặt yêu cầu với nhà cung cấp AI.",
+      "tags": [
+        "AI xây dựng",
+        "đấu thầu",
+        "an toàn",
+        "Trung Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc, đọc toàn bộ chính văn.",
+      "accessed": "2026-11-29",
+      "idea_ids": [
+        "20261129-07-bien-ban-hop-noi"
+      ]
+    },
+    {
+      "id": "n-20261129-08-brickanta-klang",
+      "title": "Klang and Brickanta partner to reduce the risk of important decisions being lost in construction projects",
+      "title_vi": "Brickanta và Klang hợp tác: biến quyết định nói miệng trong họp công trường thành dữ liệu tra cứu được",
+      "source": {
+        "name": "Brickanta",
+        "kind": "blog công ty"
+      },
+      "url": "https://www.brickanta.com/resources/blog/klang-and-brickanta-partner-to-reduce-the-risk-of-important-decisions-being-lost-in-construction-projects",
+      "published": "2026-11-26",
+      "time_known": false,
+      "date_basis": "Ngày 26/11 theo Daily Punchlist; trang blog không ghi giờ",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Hai công ty Thụy Điển hợp tác để chép lời họp công trường, rút ra các quyết định và đối chiếu với hợp đồng, tiến độ; dữ liệu nối qua giao thức MCP. Dự kiến triển khai trước cuối năm.",
+      "why_it_matters": "Quyết định miệng thất lạc là nguồn tranh chấp phát sinh lớn — công cụ ghi lại quyết định hỗ trợ quản lý hợp đồng.",
+      "tags": [
+        "Brickanta",
+        "Klang",
+        "biên bản họp",
+        "MCP"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bài gốc, đọc toàn bộ chính văn.",
+      "accessed": "2026-11-29",
+      "idea_ids": [
+        "20261129-07-bien-ban-hop-noi"
+      ]
+    },
+    {
+      "id": "n-20261129-09-graebert-ares-ai",
+      "title": "Daily Punchlist: Graebert ARES Commander 2027 SP2 adds AI connectors",
+      "title_vi": "Graebert ARES Commander 2027 SP2: tạo, sửa bản vẽ DWG bằng câu lệnh tự nhiên",
+      "source": {
+        "name": "Daily Punchlist",
+        "kind": "bản tin ngành"
+      },
+      "url": "https://dailypunchlist.com/issues/2026-11-27/",
+      "published": "2026-11-27T06:30:00-05:00",
+      "time_known": true,
+      "date_basis": "meta article:published_time của trang bài",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Bản tin nêu Graebert (Đức) thêm kết nối AI cho ARES Commander 2027 SP2: tạo và sửa bản vẽ DWG từ lời mô tả, ảnh, PDF hoặc bản phác tay; chạy cục bộ và hỏi xác nhận trước khi lưu. Văn phòng Nhật được công bố hôm thứ Năm.",
+      "why_it_matters": "CAD có AI chạy cục bộ giảm lo ngại lộ bản vẽ dự án.",
+      "tags": [
+        "CAD",
+        "DWG",
+        "Graebert"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Chỉ đọc một phần: đoạn tin Graebert trong bản tin tổng hợp; chưa đọc thông cáo gốc.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "n-20261129-10-buildern-mcp",
+      "title": "Buildern MCP announcement",
+      "title_vi": "Buildern ra MCP: Claude, ChatGPT đọc và cập nhật dự án, dự toán, phát sinh",
+      "source": {
+        "name": "Buildern",
+        "kind": "blog công ty"
+      },
+      "url": "https://buildern.com/resources/blog/buildern-mcp-announcement/",
+      "published": "2026-11-27T17:55:00+00:00",
+      "time_known": true,
+      "date_basis": "meta article:published_time của trang bài",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Phần mềm quản lý xây dựng Buildern cho phép Claude/ChatGPT đọc và cập nhật dự án, dự toán, đơn mua hàng, phát sinh, RFI qua MCP, tôn trọng phân quyền người dùng. Tính năng dành cho gói Advanced.",
+      "why_it_matters": "Mô hình ‘trợ lý AI thao tác thẳng vào phần mềm dự án’ đang lan nhanh — cần chính sách phân quyền và kiểm soát dữ liệu.",
+      "tags": [
+        "Buildern",
+        "MCP",
+        "quản lý dự án"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bài gốc, đọc toàn bộ chính văn.",
+      "accessed": "2026-11-29",
+      "idea_ids": [
+        "20261129-07-bien-ban-hop-noi"
+      ]
+    },
+    {
+      "id": "n-20261129-11-hdc-ipark-safety",
+      "title": "HDC Hyundai Development expands smart safety: drones, multilingual QR training, digital twin",
+      "title_vi": "HDC (Hàn): drone kiểm tra mũ, dây an toàn; đào tạo an toàn đa ngôn ngữ qua QR",
+      "source": {
+        "name": "Asia Business Daily",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://view.asiae.co.kr/en/article/2026112710510180804",
+      "published": "2026-11-27T12:00:00+09:00",
+      "time_known": true,
+      "date_basis": "ngày giờ in trên trang bài",
+      "topic": "ai_xd",
+      "region": "KR",
+      "summary_vi": "HDC dùng drone kiểm tra việc đội mũ, đeo dây an toàn tại công trường. Lao động nước ngoài được đào tạo an toàn bằng tài liệu đa ngôn ngữ qua mã QR. Công ty cũng dùng bản sao số và trung tâm giám sát camera tích hợp.",
+      "why_it_matters": "Lao động nhiều quốc tịch là thực tế ở công trường — QR đa ngôn ngữ là giải pháp rẻ, dễ áp dụng.",
+      "tags": [
+        "HDC",
+        "an toàn",
+        "drone",
+        "Hàn Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc, đọc toàn bộ chính văn.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "n-20261129-12-kcinet-field-insight",
+      "title": "[Field Insight ③] AI on construction sites",
+      "title_vi": "Góc nhìn: phát hiện vật thể rồi kiểm tra lại bằng VLM để giảm cảnh báo giả ở công trường",
+      "source": {
+        "name": "Korea IT Times",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://www.koreaittimes.com/news/articleView.html?idxno=159555",
+      "published": "2026-11-27T17:29:00+09:00",
+      "time_known": true,
+      "date_basis": "ngày giờ in trên trang bài",
+      "topic": "ai_xd",
+      "region": "KR",
+      "summary_vi": "Chủ tịch một hiệp hội ngành viết rằng camera AI nên chạy hai bước: phát hiện vật thể, sau đó dùng mô hình thị giác – ngôn ngữ kiểm tra lại để giảm cảnh báo giả. Bài cũng bàn về tác tử LLM, thiết kế mặt bằng bằng AI tạo sinh kết hợp DfMA/BIM, và dự án mô-đun ở Sejong.",
+      "why_it_matters": "Cảnh báo giả làm đội an toàn bỏ qua hệ thống — kiến trúc hai bước là tiêu chí nên hỏi nhà cung cấp.",
+      "tags": [
+        "VLM",
+        "camera AI",
+        "an toàn"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "ý kiến",
+      "how_read": "Mở trang bài gốc, đọc toàn bộ chính văn.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "n-20261129-13-bricks-bytes-funding",
+      "title": "Latest construction technology funding rounds – 23rd Nov 2026",
+      "title_vi": "Gọi vốn công nghệ xây dựng tuần 23/11: khoảng 230 triệu USD, BrightAI 97 triệu USD",
+      "source": {
+        "name": "Bricks & Bytes",
+        "kind": "bản tin ngành"
+      },
+      "url": "https://bricks-bytes.com/funding-ma/latest-construction-technology-funding-rounds-23rd-nov-2026/",
+      "published": "2026-11-24T07:15:00+00:00",
+      "time_known": true,
+      "date_basis": "meta article:published_time của trang bài",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Khoảng 230 triệu USD đổ vào 10 startup. BrightAI gọi 97 triệu USD do Smith Point Capital dẫn (tổng 184 triệu USD, có GE Vernova), nền tảng Stateful theo dõi hơn 50.000 địa điểm; Nomadic gọi 6 triệu USD cho drone làm việc trên đường dây đang mang điện tới 420kV.",
+      "why_it_matters": "Vốn tiếp tục chảy vào AI giám sát hạ tầng và robot hiện trường.",
+      "tags": [
+        "gọi vốn",
+        "BrightAI",
+        "Nomadic",
+        "drone"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc, đọc toàn bộ chính văn.",
+      "accessed": "2026-11-29",
+      "note": "Bài đăng 24/11 (hơn 48 giờ); chọn vì các vòng BrightAI, Nomadic chưa đưa tin trước đó."
+    },
+    {
+      "id": "n-20261129-14-element-gigacowork",
+      "title": "Element Group will use the GigaCowork platform to manage processes in construction",
+      "title_vi": "Nga: Element Group dùng nền tảng GigaCowork của Sber — tác tử AI theo vai trò và bản sao số",
+      "source": {
+        "name": "AK&M",
+        "kind": "hãng tin kinh tế"
+      },
+      "url": "https://www.akm.ru/eng/news/element-group-will-use-the-gigacowork-platform-to-manage-processes-in-construction/",
+      "published": "2026-11-27",
+      "time_known": false,
+      "date_basis": "Thuộc tính datetime của trang (chỉ có ngày)",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Tập đoàn xây dựng Element Group ký thỏa thuận dùng nền tảng GigaCowork của Sber để quản lý quy trình xây dựng. Nền tảng kết hợp bản sao số với các tác tử AI theo từng vai trò. Thỏa thuận được ký tại hội nghị AI Journey 2026.",
+      "why_it_matters": "Tổng thầu lớn chuyển sang ‘tác tử AI theo vai trò’ — xu hướng giống các nền tảng phương Tây.",
+      "tags": [
+        "Sber",
+        "tác tử AI",
+        "bản sao số"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc, đọc toàn bộ chính văn.",
+      "accessed": "2026-11-29",
+      "note": "Nguồn ở Nga; vùng ghi ‘Global’ vì danh mục không có Nga."
+    },
+    {
+      "id": "n-20261129-15-fuel-hedging",
+      "title": "Molson Coors, Primo Brands use fuel hedging to tackle logistics costs",
+      "title_vi": "Molson Coors, Primo Brands phòng ngừa giá nhiên liệu để giữ chi phí logistics",
+      "source": {
+        "name": "Supply Chain Dive",
+        "kind": "báo chuyên ngành"
+      },
+      "url": "https://www.supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/",
+      "published": "2026-11-25",
+      "time_known": false,
+      "date_basis": "Ngày trên trang bài",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Giá vốn mỗi hectolit của Molson Coors tăng 8,1% do nhôm, nhiên liệu, cước vận chuyển; hãng chạy chương trình tiết kiệm 450 triệu USD. Primo Brands đã phòng ngừa giá dầu diesel cho 2027 ở mức 2026. Giá diesel Mỹ 5,70 USD/gallon (EIA 23/11), tăng 1,86 USD so với cùng kỳ; AlixPartners nói phòng ngừa nhiên liệu không phổ biến và tốn kém.",
+      "why_it_matters": "Bài học cho mua hàng: khóa giá đầu vào biến động (nhiên liệu, nhôm) bằng hợp đồng dài hạn hoặc phòng ngừa.",
+      "tags": [
+        "phòng ngừa rủi ro",
+        "nhiên liệu",
+        "nhôm",
+        "logistics"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl bị chặn; đọc toàn bộ chính văn qua WebFetch.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "n-20261129-16-gia-thep-2811",
+      "title": "Giá thép hôm nay 28/11/2026: Quặng sắt bật tăng trở lại sau 3 tuần giảm",
+      "title_vi": "Quặng sắt có tuần tăng đầu tiên sau 3 tuần; thép trong nước đi ngang; thép VN sang Mỹ tăng 136%",
+      "source": {
+        "name": "Doanh nghiệp Hội nhập",
+        "kind": "báo điện tử"
+      },
+      "url": "https://doanhnghiephoinhap.vn/gia-thep-hom-nay-28112026-quang-sat-bat-tang-tro-lai-sau-3-tuan-giam-155300.html",
+      "published": "2026-11-28T09:00:00+07:00",
+      "time_known": true,
+      "date_basis": "ngày giờ in trên trang bài",
+      "topic": "chuoi_cung_ung",
+      "region": "VN",
+      "summary_vi": "Thép thanh SHFE tháng 1/2027 tăng 10 tệ lên 3.073 tệ/tấn; quặng sắt DCE 655,5 tệ/tấn, cả tuần tăng lần đầu sau 3 tuần. Giá thép trong nước đi ngang: Hòa Phát CB240 14.920 đ/kg, D10 CB300 14.210 đ/kg ở miền Bắc. AISI: thép VN nhập vào Mỹ tháng 10 đạt 229.000 tấn ngắn, tăng 136% so với tháng trước. Thương Trường (28/11) cũng ghi nhận thép trong nước đi ngang.",
+      "why_it_matters": "Tham chiếu cho điều chỉnh giá vật tư trong hợp đồng và kế hoạch mua trước.",
+      "tags": [
+        "giá thép",
+        "quặng sắt",
+        "Hòa Phát",
+        "AISI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "bảng giá tổng hợp",
+      "how_read": "Mở trang bài gốc, đọc toàn bộ chính văn.",
+      "accessed": "2026-11-29",
+      "idea_ids": [
+        "20261129-08-watchlist-quang-sat-thep"
+      ]
+    },
+    {
+      "id": "n-20261129-17-vars-cuoi-nam",
+      "title": "Khi Vinhomes, MIK, Sunshine Group chiều khách mua nhà hết cỡ, VARS dự báo giao dịch BĐS sẽ tăng gấp đôi thời điểm cuối năm",
+      "title_vi": "VARS: giao dịch BĐS quý 4 có thể đạt khoảng 25.000, gấp đôi quý 3; chủ đầu tư tung ưu đãi lớn",
+      "source": {
+        "name": "CafeF",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://cafef.vn/khi-vinhomes-mik-sunshine-group-chieu-khach-mua-nha-het-co-vars-du-bao-giao-dich-bds-se-tang-gap-doi-thoi-diem-cuoi-nam-188261129035553524.chn",
+      "published": "2026-11-29T05:54:00+07:00",
+      "time_known": true,
+      "date_basis": "ngày giờ in trên trang bài",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "VARS dự báo quý 4/2026 có khoảng 25.000 giao dịch, gấp đôi quý 3. MIK (Imperia Sensa Park) chiết khấu 14% khi thanh toán 95%, hỗ trợ lãi 24 tháng; Vinhomes phát voucher 8–10% giá trị căn đang sở hữu để mua căn mới; Sunshine (NobleX Point) voucher tới 10%.",
+      "why_it_matters": "Chủ đầu tư đẩy hàng cuối năm bằng chính sách tài chính — áp lực dòng tiền có thể lan sang đàm phán với nhà thầu, nhà cung cấp.",
+      "tags": [
+        "VARS",
+        "Vinhomes",
+        "MIK",
+        "Sunshine",
+        "ưu đãi"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc, đọc toàn bộ chính văn.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "n-20261129-18-ga-phu-xuyen",
+      "title": "Bộ Xây dựng thống nhất tạm chuyển hoạt động ga Hà Nội, Giáp Bát về Phú Xuyên",
+      "title_vi": "Bộ Xây dựng thống nhất nghiên cứu tạm chuyển ga Hà Nội, Giáp Bát về Phú Xuyên để mở rộng QL1A",
+      "source": {
+        "name": "CafeF (dẫn Tiền Phong)",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://cafef.vn/bo-xay-dung-thong-nhat-tam-chuyen-hoat-dong-ga-ha-noi-giap-bat-ve-phu-xuyen-1882611290450091.chn",
+      "published": "2026-11-29T06:33:00+07:00",
+      "time_known": true,
+      "date_basis": "ngày giờ in trên trang bài",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Bộ Xây dựng thống nhất chủ trương nghiên cứu tạm chuyển tàu khách ga Hà Nội và tàu hàng ga Giáp Bát về ga Phú Xuyên (cách khoảng 35 km) để thi công dự án mở rộng QL1A dài 36 km, 16 làn xe, khoảng 162.000 tỷ đồng. Sẽ có xe buýt trung chuyển 24/7; giải phóng mặt bằng mới đạt 37%.",
+      "why_it_matters": "Ảnh hưởng logistics vật liệu đi đường sắt vào Hà Nội và tiến độ dự án hạ tầng lớn phía Nam thành phố.",
+      "tags": [
+        "đường sắt",
+        "QL1A",
+        "Phú Xuyên",
+        "Hà Nội"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc, đọc toàn bộ chính văn.",
+      "accessed": "2026-11-29",
+      "idea_ids": [
+        "20261129-06-ho-chieu-ga-tau"
+      ]
+    },
+    {
+      "id": "n-20261129-19-bess-viet",
+      "title": "Thị trường pin lưu trữ tỷ USD: Làm sao để doanh nghiệp Việt không đứng ngoài cuộc?",
+      "title_vi": "Pin lưu trữ (BESS) tỷ USD: chuyên gia đề nghị trả tiền cho dịch vụ điều tần, điều áp để doanh nghiệp Việt tham gia",
+      "source": {
+        "name": "Báo Xây dựng",
+        "kind": "báo ngành"
+      },
+      "url": "https://baoxaydung.vn/thi-truong-pin-luu-tru-ty-usd-lam-sao-de-doanh-nghiep-viet-khong-dung-ngoai-cuoc-192261128165221572.htm",
+      "published": "2026-11-28T19:43:00+07:00",
+      "time_known": true,
+      "date_basis": "ngày giờ in trên trang bài",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Tại hội thảo do GG Power tổ chức, đại diện Hiệp hội Năng lượng VN cho rằng BESS là điều kiện cần cho cơ chế mua bán điện trực tiếp (DPPA). Chuyên gia Bùi Xuân Bình đề nghị có cơ chế trả tiền cho dịch vụ điều tần, điều áp và khởi động đen để BESS có doanh thu.",
+      "why_it_matters": "BESS sẽ xuất hiện nhiều trong dự án BĐS, khu công nghiệp — hạng mục MEP mới cần chuẩn bị tiêu chí mua sắm.",
+      "tags": [
+        "BESS",
+        "DPPA",
+        "năng lượng",
+        "MEP"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc, đọc toàn bộ chính văn.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "扬子晚报 (yzwb.net), 中国经济网 (ce.cn)",
+      "status": "curl không kết nối được / HTTP 500",
+      "impact": "Đọc toàn văn qua công cụ tìm kiếm web; dùng ở phần xu hướng, không đưa vào Đọc báo."
+    },
+    {
+      "source": "AP, Investing.com, US News (tin Reuters Black Friday)",
+      "status": "HTTP 403",
+      "impact": "Dùng trang báo cáo của Adobe; không dùng số liệu Reuters."
+    },
+    {
+      "source": "Web担当者Forum (webtan.impress.co.jp)",
+      "status": "HTTP 403",
+      "impact": "Bỏ tin."
+    },
+    {
+      "source": "pbctoday (AI in engineering)",
+      "status": "WebFetch chỉ trả về trang giới thiệu tác giả",
+      "impact": "Bỏ tin."
+    },
+    {
+      "source": "Geo Week News (AI in construction)",
+      "status": "Không trích được chính văn",
+      "impact": "Bỏ tin."
+    },
+    {
+      "source": "Hà Nội Mới (metro)",
+      "status": "Chỉ đọc được đoạn mở đầu",
+      "impact": "Bỏ tin."
+    },
+    {
+      "source": "VnExpress (bài Tân Á; RSS kinh doanh)",
+      "status": "Không kết nối được (HTTP 000)",
+      "impact": "Bỏ tin."
+    },
+    {
+      "source": "Supply Chain Dive, The Verge",
+      "status": "curl bị 403 / không trích được",
+      "impact": "Đọc qua WebFetch."
+    },
+    {
+      "source": "z.ai blog",
+      "status": "Trang JavaScript",
+      "impact": "Bỏ tin."
+    }
+  ]
+}

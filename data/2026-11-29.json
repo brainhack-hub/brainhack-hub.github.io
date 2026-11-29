@@ -1,0 +1,2817 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T08:30:00+07:00",
+  "headline": "Áo phao đời hai, truyện giấy bị gỡ và lịch xé 2027: TQ tân trang áo cũ kín đơn, Hàn mê lịch xé ngày, Hải Nam bán vé tàu 139 tệ",
+  "summary": "Trung Quốc vẫn là trọng tâm: tiệm tân trang áo phao cũ kín đơn (giữ lông, thay vỏ, gộp áo trẻ em, làm chăn), ‘phim ngắn bản giấy’ 1 tệ sốt ở cổng trường rồi bị gỡ vì bản quyền, Hải Nam thí điểm vé tàu cao tốc vòng đảo 139 tệ/ngày. Hàn và TQ: lịch xé ngày, lịch kiểu sổ tay thành món quà của người trẻ; VN tìm ‘đinh mùi’, ‘âm lịch’. Mỹ: Black Friday online 13,1 tỷ USD, lưu lượng từ trợ lý AI tăng mạnh. AI xây dựng: ghi lại quyết định họp công trường, nối AI vào phần mềm dự án qua MCP. Vật liệu: quặng sắt có tuần tăng đầu tiên sau 3 tuần, thép trong nước đi ngang. 8 ý tưởng mới, phần lớn là giả thuyết cần kiểm chứng.",
+  "trends": [
+    {
+      "id": "20261129-t1-ao-phao-tan-trang",
+      "title": "TQ: tiệm tân trang áo phao cũ kín đơn — giữ lông, thay vỏ, đổi dáng, làm chăn",
+      "summary": "Từ sau Quốc khánh, nhiều tiệm tân trang áo phao lông vũ ở Sơn Đông, Giang Tô, Chiết Giang kín đơn: Lâm Nghi có tiệm tháo hơn 100 áo/ngày, đơn xếp tới tháng 1/2027 (齐鲁晚报 26/11); Tô Châu 20 đơn/ngày, 200–500 tệ/chiếc, khách trẻ tăng (扬子晚报 28/11); Thường Châu đổi dáng 200–400 tệ, kiểu phồng macaron, ‘tân Trung Hoa’ (央视 qua 中国经济网 29/11); Nghĩa Ô gom khoảng 10 áo làm một chăn, đơn gấp 4–5 lần mùa thấp điểm (义乌商报 25/11). Chủ đề lên #38 Baidu sáng 29/11. Báo cũng cảnh báo lông giả, lông kém và hao hụt 30–50 g mỗi áo.",
+      "why_it_matters": "Mô hình dịch vụ nhỏ, vốn thấp, gắn tiết kiệm + thời trang + tái chế; nền cho ý tưởng #1 và #2.",
+      "tags": [
+        "áo phao",
+        "tân trang",
+        "tái chế",
+        "mùa đông"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "key_facts": [
+        {
+          "text": "Nhiều tiệm tân trang áo phao kín đơn, giá 200–500 tệ/chiếc.",
+          "source_ids": [
+            "sina_qlwb_yurong",
+            "yzwb_yurong",
+            "ce_cctv_yurong"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Khoảng 10 áo người lớn làm được một chăn.",
+          "source_ids": [
+            "yiwu_beizi",
+            "sina_qlwb_yurong"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "#38 Baidu realtime 29/11 07:09, điểm nóng 4.356.080.",
+          "source_ids": [
+            "baidu_rt_38"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sina_qlwb_yurong",
+          "name": "新浪财经 (nguồn: 齐鲁晚报)",
+          "title": "羽绒服翻新爆单，“真香”还是“不值”",
+          "url": "https://finance.sina.com.cn/jjxw/2026-11-26/doc-inizyqvt9279392.shtml",
+          "published": "2026-11-26",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "yzwb_yurong",
+          "name": "扬子晚报/紫牛新闻",
+          "title": "羽绒服翻新迎来旺季（Tô Châu）",
+          "url": "https://www.yzwb.net/news/jiangsu/suzhou/202611/t20261128_417164.html",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "đọc qua công cụ tìm kiếm",
+          "note": "curl không kết nối được trang; đọc toàn văn qua công cụ tìm kiếm web (bản trích đầy đủ bài)."
+        },
+        {
+          "id": "ce_cctv_yurong",
+          "name": "中国经济网 (nguồn: 央视新闻)",
+          "title": "旧羽绒服“焕新”走俏（Thường Châu）",
+          "url": "http://www.ce.cn/xwzx/shgj/gdxw/202611/t20261129_3311629.shtml",
+          "published": "2026-11-29",
+          "accessed": "2026-11-29",
+          "how_read": "đọc qua công cụ tìm kiếm",
+          "note": "Trang trả lỗi 500 với curl; đọc toàn văn qua công cụ tìm kiếm web."
+        },
+        {
+          "id": "yiwu_beizi",
+          "name": "义乌商报",
+          "title": "旧羽绒服改造成羽绒被 订单是淡季的4至5倍",
+          "url": "http://news.zgyww.cn/system/2026/11/25/010310366.shtml",
+          "published": "2026-11-25",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "baidu_rt_38",
+          "name": "Baidu 百度热搜 (mục #38)",
+          "title": "旧羽绒服“焕新”走俏",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "mở trang (bảng xếp hạng)",
+          "note": "Bảng realtime chụp 29/11/2026 07:09 (UTC+7), điểm nóng 4.356.080; mô tả của Baidu: Thu đông năm nay nhiều tiệm tân trang áo phao ở Thường Châu kín đơn; đổi dáng chỉ mất vài trăm tệ tiền vải và công, rẻ hơn mua mới vài trăm đến cả nghìn tệ."
+        }
+      ]
+    },
+    {
+      "id": "20261129-t2-phim-ngan-ban-giay",
+      "title": "TQ: ‘phim ngắn bản giấy’ 1 tệ/cuốn sốt ở cổng trường rồi bị gỡ khỏi sàn",
+      "summary": "‘纸质短剧’ — cuốn truyện gập cỡ điện thoại in lại phim ngắn mạng bằng hình AI — bán khoảng 1 tệ/cuốn ở cổng trường, gần nửa lớp từng mua (娱乐资本论 27/11). Điều tra của 潮新闻 (28/11): không có mã số xuất bản, chép hình từ phim ngắn, dán nhãn tiêu chuẩn đồ chơi; Taobao đã gỡ, Pinduoduo còn ít. 消费日报 (28/11): chuyên gia xuất bản nói đây là xuất bản phẩm, có thể xâm phạm bản quyền. Chủ đề #30 Baidu sáng 29/11.",
+      "why_it_matters": "Cho thấy nhu cầu ‘nội dung giấy giá rẻ, bỏ túi’ ở trẻ em, nhưng cũng là bài học pháp lý; nền cho ý tưởng #3 (làm ngược lại: nội dung tự sáng tác, có giấy phép).",
+      "tags": [
+        "phim ngắn",
+        "truyện tranh",
+        "bản quyền",
+        "trẻ em"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "key_facts": [
+        {
+          "text": "Taobao gỡ sản phẩm, Pinduoduo còn bán ít.",
+          "source_ids": [
+            "dzwww_zhiduanju",
+            "sina_xfrb_zhiduanju"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Bán khoảng 1 tệ/cuốn ở cổng trường.",
+          "source_ids": [
+            "163_zhiduanju"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "#30 Baidu realtime 29/11, điểm nóng 5.124.460.",
+          "source_ids": [
+            "baidu_rt_30"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "dzwww_zhiduanju",
+          "name": "大众网 (nguồn: 潮新闻)",
+          "title": "“纸质短剧”下架，背后有哪些问题",
+          "url": "https://www.dzwww.com/news/sddc/202611/t20261128_18343680.htm",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "sina_xfrb_zhiduanju",
+          "name": "新浪财经 (nguồn: 消费日报)",
+          "title": "“纸质短剧”走红又下架",
+          "url": "https://finance.sina.com.cn/wm/2026-11-28/doc-inkahepf0636810.shtml",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "163_zhiduanju",
+          "name": "网易号 (娱乐资本论)",
+          "title": "1元一本的“纸质短剧”，在校门口火了",
+          "url": "https://m.163.com/dy/article/LCOCE79P051284V8.html",
+          "published": "2026-11-27",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "baidu_rt_30",
+          "name": "Baidu 百度热搜 (mục #30)",
+          "title": "多平台下架“纸质短剧”",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "mở trang (bảng xếp hạng)",
+          "note": "Bảng realtime chụp 29/11/2026 07:09 (UTC+7), điểm nóng 5.124.460; mô tả của Baidu: ‘Phim ngắn bản giấy’ giá hơn 1 tệ/cuốn sốt trên sàn và quanh trường học ở Hàng Châu; điều tra 25–27/11 cho thấy không có mã số xuất bản, nghi xâm phạm bản quyền phim ngắn, dùng tiêu chuẩn đồ chơi để né quản lý xuất bản; Taobao đã gỡ."
+        }
+      ]
+    },
+    {
+      "id": "20261129-t3-lich-xe-2027",
+      "title": "Hàn – Trung: lịch xé ngày và lịch kiểu sổ tay thành ‘goods’ của người trẻ trước năm 2027",
+      "summary": "한국일보 (22/11, bản tiếng Anh Korea Times 28/11): Yes24 ghi doanh số lịch xé ngày tính đến 18/11 tăng 39,3% so với 2021; người 20–30 tuổi đăng ‘일력 인증’, viết nhật ký mặt sau, sao K-pop cũng khoe lịch. TQ: 消费日报 (20/11) — lịch 365 trang kiểu sổ tay 50–100 tệ; Tmall 2025 sổ tay tăng hơn 30% GMV, người mua nữ 77%. VN: ‘đinh mùi’, ‘âm lịch’ lọt Google Trends VN sáng 29/11 (giai phẩm Xuân Đinh Mùi, tra ngày âm).",
+      "why_it_matters": "Món văn phòng phẩm nhỏ, mùa vụ cuối năm, dễ cá nhân hóa; nền cho ý tưởng #4 và #5. Số liệu Hàn chỉ một nguồn gốc.",
+      "tags": [
+        "lịch xé",
+        "sổ tay",
+        "quà Tết",
+        "văn phòng phẩm"
+      ],
+      "regions": [
+        "KR",
+        "CN",
+        "VN"
+      ],
+      "key_facts": [
+        {
+          "text": "Yes24: doanh số lịch xé +39,3% so với 2021 (tính đến 18/11).",
+          "source_ids": [
+            "hankook_illyeok",
+            "kt_illyeok"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "TQ: lịch kiểu sổ tay 50–100 tệ; sổ tay Tmall 2025 +30% GMV.",
+          "source_ids": [
+            "xfrb_shouzhang"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Google Trends VN 29/11: ‘đinh mùi’ 100+, ‘âm lịch’ 200+.",
+          "source_ids": [
+            "gt_vn_dinhmui"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "hankook_illyeok",
+          "name": "한국일보 (Hankook Ilbo)",
+          "title": "일력 — 2030 ‘일력 인증’ (bài về lịch xé ngày)",
+          "url": "https://www.hankookilbo.com/news/article/A2026112020150004408",
+          "published": "2026-11-22",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "kt_illyeok",
+          "name": "The Korea Times",
+          "title": "Daily tear-off calendars win over young Koreans",
+          "url": "https://www.koreatimes.co.kr/lifestyle/20261128/daily-tear-off-calendars-win-over-young-koreans-stars-including-rm-jang-won-young",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang",
+          "note": "Bản tiếng Anh cùng nội dung với bài 한국일보 ngày 22/11 (cùng tập đoàn) — coi là một nguồn gốc."
+        },
+        {
+          "id": "xfrb_shouzhang",
+          "name": "消费日报 (bản báo giấy)",
+          "title": "手账日历 — người trẻ chuộng lịch 365 trang kiểu sổ tay",
+          "url": "https://dzb.xfrb.com.cn/Html/2026-11-20/77389.html",
+          "published": "2026-11-20",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "gt_vn_dinhmui",
+          "name": "Google Trends VN (RSS xu hướng hằng ngày)",
+          "title": "đinh mùi (100+), âm lịch (200+)",
+          "url": "https://trends.google.com/trending/rss?geo=VN",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "mở trang (RSS)",
+          "note": "RSS chụp 29/11/2026 07:08 (UTC+7)."
+        }
+      ]
+    },
+    {
+      "id": "20261129-t4-ve-tau-hai-nam",
+      "title": "Hải Nam ra vé tàu cao tốc vòng đảo 139 tệ/ngày; Hà Nội tính tạm chuyển ga Hà Nội, Giáp Bát về Phú Xuyên",
+      "summary": "Hải Nam nằm trong đợt thí điểm vé thông hành du lịch đầu tiên: vé ‘随心行’ 1 ngày 139, 3 ngày 369, 7 ngày 669 tệ, 25 ga, đặt qua 12306 (中新网 26/11); 澎湃/上游新闻 (28/11) nêu luật dùng: kích hoạt trong 5 ngày, tối đa 2 chỗ chờ, khứ hồi Hải Khẩu – Tam Á tiết kiệm 99 tệ. Baidu #19 sáng 29/11. Ở VN, CafeF dẫn Tiền Phong (29/11): Bộ Xây dựng thống nhất chủ trương nghiên cứu tạm chuyển tàu khách ga Hà Nội và tàu hàng Giáp Bát về Phú Xuyên để làm dự án mở rộng QL1A.",
+      "why_it_matters": "Du lịch bằng tàu và cảm xúc hoài niệm về ga cũ — nền cho ý tưởng #6. Tin VN mới là chủ trương nghiên cứu.",
+      "tags": [
+        "đường sắt",
+        "du lịch",
+        "vé thông hành",
+        "ga Hà Nội"
+      ],
+      "regions": [
+        "CN",
+        "VN"
+      ],
+      "key_facts": [
+        {
+          "text": "Vé Hải Nam 139/369/669 tệ, 25 ga.",
+          "source_ids": [
+            "chinanews_hainan",
+            "thepaper_hainan"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Bộ Xây dựng thống nhất nghiên cứu tạm chuyển hoạt động ga Hà Nội, Giáp Bát về Phú Xuyên.",
+          "source_ids": [
+            "cafef_phuxuyen"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "chinanews_hainan",
+          "name": "中国新闻网",
+          "title": "海南环岛高铁推出“随心行”旅游通票",
+          "url": "https://www.chinanews.com/gn/2026/11-26/10738015.shtml",
+          "published": "2026-11-26",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "thepaper_hainan",
+          "name": "澎湃新闻 (nguồn: 上游新闻)",
+          "title": "139元坐一天环岛高铁 — cách dùng vé",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34582546",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "baidu_rt_19",
+          "name": "Baidu 百度热搜 (mục #19)",
+          "title": "海南推139元高铁一日票",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "mở trang (bảng xếp hạng)",
+          "note": "Bảng realtime chụp 29/11/2026 07:09 (UTC+7), điểm nóng 6.177.309; mô tả của Baidu: Hải Nam có vé tàu cao tốc 1 ngày 139 tệ, 3 ngày 369 tệ, đi không giới hạn trong thời hạn; tổng đài 12306 xác nhận vé 1 ngày có hiệu lực trong ngày, cần đặt chỗ trước."
+        },
+        {
+          "id": "cafef_phuxuyen",
+          "name": "CafeF (dẫn Tiền Phong)",
+          "title": "Bộ Xây dựng thống nhất tạm chuyển hoạt động ga Hà Nội, Giáp Bát về Phú Xuyên",
+          "url": "https://cafef.vn/bo-xay-dung-thong-nhat-tam-chuyen-hoat-dong-ga-ha-noi-giap-bat-ve-phu-xuyen-1882611290450091.chn",
+          "published": "2026-11-29",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        }
+      ]
+    },
+    {
+      "id": "20261129-t5-black-friday-my",
+      "title": "Mỹ: Black Friday online 13,1 tỷ USD (+11,1%), lưu lượng từ trợ lý AI tăng mạnh",
+      "summary": "Theo trang báo cáo của Adobe, người Mỹ chi 13,1 tỷ USD online ngày Black Friday (+11,1%); Cyber Monday dự báo 15,1 tỷ USD (+6,2%), lần đầu một ngày vượt 15 tỷ. Lưu lượng từ trợ lý AI tới trang bán lẻ dự báo tăng 130% cả mùa, ngày Lễ Tạ ơn tăng 163%; người mua qua trợ lý AI ít trả hàng hơn 69%.",
+      "why_it_matters": "Mua sắm qua trợ lý AI đang tăng nhanh ở Mỹ — bối cảnh cho người bán hàng online ở VN; không có ý tưởng riêng hôm nay.",
+      "tags": [
+        "Black Friday",
+        "thương mại điện tử",
+        "AI mua sắm"
+      ],
+      "regions": [
+        "US"
+      ],
+      "key_facts": [
+        {
+          "text": "Black Friday online 13,1 tỷ USD (+11,1%); lưu lượng AI ngày Lễ Tạ ơn +163%.",
+          "source_ids": [
+            "adobe_holiday"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "adobe_holiday",
+          "name": "Adobe (trang báo cáo mùa mua sắm)",
+          "title": "Adobe Holiday Shopping Report 2026",
+          "url": "https://business.adobe.com/resources/holiday-shopping-report.html",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "đọc qua WebFetch",
+          "note": "Trang số liệu của chính Adobe (nhà cung cấp); curl bị chặn, đọc qua WebFetch."
+        }
+      ]
+    },
+    {
+      "id": "20261129-t6-bien-ban-hop-ai",
+      "title": "AI xây dựng: ghi lại quyết định họp công trường và nối AI vào phần mềm dự án qua MCP",
+      "summary": "Trong tuần: Brickanta (Thụy Điển) hợp tác Klang để chép lời họp công trường, đối chiếu quyết định với hợp đồng và tiến độ qua MCP (26/11); Buildern (Mỹ) ra MCP cho Claude/ChatGPT đọc – ghi dự án, phát sinh, RFI (27/11); 浙江建投 công bố nhu cầu trợ lý thông tin đấu thầu, kho tri thức bằng AI (27/11); HDC (Hàn) dùng drone và tài liệu an toàn đa ngôn ngữ (27/11).",
+      "why_it_matters": "Xu hướng ‘AI ghi nhớ quyết định’ ở công trường; nền cho ý tưởng #7. Phần lớn là thông cáo của nhà cung cấp.",
+      "tags": [
+        "AI xây dựng",
+        "MCP",
+        "biên bản họp",
+        "quản lý dự án"
+      ],
+      "regions": [
+        "EU",
+        "US",
+        "CN",
+        "KR"
+      ],
+      "key_facts": [
+        {
+          "text": "Brickanta – Klang hợp tác ghi lại quyết định họp công trường.",
+          "source_ids": [
+            "brickanta_klang",
+            "dailypunchlist_1127"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Buildern ra MCP cho Claude/ChatGPT.",
+          "source_ids": [
+            "buildern_mcp"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "浙江建投 công bố nhu cầu ứng dụng AI.",
+          "source_ids": [
+            "hangzhou_zjtj"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "brickanta_klang",
+          "name": "Brickanta (blog công ty)",
+          "title": "Klang and Brickanta partner to reduce the risk of important decisions being lost in construction projects",
+          "url": "https://www.brickanta.com/resources/blog/klang-and-brickanta-partner-to-reduce-the-risk-of-important-decisions-being-lost-in-construction-projects",
+          "published": "2026-11-26",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang",
+          "note": "Thông cáo của chính công ty."
+        },
+        {
+          "id": "dailypunchlist_1127",
+          "name": "Daily Punchlist",
+          "title": "Issue 2026-11-27",
+          "url": "https://dailypunchlist.com/issues/2026-11-27/",
+          "published": "2026-11-27",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang",
+          "note": "Bản tin tổng hợp, tóm tắt lại các thông cáo."
+        },
+        {
+          "id": "buildern_mcp",
+          "name": "Buildern (blog công ty)",
+          "title": "Buildern MCP announcement",
+          "url": "https://buildern.com/resources/blog/buildern-mcp-announcement/",
+          "published": "2026-11-27",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang",
+          "note": "Thông cáo của chính công ty."
+        },
+        {
+          "id": "hangzhou_zjtj",
+          "name": "杭州网",
+          "title": "浙江建投 — AI应用场景需求发布",
+          "url": "https://ori.hangzhou.com.cn/ornews/content/2026-11/28/content_9377962.htm",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "asiae_hdc",
+          "name": "Asia Business Daily (아시아경제)",
+          "title": "HDC Hyundai Development — drone, QR đa ngôn ngữ, bản sao số an toàn công trường",
+          "url": "https://view.asiae.co.kr/en/article/2026112710510180804",
+          "published": "2026-11-27",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        }
+      ]
+    },
+    {
+      "id": "20261129-t7-quang-sat-bat-tang",
+      "title": "Quặng sắt có tuần tăng đầu tiên sau 3 tuần; thép trong nước đi ngang; thép VN sang Mỹ tăng 136%",
+      "summary": "Doanh nghiệp Hội nhập (28/11): SHFE thép thanh tháng 1/2027 lên 3.073 tệ/tấn; quặng sắt DCE 655,5 tệ/tấn, cả tuần tăng lần đầu sau 3 tuần; SGX 89 USD/tấn; tâm lý từ họp Quốc vụ viện (chủ đề #5 Baidu sáng 29/11). Giá thép trong nước đi ngang (Hòa Phát CB240 14.920 đ/kg). AISI: thép nhập vào Mỹ từ VN tháng 10 đạt 229.000 tấn ngắn (+136%). Thương Trường (28/11) xác nhận thép trong nước đi ngang.",
+      "why_it_matters": "Theo dõi để cân nhắc thời điểm chốt giá vật tư; nền cho watchlist #8. Không phải khuyến nghị.",
+      "tags": [
+        "thép",
+        "quặng sắt",
+        "giá vật liệu",
+        "đấu thầu"
+      ],
+      "regions": [
+        "CN",
+        "US",
+        "VN"
+      ],
+      "key_facts": [
+        {
+          "text": "Quặng sắt có tuần tăng đầu tiên sau 3 tuần; thép trong nước đi ngang.",
+          "source_ids": [
+            "dnhn_thep",
+            "thuongtruong_kimloai"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Thép VN sang Mỹ tháng 10: 229.000 tấn ngắn (+136%).",
+          "source_ids": [
+            "dnhn_thep"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "dnhn_thep",
+          "name": "Doanh nghiệp Hội nhập",
+          "title": "Giá thép hôm nay 28/11/2026: Quặng sắt bật tăng trở lại sau 3 tuần giảm",
+          "url": "https://doanhnghiephoinhap.vn/gia-thep-hom-nay-28112026-quang-sat-bat-tang-tro-lai-sau-3-tuan-giam-155300.html",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "thuongtruong_kimloai",
+          "name": "Thương Trường",
+          "title": "Giá kim loại hôm nay 28/11: Vàng và bạc đồng loạt tăng mạnh, thép xây dựng đi ngang",
+          "url": "https://thuongtruong.com.vn/news/gia-kim-loai-hom-nay-2811-vang-va-bac-dong-loat-tang-manh-thep-xay-dung-di-ngang-172430.html",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "baidu_rt_05",
+          "name": "Baidu 百度热搜 (mục #5)",
+          "title": "这次的国务院常务会议很不寻常",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "mở trang (bảng xếp hạng)",
+          "note": "Bảng realtime chụp 29/11/2026 07:09 (UTC+7), điểm nóng 7.522.871; mô tả của Baidu: Ngày 27/11, Thủ tướng Lý Cường chủ trì họp thường vụ Quốc vụ viện về tiếp tục cải cách tổng hợp đầu tư – huy động vốn trên thị trường vốn; Baidu mô tả logic ổn định thị trường chuyển từ can thiệp khẩn cấp sang thể chế hóa."
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "id": "20261129-01-ao-phao-doi-hai",
+      "date": "2026-11-29",
+      "title": "“Áo phao đời hai” — giữ lại lông vũ của áo phao cũ, may vỏ mới theo dáng đang mốt",
+      "pitch": "Khách gửi áo phao lông vũ cũ (áo mình chán, áo con đã chật, áo bố mẹ); tiệm kiểm tra lông, làm sạch rồi cùng thợ may nhồi vào vỏ mới theo dáng khách chọn: phao ngắn, gile, dáng phồng ‘bánh mì’. Hai áo trẻ em có thể gộp thành một áo người lớn. Nhận và trả tận nhà qua Zalo trong mùa rét Hà Nội.",
+      "type": "startup",
+      "category": [
+        "service",
+        "ecom"
+      ],
+      "tags": [
+        "áo phao",
+        "lông vũ",
+        "tân trang",
+        "mùa đông",
+        "tái chế"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Tín hiệu TQ có nhiều nguồn độc lập (齐鲁晚报, 扬子晚报, 央视 qua 中国经济网) về tiệm tân trang áo phao kín đơn. Ở Hà Nội đã có tiệm sửa áo phao/áo khoác (chỉ đọc đoạn trích), chưa thấy dịch vụ ‘giữ lông – thay vỏ theo mẫu’ đóng gói rõ ràng. Giá ở VN, tay nghề nhồi lông, nhu cầu — đều là giả thuyết.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/20261129-01-ao-phao-doi-hai.webp",
+      "image_alt": "Áo phao cũ màu xám bên trái, mũi tên dẫn sang áo phao mới màu cam bên phải, ở giữa là túi lông vũ trắng và chiếc kéo",
+      "toolstack": {
+        "confidence": "trung bình",
+        "wow": "Khách gửi ảnh áo cũ, nhận lại ảnh AI mô phỏng 3 dáng vỏ mới trước khi đặt; video ‘tháo lông – nhồi lại’ 15 giây làm nội dung chính.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Quy trình nhận áo, biên nhận, bảng giá, trả lời khách.",
+            "why": "Viết tiếng Việt tự nhiên, soạn quy trình chặt.",
+            "alt_ids": [
+              "chatgpt"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "nano_banana",
+            "role": "Mô phỏng dáng vỏ mới trên ảnh áo cũ của khách.",
+            "why": "Sửa ảnh theo lời mô tả, giữ được dáng người.",
+            "alt_ids": [
+              "gemini"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "canva",
+            "role": "Bảng mẫu dáng, bảng giá, bài đăng.",
+            "why": "Kéo thả nhanh.",
+            "alt_ids": [],
+            "alt_note": "Giá gói trả phí Canva chưa xác minh."
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Video quá trình tân trang cho TikTok.",
+            "why": "Mẫu dựng sẵn, có bản Free.",
+            "alt_ids": [],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận ảnh áo, hẹn thu – trả.",
+            "why": "Kênh khách VN quen dùng.",
+            "alt_ids": [],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Nhận cọc bằng mã QR.",
+            "why": "Đơn giản, không phí tích hợp.",
+            "alt_ids": [
+              "payos"
+            ],
+            "alt_note": ""
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "capcut",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "≈ $0/tháng với bản Free (Claude Free, CapCut Free; Canva, Zalo OA bản miễn phí — giá gói trả phí chưa xác minh).",
+          "tradeoff": "Không có ảnh mô phỏng dáng; đối soát cọc thủ công."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "nano_banana",
+            "canva",
+            "capcut",
+            "zalo_oa",
+            "payos"
+          ],
+          "monthly_cost_note": "≈ $17–20/tháng (Claude Pro) + 290.000đ (CapCut Pro) ≈ $28–31/tháng; chi phí tạo ảnh qua Gemini tùy gói (AI Plus 132.000đ/tháng ở VN).",
+          "tradeoff": "Có ảnh mô phỏng ‘wow’, đối soát cọc tự động."
+        },
+        "checked": "2026-11-29"
+      },
+      "regions": [
+        "CN"
+      ],
+      "signal_text": "TQ: từ sau Quốc khánh, tiệm tân trang áo phao cũ kín đơn. 齐鲁晚报 (26/11, Lâm Nghi): một tiệm tháo hơn 100 áo/ngày, đơn xếp đến tháng 1/2027. 扬子晚报 (28/11, Tô Châu): tiệm nhận 20 đơn/ngày, giá 200–500 tệ/chiếc, năm nay khách trẻ tăng rõ. 央视 qua 中国经济网 (29/11, Thường Châu): đổi dáng 200–400 tệ, có kiểu phồng màu macaron, kiểu ‘tân Trung Hoa’. Chủ đề ‘旧羽绒服“焕新”走俏’ đứng #38 Baidu sáng 29/11.",
+      "vn_youth_fit": "Người trẻ VN sẵn sàng chi cho món ‘xa xỉ vừa túi’ nếu thấy đáng tiền (fact xa-xi-vua-tui) — áo mới dáng mốt mà giá thấp hơn mua mới là điểm bán. Zalo là kênh quen dùng để gửi ảnh, hẹn lấy đồ (fact mxh-top). Thói quen tái sử dụng đồ cũ ở VN (fact do-cu) còn ‘chưa xác minh’ nên không dùng để chấm điểm.",
+      "vn_fit_refs": [
+        "xa-xi-vua-tui",
+        "mxh-top"
+      ],
+      "from_keywords": [
+        "kw-cn-38",
+        "kw-global-01"
+      ],
+      "key_facts": [
+        {
+          "text": "Giá tân trang phổ biến 200–500 tệ/chiếc ở Tô Châu; đổi dáng thông thường 200–400 tệ ở Thường Châu; khách giữ lông của chính mình, chỉ trả công và vải.",
+          "source_ids": [
+            "yzwb_yurong",
+            "ce_cctv_yurong"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Áo ngắn cần lông của khoảng 2 áo cũ, áo dài 3–4 áo; mỗi áo hao 30–50 g lông khi tân trang; áo lông kém (nhiều lông vụn) không nên làm.",
+          "source_ids": [
+            "sina_qlwb_yurong",
+            "yzwb_yurong"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Một tiệm ở Lâm Nghi tháo hơn 100 áo/ngày, đơn xếp đến tháng 1/2027; tiệm ở Tô Châu nhận 20 đơn/ngày, kín lịch hơn 10 ngày.",
+          "source_ids": [
+            "sina_qlwb_yurong",
+            "yzwb_yurong"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Có các kiểu gian lận: lông vũ giả bằng sợi polyester, độn lông thường thay lông tơ, trộn ngăn; tiêu chuẩn GB/T 14272-2021 yêu cầu hàm lượng lông tơ ≥50%.",
+          "source_ids": [
+            "sina_qlwb_yurong"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Baidu realtime 29/11 07:09: #38 ‘旧羽绒服“焕新”走俏’, điểm nóng 4.356.080.",
+          "source_ids": [
+            "baidu_rt_38"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Ở Hà Nội đã có tiệm nhận sửa áo phao/áo khoác (Thu Mừng; Tiệm Sửa Chữa Quần Áo Của Thu).",
+          "source_ids": [
+            "vn_suaaophao_search"
+          ],
+          "verification": "chưa xác minh",
+          "note": "Chỉ đọc đoạn trích kết quả tìm kiếm ngày 29/11; chưa mở trang gốc — cần kiểm tra trước khi dùng."
+        }
+      ],
+      "sources": [
+        {
+          "id": "sina_qlwb_yurong",
+          "name": "新浪财经 (nguồn: 齐鲁晚报)",
+          "title": "羽绒服翻新爆单，“真香”还是“不值”",
+          "url": "https://finance.sina.com.cn/jjxw/2026-11-26/doc-inizyqvt9279392.shtml",
+          "published": "2026-11-26",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "yzwb_yurong",
+          "name": "扬子晚报/紫牛新闻",
+          "title": "羽绒服翻新迎来旺季（Tô Châu）",
+          "url": "https://www.yzwb.net/news/jiangsu/suzhou/202611/t20261128_417164.html",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "đọc qua công cụ tìm kiếm",
+          "note": "curl không kết nối được trang; đọc toàn văn qua công cụ tìm kiếm web (bản trích đầy đủ bài)."
+        },
+        {
+          "id": "ce_cctv_yurong",
+          "name": "中国经济网 (nguồn: 央视新闻)",
+          "title": "旧羽绒服“焕新”走俏（Thường Châu）",
+          "url": "http://www.ce.cn/xwzx/shgj/gdxw/202611/t20261129_3311629.shtml",
+          "published": "2026-11-29",
+          "accessed": "2026-11-29",
+          "how_read": "đọc qua công cụ tìm kiếm",
+          "note": "Trang trả lỗi 500 với curl; đọc toàn văn qua công cụ tìm kiếm web."
+        },
+        {
+          "id": "baidu_rt_38",
+          "name": "Baidu 百度热搜 (mục #38)",
+          "title": "旧羽绒服“焕新”走俏",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "mở trang (bảng xếp hạng)",
+          "note": "Bảng realtime chụp 29/11/2026 07:09 (UTC+7), điểm nóng 4.356.080; mô tả của Baidu: Thu đông năm nay nhiều tiệm tân trang áo phao ở Thường Châu kín đơn; đổi dáng chỉ mất vài trăm tệ tiền vải và công, rẻ hơn mua mới vài trăm đến cả nghìn tệ."
+        },
+        {
+          "id": "vn_suaaophao_search",
+          "name": "Tiệm sửa áo phao/áo khoác ở Hà Nội (kết quả tìm kiếm)",
+          "title": "Thu Mừng; Tiệm Sửa Chữa Quần Áo Của Thu",
+          "url": "https://www.google.com/search?q=s%E1%BB%ADa+%C3%A1o+phao+l%C3%B4ng+v%C5%A9+H%C3%A0+N%E1%BB%99i",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "chỉ đọc đoạn trích",
+          "note": "Chỉ đọc đoạn trích kết quả tìm kiếm."
+        }
+      ],
+      "localize_vn": "Làm ở Hà Nội trong mùa rét: hợp tác một thợ may quen làm áo phao, chọn 3 dáng vỏ mẫu, thu – trả tận nhà; bán thêm gói ‘gộp 2 áo con thành 1 áo bố/mẹ’. Giá, thời gian làm một áo, tỷ lệ áo bị từ chối vì lông kém — giả thuyết cần đo.",
+      "first_steps": [
+        "Ngày 1: gọi 3 thợ may/xưởng ở Hà Nội, hỏi có tách và nhồi lông được không, giá công và thời gian.",
+        "Ngày 2: Claude soạn quy trình nhận áo (chụp ảnh, cân áo, biên nhận); Canva làm bảng 3 dáng vỏ.",
+        "Ngày 3: làm mẫu một áo của người quen, quay CapCut quá trình ‘tháo – nhồi – mặc’.",
+        "Ngày 4–6: đăng TikTok/Facebook, nhận đặt qua Zalo OA, cọc bằng VietQR.",
+        "Ngày 7: đếm số áo nhận, thời gian làm, tỷ lệ áo bị từ chối, quyết định đi tiếp."
+      ],
+      "capital": {
+        "vnd_min_m": 5,
+        "vnd_max_m": 20,
+        "usd_min": 192,
+        "usd_max": 769,
+        "note": "Ước tính: vải và phụ liệu mẫu, công thợ cho 3–5 áo thử, phí ship, quay video; chưa có báo giá thật."
+      },
+      "risks": [
+        "Lông kém hoặc hao hụt làm áo mỏng hơn mong đợi — dễ khiếu nại; cần cân lông và ghi biên nhận.",
+        "Mùa vụ ngắn (rét Hà Nội khoảng vài tháng).",
+        "Phụ thuộc tay nghề một thợ may; vệ sinh lông (bụi, mùi) cần quy trình rõ.",
+        "Tiệm sửa đồ sẵn có có thể làm theo nhanh."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 6,
+        "novelty": 6,
+        "lowcap": 7,
+        "signal": 9,
+        "vnfit": 6
+      },
+      "claude_prompt": "Bạn là chủ tiệm dịch vụ may mặc nhỏ ở Hà Nội, hiểu về áo lông vũ. Hãy giúp tôi biến ý tưởng dưới đây thành một bản thử nghiệm MVP trong 1 tuần và tạo sẵn các sản phẩm tôi có thể dùng ngay.\n\n## 1. Ý tưởng & mục tiêu\nTên ý tưởng: “Áo phao đời hai” — giữ lại lông vũ của áo phao cũ, may vỏ mới theo dáng đang mốt\nTóm tắt: Khách gửi áo phao lông vũ cũ (áo mình chán, áo con đã chật, áo bố mẹ); tiệm kiểm tra lông, làm sạch rồi cùng thợ may nhồi vào vỏ mới theo dáng khách chọn: phao ngắn, gile, dáng phồng ‘bánh mì’. Hai áo trẻ em có thể gộp thành một áo người lớn. Nhận và trả tận nhà qua Zalo trong mùa rét Hà Nội.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam với vốn thấp, và ra quyết định ‘đi tiếp / điều chỉnh / dừng’ dựa trên số liệu, không dựa cảm tính.\n\n## 2. Tín hiệu đã có nguồn (chỉ được dùng các dữ kiện này; KHÔNG tự thêm số liệu, tên thương hiệu hay nguồn khác)\nVùng tín hiệu: CN\nTQ: từ sau Quốc khánh, tiệm tân trang áo phao cũ kín đơn. 齐鲁晚报 (26/11, Lâm Nghi): một tiệm tháo hơn 100 áo/ngày, đơn xếp đến tháng 1/2027. 扬子晚报 (28/11, Tô Châu): tiệm nhận 20 đơn/ngày, giá 200–500 tệ/chiếc, năm nay khách trẻ tăng rõ. 央视 qua 中国经济网 (29/11, Thường Châu): đổi dáng 200–400 tệ, có kiểu phồng màu macaron, kiểu ‘tân Trung Hoa’. Chủ đề ‘旧羽绒服“焕新”走俏’ đứng #38 Baidu sáng 29/11.\nDữ kiện chi tiết (kèm mức xác minh):\n- Giá tân trang phổ biến 200–500 tệ/chiếc ở Tô Châu; đổi dáng thông thường 200–400 tệ ở Thường Châu; khách giữ lông của chính mình, chỉ trả công và vải. [2+ nguồn độc lập]\n- Áo ngắn cần lông của khoảng 2 áo cũ, áo dài 3–4 áo; mỗi áo hao 30–50 g lông khi tân trang; áo lông kém (nhiều lông vụn) không nên làm. [2+ nguồn độc lập]\n- Một tiệm ở Lâm Nghi tháo hơn 100 áo/ngày, đơn xếp đến tháng 1/2027; tiệm ở Tô Châu nhận 20 đơn/ngày, kín lịch hơn 10 ngày. [2+ nguồn độc lập]\n- Có các kiểu gian lận: lông vũ giả bằng sợi polyester, độn lông thường thay lông tơ, trộn ngăn; tiêu chuẩn GB/T 14272-2021 yêu cầu hàm lượng lông tơ ≥50%. [1 nguồn gốc]\n- Baidu realtime 29/11 07:09: #38 ‘旧羽绒服“焕新”走俏’, điểm nóng 4.356.080. [1 nguồn gốc]\n- Ở Hà Nội đã có tiệm nhận sửa áo phao/áo khoác (Thu Mừng; Tiệm Sửa Chữa Quần Áo Của Thu). [chưa xác minh]\n\nLƯU Ý ĐỘ TIN CẬY: Tín hiệu TQ có nhiều nguồn độc lập (齐鲁晚报, 扬子晚报, 央视 qua 中国经济网) về tiệm tân trang áo phao kín đơn. Ở Hà Nội đã có tiệm sửa áo phao/áo khoác (chỉ đọc đoạn trích), chưa thấy dịch vụ ‘giữ lông – thay vỏ theo mẫu’ đóng gói rõ ràng. Giá ở VN, tay nghề nhồi lông, nhu cầu — đều là giả thuyết.\n\n## 3. Khách hàng mục tiêu (giới trẻ Việt Nam)\nNgười trẻ VN sẵn sàng chi cho món ‘xa xỉ vừa túi’ nếu thấy đáng tiền (fact xa-xi-vua-tui) — áo mới dáng mốt mà giá thấp hơn mua mới là điểm bán. Zalo là kênh quen dùng để gửi ảnh, hẹn lấy đồ (fact mxh-top). Thói quen tái sử dụng đồ cũ ở VN (fact do-cu) còn ‘chưa xác minh’ nên không dùng để chấm điểm.\nHướng áp dụng (đây là GIẢ THUYẾT cần kiểm tra, không phải sự thật đã xác nhận): Làm ở Hà Nội trong mùa rét: hợp tác một thợ may quen làm áo phao, chọn 3 dáng vỏ mẫu, thu – trả tận nhà; bán thêm gói ‘gộp 2 áo con thành 1 áo bố/mẹ’. Giá, thời gian làm một áo, tỷ lệ áo bị từ chối vì lông kém — giả thuyết cần đo.\n\n## 4. Ràng buộc\n- Vốn: khoảng 5–20 triệu VND (Ước tính: vải và phụ liệu mẫu, công thợ cho 3–5 áo thử, phí ship, quay video; chưa có báo giá thật.)\n- Thị trường: Việt Nam (ưu tiên Hà Nội), tiếng Việt, thanh toán/chốt đơn kiểu Việt (QR, Zalo, TikTok Shop/Shopee). Tôi làm một mình, thời gian có hạn.\n- Pháp lý/tuân thủ: Nếu thu tiền thường xuyên cần đăng ký hộ kinh doanh và xuất hóa đơn theo quy định; đăng ảnh khách/đồ của khách cần xin đồng ý. Nhận đồ của khách cần biên nhận ghi tình trạng, cân nặng áo trước khi tháo. Với mọi điểm pháp lý, hãy nêu ‘cần tôi xác minh với cơ quan/luật sư’ thay vì khẳng định điều luật khi không chắc.\n- Rủi ro đã biết:\n- Lông kém hoặc hao hụt làm áo mỏng hơn mong đợi — dễ khiếu nại; cần cân lông và ghi biên nhận.\n- Mùa vụ ngắn (rét Hà Nội khoảng vài tháng).\n- Phụ thuộc tay nghề một thợ may; vệ sinh lông (bụi, mùi) cần quy trình rõ.\n- Tiệm sửa đồ sẵn có có thể làm theo nhanh.\n- Bộ công cụ đề xuất (hãy ưu tiên dùng đúng các công cụ này trong kế hoạch và sản phẩm; mỗi bước nói rõ dùng công cụ nào):\n- Claude (Anthropic): Quy trình nhận áo, biên nhận, bảng giá, trả lời khách.\n- Nano Banana (Gemini image, Google): Mô phỏng dáng vỏ mới trên ảnh áo cũ của khách.\n- Canva: Bảng mẫu dáng, bảng giá, bài đăng.\n- CapCut: Video quá trình tân trang cho TikTok.\n- Zalo Official Account (OA): Nhận ảnh áo, hẹn thu – trả.\n- VietQR Kit (Casso): Nhận cọc bằng mã QR.\n  Bản tiết kiệm: Claude (Anthropic), Canva, CapCut, Zalo Official Account (OA), VietQR Kit (Casso). Bản cao cấp: Claude (Anthropic), Nano Banana (Gemini image, Google), Canva, CapCut, Zalo Official Account (OA), payOS (Casso).\n  Không tự nêu giá hay tính năng của công cụ; nếu cần, ghi ‘[cần xác minh trên trang chính thức]’. Công cụ miễn phí có thể không cho dùng thương mại — nhắc tôi kiểm tra điều khoản.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp của tôi — hãy rà soát, chỉnh cho thực tế hơn và gán việc theo ngày)\n- Ngày 1: gọi 3 thợ may/xưởng ở Hà Nội, hỏi có tách và nhồi lông được không, giá công và thời gian.\n- Ngày 2: Claude soạn quy trình nhận áo (chụp ảnh, cân áo, biên nhận); Canva làm bảng 3 dáng vỏ.\n- Ngày 3: làm mẫu một áo của người quen, quay CapCut quá trình ‘tháo – nhồi – mặc’.\n- Ngày 4–6: đăng TikTok/Facebook, nhận đặt qua Zalo OA, cọc bằng VietQR.\n- Ngày 7: đếm số áo nhận, thời gian làm, tỷ lệ áo bị từ chối, quyết định đi tiếp.\n\n## 6. Sản phẩm bạn PHẢI tạo (viết đầy đủ, dùng được ngay, không nói chung chung)\n1. Quy trình nhận áo từng bước + mẫu biên nhận (ảnh, cân nặng, tình trạng lông, cam kết hao hụt)\n2. Bảng giá theo dáng vỏ (ô giá để trống ‘[cần xác minh]’) và tiêu chí từ chối áo lông kém\n3. Tin nhắn hỏi giá gửi thợ may/xưởng nhồi lông\n4. 5 kịch bản video ngắn ‘trước – sau’\n5. Mẫu tin Zalo OA: xác nhận đơn, hẹn lấy áo, báo tiến độ\n6. Bảng chỉ số 7 ngày\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu làm rõ nếu thật sự cần; còn lại hãy nêu giả định rõ ràng rồi làm tiếp.\n- Không bịa số liệu, tên nhà cung cấp, giá thị trường hay đối thủ. Thứ gì chưa biết, ghi ‘[cần xác minh]’ và chỉ cho tôi cách kiểm tra (nguồn/cách tìm). Phân biệt rõ: dữ kiện có nguồn ở mục 2 / giả định của bạn / điều tôi cần tự kiểm tra.\n- Ưu tiên cách rẻ nhất, nhanh nhất để có số liệu thật trong 7 ngày.\n\n## 8. Định dạng đầu ra\nTrả lời bằng tiếng Việt, theo thứ tự: (a) tóm tắt 5 dòng + các giả định; (b) kế hoạch 7 ngày dạng bảng (ngày – việc – kết quả đo được); (c) từng sản phẩm ở mục 6, mỗi sản phẩm một mục riêng, có nội dung/mã nguồn sẵn để sao chép; (d) chỉ số theo dõi và ngưỡng quyết định ‘đi tiếp / điều chỉnh / dừng’; (e) 5 rủi ro lớn nhất và cách giảm. Mã nguồn đặt trong khối code, kèm hướng dẫn chạy từng bước.",
+      "total_score": 6.58,
+      "rank": 1
+    },
+    {
+      "id": "20261129-06-ho-chieu-ga-tau",
+      "date": "2026-11-29",
+      "title": "“Hộ chiếu ga tàu” — sổ sưu tầm con dấu các ga đường sắt, đặt dấu ở quán cà phê cạnh ga, kèm lịch trình ‘một ngày đi tàu’",
+      "pitch": "Bán cuốn sổ nhỏ kiểu hộ chiếu và bộ lịch trình đi tàu trong ngày từ Hà Nội; con dấu khắc hình đặc trưng từng ga được đặt ở quán cà phê đối tác gần ga — khách ghé quán để đóng dấu. Đợt đầu: ‘Ga Hà Nội & Giáp Bát — trước khi đổi thay’, vì Bộ Xây dựng vừa thống nhất chủ trương nghiên cứu tạm chuyển hoạt động hai ga về Phú Xuyên.",
+      "type": "startup",
+      "category": [
+        "product",
+        "service"
+      ],
+      "tags": [
+        "đường sắt",
+        "sưu tầm dấu",
+        "du lịch ngắn ngày",
+        "hoài niệm",
+        "cà phê"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Tín hiệu TQ (vé tàu Hải Nam) và Nhật (stamp rally, bài cũ) chỉ cho thấy hình thức ‘đi tàu để sưu tầm’ hấp dẫn; tin ga Hà Nội mới là chủ trương nghiên cứu, chưa có quyết định. S-BOX đã có ‘hộ chiếu văn hóa’ dạng số (chỉ đọc đoạn trích). Nhu cầu, quán đối tác — giả thuyết.",
+      "confidence": "thấp",
+      "image": "assets/ideas/20261129-06-ho-chieu-ga-tau.webp",
+      "image_alt": "Cuốn sổ nhỏ màu xanh mở ra với nhiều con dấu tròn màu cam, phía sau là đoàn tàu và mái ga đơn giản",
+      "toolstack": {
+        "confidence": "trung bình",
+        "wow": "Mỗi trang sổ có mã QR mở bản đồ quán và câu chuyện ga; đủ dấu nhận huy hiệu ‘Ga Hà Nội — trước khi đổi thay’.",
+        "tools": [
+          {
+            "tool_id": "canva",
+            "role": "Thiết kế sổ, mẫu dấu, bản đồ lịch trình.",
+            "why": "Nhanh, dễ chỉnh.",
+            "alt_ids": [
+              "ideogram"
+            ],
+            "alt_note": "Giá gói trả phí Canva chưa xác minh."
+          },
+          {
+            "tool_id": "claude",
+            "role": "Lịch trình một ngày, giới thiệu ga, thư chào quán.",
+            "why": "Viết tiếng Việt gọn.",
+            "alt_ids": [
+              "chatgpt"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "a1688",
+            "role": "Khắc dấu cao su đặt riêng, in sổ lô nhỏ.",
+            "why": "So giá với thợ khắc VN.",
+            "alt_ids": [
+              "alibaba"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Đặt trước, gửi lịch trình.",
+            "why": "Kênh quen.",
+            "alt_ids": [],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Video ‘một ngày đi tàu’.",
+            "why": "Dựng nhanh.",
+            "alt_ids": [],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Nhận cọc.",
+            "why": "Đơn giản.",
+            "alt_ids": [
+              "payos"
+            ],
+            "alt_note": ""
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "canva",
+            "claude",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "≈ $0/tháng với bản Free (Canva, Zalo OA bản miễn phí — giá gói trả phí chưa xác minh).",
+          "tradeoff": "Khắc dấu ở VN giá có thể cao hơn, ít video."
+        },
+        "premium": {
+          "tool_ids": [
+            "canva",
+            "claude",
+            "a1688",
+            "zalo_oa",
+            "capcut",
+            "payos"
+          ],
+          "monthly_cost_note": "≈ $17–20/tháng (Claude Pro) + 290.000đ (CapCut Pro) ≈ $28–31/tháng.",
+          "tradeoff": "Giá vốn thấp hơn, có video và đối soát tự động."
+        },
+        "checked": "2026-11-29"
+      },
+      "regions": [
+        "CN",
+        "JP",
+        "VN"
+      ],
+      "signal_text": "TQ: Hải Nam ra vé ‘随心行’ cho tàu cao tốc vòng đảo — 1 ngày 139 tệ, 3 ngày 369, 7 ngày 669, đi 25 ga (中新网 26/11); 澎湃/上游新闻 (28/11) nêu cách dùng và mức tiết kiệm; Baidu #19 sáng 29/11. VN: CafeF dẫn Tiền Phong (29/11): Bộ Xây dựng thống nhất nghiên cứu tạm chuyển tàu khách ga Hà Nội và tàu hàng ga Giáp Bát về ga Phú Xuyên để làm dự án mở rộng QL1A. Nhật: stamp rally ở ga là văn hóa lâu đời (Fun Japan, bài 7/2025 — bối cảnh).",
+      "vn_youth_fit": "Người trẻ VN chuộng các chuyến đi ngắn (fact du-lich) và chia sẻ trải nghiệm trên mạng (fact mxh-top) — sổ dấu là ‘nhiệm vụ’ dễ khoe, chi phí thấp.",
+      "vn_fit_refs": [
+        "du-lich",
+        "mxh-top"
+      ],
+      "from_keywords": [
+        "kw-cn-19"
+      ],
+      "key_facts": [
+        {
+          "text": "Hải Nam: vé tàu cao tốc vòng đảo 1 ngày 139 tệ, 3 ngày 369 tệ, 7 ngày 669 tệ, ghế hạng hai, 25 ga, đặt qua ứng dụng 12306; trẻ em nửa giá.",
+          "source_ids": [
+            "chinanews_hainan",
+            "thepaper_hainan"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Vé phải kích hoạt trong 5 ngày, tối đa 2 chỗ chờ đặt; khứ hồi Hải Khẩu – Tam Á giá thường 238 tệ, tiết kiệm 99 tệ.",
+          "source_ids": [
+            "thepaper_hainan"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Bộ Xây dựng thống nhất chủ trương nghiên cứu tạm chuyển hoạt động tàu khách ga Hà Nội và tàu hàng ga Giáp Bát về ga Phú Xuyên, có xe buýt trung chuyển 24/7.",
+          "source_ids": [
+            "cafef_phuxuyen"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Stamp rally (sưu tầm con dấu) tại các ga là hoạt động phổ biến ở Nhật.",
+          "source_ids": [
+            "funjapan_stamp"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "S-BOX có ‘hộ chiếu văn hóa’ dạng số.",
+          "source_ids": [
+            "sbox_hochieu"
+          ],
+          "verification": "chưa xác minh",
+          "note": "Chỉ đọc đoạn trích kết quả tìm kiếm ngày 29/11; chưa mở trang gốc — cần kiểm tra trước khi dùng."
+        },
+        {
+          "text": "Baidu realtime 29/11 07:09: #19 ‘海南推139元高铁一日票’, điểm nóng 6.177.309.",
+          "source_ids": [
+            "baidu_rt_19"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "chinanews_hainan",
+          "name": "中国新闻网",
+          "title": "海南环岛高铁推出“随心行”旅游通票",
+          "url": "https://www.chinanews.com/gn/2026/11-26/10738015.shtml",
+          "published": "2026-11-26",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "thepaper_hainan",
+          "name": "澎湃新闻 (nguồn: 上游新闻)",
+          "title": "139元坐一天环岛高铁 — cách dùng vé",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34582546",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "baidu_rt_19",
+          "name": "Baidu 百度热搜 (mục #19)",
+          "title": "海南推139元高铁一日票",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "mở trang (bảng xếp hạng)",
+          "note": "Bảng realtime chụp 29/11/2026 07:09 (UTC+7), điểm nóng 6.177.309; mô tả của Baidu: Hải Nam có vé tàu cao tốc 1 ngày 139 tệ, 3 ngày 369 tệ, đi không giới hạn trong thời hạn; tổng đài 12306 xác nhận vé 1 ngày có hiệu lực trong ngày, cần đặt chỗ trước."
+        },
+        {
+          "id": "cafef_phuxuyen",
+          "name": "CafeF (dẫn Tiền Phong)",
+          "title": "Bộ Xây dựng thống nhất tạm chuyển hoạt động ga Hà Nội, Giáp Bát về Phú Xuyên",
+          "url": "https://cafef.vn/bo-xay-dung-thong-nhat-tam-chuyen-hoat-dong-ga-ha-noi-giap-bat-ve-phu-xuyen-1882611290450091.chn",
+          "published": "2026-11-29",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "funjapan_stamp",
+          "name": "Fun! Japan (tiếng Việt)",
+          "title": "Stamp Rally — sưu tầm con dấu ở Nhật",
+          "url": "https://www.fun-japan.jp/vn/articles/14112",
+          "published": "2025-07-17",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang",
+          "note": "Bài cũ — chỉ dùng làm bối cảnh văn hóa sưu tầm dấu ở ga Nhật."
+        },
+        {
+          "id": "sbox_hochieu",
+          "name": "S-BOX (kết quả tìm kiếm)",
+          "title": "Hộ chiếu văn hóa",
+          "url": "https://sboxofficial.com/ho-chieu",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "chỉ đọc đoạn trích",
+          "note": "Chỉ đọc đoạn trích kết quả tìm kiếm."
+        }
+      ],
+      "localize_vn": "Bắt đầu với 4–6 ga quanh Hà Nội (Hà Nội, Giáp Bát, Long Biên, và các ga tuyến Hà Nội – Hải Phòng); mỗi ga một quán đối tác giữ dấu; sổ bán online và tại quán. Không đặt dấu trong ga khi chưa xin phép. Nhu cầu, phí hợp tác — giả thuyết.",
+      "first_steps": [
+        "Ngày 1: Canva thiết kế sổ và 6 mẫu dấu; Claude viết đoạn giới thiệu từng ga (cần kiểm chứng lịch sử).",
+        "Ngày 2: hỏi giá khắc dấu cao su ở thợ VN và trên 1688.",
+        "Ngày 3–4: đi chào 6 quán cà phê gần ga, đề xuất giữ dấu đổi lấy khách ghé.",
+        "Ngày 5–6: đăng bài ‘một ngày đi tàu’, mở đặt trước sổ qua Zalo OA, cọc VietQR.",
+        "Ngày 7: đếm quán đồng ý, đơn đặt trước, quyết định."
+      ],
+      "capital": {
+        "vnd_min_m": 5,
+        "vnd_max_m": 15,
+        "usd_min": 192,
+        "usd_max": 577,
+        "note": "Ước tính: khắc dấu, in sổ lô nhỏ, quà cho quán đối tác; chưa có báo giá."
+      },
+      "risks": [
+        "Phương án dời ga mới là chủ trương nghiên cứu — không quảng cáo như sự thật.",
+        "Quán đối tác làm mất dấu hoặc ngừng hợp tác.",
+        "Dùng hình ảnh/biểu tượng của ngành đường sắt có thể cần xin phép.",
+        "Nhu cầu có thể chỉ là nhóm nhỏ yêu tàu."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 5,
+        "novelty": 8,
+        "lowcap": 8,
+        "signal": 6,
+        "vnfit": 6
+      },
+      "claude_prompt": "Bạn là người làm du lịch trải nghiệm và thiết kế đồ sưu tầm ở Hà Nội. Hãy giúp tôi biến ý tưởng dưới đây thành một bản thử nghiệm MVP trong 1 tuần và tạo sẵn các sản phẩm tôi có thể dùng ngay.\n\n## 1. Ý tưởng & mục tiêu\nTên ý tưởng: “Hộ chiếu ga tàu” — sổ sưu tầm con dấu các ga đường sắt, đặt dấu ở quán cà phê cạnh ga, kèm lịch trình ‘một ngày đi tàu’\nTóm tắt: Bán cuốn sổ nhỏ kiểu hộ chiếu và bộ lịch trình đi tàu trong ngày từ Hà Nội; con dấu khắc hình đặc trưng từng ga được đặt ở quán cà phê đối tác gần ga — khách ghé quán để đóng dấu. Đợt đầu: ‘Ga Hà Nội & Giáp Bát — trước khi đổi thay’, vì Bộ Xây dựng vừa thống nhất chủ trương nghiên cứu tạm chuyển hoạt động hai ga về Phú Xuyên.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam với vốn thấp, và ra quyết định ‘đi tiếp / điều chỉnh / dừng’ dựa trên số liệu, không dựa cảm tính.\n\n## 2. Tín hiệu đã có nguồn (chỉ được dùng các dữ kiện này; KHÔNG tự thêm số liệu, tên thương hiệu hay nguồn khác)\nVùng tín hiệu: CN, JP, VN\nTQ: Hải Nam ra vé ‘随心行’ cho tàu cao tốc vòng đảo — 1 ngày 139 tệ, 3 ngày 369, 7 ngày 669, đi 25 ga (中新网 26/11); 澎湃/上游新闻 (28/11) nêu cách dùng và mức tiết kiệm; Baidu #19 sáng 29/11. VN: CafeF dẫn Tiền Phong (29/11): Bộ Xây dựng thống nhất nghiên cứu tạm chuyển tàu khách ga Hà Nội và tàu hàng ga Giáp Bát về ga Phú Xuyên để làm dự án mở rộng QL1A. Nhật: stamp rally ở ga là văn hóa lâu đời (Fun Japan, bài 7/2025 — bối cảnh).\nDữ kiện chi tiết (kèm mức xác minh):\n- Hải Nam: vé tàu cao tốc vòng đảo 1 ngày 139 tệ, 3 ngày 369 tệ, 7 ngày 669 tệ, ghế hạng hai, 25 ga, đặt qua ứng dụng 12306; trẻ em nửa giá. [2+ nguồn độc lập]\n- Vé phải kích hoạt trong 5 ngày, tối đa 2 chỗ chờ đặt; khứ hồi Hải Khẩu – Tam Á giá thường 238 tệ, tiết kiệm 99 tệ. [1 nguồn gốc]\n- Bộ Xây dựng thống nhất chủ trương nghiên cứu tạm chuyển hoạt động tàu khách ga Hà Nội và tàu hàng ga Giáp Bát về ga Phú Xuyên, có xe buýt trung chuyển 24/7. [1 nguồn gốc]\n- Stamp rally (sưu tầm con dấu) tại các ga là hoạt động phổ biến ở Nhật. [1 nguồn gốc]\n- S-BOX có ‘hộ chiếu văn hóa’ dạng số. [chưa xác minh]\n- Baidu realtime 29/11 07:09: #19 ‘海南推139元高铁一日票’, điểm nóng 6.177.309. [1 nguồn gốc]\n\nLƯU Ý ĐỘ TIN CẬY: Tín hiệu TQ (vé tàu Hải Nam) và Nhật (stamp rally, bài cũ) chỉ cho thấy hình thức ‘đi tàu để sưu tầm’ hấp dẫn; tin ga Hà Nội mới là chủ trương nghiên cứu, chưa có quyết định. S-BOX đã có ‘hộ chiếu văn hóa’ dạng số (chỉ đọc đoạn trích). Nhu cầu, quán đối tác — giả thuyết.\n\n## 3. Khách hàng mục tiêu (giới trẻ Việt Nam)\nNgười trẻ VN chuộng các chuyến đi ngắn (fact du-lich) và chia sẻ trải nghiệm trên mạng (fact mxh-top) — sổ dấu là ‘nhiệm vụ’ dễ khoe, chi phí thấp.\nHướng áp dụng (đây là GIẢ THUYẾT cần kiểm tra, không phải sự thật đã xác nhận): Bắt đầu với 4–6 ga quanh Hà Nội (Hà Nội, Giáp Bát, Long Biên, và các ga tuyến Hà Nội – Hải Phòng); mỗi ga một quán đối tác giữ dấu; sổ bán online và tại quán. Không đặt dấu trong ga khi chưa xin phép. Nhu cầu, phí hợp tác — giả thuyết.\n\n## 4. Ràng buộc\n- Vốn: khoảng 5–15 triệu VND (Ước tính: khắc dấu, in sổ lô nhỏ, quà cho quán đối tác; chưa có báo giá.)\n- Thị trường: Việt Nam (ưu tiên Hà Nội), tiếng Việt, thanh toán/chốt đơn kiểu Việt (QR, Zalo, TikTok Shop/Shopee). Tôi làm một mình, thời gian có hạn.\n- Pháp lý/tuân thủ: Không đặt vật dụng trong khu vực ga hay dùng biểu tượng của ngành đường sắt khi chưa xin phép; thông tin dời ga chỉ là chủ trương nghiên cứu, phải ghi rõ. Với mọi điểm pháp lý, hãy nêu ‘cần tôi xác minh với cơ quan/luật sư’ thay vì khẳng định điều luật khi không chắc.\n- Rủi ro đã biết:\n- Phương án dời ga mới là chủ trương nghiên cứu — không quảng cáo như sự thật.\n- Quán đối tác làm mất dấu hoặc ngừng hợp tác.\n- Dùng hình ảnh/biểu tượng của ngành đường sắt có thể cần xin phép.\n- Nhu cầu có thể chỉ là nhóm nhỏ yêu tàu.\n- Bộ công cụ đề xuất (hãy ưu tiên dùng đúng các công cụ này trong kế hoạch và sản phẩm; mỗi bước nói rõ dùng công cụ nào):\n- Canva: Thiết kế sổ, mẫu dấu, bản đồ lịch trình.\n- Claude (Anthropic): Lịch trình một ngày, giới thiệu ga, thư chào quán.\n- 1688.com: Khắc dấu cao su đặt riêng, in sổ lô nhỏ.\n- Zalo Official Account (OA): Đặt trước, gửi lịch trình.\n- CapCut: Video ‘một ngày đi tàu’.\n- VietQR Kit (Casso): Nhận cọc.\n  Bản tiết kiệm: Canva, Claude (Anthropic), Zalo Official Account (OA), VietQR Kit (Casso). Bản cao cấp: Canva, Claude (Anthropic), 1688.com, Zalo Official Account (OA), CapCut, payOS (Casso).\n  Không tự nêu giá hay tính năng của công cụ; nếu cần, ghi ‘[cần xác minh trên trang chính thức]’. Công cụ miễn phí có thể không cho dùng thương mại — nhắc tôi kiểm tra điều khoản.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp của tôi — hãy rà soát, chỉnh cho thực tế hơn và gán việc theo ngày)\n- Ngày 1: Canva thiết kế sổ và 6 mẫu dấu; Claude viết đoạn giới thiệu từng ga (cần kiểm chứng lịch sử).\n- Ngày 2: hỏi giá khắc dấu cao su ở thợ VN và trên 1688.\n- Ngày 3–4: đi chào 6 quán cà phê gần ga, đề xuất giữ dấu đổi lấy khách ghé.\n- Ngày 5–6: đăng bài ‘một ngày đi tàu’, mở đặt trước sổ qua Zalo OA, cọc VietQR.\n- Ngày 7: đếm quán đồng ý, đơn đặt trước, quyết định.\n\n## 6. Sản phẩm bạn PHẢI tạo (viết đầy đủ, dùng được ngay, không nói chung chung)\n1. Bố cục sổ hộ chiếu và mô tả 6 mẫu dấu\n2. Ba lịch trình ‘một ngày đi tàu’ từ Hà Nội (giờ tàu để ‘[cần xác minh]’)\n3. Thư chào hợp tác quán cà phê + thỏa thuận giữ dấu\n4. Thư hỏi giá khắc dấu (tiếng Việt và tiếng Trung)\n5. 5 bài đăng/kịch bản video\n6. Bảng chỉ số 7 ngày\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu làm rõ nếu thật sự cần; còn lại hãy nêu giả định rõ ràng rồi làm tiếp.\n- Không bịa số liệu, tên nhà cung cấp, giá thị trường hay đối thủ. Thứ gì chưa biết, ghi ‘[cần xác minh]’ và chỉ cho tôi cách kiểm tra (nguồn/cách tìm). Phân biệt rõ: dữ kiện có nguồn ở mục 2 / giả định của bạn / điều tôi cần tự kiểm tra.\n- Ưu tiên cách rẻ nhất, nhanh nhất để có số liệu thật trong 7 ngày.\n\n## 8. Định dạng đầu ra\nTrả lời bằng tiếng Việt, theo thứ tự: (a) tóm tắt 5 dòng + các giả định; (b) kế hoạch 7 ngày dạng bảng (ngày – việc – kết quả đo được); (c) từng sản phẩm ở mục 6, mỗi sản phẩm một mục riêng, có nội dung/mã nguồn sẵn để sao chép; (d) chỉ số theo dõi và ngưỡng quyết định ‘đi tiếp / điều chỉnh / dừng’; (e) 5 rủi ro lớn nhất và cách giảm. Mã nguồn đặt trong khối code, kèm hướng dẫn chạy từng bước.",
+      "total_score": 6.52,
+      "rank": 2
+    },
+    {
+      "id": "20261129-07-bien-ban-hop-noi",
+      "date": "2026-11-29",
+      "title": "“Biên bản họp nói” — ghi âm buổi họp công trường, AI chép lời và rút danh sách quyết định, gửi Zalo cho các bên xác nhận",
+      "pitch": "Dịch vụ cho nhà thầu nhỏ, đội sửa nhà, chủ nhà đang xây: sau buổi họp tại công trình, gửi file ghi âm qua Zalo; hệ thống AI kèm người rà soát trả về biên bản một trang — quyết định, ai làm gì, hạn, các thay đổi có thể phát sinh chi phí — để các bên bấm ‘đồng ý’ hoặc sửa. Giảm cãi nhau ‘không phải điều đã thống nhất’.",
+      "type": "startup",
+      "category": [
+        "ai",
+        "b2b",
+        "service"
+      ],
+      "tags": [
+        "AI xây dựng",
+        "biên bản họp",
+        "phát sinh",
+        "Zalo",
+        "nhà thầu nhỏ"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Các tín hiệu nước ngoài đều là thông cáo của nhà cung cấp hoặc tin một nguồn. Độ chính xác chép lời tiếng Việt ở công trường ồn chưa xác minh; giá trị pháp lý của biên bản dạng tin nhắn cần xác minh. Nhu cầu — giả thuyết.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/20261129-07-bien-ban-hop-noi.webp",
+      "image_alt": "Mũ bảo hộ vàng và điện thoại hiển thị sóng âm, mũi tên dẫn sang tờ giấy có các dấu tích xanh ngọc",
+      "toolstack": {
+        "confidence": "trung bình",
+        "wow": "Trong ngày họp, mọi bên nhận một tin Zalo có danh sách quyết định và nút ‘đồng ý/sửa’; phát sinh chi phí được tô màu cảnh báo.",
+        "tools": [
+          {
+            "tool_id": "gemini",
+            "role": "Chép lời file ghi âm tiếng Việt.",
+            "why": "Nhận âm thanh dài; độ chính xác tiếng Việt ở công trường chưa xác minh — phải thử.",
+            "alt_ids": [
+              "chatgpt"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "claude",
+            "role": "Rút quyết định, việc, hạn, phát sinh thành biên bản.",
+            "why": "Xử lý văn bản dài, làm theo mẫu chặt.",
+            "alt_ids": [
+              "chatgpt"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận file ghi âm, gửi biên bản.",
+            "why": "Kênh liên lạc chính ở công trường VN.",
+            "alt_ids": [],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "zalo_zns",
+            "role": "Gửi tin xác nhận cho các bên.",
+            "why": "Tới số điện thoại, giá từ 200đ/tin.",
+            "alt_ids": [],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Tự động hóa luồng nhận – chép – tóm tắt – gửi.",
+            "why": "Có bản tự cài; gói Starter €20/tháng.",
+            "alt_ids": [
+              "zapier"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "supabase",
+            "role": "Lưu biên bản, trạng thái xác nhận.",
+            "why": "Cơ sở dữ liệu kèm phân quyền.",
+            "alt_ids": [],
+            "alt_note": ""
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "gemini",
+            "claude",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "≈ 132.000đ (Gemini AI Plus VN) + Claude Free — làm thủ công, ≈ $5/tháng; Zalo OA bản miễn phí (giá gói trả phí chưa xác minh).",
+          "tradeoff": "Chép – gửi thủ công, không lưu trữ có cấu trúc."
+        },
+        "premium": {
+          "tool_ids": [
+            "gemini",
+            "claude",
+            "zalo_oa",
+            "zalo_zns",
+            "n8n",
+            "supabase"
+          ],
+          "monthly_cost_note": "≈ $17–20 (Claude Pro) + €20 (n8n Starter) + $25 (Supabase Pro) + ZNS từ 200đ/tin + Gemini 132.000đ ≈ $70–75/tháng.",
+          "tradeoff": "Tự động hoàn toàn, có lịch sử và trạng thái xác nhận."
+        },
+        "checked": "2026-11-29"
+      },
+      "regions": [
+        "EU",
+        "US",
+        "CN",
+        "KR"
+      ],
+      "signal_text": "Thụy Điển: Brickanta hợp tác Klang (26/11) — biến quyết định nói miệng trong họp công trường thành dữ liệu tìm được, đối chiếu với hợp đồng và tiến độ, kết nối qua MCP (blog Brickanta; Daily Punchlist 27/11). Mỹ: Buildern (27/11) cho Claude/ChatGPT đọc và cập nhật dự án, dự toán, đơn hàng, phát sinh qua MCP. TQ: 浙江建投 (杭州网 28/11) công bố nhu cầu trợ lý thông tin đấu thầu và kho tri thức doanh nghiệp bằng AI. Hàn: HDC (27/11) dùng tài liệu an toàn đa ngôn ngữ qua mã QR cho lao động nước ngoài.",
+      "vn_youth_fit": "Người dùng chính là chủ thầu nhỏ, không riêng giới trẻ; Zalo là kênh liên lạc phổ biến (fact mxh-top) và người trẻ dùng AI hằng ngày (fact ai) — kỹ sư trẻ dễ chấp nhận công cụ.",
+      "vn_fit_refs": [
+        "mxh-top",
+        "ai"
+      ],
+      "from_keywords": [],
+      "key_facts": [
+        {
+          "text": "Brickanta và Klang hợp tác để chép lời họp công trường, kiểm tra quyết định với hợp đồng và tiến độ, kết nối qua MCP; dự kiến triển khai trước cuối năm.",
+          "source_ids": [
+            "brickanta_klang",
+            "dailypunchlist_1127"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Buildern ra MCP cho phép Claude/ChatGPT đọc và cập nhật dự án, dự toán, đơn hàng, phát sinh, RFI theo quyền người dùng.",
+          "source_ids": [
+            "buildern_mcp"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "浙江建投 công bố 4 nhu cầu ứng dụng AI, gồm trợ lý thông tin đấu thầu, kho tri thức doanh nghiệp, nhận diện an toàn – chất lượng.",
+          "source_ids": [
+            "hangzhou_zjtj"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "HDC dùng drone kiểm tra mũ, dây an toàn và tài liệu an toàn đa ngôn ngữ qua mã QR cho lao động nước ngoài.",
+          "source_ids": [
+            "asiae_hdc"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "brickanta_klang",
+          "name": "Brickanta (blog công ty)",
+          "title": "Klang and Brickanta partner to reduce the risk of important decisions being lost in construction projects",
+          "url": "https://www.brickanta.com/resources/blog/klang-and-brickanta-partner-to-reduce-the-risk-of-important-decisions-being-lost-in-construction-projects",
+          "published": "2026-11-26",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang",
+          "note": "Thông cáo của chính công ty."
+        },
+        {
+          "id": "dailypunchlist_1127",
+          "name": "Daily Punchlist",
+          "title": "Issue 2026-11-27",
+          "url": "https://dailypunchlist.com/issues/2026-11-27/",
+          "published": "2026-11-27",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang",
+          "note": "Bản tin tổng hợp, tóm tắt lại các thông cáo."
+        },
+        {
+          "id": "buildern_mcp",
+          "name": "Buildern (blog công ty)",
+          "title": "Buildern MCP announcement",
+          "url": "https://buildern.com/resources/blog/buildern-mcp-announcement/",
+          "published": "2026-11-27",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang",
+          "note": "Thông cáo của chính công ty."
+        },
+        {
+          "id": "hangzhou_zjtj",
+          "name": "杭州网",
+          "title": "浙江建投 — AI应用场景需求发布",
+          "url": "https://ori.hangzhou.com.cn/ornews/content/2026-11/28/content_9377962.htm",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "asiae_hdc",
+          "name": "Asia Business Daily (아시아경제)",
+          "title": "HDC Hyundai Development — drone, QR đa ngôn ngữ, bản sao số an toàn công trường",
+          "url": "https://view.asiae.co.kr/en/article/2026112710510180804",
+          "published": "2026-11-27",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        }
+      ],
+      "localize_vn": "Thử với 3 đội sửa nhà/nhà thầu nhỏ ở Hà Nội trong 1 tuần, miễn phí: họ gửi ghi âm qua Zalo, nhận biên bản trong ngày. Độ chính xác, mức sẵn lòng trả — giả thuyết.",
+      "first_steps": [
+        "Ngày 1: Claude soạn mẫu biên bản một trang và prompt rút quyết định; thử Gemini chép lời 2 file ghi âm mẫu.",
+        "Ngày 2: dựng luồng n8n: Zalo OA nhận file → chép lời → Claude tóm tắt → gửi lại.",
+        "Ngày 3: tìm 3 đội thầu nhỏ đồng ý thử miễn phí.",
+        "Ngày 4–6: chạy thật, người rà soát sửa lỗi, đo tỷ lệ sai.",
+        "Ngày 7: hỏi mức sẵn lòng trả, quyết định."
+      ],
+      "capital": {
+        "vnd_min_m": 3,
+        "vnd_max_m": 10,
+        "usd_min": 115,
+        "usd_max": 385,
+        "note": "Ước tính: phí AI, n8n, Zalo OA/ZNS trong tháng thử; chưa gồm công rà soát."
+      },
+      "risks": [
+        "Chép lời sai do tiếng ồn, giọng địa phương, thuật ngữ — cần người rà soát.",
+        "Ghi âm cần sự đồng ý của người tham gia.",
+        "Biên bản AI không thay biên bản có chữ ký theo hợp đồng.",
+        "Bảo mật dữ liệu dự án và dữ liệu cá nhân."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 6,
+        "novelty": 7,
+        "lowcap": 8,
+        "signal": 7,
+        "vnfit": 5
+      },
+      "claude_prompt": "Bạn là kỹ sư quản lý dự án xây dựng kiêm người làm tự động hóa bằng AI. Hãy giúp tôi biến ý tưởng dưới đây thành một bản thử nghiệm MVP trong 1 tuần và tạo sẵn các sản phẩm tôi có thể dùng ngay.\n\n## 1. Ý tưởng & mục tiêu\nTên ý tưởng: “Biên bản họp nói” — ghi âm buổi họp công trường, AI chép lời và rút danh sách quyết định, gửi Zalo cho các bên xác nhận\nTóm tắt: Dịch vụ cho nhà thầu nhỏ, đội sửa nhà, chủ nhà đang xây: sau buổi họp tại công trình, gửi file ghi âm qua Zalo; hệ thống AI kèm người rà soát trả về biên bản một trang — quyết định, ai làm gì, hạn, các thay đổi có thể phát sinh chi phí — để các bên bấm ‘đồng ý’ hoặc sửa. Giảm cãi nhau ‘không phải điều đã thống nhất’.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam với vốn thấp, và ra quyết định ‘đi tiếp / điều chỉnh / dừng’ dựa trên số liệu, không dựa cảm tính.\n\n## 2. Tín hiệu đã có nguồn (chỉ được dùng các dữ kiện này; KHÔNG tự thêm số liệu, tên thương hiệu hay nguồn khác)\nVùng tín hiệu: EU, US, CN, KR\nThụy Điển: Brickanta hợp tác Klang (26/11) — biến quyết định nói miệng trong họp công trường thành dữ liệu tìm được, đối chiếu với hợp đồng và tiến độ, kết nối qua MCP (blog Brickanta; Daily Punchlist 27/11). Mỹ: Buildern (27/11) cho Claude/ChatGPT đọc và cập nhật dự án, dự toán, đơn hàng, phát sinh qua MCP. TQ: 浙江建投 (杭州网 28/11) công bố nhu cầu trợ lý thông tin đấu thầu và kho tri thức doanh nghiệp bằng AI. Hàn: HDC (27/11) dùng tài liệu an toàn đa ngôn ngữ qua mã QR cho lao động nước ngoài.\nDữ kiện chi tiết (kèm mức xác minh):\n- Brickanta và Klang hợp tác để chép lời họp công trường, kiểm tra quyết định với hợp đồng và tiến độ, kết nối qua MCP; dự kiến triển khai trước cuối năm. [1 nguồn gốc]\n- Buildern ra MCP cho phép Claude/ChatGPT đọc và cập nhật dự án, dự toán, đơn hàng, phát sinh, RFI theo quyền người dùng. [1 nguồn gốc]\n- 浙江建投 công bố 4 nhu cầu ứng dụng AI, gồm trợ lý thông tin đấu thầu, kho tri thức doanh nghiệp, nhận diện an toàn – chất lượng. [1 nguồn gốc]\n- HDC dùng drone kiểm tra mũ, dây an toàn và tài liệu an toàn đa ngôn ngữ qua mã QR cho lao động nước ngoài. [1 nguồn gốc]\n\nLƯU Ý ĐỘ TIN CẬY: Các tín hiệu nước ngoài đều là thông cáo của nhà cung cấp hoặc tin một nguồn. Độ chính xác chép lời tiếng Việt ở công trường ồn chưa xác minh; giá trị pháp lý của biên bản dạng tin nhắn cần xác minh. Nhu cầu — giả thuyết.\n\n## 3. Khách hàng mục tiêu (giới trẻ Việt Nam)\nNgười dùng chính là chủ thầu nhỏ, không riêng giới trẻ; Zalo là kênh liên lạc phổ biến (fact mxh-top) và người trẻ dùng AI hằng ngày (fact ai) — kỹ sư trẻ dễ chấp nhận công cụ.\nHướng áp dụng (đây là GIẢ THUYẾT cần kiểm tra, không phải sự thật đã xác nhận): Thử với 3 đội sửa nhà/nhà thầu nhỏ ở Hà Nội trong 1 tuần, miễn phí: họ gửi ghi âm qua Zalo, nhận biên bản trong ngày. Độ chính xác, mức sẵn lòng trả — giả thuyết.\n\n## 4. Ràng buộc\n- Vốn: khoảng 3–10 triệu VND (Ước tính: phí AI, n8n, Zalo OA/ZNS trong tháng thử; chưa gồm công rà soát.)\n- Thị trường: Việt Nam (ưu tiên Hà Nội), tiếng Việt, thanh toán/chốt đơn kiểu Việt (QR, Zalo, TikTok Shop/Shopee). Tôi làm một mình, thời gian có hạn.\n- Pháp lý/tuân thủ: Ghi âm cần sự đồng ý của người tham gia; xử lý dữ liệu cá nhân theo quy định bảo vệ dữ liệu cá nhân (cần tôi xác minh); biên bản AI chỉ là bản nháp, không thay biên bản ký theo hợp đồng. Với mọi điểm pháp lý, hãy nêu ‘cần tôi xác minh với cơ quan/luật sư’ thay vì khẳng định điều luật khi không chắc.\n- Rủi ro đã biết:\n- Chép lời sai do tiếng ồn, giọng địa phương, thuật ngữ — cần người rà soát.\n- Ghi âm cần sự đồng ý của người tham gia.\n- Biên bản AI không thay biên bản có chữ ký theo hợp đồng.\n- Bảo mật dữ liệu dự án và dữ liệu cá nhân.\n- Bộ công cụ đề xuất (hãy ưu tiên dùng đúng các công cụ này trong kế hoạch và sản phẩm; mỗi bước nói rõ dùng công cụ nào):\n- Gemini (Google): Chép lời file ghi âm tiếng Việt.\n- Claude (Anthropic): Rút quyết định, việc, hạn, phát sinh thành biên bản.\n- Zalo Official Account (OA): Nhận file ghi âm, gửi biên bản.\n- Zalo Business Message (ZNS/ZBS): Gửi tin xác nhận cho các bên.\n- n8n: Tự động hóa luồng nhận – chép – tóm tắt – gửi.\n- Supabase: Lưu biên bản, trạng thái xác nhận.\n  Bản tiết kiệm: Gemini (Google), Claude (Anthropic), Zalo Official Account (OA). Bản cao cấp: Gemini (Google), Claude (Anthropic), Zalo Official Account (OA), Zalo Business Message (ZNS/ZBS), n8n, Supabase.\n  Không tự nêu giá hay tính năng của công cụ; nếu cần, ghi ‘[cần xác minh trên trang chính thức]’. Công cụ miễn phí có thể không cho dùng thương mại — nhắc tôi kiểm tra điều khoản.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp của tôi — hãy rà soát, chỉnh cho thực tế hơn và gán việc theo ngày)\n- Ngày 1: Claude soạn mẫu biên bản một trang và prompt rút quyết định; thử Gemini chép lời 2 file ghi âm mẫu.\n- Ngày 2: dựng luồng n8n: Zalo OA nhận file → chép lời → Claude tóm tắt → gửi lại.\n- Ngày 3: tìm 3 đội thầu nhỏ đồng ý thử miễn phí.\n- Ngày 4–6: chạy thật, người rà soát sửa lỗi, đo tỷ lệ sai.\n- Ngày 7: hỏi mức sẵn lòng trả, quyết định.\n\n## 6. Sản phẩm bạn PHẢI tạo (viết đầy đủ, dùng được ngay, không nói chung chung)\n1. Mẫu biên bản một trang (quyết định, việc, người phụ trách, hạn, phát sinh có thể tính tiền)\n2. Prompt chép lời và prompt rút quyết định, đầu ra JSON\n3. Luồng n8n từng bước (nút, cấu hình) + cấu trúc bảng Supabase\n4. Mẫu tin Zalo xác nhận và quy trình xử lý khi có bên sửa\n5. Thư mời thử miễn phí gửi nhà thầu nhỏ + mẫu đồng ý ghi âm\n6. Tiêu chí đánh giá sau 7 ngày (tỷ lệ sai, thời gian trả biên bản, mức sẵn lòng trả)\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu làm rõ nếu thật sự cần; còn lại hãy nêu giả định rõ ràng rồi làm tiếp.\n- Không bịa số liệu, tên nhà cung cấp, giá thị trường hay đối thủ. Thứ gì chưa biết, ghi ‘[cần xác minh]’ và chỉ cho tôi cách kiểm tra (nguồn/cách tìm). Phân biệt rõ: dữ kiện có nguồn ở mục 2 / giả định của bạn / điều tôi cần tự kiểm tra.\n- Ưu tiên cách rẻ nhất, nhanh nhất để có số liệu thật trong 7 ngày.\n\n## 8. Định dạng đầu ra\nTrả lời bằng tiếng Việt, theo thứ tự: (a) tóm tắt 5 dòng + các giả định; (b) kế hoạch 7 ngày dạng bảng (ngày – việc – kết quả đo được); (c) từng sản phẩm ở mục 6, mỗi sản phẩm một mục riêng, có nội dung/mã nguồn sẵn để sao chép; (d) chỉ số theo dõi và ngưỡng quyết định ‘đi tiếp / điều chỉnh / dừng’; (e) 5 rủi ro lớn nhất và cách giảm. Mã nguồn đặt trong khối code, kèm hướng dẫn chạy từng bước.",
+      "total_score": 6.4,
+      "rank": 3
+    },
+    {
+      "id": "20261129-04-lich-xe-nhat-ky-2027",
+      "date": "2026-11-29",
+      "title": "“Lịch xé nhật ký 2027” — lịch xé mini mỗi ngày một câu ca dao, mặt sau viết nhật ký một dòng",
+      "pitch": "Lịch xé để bàn cỡ nhỏ cho năm Đinh Mùi 2027: mặt trước có ngày dương – âm và một câu ca dao/tục ngữ hoặc câu thơ đã hết bảo hộ; mặt sau kẻ ô viết một dòng nhật ký. Kèm hộp giấy cất tờ đã xé — cuối năm thành ‘cuốn sách 365 ngày của mình’. Bán đặt trước trước Tết.",
+      "type": "startup",
+      "category": [
+        "product",
+        "ecom"
+      ],
+      "tags": [
+        "lịch xé",
+        "nhật ký",
+        "Đinh Mùi 2027",
+        "quà Tết",
+        "văn phòng phẩm"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Số liệu Hàn chỉ từ một nguồn gốc (Korea Times là bản tiếng Anh của 한국일보, số liệu của Yes24); TQ có nguồn riêng về lịch kiểu sổ tay. Ở VN đã có lịch mini 365 ngày nhập về (chỉ đọc đoạn trích) nên điểm mới nằm ở nội dung Việt và mặt sau nhật ký. Nhu cầu, giá — giả thuyết.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/20261129-04-lich-xe-nhat-ky-2027.webp",
+      "image_alt": "Cuốn lịch xé nhỏ trên bàn, vài tờ đã xé bay ra có dòng kẻ, bên cạnh hộp giấy cam và cây bút",
+      "toolstack": {
+        "confidence": "trung bình",
+        "wow": "Bản quà doanh nghiệp in logo và câu chúc riêng mỗi tháng; video 15 giây ‘365 ngày gói trong một hộp’.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Lọc câu ca dao, viết lời dẫn, mô tả sản phẩm.",
+            "why": "Hiểu tiếng Việt, kiểm tra trùng lặp.",
+            "alt_ids": [
+              "chatgpt"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "canva",
+            "role": "Dàn trang hai mặt, hộp.",
+            "why": "Nhanh, có lưới in.",
+            "alt_ids": [],
+            "alt_note": "Giá gói trả phí Canva chưa xác minh."
+          },
+          {
+            "tool_id": "a1688",
+            "role": "Hỏi giá đóng lịch xé, đế, hộp lô nhỏ.",
+            "why": "Nhiều xưởng nhận lô nhỏ.",
+            "alt_ids": [
+              "alibaba"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "tiktok_shop",
+            "role": "Bán đặt trước qua video.",
+            "why": "Người trẻ mua qua video.",
+            "alt_ids": [
+              "shopee_seller"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Video ‘xé lịch – viết một dòng’.",
+            "why": "Dựng nhanh.",
+            "alt_ids": [],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Nhận cọc.",
+            "why": "Đơn giản.",
+            "alt_ids": [
+              "payos"
+            ],
+            "alt_note": ""
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "shopee_seller",
+            "vietqr"
+          ],
+          "monthly_cost_note": "≈ $0/tháng với bản Free; phí sàn Shopee chưa xác minh.",
+          "tradeoff": "In trong nước giá cao hơn, ít video."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "a1688",
+            "tiktok_shop",
+            "capcut",
+            "payos"
+          ],
+          "monthly_cost_note": "≈ $17–20/tháng (Claude Pro) + 290.000đ (CapCut Pro); phí TikTok Shop mặc định 14% từ 3/8/2026.",
+          "tradeoff": "Giá vốn tốt hơn khi in số lượng, bán qua video."
+        },
+        "checked": "2026-11-29"
+      },
+      "regions": [
+        "KR",
+        "CN",
+        "VN"
+      ],
+      "signal_text": "Hàn: 한국일보 (22/11) và bản tiếng Anh Korea Times (28/11): lịch xé ngày thành ‘goods’, Yes24 ghi doanh số lịch xé tính đến 18/11 tăng 39,3% so với 2021; người dùng 20–30 tuổi đăng ‘일력 인증’ và viết nhật ký mặt sau. TQ: 消费日报 (20/11): lịch 365 trang kiểu sổ tay giá 50–100 tệ được người trẻ chuộng; Tmall năm 2025 sổ tay tăng hơn 30% GMV, 77% người mua là nữ. VN: ‘đinh mùi’ và ‘âm lịch’ lọt Google Trends VN sáng 29/11.",
+      "vn_youth_fit": "Người trẻ VN mua sắm nhiều qua sàn (fact san-tmdt) và chi cho món nhỏ ‘xa xỉ vừa túi’ (fact xa-xi-vua-tui) — lịch có nội dung riêng, dễ chụp khoe, giá thấp hợp làm quà Tết.",
+      "vn_fit_refs": [
+        "san-tmdt",
+        "xa-xi-vua-tui"
+      ],
+      "from_keywords": [
+        "kw-vn-07",
+        "kw-vn-08",
+        "kw-global-02"
+      ],
+      "key_facts": [
+        {
+          "text": "Yes24: doanh số lịch xé ngày tính đến 18/11/2026 tăng 39,3% so với 2021; người mua 40 tuổi 46,4%, 30 tuổi 22,4%, 50 tuổi 18,2%, 20 tuổi 8,0%.",
+          "source_ids": [
+            "hankook_illyeok",
+            "kt_illyeok"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Người trẻ Hàn chia sẻ ảnh lịch xé trên mạng (‘일력 인증’) và viết nhật ký ở mặt sau tờ lịch.",
+          "source_ids": [
+            "hankook_illyeok",
+            "kt_illyeok"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "TQ: lịch 365 trang kiểu sổ tay giá 50–100 tệ; Tmall 2025: sổ tay tăng hơn 30% GMV, người bán +70%, người mua nữ 77%; sản xuất lô nhỏ khiến giá vốn cao.",
+          "source_ids": [
+            "xfrb_shouzhang"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Google Trends VN sáng 29/11: ‘đinh mùi’ (100+), ‘âm lịch’ (200+).",
+          "source_ids": [
+            "gt_vn_dinhmui"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Ở VN đã bán lịch mini 365 ngày (Molinta, NIUYOU).",
+          "source_ids": [
+            "vn_lichmini_search"
+          ],
+          "verification": "chưa xác minh",
+          "note": "Chỉ đọc đoạn trích kết quả tìm kiếm ngày 29/11; chưa mở trang gốc — cần kiểm tra trước khi dùng."
+        }
+      ],
+      "sources": [
+        {
+          "id": "hankook_illyeok",
+          "name": "한국일보 (Hankook Ilbo)",
+          "title": "일력 — 2030 ‘일력 인증’ (bài về lịch xé ngày)",
+          "url": "https://www.hankookilbo.com/news/article/A2026112020150004408",
+          "published": "2026-11-22",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "kt_illyeok",
+          "name": "The Korea Times",
+          "title": "Daily tear-off calendars win over young Koreans",
+          "url": "https://www.koreatimes.co.kr/lifestyle/20261128/daily-tear-off-calendars-win-over-young-koreans-stars-including-rm-jang-won-young",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang",
+          "note": "Bản tiếng Anh cùng nội dung với bài 한국일보 ngày 22/11 (cùng tập đoàn) — coi là một nguồn gốc."
+        },
+        {
+          "id": "xfrb_shouzhang",
+          "name": "消费日报 (bản báo giấy)",
+          "title": "手账日历 — người trẻ chuộng lịch 365 trang kiểu sổ tay",
+          "url": "https://dzb.xfrb.com.cn/Html/2026-11-20/77389.html",
+          "published": "2026-11-20",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "gt_vn_dinhmui",
+          "name": "Google Trends VN (RSS xu hướng hằng ngày)",
+          "title": "đinh mùi (100+), âm lịch (200+)",
+          "url": "https://trends.google.com/trending/rss?geo=VN",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "mở trang (RSS)",
+          "note": "RSS chụp 29/11/2026 07:08 (UTC+7)."
+        },
+        {
+          "id": "vn_lichmini_search",
+          "name": "Lịch mini 365 ngày bán ở VN (kết quả tìm kiếm)",
+          "title": "Molinta, NIUYOU — lịch để bàn mini",
+          "url": "https://www.google.com/search?q=l%E1%BB%8Bch+daily+mini+365",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "chỉ đọc đoạn trích",
+          "note": "Chỉ đọc đoạn trích kết quả tìm kiếm."
+        }
+      ],
+      "localize_vn": "In lô nhỏ ở xưởng trong nước hoặc đặt qua 1688; nội dung ca dao/tục ngữ Việt; ngày âm theo lịch chính thức; bán đặt trước trên TikTok Shop/Shopee trước Tết, thêm bản in tên cho quà doanh nghiệp. Giá, số lượng — giả thuyết.",
+      "first_steps": [
+        "Ngày 1: Claude lọc câu ca dao/tục ngữ theo mùa; kiểm tra ngày âm với lịch chính thức.",
+        "Ngày 2: Canva dàn trang 2 mặt; in thử 2 mẫu ở tiệm in nhanh.",
+        "Ngày 3: hỏi giá 2 xưởng in VN và 2 nhà bán 1688 (đóng gáy lịch xé, đế).",
+        "Ngày 4–6: quay video ‘xé lịch – viết một dòng’, mở đặt trước, cọc VietQR.",
+        "Ngày 7: đếm đặt trước, quyết định số lượng in."
+      ],
+      "capital": {
+        "vnd_min_m": 10,
+        "vnd_max_m": 30,
+        "usd_min": 385,
+        "usd_max": 1154,
+        "note": "Ước tính: in thử, lô nhỏ đầu tiên, hộp; chưa có báo giá."
+      },
+      "risks": [
+        "Lô in nhỏ giá vốn cao (chính bài TQ cũng nêu).",
+        "Sai ngày âm lịch là lỗi nặng — phải đối chiếu.",
+        "Bản quyền thơ: chỉ dùng ca dao hoặc tác phẩm hết thời hạn bảo hộ.",
+        "Thời gian kịp Tết ngắn; cạnh tranh lịch nhập khẩu."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 6,
+        "novelty": 5,
+        "lowcap": 6,
+        "signal": 7,
+        "vnfit": 6
+      },
+      "claude_prompt": "Bạn là nhà thiết kế văn phòng phẩm và biên tập văn học dân gian Việt Nam. Hãy giúp tôi biến ý tưởng dưới đây thành một bản thử nghiệm MVP trong 1 tuần và tạo sẵn các sản phẩm tôi có thể dùng ngay.\n\n## 1. Ý tưởng & mục tiêu\nTên ý tưởng: “Lịch xé nhật ký 2027” — lịch xé mini mỗi ngày một câu ca dao, mặt sau viết nhật ký một dòng\nTóm tắt: Lịch xé để bàn cỡ nhỏ cho năm Đinh Mùi 2027: mặt trước có ngày dương – âm và một câu ca dao/tục ngữ hoặc câu thơ đã hết bảo hộ; mặt sau kẻ ô viết một dòng nhật ký. Kèm hộp giấy cất tờ đã xé — cuối năm thành ‘cuốn sách 365 ngày của mình’. Bán đặt trước trước Tết.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam với vốn thấp, và ra quyết định ‘đi tiếp / điều chỉnh / dừng’ dựa trên số liệu, không dựa cảm tính.\n\n## 2. Tín hiệu đã có nguồn (chỉ được dùng các dữ kiện này; KHÔNG tự thêm số liệu, tên thương hiệu hay nguồn khác)\nVùng tín hiệu: KR, CN, VN\nHàn: 한국일보 (22/11) và bản tiếng Anh Korea Times (28/11): lịch xé ngày thành ‘goods’, Yes24 ghi doanh số lịch xé tính đến 18/11 tăng 39,3% so với 2021; người dùng 20–30 tuổi đăng ‘일력 인증’ và viết nhật ký mặt sau. TQ: 消费日报 (20/11): lịch 365 trang kiểu sổ tay giá 50–100 tệ được người trẻ chuộng; Tmall năm 2025 sổ tay tăng hơn 30% GMV, 77% người mua là nữ. VN: ‘đinh mùi’ và ‘âm lịch’ lọt Google Trends VN sáng 29/11.\nDữ kiện chi tiết (kèm mức xác minh):\n- Yes24: doanh số lịch xé ngày tính đến 18/11/2026 tăng 39,3% so với 2021; người mua 40 tuổi 46,4%, 30 tuổi 22,4%, 50 tuổi 18,2%, 20 tuổi 8,0%. [1 nguồn gốc]\n- Người trẻ Hàn chia sẻ ảnh lịch xé trên mạng (‘일력 인증’) và viết nhật ký ở mặt sau tờ lịch. [1 nguồn gốc]\n- TQ: lịch 365 trang kiểu sổ tay giá 50–100 tệ; Tmall 2025: sổ tay tăng hơn 30% GMV, người bán +70%, người mua nữ 77%; sản xuất lô nhỏ khiến giá vốn cao. [1 nguồn gốc]\n- Google Trends VN sáng 29/11: ‘đinh mùi’ (100+), ‘âm lịch’ (200+). [1 nguồn gốc]\n- Ở VN đã bán lịch mini 365 ngày (Molinta, NIUYOU). [chưa xác minh]\n\nLƯU Ý ĐỘ TIN CẬY: Số liệu Hàn chỉ từ một nguồn gốc (Korea Times là bản tiếng Anh của 한국일보, số liệu của Yes24); TQ có nguồn riêng về lịch kiểu sổ tay. Ở VN đã có lịch mini 365 ngày nhập về (chỉ đọc đoạn trích) nên điểm mới nằm ở nội dung Việt và mặt sau nhật ký. Nhu cầu, giá — giả thuyết.\n\n## 3. Khách hàng mục tiêu (giới trẻ Việt Nam)\nNgười trẻ VN mua sắm nhiều qua sàn (fact san-tmdt) và chi cho món nhỏ ‘xa xỉ vừa túi’ (fact xa-xi-vua-tui) — lịch có nội dung riêng, dễ chụp khoe, giá thấp hợp làm quà Tết.\nHướng áp dụng (đây là GIẢ THUYẾT cần kiểm tra, không phải sự thật đã xác nhận): In lô nhỏ ở xưởng trong nước hoặc đặt qua 1688; nội dung ca dao/tục ngữ Việt; ngày âm theo lịch chính thức; bán đặt trước trên TikTok Shop/Shopee trước Tết, thêm bản in tên cho quà doanh nghiệp. Giá, số lượng — giả thuyết.\n\n## 4. Ràng buộc\n- Vốn: khoảng 10–30 triệu VND (Ước tính: in thử, lô nhỏ đầu tiên, hộp; chưa có báo giá.)\n- Thị trường: Việt Nam (ưu tiên Hà Nội), tiếng Việt, thanh toán/chốt đơn kiểu Việt (QR, Zalo, TikTok Shop/Shopee). Tôi làm một mình, thời gian có hạn.\n- Pháp lý/tuân thủ: Chỉ dùng ca dao, tục ngữ hoặc tác phẩm đã hết thời hạn bảo hộ quyền tác giả; ngày âm lịch phải đối chiếu lịch chính thức; hàng in tại TQ cần nhãn phụ khi nhập. Với mọi điểm pháp lý, hãy nêu ‘cần tôi xác minh với cơ quan/luật sư’ thay vì khẳng định điều luật khi không chắc.\n- Rủi ro đã biết:\n- Lô in nhỏ giá vốn cao (chính bài TQ cũng nêu).\n- Sai ngày âm lịch là lỗi nặng — phải đối chiếu.\n- Bản quyền thơ: chỉ dùng ca dao hoặc tác phẩm hết thời hạn bảo hộ.\n- Thời gian kịp Tết ngắn; cạnh tranh lịch nhập khẩu.\n- Bộ công cụ đề xuất (hãy ưu tiên dùng đúng các công cụ này trong kế hoạch và sản phẩm; mỗi bước nói rõ dùng công cụ nào):\n- Claude (Anthropic): Lọc câu ca dao, viết lời dẫn, mô tả sản phẩm.\n- Canva: Dàn trang hai mặt, hộp.\n- 1688.com: Hỏi giá đóng lịch xé, đế, hộp lô nhỏ.\n- TikTok Shop Việt Nam (Seller Center): Bán đặt trước qua video.\n- CapCut: Video ‘xé lịch – viết một dòng’.\n- VietQR Kit (Casso): Nhận cọc.\n  Bản tiết kiệm: Claude (Anthropic), Canva, Shopee Việt Nam (Kênh Người Bán), VietQR Kit (Casso). Bản cao cấp: Claude (Anthropic), Canva, 1688.com, TikTok Shop Việt Nam (Seller Center), CapCut, payOS (Casso).\n  Không tự nêu giá hay tính năng của công cụ; nếu cần, ghi ‘[cần xác minh trên trang chính thức]’. Công cụ miễn phí có thể không cho dùng thương mại — nhắc tôi kiểm tra điều khoản.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp của tôi — hãy rà soát, chỉnh cho thực tế hơn và gán việc theo ngày)\n- Ngày 1: Claude lọc câu ca dao/tục ngữ theo mùa; kiểm tra ngày âm với lịch chính thức.\n- Ngày 2: Canva dàn trang 2 mặt; in thử 2 mẫu ở tiệm in nhanh.\n- Ngày 3: hỏi giá 2 xưởng in VN và 2 nhà bán 1688 (đóng gáy lịch xé, đế).\n- Ngày 4–6: quay video ‘xé lịch – viết một dòng’, mở đặt trước, cọc VietQR.\n- Ngày 7: đếm đặt trước, quyết định số lượng in.\n\n## 6. Sản phẩm bạn PHẢI tạo (viết đầy đủ, dùng được ngay, không nói chung chung)\n1. Bộ câu ca dao/tục ngữ cho 12 tháng (mỗi tháng ít nhất 10 câu mẫu, ghi chú nguồn)\n2. Bố cục mặt trước – mặt sau và thông số in (ô giá ‘[cần xác minh]’)\n3. Thư hỏi giá xưởng in (tiếng Việt và tiếng Trung)\n4. Mô tả sản phẩm cho sàn + 5 kịch bản video\n5. Gói quà doanh nghiệp: thư chào và mẫu cá nhân hóa\n6. Bảng chỉ số 7 ngày\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu làm rõ nếu thật sự cần; còn lại hãy nêu giả định rõ ràng rồi làm tiếp.\n- Không bịa số liệu, tên nhà cung cấp, giá thị trường hay đối thủ. Thứ gì chưa biết, ghi ‘[cần xác minh]’ và chỉ cho tôi cách kiểm tra (nguồn/cách tìm). Phân biệt rõ: dữ kiện có nguồn ở mục 2 / giả định của bạn / điều tôi cần tự kiểm tra.\n- Ưu tiên cách rẻ nhất, nhanh nhất để có số liệu thật trong 7 ngày.\n\n## 8. Định dạng đầu ra\nTrả lời bằng tiếng Việt, theo thứ tự: (a) tóm tắt 5 dòng + các giả định; (b) kế hoạch 7 ngày dạng bảng (ngày – việc – kết quả đo được); (c) từng sản phẩm ở mục 6, mỗi sản phẩm một mục riêng, có nội dung/mã nguồn sẵn để sao chép; (d) chỉ số theo dõi và ngưỡng quyết định ‘đi tiếp / điều chỉnh / dừng’; (e) 5 rủi ro lớn nhất và cách giảm. Mã nguồn đặt trong khối code, kèm hướng dẫn chạy từng bước.",
+      "total_score": 6.2,
+      "rank": 4
+    },
+    {
+      "id": "20261129-03-truyen-gap-bo-tui",
+      "date": "2026-11-29",
+      "title": "“Truyện gập bỏ túi” — truyện tranh gập cỡ lòng bàn tay, nội dung tự sáng tác, hợp lứa tuổi, bản quyền rõ ràng",
+      "pitch": "Hộp 6 cuốn truyện tranh gập kiểu đàn xếp, cỡ điện thoại, mở ra dài như một cuộn phim: cổ tích Việt kể lại có ‘cú twist’, khoa học vui, kỹ năng an toàn. Hình do họa sĩ trẻ vẽ (AI chỉ dùng phác thảo), liên kết với nhà xuất bản để có giấy phép. Bán cho phụ huynh như ‘phần thưởng không màn hình’.",
+      "type": "startup",
+      "category": [
+        "product",
+        "content",
+        "ecom"
+      ],
+      "tags": [
+        "truyện tranh",
+        "trẻ em",
+        "bỏ túi",
+        "không màn hình",
+        "xuất bản"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Tín hiệu TQ là một trào lưu vừa bị gỡ vì vi phạm bản quyền và nội dung không hợp trẻ — ý tưởng chỉ lấy hình thức, làm ngược lại về nội dung. Nhu cầu phụ huynh VN, cách liên kết xuất bản, giá in — đều là giả thuyết; chưa khảo sát đối thủ ở VN.",
+      "confidence": "thấp",
+      "image": "assets/ideas/20261129-03-truyen-gap-bo-tui.webp",
+      "image_alt": "Cuốn truyện gập kiểu đàn xếp mở ra thành dải nhiều khung tranh màu, bên cạnh hộp giấy cam và cây bút chì",
+      "toolstack": {
+        "confidence": "trung bình",
+        "wow": "Mỗi cuốn gập có một mã QR mở bản đọc truyện bằng giọng kể (chỉ khi phụ huynh cho phép), nhân vật nhất quán từ cuốn đầu đến cuốn cuối.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Kịch bản truyện, kiểm tra hợp lứa tuổi, mô tả sản phẩm.",
+            "why": "Viết truyện tiếng Việt mạch lạc.",
+            "alt_ids": [
+              "chatgpt"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "nano_banana",
+            "role": "Phác thảo nhân vật, bố cục khung — bản nháp cho họa sĩ.",
+            "why": "Giữ nhân vật nhất quán qua nhiều ảnh.",
+            "alt_ids": [
+              "midjourney"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "canva",
+            "role": "Dàn trang gập, bìa hộp.",
+            "why": "Dễ dùng.",
+            "alt_ids": [],
+            "alt_note": "Giá gói trả phí Canva chưa xác minh."
+          },
+          {
+            "tool_id": "elevenlabs",
+            "role": "Giọng kể truyện cho bản nghe kèm.",
+            "why": "Giọng đọc tự nhiên.",
+            "alt_ids": [
+              "fish_audio"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "shopee_seller",
+            "role": "Bán hộp truyện.",
+            "why": "Phụ huynh quen mua sách trên sàn.",
+            "alt_ids": [
+              "tiktok_shop"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Cộng đồng phụ huynh, đặt trước.",
+            "why": "Kênh quen dùng.",
+            "alt_ids": [],
+            "alt_note": ""
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "shopee_seller",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "≈ $0/tháng với bản Free; phí sàn Shopee chưa xác minh.",
+          "tradeoff": "Không có phác thảo AI và giọng kể."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "nano_banana",
+            "canva",
+            "elevenlabs",
+            "tiktok_shop",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "≈ $17–20/tháng (Claude Pro); ElevenLabs, Midjourney tùy gói (xem tools.json); phí TikTok Shop mặc định 14% từ 3/8/2026.",
+          "tradeoff": "Có bản nghe, phác thảo nhanh, bán qua video."
+        },
+        "checked": "2026-11-29"
+      },
+      "regions": [
+        "CN"
+      ],
+      "signal_text": "TQ 27–28/11: ‘纸质短剧’ (phim ngắn bản giấy) bán 1 tệ/cuốn ở cổng trường, gần một nửa một lớp từng mua (网易号/娱乐资本论 27/11). 潮新闻 qua 大众网 (28/11): phóng viên mua 6 cuốn 7,05 tệ; hình AI chép từ phim ngắn trên mạng, không có mã sách, dán nhãn tiêu chuẩn đồ chơi; Taobao đã gỡ, Pinduoduo còn ít; bài kết luận dạng sách nhẹ, bỏ túi vẫn có giá trị nếu nội dung được kiểm duyệt. 消费日报 qua 新浪 (28/11): chuyên gia viện nghiên cứu xuất bản nói đây là xuất bản phẩm, có thể xâm phạm bản quyền. Baidu #30 sáng 29/11.",
+      "vn_youth_fit": "Khách là phụ huynh trẻ mua qua sàn thương mại điện tử (fact san-tmdt) và xem video giới thiệu sản phẩm (fact video-commerce). Trẻ em không phải ‘giới trẻ’ theo hồ sơ nên điểm phù hợp chỉ ở mức trung bình.",
+      "vn_fit_refs": [
+        "san-tmdt",
+        "video-commerce"
+      ],
+      "from_keywords": [
+        "kw-cn-30"
+      ],
+      "key_facts": [
+        {
+          "text": "‘Phim ngắn bản giấy’ bán khoảng 1 tệ/cuốn ở cổng trường; gần một nửa học sinh một lớp từng mua, nay đã bớt sốt.",
+          "source_ids": [
+            "163_zhiduanju"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Taobao đã gỡ sản phẩm; Pinduoduo vẫn còn một số cửa hàng bán.",
+          "source_ids": [
+            "dzwww_zhiduanju",
+            "sina_xfrb_zhiduanju"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Sản phẩm không có mã số xuất bản, hình chép từ phim ngắn trên mạng; chuyên gia và luật sư cho rằng có dấu hiệu xâm phạm bản quyền và xuất bản trái phép.",
+          "source_ids": [
+            "dzwww_zhiduanju",
+            "sina_xfrb_zhiduanju"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Dạng gập: cỡ điện thoại, mở ra dài khoảng nửa mét.",
+          "source_ids": [
+            "sina_xfrb_zhiduanju"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Baidu realtime 29/11 07:09: #30 ‘多平台下架“纸质短剧”’, điểm nóng 5.124.460.",
+          "source_ids": [
+            "baidu_rt_30"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "163_zhiduanju",
+          "name": "网易号 (娱乐资本论)",
+          "title": "1元一本的“纸质短剧”，在校门口火了",
+          "url": "https://m.163.com/dy/article/LCOCE79P051284V8.html",
+          "published": "2026-11-27",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "dzwww_zhiduanju",
+          "name": "大众网 (nguồn: 潮新闻)",
+          "title": "“纸质短剧”下架，背后有哪些问题",
+          "url": "https://www.dzwww.com/news/sddc/202611/t20261128_18343680.htm",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "sina_xfrb_zhiduanju",
+          "name": "新浪财经 (nguồn: 消费日报)",
+          "title": "“纸质短剧”走红又下架",
+          "url": "https://finance.sina.com.cn/wm/2026-11-28/doc-inkahepf0636810.shtml",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "baidu_rt_30",
+          "name": "Baidu 百度热搜 (mục #30)",
+          "title": "多平台下架“纸质短剧”",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "mở trang (bảng xếp hạng)",
+          "note": "Bảng realtime chụp 29/11/2026 07:09 (UTC+7), điểm nóng 5.124.460; mô tả của Baidu: ‘Phim ngắn bản giấy’ giá hơn 1 tệ/cuốn sốt trên sàn và quanh trường học ở Hàng Châu; điều tra 25–27/11 cho thấy không có mã số xuất bản, nghi xâm phạm bản quyền phim ngắn, dùng tiêu chuẩn đồ chơi để né quản lý xuất bản; Taobao đã gỡ."
+        }
+      ],
+      "localize_vn": "Bộ đầu: 6 truyện cổ tích Việt kể lại; liên kết xuất bản với một nhà xuất bản (thủ tục cần xác minh); bán ở hội sách cuối tuần và Shopee. Giá, nhu cầu — giả thuyết.",
+      "first_steps": [
+        "Ngày 1: Claude viết 6 kịch bản truyện ngắn (mỗi truyện 8–12 khung), kiểm tra hợp lứa tuổi.",
+        "Ngày 2: dùng Nano Banana phác thảo nhân vật nhất quán làm bản nháp cho họa sĩ.",
+        "Ngày 3: Canva dàn trang gập, in thử ở tiệm in nhanh 5 bộ.",
+        "Ngày 4: hỏi một nhà xuất bản về liên kết xuất bản (thủ tục, phí).",
+        "Ngày 5–6: đưa bản thử cho 10 phụ huynh, nhận đặt trước qua Zalo OA.",
+        "Ngày 7: đếm đặt trước, phản hồi của trẻ, quyết định."
+      ],
+      "capital": {
+        "vnd_min_m": 10,
+        "vnd_max_m": 30,
+        "usd_min": 385,
+        "usd_max": 1154,
+        "note": "Ước tính: họa sĩ, in thử, phí liên kết xuất bản (chưa có báo giá)."
+      },
+      "risks": [
+        "Thủ tục xuất bản — không được bán khi chưa có giấy phép.",
+        "Bản quyền hình do AI tạo chưa rõ — nên để họa sĩ vẽ lại.",
+        "Bị nhầm với hàng ‘phim ngắn bản giấy’ kém chất lượng.",
+        "Giá in số lượng nhỏ cao."
+      ],
+      "scores": {
+        "ease": 5,
+        "demand": 6,
+        "novelty": 7,
+        "lowcap": 6,
+        "signal": 8,
+        "vnfit": 5
+      },
+      "claude_prompt": "Bạn là biên tập viên sách thiếu nhi và nhà sản xuất truyện tranh nhỏ ở Việt Nam. Hãy giúp tôi biến ý tưởng dưới đây thành một bản thử nghiệm MVP trong 1 tuần và tạo sẵn các sản phẩm tôi có thể dùng ngay.\n\n## 1. Ý tưởng & mục tiêu\nTên ý tưởng: “Truyện gập bỏ túi” — truyện tranh gập cỡ lòng bàn tay, nội dung tự sáng tác, hợp lứa tuổi, bản quyền rõ ràng\nTóm tắt: Hộp 6 cuốn truyện tranh gập kiểu đàn xếp, cỡ điện thoại, mở ra dài như một cuộn phim: cổ tích Việt kể lại có ‘cú twist’, khoa học vui, kỹ năng an toàn. Hình do họa sĩ trẻ vẽ (AI chỉ dùng phác thảo), liên kết với nhà xuất bản để có giấy phép. Bán cho phụ huynh như ‘phần thưởng không màn hình’.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam với vốn thấp, và ra quyết định ‘đi tiếp / điều chỉnh / dừng’ dựa trên số liệu, không dựa cảm tính.\n\n## 2. Tín hiệu đã có nguồn (chỉ được dùng các dữ kiện này; KHÔNG tự thêm số liệu, tên thương hiệu hay nguồn khác)\nVùng tín hiệu: CN\nTQ 27–28/11: ‘纸质短剧’ (phim ngắn bản giấy) bán 1 tệ/cuốn ở cổng trường, gần một nửa một lớp từng mua (网易号/娱乐资本论 27/11). 潮新闻 qua 大众网 (28/11): phóng viên mua 6 cuốn 7,05 tệ; hình AI chép từ phim ngắn trên mạng, không có mã sách, dán nhãn tiêu chuẩn đồ chơi; Taobao đã gỡ, Pinduoduo còn ít; bài kết luận dạng sách nhẹ, bỏ túi vẫn có giá trị nếu nội dung được kiểm duyệt. 消费日报 qua 新浪 (28/11): chuyên gia viện nghiên cứu xuất bản nói đây là xuất bản phẩm, có thể xâm phạm bản quyền. Baidu #30 sáng 29/11.\nDữ kiện chi tiết (kèm mức xác minh):\n- ‘Phim ngắn bản giấy’ bán khoảng 1 tệ/cuốn ở cổng trường; gần một nửa học sinh một lớp từng mua, nay đã bớt sốt. [1 nguồn gốc]\n- Taobao đã gỡ sản phẩm; Pinduoduo vẫn còn một số cửa hàng bán. [2+ nguồn độc lập]\n- Sản phẩm không có mã số xuất bản, hình chép từ phim ngắn trên mạng; chuyên gia và luật sư cho rằng có dấu hiệu xâm phạm bản quyền và xuất bản trái phép. [2+ nguồn độc lập]\n- Dạng gập: cỡ điện thoại, mở ra dài khoảng nửa mét. [1 nguồn gốc]\n- Baidu realtime 29/11 07:09: #30 ‘多平台下架“纸质短剧”’, điểm nóng 5.124.460. [1 nguồn gốc]\n\nLƯU Ý ĐỘ TIN CẬY: Tín hiệu TQ là một trào lưu vừa bị gỡ vì vi phạm bản quyền và nội dung không hợp trẻ — ý tưởng chỉ lấy hình thức, làm ngược lại về nội dung. Nhu cầu phụ huynh VN, cách liên kết xuất bản, giá in — đều là giả thuyết; chưa khảo sát đối thủ ở VN.\n\n## 3. Khách hàng mục tiêu (giới trẻ Việt Nam)\nKhách là phụ huynh trẻ mua qua sàn thương mại điện tử (fact san-tmdt) và xem video giới thiệu sản phẩm (fact video-commerce). Trẻ em không phải ‘giới trẻ’ theo hồ sơ nên điểm phù hợp chỉ ở mức trung bình.\nHướng áp dụng (đây là GIẢ THUYẾT cần kiểm tra, không phải sự thật đã xác nhận): Bộ đầu: 6 truyện cổ tích Việt kể lại; liên kết xuất bản với một nhà xuất bản (thủ tục cần xác minh); bán ở hội sách cuối tuần và Shopee. Giá, nhu cầu — giả thuyết.\n\n## 4. Ràng buộc\n- Vốn: khoảng 10–30 triệu VND (Ước tính: họa sĩ, in thử, phí liên kết xuất bản (chưa có báo giá).)\n- Thị trường: Việt Nam (ưu tiên Hà Nội), tiếng Việt, thanh toán/chốt đơn kiểu Việt (QR, Zalo, TikTok Shop/Shopee). Tôi làm một mình, thời gian có hạn.\n- Pháp lý/tuân thủ: Xuất bản phẩm ở Việt Nam cần giấy phép/liên kết xuất bản — hãy liệt kê các bước cần tôi xác minh với nhà xuất bản và Cục Xuất bản; chỉ dùng nội dung tự sáng tác hoặc truyện dân gian. Với mọi điểm pháp lý, hãy nêu ‘cần tôi xác minh với cơ quan/luật sư’ thay vì khẳng định điều luật khi không chắc.\n- Rủi ro đã biết:\n- Thủ tục xuất bản — không được bán khi chưa có giấy phép.\n- Bản quyền hình do AI tạo chưa rõ — nên để họa sĩ vẽ lại.\n- Bị nhầm với hàng ‘phim ngắn bản giấy’ kém chất lượng.\n- Giá in số lượng nhỏ cao.\n- Bộ công cụ đề xuất (hãy ưu tiên dùng đúng các công cụ này trong kế hoạch và sản phẩm; mỗi bước nói rõ dùng công cụ nào):\n- Claude (Anthropic): Kịch bản truyện, kiểm tra hợp lứa tuổi, mô tả sản phẩm.\n- Nano Banana (Gemini image, Google): Phác thảo nhân vật, bố cục khung — bản nháp cho họa sĩ.\n- Canva: Dàn trang gập, bìa hộp.\n- ElevenLabs: Giọng kể truyện cho bản nghe kèm.\n- Shopee Việt Nam (Kênh Người Bán): Bán hộp truyện.\n- Zalo Official Account (OA): Cộng đồng phụ huynh, đặt trước.\n  Bản tiết kiệm: Claude (Anthropic), Canva, Shopee Việt Nam (Kênh Người Bán), Zalo Official Account (OA). Bản cao cấp: Claude (Anthropic), Nano Banana (Gemini image, Google), Canva, ElevenLabs, TikTok Shop Việt Nam (Seller Center), Zalo Official Account (OA).\n  Không tự nêu giá hay tính năng của công cụ; nếu cần, ghi ‘[cần xác minh trên trang chính thức]’. Công cụ miễn phí có thể không cho dùng thương mại — nhắc tôi kiểm tra điều khoản.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp của tôi — hãy rà soát, chỉnh cho thực tế hơn và gán việc theo ngày)\n- Ngày 1: Claude viết 6 kịch bản truyện ngắn (mỗi truyện 8–12 khung), kiểm tra hợp lứa tuổi.\n- Ngày 2: dùng Nano Banana phác thảo nhân vật nhất quán làm bản nháp cho họa sĩ.\n- Ngày 3: Canva dàn trang gập, in thử ở tiệm in nhanh 5 bộ.\n- Ngày 4: hỏi một nhà xuất bản về liên kết xuất bản (thủ tục, phí).\n- Ngày 5–6: đưa bản thử cho 10 phụ huynh, nhận đặt trước qua Zalo OA.\n- Ngày 7: đếm đặt trước, phản hồi của trẻ, quyết định.\n\n## 6. Sản phẩm bạn PHẢI tạo (viết đầy đủ, dùng được ngay, không nói chung chung)\n1. 6 kịch bản truyện ngắn, mỗi truyện chia khung với lời thoại\n2. Bảng mô tả nhân vật để vẽ nhất quán + prompt phác thảo\n3. Sơ đồ dàn trang gập và thông số in (ô giá ‘[cần xác minh]’)\n4. Danh sách câu hỏi gửi nhà xuất bản về liên kết xuất bản\n5. Mô tả sản phẩm cho sàn + 3 kịch bản video\n6. Phiếu phản hồi phụ huynh và bảng chỉ số 7 ngày\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu làm rõ nếu thật sự cần; còn lại hãy nêu giả định rõ ràng rồi làm tiếp.\n- Không bịa số liệu, tên nhà cung cấp, giá thị trường hay đối thủ. Thứ gì chưa biết, ghi ‘[cần xác minh]’ và chỉ cho tôi cách kiểm tra (nguồn/cách tìm). Phân biệt rõ: dữ kiện có nguồn ở mục 2 / giả định của bạn / điều tôi cần tự kiểm tra.\n- Ưu tiên cách rẻ nhất, nhanh nhất để có số liệu thật trong 7 ngày.\n\n## 8. Định dạng đầu ra\nTrả lời bằng tiếng Việt, theo thứ tự: (a) tóm tắt 5 dòng + các giả định; (b) kế hoạch 7 ngày dạng bảng (ngày – việc – kết quả đo được); (c) từng sản phẩm ở mục 6, mỗi sản phẩm một mục riêng, có nội dung/mã nguồn sẵn để sao chép; (d) chỉ số theo dõi và ngưỡng quyết định ‘đi tiếp / điều chỉnh / dừng’; (e) 5 rủi ro lớn nhất và cách giảm. Mã nguồn đặt trong khối code, kèm hướng dẫn chạy từng bước.",
+      "total_score": 6.04,
+      "rank": 5
+    },
+    {
+      "id": "20261129-02-chan-long-vu-ca-nha",
+      "date": "2026-11-29",
+      "title": "“Chăn của cả nhà” — gom áo phao cũ của mọi người trong nhà, làm thành một chiếc chăn lông vũ thêu tên",
+      "pitch": "Gia đình gom khoảng 10 áo phao lông vũ cũ của bố mẹ, con cái; tiệm tách lông, làm sạch, nhồi vào vỏ chăn mới và thêu tên từng người góp áo ở góc chăn — thành món quà Tết ấm và có câu chuyện. Thu gom theo đợt ở các chung cư, có thể làm gối nếu ít áo.",
+      "type": "startup",
+      "category": [
+        "service"
+      ],
+      "tags": [
+        "chăn lông vũ",
+        "quà Tết",
+        "tái chế",
+        "gia đình",
+        "chung cư"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "TQ: 2 bài độc lập (义乌商报, 齐鲁晚报) nói khoảng 10 áo cũ đủ làm một chăn và nhu cầu tăng. VN: có thể dịch vụ tương tự đã có (bài 24h chỉ đọc tiêu đề, chưa rõ nói về VN hay TQ); xưởng chăn lông vũ VN có nhận gia công hay không chưa hỏi. Điểm mới ‘thêu tên người góp áo’ là giả thuyết.",
+      "confidence": "thấp",
+      "image": "assets/ideas/20261129-02-chan-long-vu-ca-nha.webp",
+      "image_alt": "Chiếc chăn lông vũ màu xanh ngọc gấp gọn, góc thêu hình trái tim cam, xung quanh là ba chiếc áo phao nhỏ nhiều màu",
+      "toolstack": {
+        "confidence": "trung bình",
+        "wow": "Mỗi chiếc chăn có thẻ kể chuyện: ảnh từng chiếc áo cũ và tên người góp, mã QR mở video quá trình làm chăn của chính gia đình đó.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Câu chuyện sản phẩm, quy trình, thẻ kể chuyện.",
+            "why": "Văn phong ấm, tiếng Việt tốt.",
+            "alt_ids": [
+              "chatgpt"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "canva",
+            "role": "Tờ rơi chung cư, thẻ kể chuyện, mẫu thêu.",
+            "why": "Làm nhanh, nhiều mẫu.",
+            "alt_ids": [
+              "nano_banana"
+            ],
+            "alt_note": "Giá gói trả phí Canva chưa xác minh."
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Video quá trình làm chăn cho từng gia đình.",
+            "why": "Dựng nhanh trên điện thoại.",
+            "alt_ids": [],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận đăng ký, báo tiến độ.",
+            "why": "Kênh quen của cư dân.",
+            "alt_ids": [],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "zalo_zns",
+            "role": "Tin nhắn nhắc lịch thu gom, báo chăn xong.",
+            "why": "Gửi tới số điện thoại, giá từ 200đ/tin.",
+            "alt_ids": [],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Nhận cọc.",
+            "why": "Đơn giản.",
+            "alt_ids": [
+              "payos"
+            ],
+            "alt_note": ""
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "≈ $0/tháng với bản Free (Canva, Zalo OA bản miễn phí — giá gói trả phí chưa xác minh).",
+          "tradeoff": "Không có video riêng cho từng gia đình, nhắc lịch thủ công."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "capcut",
+            "zalo_oa",
+            "zalo_zns",
+            "payos"
+          ],
+          "monthly_cost_note": "≈ $17–20/tháng (Claude Pro) + 290.000đ (CapCut Pro) + ZNS từ 200đ/tin ≈ $30/tháng.",
+          "tradeoff": "Trải nghiệm cá nhân hóa, nhắc lịch tự động."
+        },
+        "checked": "2026-11-29"
+      },
+      "regions": [
+        "CN"
+      ],
+      "signal_text": "TQ: 义乌商报 (25/11): khoảng 10 áo phao người lớn làm được một chăn nặng 2–2,5 cân (TQ), tiệm thu khoảng 400 tệ tiền vỏ và công, làm 8–10 chăn/ngày, đơn gấp 4–5 lần mùa thấp điểm. 齐鲁晚报 (26/11): làm chăn cần khoảng 10 áo cũ; ngoài áo mới, khách còn đổi sang gile, gối, chăn. 央视 qua 中国经济网 (29/11) cũng nêu dịch vụ đổi áo cũ thành gối, chăn.",
+      "vn_youth_fit": "Khách là người trẻ đi làm muốn tặng bố mẹ món quà có câu chuyện; kênh Zalo và Facebook dùng phổ biến để gom đơn trong chung cư (fact mxh-top); chi cho món quà ‘xa xỉ vừa túi’ (fact xa-xi-vua-tui).",
+      "vn_fit_refs": [
+        "mxh-top",
+        "xa-xi-vua-tui"
+      ],
+      "from_keywords": [
+        "kw-cn-38",
+        "kw-global-01"
+      ],
+      "key_facts": [
+        {
+          "text": "Khoảng 10 áo phao người lớn cũ đủ lông cho một chiếc chăn.",
+          "source_ids": [
+            "yiwu_beizi",
+            "sina_qlwb_yurong"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Một tiệm ở Nghĩa Ô thu khoảng 400 tệ tiền vỏ chăn và công, làm 8–10 chăn/ngày; đơn gấp 4–5 lần mùa thấp điểm.",
+          "source_ids": [
+            "yiwu_beizi"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Dịch vụ tân trang ở TQ còn đổi áo cũ thành gile, gối, chăn.",
+          "source_ids": [
+            "ce_cctv_yurong",
+            "sina_qlwb_yurong"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Có bài 24h.com.vn về dịch vụ biến áo phao cũ thành chăn lông vũ.",
+          "source_ids": [
+            "h24_chanlong_search"
+          ],
+          "verification": "chưa xác minh",
+          "note": "Chỉ đọc đoạn trích kết quả tìm kiếm ngày 29/11; chưa mở trang gốc — cần kiểm tra trước khi dùng."
+        }
+      ],
+      "sources": [
+        {
+          "id": "yiwu_beizi",
+          "name": "义乌商报",
+          "title": "旧羽绒服改造成羽绒被 订单是淡季的4至5倍",
+          "url": "http://news.zgyww.cn/system/2026/11/25/010310366.shtml",
+          "published": "2026-11-25",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "sina_qlwb_yurong",
+          "name": "新浪财经 (nguồn: 齐鲁晚报)",
+          "title": "羽绒服翻新爆单，“真香”还是“不值”",
+          "url": "https://finance.sina.com.cn/jjxw/2026-11-26/doc-inizyqvt9279392.shtml",
+          "published": "2026-11-26",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "ce_cctv_yurong",
+          "name": "中国经济网 (nguồn: 央视新闻)",
+          "title": "旧羽绒服“焕新”走俏（Thường Châu）",
+          "url": "http://www.ce.cn/xwzx/shgj/gdxw/202611/t20261129_3311629.shtml",
+          "published": "2026-11-29",
+          "accessed": "2026-11-29",
+          "how_read": "đọc qua công cụ tìm kiếm",
+          "note": "Trang trả lỗi 500 với curl; đọc toàn văn qua công cụ tìm kiếm web."
+        },
+        {
+          "id": "baidu_rt_38",
+          "name": "Baidu 百度热搜 (mục #38)",
+          "title": "旧羽绒服“焕新”走俏",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "mở trang (bảng xếp hạng)",
+          "note": "Bảng realtime chụp 29/11/2026 07:09 (UTC+7), điểm nóng 4.356.080; mô tả của Baidu: Thu đông năm nay nhiều tiệm tân trang áo phao ở Thường Châu kín đơn; đổi dáng chỉ mất vài trăm tệ tiền vải và công, rẻ hơn mua mới vài trăm đến cả nghìn tệ."
+        },
+        {
+          "id": "h24_chanlong_search",
+          "name": "24h.com.vn (kết quả tìm kiếm)",
+          "title": "Bài về dịch vụ biến áo phao cũ thành chăn lông vũ",
+          "url": "https://www.google.com/search?q=%C3%A1o+phao+c%C5%A9+th%C3%A0nh+ch%C4%83n+l%C3%B4ng+v%C5%A9",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "chỉ đọc đoạn trích",
+          "note": "Chỉ đọc tiêu đề/đoạn trích; chưa rõ bài nói về VN hay TQ."
+        }
+      ],
+      "localize_vn": "Hà Nội, trước Tết: đặt điểm thu gom một ngày ở sảnh chung cư (xin phép ban quản lý), đóng gói ‘chăn kỷ niệm’ có thêu tên; nếu ít áo thì làm gối. Xưởng gia công, giá, thời gian — giả thuyết.",
+      "first_steps": [
+        "Ngày 1: hỏi 2–3 xưởng chăn lông vũ/thợ may xem có nhận tách – nhồi lông từ áo cũ không, giá và thời gian.",
+        "Ngày 2: Claude viết câu chuyện sản phẩm + quy trình; Canva làm tờ rơi chung cư.",
+        "Ngày 3: xin phép ban quản lý một chung cư đặt bàn thu gom cuối tuần.",
+        "Ngày 4–6: đăng nhóm cư dân trên Zalo/Facebook, nhận đặt trước, cọc qua VietQR.",
+        "Ngày 7: đếm số gia đình đăng ký, số áo thu được, quyết định."
+      ],
+      "capital": {
+        "vnd_min_m": 5,
+        "vnd_max_m": 15,
+        "usd_min": 192,
+        "usd_max": 577,
+        "note": "Ước tính: vỏ chăn mẫu, công thêu, tờ rơi, bàn thu gom; chưa có báo giá."
+      },
+      "risks": [
+        "Lông của nhiều áo khác chất lượng — chăn có thể không đều.",
+        "Vệ sinh lông cũ (mùi, bụi) cần quy trình giặt sấy.",
+        "Có thể đã có người làm ở VN — điểm mới thấp.",
+        "Thời gian làm dài, dễ trễ Tết."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 5,
+        "novelty": 4,
+        "lowcap": 7,
+        "signal": 8,
+        "vnfit": 5
+      },
+      "claude_prompt": "Bạn là người làm dịch vụ gia đình và quà tặng thủ công ở Hà Nội. Hãy giúp tôi biến ý tưởng dưới đây thành một bản thử nghiệm MVP trong 1 tuần và tạo sẵn các sản phẩm tôi có thể dùng ngay.\n\n## 1. Ý tưởng & mục tiêu\nTên ý tưởng: “Chăn của cả nhà” — gom áo phao cũ của mọi người trong nhà, làm thành một chiếc chăn lông vũ thêu tên\nTóm tắt: Gia đình gom khoảng 10 áo phao lông vũ cũ của bố mẹ, con cái; tiệm tách lông, làm sạch, nhồi vào vỏ chăn mới và thêu tên từng người góp áo ở góc chăn — thành món quà Tết ấm và có câu chuyện. Thu gom theo đợt ở các chung cư, có thể làm gối nếu ít áo.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam với vốn thấp, và ra quyết định ‘đi tiếp / điều chỉnh / dừng’ dựa trên số liệu, không dựa cảm tính.\n\n## 2. Tín hiệu đã có nguồn (chỉ được dùng các dữ kiện này; KHÔNG tự thêm số liệu, tên thương hiệu hay nguồn khác)\nVùng tín hiệu: CN\nTQ: 义乌商报 (25/11): khoảng 10 áo phao người lớn làm được một chăn nặng 2–2,5 cân (TQ), tiệm thu khoảng 400 tệ tiền vỏ và công, làm 8–10 chăn/ngày, đơn gấp 4–5 lần mùa thấp điểm. 齐鲁晚报 (26/11): làm chăn cần khoảng 10 áo cũ; ngoài áo mới, khách còn đổi sang gile, gối, chăn. 央视 qua 中国经济网 (29/11) cũng nêu dịch vụ đổi áo cũ thành gối, chăn.\nDữ kiện chi tiết (kèm mức xác minh):\n- Khoảng 10 áo phao người lớn cũ đủ lông cho một chiếc chăn. [2+ nguồn độc lập]\n- Một tiệm ở Nghĩa Ô thu khoảng 400 tệ tiền vỏ chăn và công, làm 8–10 chăn/ngày; đơn gấp 4–5 lần mùa thấp điểm. [1 nguồn gốc]\n- Dịch vụ tân trang ở TQ còn đổi áo cũ thành gile, gối, chăn. [2+ nguồn độc lập]\n- Có bài 24h.com.vn về dịch vụ biến áo phao cũ thành chăn lông vũ. [chưa xác minh]\n\nLƯU Ý ĐỘ TIN CẬY: TQ: 2 bài độc lập (义乌商报, 齐鲁晚报) nói khoảng 10 áo cũ đủ làm một chăn và nhu cầu tăng. VN: có thể dịch vụ tương tự đã có (bài 24h chỉ đọc tiêu đề, chưa rõ nói về VN hay TQ); xưởng chăn lông vũ VN có nhận gia công hay không chưa hỏi. Điểm mới ‘thêu tên người góp áo’ là giả thuyết.\n\n## 3. Khách hàng mục tiêu (giới trẻ Việt Nam)\nKhách là người trẻ đi làm muốn tặng bố mẹ món quà có câu chuyện; kênh Zalo và Facebook dùng phổ biến để gom đơn trong chung cư (fact mxh-top); chi cho món quà ‘xa xỉ vừa túi’ (fact xa-xi-vua-tui).\nHướng áp dụng (đây là GIẢ THUYẾT cần kiểm tra, không phải sự thật đã xác nhận): Hà Nội, trước Tết: đặt điểm thu gom một ngày ở sảnh chung cư (xin phép ban quản lý), đóng gói ‘chăn kỷ niệm’ có thêu tên; nếu ít áo thì làm gối. Xưởng gia công, giá, thời gian — giả thuyết.\n\n## 4. Ràng buộc\n- Vốn: khoảng 5–15 triệu VND (Ước tính: vỏ chăn mẫu, công thêu, tờ rơi, bàn thu gom; chưa có báo giá.)\n- Thị trường: Việt Nam (ưu tiên Hà Nội), tiếng Việt, thanh toán/chốt đơn kiểu Việt (QR, Zalo, TikTok Shop/Shopee). Tôi làm một mình, thời gian có hạn.\n- Pháp lý/tuân thủ: Nếu thu tiền thường xuyên cần đăng ký hộ kinh doanh và xuất hóa đơn theo quy định; đăng ảnh khách/đồ của khách cần xin đồng ý. Đặt điểm thu gom ở chung cư cần xin phép ban quản lý. Với mọi điểm pháp lý, hãy nêu ‘cần tôi xác minh với cơ quan/luật sư’ thay vì khẳng định điều luật khi không chắc.\n- Rủi ro đã biết:\n- Lông của nhiều áo khác chất lượng — chăn có thể không đều.\n- Vệ sinh lông cũ (mùi, bụi) cần quy trình giặt sấy.\n- Có thể đã có người làm ở VN — điểm mới thấp.\n- Thời gian làm dài, dễ trễ Tết.\n- Bộ công cụ đề xuất (hãy ưu tiên dùng đúng các công cụ này trong kế hoạch và sản phẩm; mỗi bước nói rõ dùng công cụ nào):\n- Claude (Anthropic): Câu chuyện sản phẩm, quy trình, thẻ kể chuyện.\n- Canva: Tờ rơi chung cư, thẻ kể chuyện, mẫu thêu.\n- CapCut: Video quá trình làm chăn cho từng gia đình.\n- Zalo Official Account (OA): Nhận đăng ký, báo tiến độ.\n- Zalo Business Message (ZNS/ZBS): Tin nhắn nhắc lịch thu gom, báo chăn xong.\n- VietQR Kit (Casso): Nhận cọc.\n  Bản tiết kiệm: Claude (Anthropic), Canva, Zalo Official Account (OA), VietQR Kit (Casso). Bản cao cấp: Claude (Anthropic), Canva, CapCut, Zalo Official Account (OA), Zalo Business Message (ZNS/ZBS), payOS (Casso).\n  Không tự nêu giá hay tính năng của công cụ; nếu cần, ghi ‘[cần xác minh trên trang chính thức]’. Công cụ miễn phí có thể không cho dùng thương mại — nhắc tôi kiểm tra điều khoản.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp của tôi — hãy rà soát, chỉnh cho thực tế hơn và gán việc theo ngày)\n- Ngày 1: hỏi 2–3 xưởng chăn lông vũ/thợ may xem có nhận tách – nhồi lông từ áo cũ không, giá và thời gian.\n- Ngày 2: Claude viết câu chuyện sản phẩm + quy trình; Canva làm tờ rơi chung cư.\n- Ngày 3: xin phép ban quản lý một chung cư đặt bàn thu gom cuối tuần.\n- Ngày 4–6: đăng nhóm cư dân trên Zalo/Facebook, nhận đặt trước, cọc qua VietQR.\n- Ngày 7: đếm số gia đình đăng ký, số áo thu được, quyết định.\n\n## 6. Sản phẩm bạn PHẢI tạo (viết đầy đủ, dùng được ngay, không nói chung chung)\n1. Quy trình thu gom – tách lông – làm chăn, có mẫu biên nhận từng chiếc áo\n2. Thư xin phép ban quản lý chung cư + tờ rơi\n3. Mẫu thẻ kể chuyện và nội dung thêu\n4. Tin nhắn hỏi xưởng gia công\n5. Bài đăng nhóm cư dân + kịch bản video\n6. Bảng chỉ số 7 ngày\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu làm rõ nếu thật sự cần; còn lại hãy nêu giả định rõ ràng rồi làm tiếp.\n- Không bịa số liệu, tên nhà cung cấp, giá thị trường hay đối thủ. Thứ gì chưa biết, ghi ‘[cần xác minh]’ và chỉ cho tôi cách kiểm tra (nguồn/cách tìm). Phân biệt rõ: dữ kiện có nguồn ở mục 2 / giả định của bạn / điều tôi cần tự kiểm tra.\n- Ưu tiên cách rẻ nhất, nhanh nhất để có số liệu thật trong 7 ngày.\n\n## 8. Định dạng đầu ra\nTrả lời bằng tiếng Việt, theo thứ tự: (a) tóm tắt 5 dòng + các giả định; (b) kế hoạch 7 ngày dạng bảng (ngày – việc – kết quả đo được); (c) từng sản phẩm ở mục 6, mỗi sản phẩm một mục riêng, có nội dung/mã nguồn sẵn để sao chép; (d) chỉ số theo dõi và ngưỡng quyết định ‘đi tiếp / điều chỉnh / dừng’; (e) 5 rủi ro lớn nhất và cách giảm. Mã nguồn đặt trong khối code, kèm hướng dẫn chạy từng bước.",
+      "total_score": 5.8,
+      "rank": 6
+    },
+    {
+      "id": "20261129-08-watchlist-quang-sat-thep",
+      "date": "2026-11-29",
+      "title": "Watchlist “Thép sau 3 tuần quặng giảm”: quặng sắt bật lại, thép trong nước đi ngang, thép VN sang Mỹ tăng mạnh",
+      "pitch": "Bảng theo dõi hằng tuần cho người mua vật tư, nhóm đấu thầu: giá quặng sắt DCE/SGX, thép thanh SHFE, giá niêm yết Hòa Phát/VAS trong nước, và tin chính sách TQ — để cân nhắc thời điểm chốt giá hoặc đặt hàng trước. Chỉ theo dõi, không phải khuyến nghị.",
+      "type": "invest",
+      "category": [
+        "invest",
+        "b2b"
+      ],
+      "tags": [
+        "giá thép",
+        "quặng sắt",
+        "SHFE",
+        "mua hàng trước",
+        "đấu thầu"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Số liệu từ hai báo VN tổng hợp (cùng dựa trên dữ liệu sàn); một tuần tăng không đủ thành xu hướng. Không phải tư vấn đầu tư.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/20261129-08-watchlist-quang-sat-thep.webp",
+      "image_alt": "Bó thép thanh màu xám xanh và đống quặng màu nâu đỏ, phía trên là biểu đồ đường đi xuống rồi bật lên màu cam",
+      "toolstack": {
+        "confidence": "trung bình",
+        "wow": "Mỗi sáng thứ Hai, nhóm nhận một trang tóm tắt có biểu đồ giá và đèn cảnh báo khi giá vượt ngưỡng thảo luận.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Tóm tắt tin, viết ghi chú tuần.",
+            "why": "Đọc tài liệu dài, viết gọn.",
+            "alt_ids": [
+              "chatgpt"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Gom RSS, cập nhật bảng, gửi nhắc.",
+            "why": "Tự động hóa linh hoạt.",
+            "alt_ids": [
+              "zapier"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "github_pages",
+            "role": "Trang watchlist nội bộ tĩnh.",
+            "why": "Miễn phí, đơn giản.",
+            "alt_ids": [
+              "cloudflare_pages"
+            ],
+            "alt_note": "GitHub Pages không dành cho mục đích thương mại — chỉ dùng nội bộ."
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "github_pages",
+            "zapier"
+          ],
+          "monthly_cost_note": "≈ $0/tháng với bản Free.",
+          "tradeoff": "Ít tự động, giới hạn lượt chạy."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "n8n",
+            "cloudflare_pages"
+          ],
+          "monthly_cost_note": "≈ $17–20/tháng (Claude Pro) + €20 (n8n Starter) ≈ $40/tháng.",
+          "tradeoff": "Tự động đầy đủ, ghi chú sâu hơn."
+        },
+        "checked": "2026-11-29"
+      },
+      "regions": [
+        "CN",
+        "US",
+        "VN"
+      ],
+      "signal_text": "Doanh nghiệp Hội nhập (28/11): thép thanh SHFE kỳ hạn tháng 1/2027 tăng 10 tệ lên 3.073 tệ/tấn; quặng sắt DCE 655,5 tệ/tấn nhưng cả tuần tăng lần đầu sau 3 tuần, SGX 89 USD/tấn; than cốc, than luyện cốc tăng; tâm lý từ cuộc họp Quốc vụ viện TQ (chủ đề #5 Baidu sáng 29/11). Giá thép trong nước đi ngang: Hòa Phát CB240 14.920 đ/kg, D10 CB300 14.210 đ/kg ở miền Bắc. AISI: thép nhập vào Mỹ từ VN tháng 10 đạt 229.000 tấn ngắn, tăng 136% so với tháng trước, đứng thứ 3. Thương Trường (28/11) xác nhận thép trong nước đi ngang, quặng sắt có tuần tăng đầu tiên sau 3 tuần.",
+      "vn_youth_fit": "Watchlist cho người làm mua hàng, đấu thầu, không nhắm riêng người trẻ; fact thu-nhap cho thấy thu nhập người trẻ còn hạn chế — chỉ nên theo dõi, không xuống tiền.",
+      "vn_fit_refs": [
+        "thu-nhap"
+      ],
+      "from_keywords": [
+        "kw-cn-05"
+      ],
+      "key_facts": [
+        {
+          "text": "Quặng sắt có tuần tăng đầu tiên sau 3 tuần giảm; giá thép xây dựng trong nước đi ngang ngày 28/11.",
+          "source_ids": [
+            "dnhn_thep",
+            "thuongtruong_kimloai"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "SHFE thép thanh kỳ hạn tháng 1/2027: 3.073 tệ/tấn (+10); DCE quặng sắt 655,5 tệ/tấn (−0,91% trong phiên); SGX 89 USD/tấn (+1% trong tuần).",
+          "source_ids": [
+            "dnhn_thep"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Giá niêm yết 28/11: Hòa Phát CB240 14.920 đ/kg, D10 CB300 14.210 đ/kg (miền Bắc, miền Trung), 14.720 đ/kg (miền Nam); VAS CB300 13.840 đ/kg.",
+          "source_ids": [
+            "dnhn_thep"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "AISI: thép nhập vào Mỹ tháng 10 đạt 2,14 triệu tấn ngắn (−11,1% so với tháng 9); từ VN 229.000 tấn ngắn (+136%), đứng thứ 3 sau Hàn Quốc và Brazil.",
+          "source_ids": [
+            "dnhn_thep"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Baidu realtime 29/11 07:09: #5 ‘这次的国务院常务会议很不寻常’ — họp thường vụ Quốc vụ viện 27/11 về cải cách thị trường vốn.",
+          "source_ids": [
+            "baidu_rt_05"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "dnhn_thep",
+          "name": "Doanh nghiệp Hội nhập",
+          "title": "Giá thép hôm nay 28/11/2026: Quặng sắt bật tăng trở lại sau 3 tuần giảm",
+          "url": "https://doanhnghiephoinhap.vn/gia-thep-hom-nay-28112026-quang-sat-bat-tang-tro-lai-sau-3-tuan-giam-155300.html",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "thuongtruong_kimloai",
+          "name": "Thương Trường",
+          "title": "Giá kim loại hôm nay 28/11: Vàng và bạc đồng loạt tăng mạnh, thép xây dựng đi ngang",
+          "url": "https://thuongtruong.com.vn/news/gia-kim-loai-hom-nay-2811-vang-va-bac-dong-loat-tang-manh-thep-xay-dung-di-ngang-172430.html",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "baidu_rt_05",
+          "name": "Baidu 百度热搜 (mục #5)",
+          "title": "这次的国务院常务会议很不寻常",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": null,
+          "accessed": "2026-11-29",
+          "how_read": "mở trang (bảng xếp hạng)",
+          "note": "Bảng realtime chụp 29/11/2026 07:09 (UTC+7), điểm nóng 7.522.871; mô tả của Baidu: Ngày 27/11, Thủ tướng Lý Cường chủ trì họp thường vụ Quốc vụ viện về tiếp tục cải cách tổng hợp đầu tư – huy động vốn trên thị trường vốn; Baidu mô tả logic ổn định thị trường chuyển từ can thiệp khẩn cấp sang thể chế hóa."
+        }
+      ],
+      "localize_vn": "Bảng theo dõi nội bộ cho nhóm đấu thầu/mua hàng: mỗi sáng thứ Hai cập nhật giá sàn, giá niêm yết các nhà máy, tin chính sách; ghi ngưỡng cảnh báo để thảo luận chốt giá. Ngưỡng cụ thể do nhóm tự đặt — giả thuyết.",
+      "first_steps": [
+        "Ngày 1: liệt kê nguồn giá (sàn SHFE, DCE, SGX; trang giá nhà máy; báo VN) và tần suất cập nhật.",
+        "Ngày 2: dựng bảng tính và luồng n8n gom tin RSS về một chỗ.",
+        "Ngày 3: Claude viết mẫu ghi chú tuần một trang.",
+        "Ngày 4–6: chạy thử, so số liệu với ít nhất 2 nguồn.",
+        "Ngày 7: rà soát, đặt ngưỡng thảo luận cho nhóm."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 2,
+        "usd_min": 0,
+        "usd_max": 77,
+        "note": "Chủ yếu là thời gian; công cụ có bản miễn phí."
+      },
+      "risks": [
+        "Một tuần tăng không phải xu hướng — dễ đọc sai tín hiệu.",
+        "Số liệu báo tổng hợp có thể sai lệch — cần đối chiếu nguồn sàn.",
+        "Chính sách TQ thay đổi nhanh.",
+        "Không phải tư vấn đầu tư."
+      ],
+      "scores": {
+        "ease": 8,
+        "demand": 5,
+        "novelty": 3,
+        "lowcap": 9,
+        "signal": 6,
+        "vnfit": 3
+      },
+      "claude_prompt": "Bạn là nhà phân tích giá vật liệu xây dựng và hàng hóa (chỉ phân tích, KHÔNG đưa khuyến nghị mua/bán). Hãy giúp tôi dựng một bộ theo dõi (watchlist) trong 1 tuần và tạo sẵn các sản phẩm tôi có thể dùng ngay.\n\n## 1. Ý tưởng & mục tiêu\nTên ý tưởng: Watchlist “Thép sau 3 tuần quặng giảm”: quặng sắt bật lại, thép trong nước đi ngang, thép VN sang Mỹ tăng mạnh\nTóm tắt: Bảng theo dõi hằng tuần cho người mua vật tư, nhóm đấu thầu: giá quặng sắt DCE/SGX, thép thanh SHFE, giá niêm yết Hòa Phát/VAS trong nước, và tin chính sách TQ — để cân nhắc thời điểm chốt giá hoặc đặt hàng trước. Chỉ theo dõi, không phải khuyến nghị.\nMục tiêu tuần này: hiểu đúng các con số đã công bố, lập danh sách mốc cần theo dõi và tiêu chí đánh giá — KHÔNG đưa khuyến nghị mua/bán.\n\n## 2. Tín hiệu đã có nguồn (chỉ được dùng các dữ kiện này; KHÔNG tự thêm số liệu, tên thương hiệu hay nguồn khác)\nVùng tín hiệu: CN, US, VN\nDoanh nghiệp Hội nhập (28/11): thép thanh SHFE kỳ hạn tháng 1/2027 tăng 10 tệ lên 3.073 tệ/tấn; quặng sắt DCE 655,5 tệ/tấn nhưng cả tuần tăng lần đầu sau 3 tuần, SGX 89 USD/tấn; than cốc, than luyện cốc tăng; tâm lý từ cuộc họp Quốc vụ viện TQ (chủ đề #5 Baidu sáng 29/11). Giá thép trong nước đi ngang: Hòa Phát CB240 14.920 đ/kg, D10 CB300 14.210 đ/kg ở miền Bắc. AISI: thép nhập vào Mỹ từ VN tháng 10 đạt 229.000 tấn ngắn, tăng 136% so với tháng trước, đứng thứ 3. Thương Trường (28/11) xác nhận thép trong nước đi ngang, quặng sắt có tuần tăng đầu tiên sau 3 tuần.\nDữ kiện chi tiết (kèm mức xác minh):\n- Quặng sắt có tuần tăng đầu tiên sau 3 tuần giảm; giá thép xây dựng trong nước đi ngang ngày 28/11. [1 nguồn gốc]\n- SHFE thép thanh kỳ hạn tháng 1/2027: 3.073 tệ/tấn (+10); DCE quặng sắt 655,5 tệ/tấn (−0,91% trong phiên); SGX 89 USD/tấn (+1% trong tuần). [1 nguồn gốc]\n- Giá niêm yết 28/11: Hòa Phát CB240 14.920 đ/kg, D10 CB300 14.210 đ/kg (miền Bắc, miền Trung), 14.720 đ/kg (miền Nam); VAS CB300 13.840 đ/kg. [1 nguồn gốc]\n- AISI: thép nhập vào Mỹ tháng 10 đạt 2,14 triệu tấn ngắn (−11,1% so với tháng 9); từ VN 229.000 tấn ngắn (+136%), đứng thứ 3 sau Hàn Quốc và Brazil. [1 nguồn gốc]\n- Baidu realtime 29/11 07:09: #5 ‘这次的国务院常务会议很不寻常’ — họp thường vụ Quốc vụ viện 27/11 về cải cách thị trường vốn. [1 nguồn gốc]\n\nLƯU Ý ĐỘ TIN CẬY: Số liệu từ hai báo VN tổng hợp (cùng dựa trên dữ liệu sàn); một tuần tăng không đủ thành xu hướng. Không phải tư vấn đầu tư.\n\n## 3. Khách hàng mục tiêu (giới trẻ Việt Nam)\nWatchlist cho người làm mua hàng, đấu thầu, không nhắm riêng người trẻ; fact thu-nhap cho thấy thu nhập người trẻ còn hạn chế — chỉ nên theo dõi, không xuống tiền.\nHướng áp dụng (đây là GIẢ THUYẾT cần kiểm tra, không phải sự thật đã xác nhận): Bảng theo dõi nội bộ cho nhóm đấu thầu/mua hàng: mỗi sáng thứ Hai cập nhật giá sàn, giá niêm yết các nhà máy, tin chính sách; ghi ngưỡng cảnh báo để thảo luận chốt giá. Ngưỡng cụ thể do nhóm tự đặt — giả thuyết.\n\n## 4. Ràng buộc\n- Vốn: khoảng 0–2 triệu VND (Chủ yếu là thời gian; công cụ có bản miễn phí.)\n- Thị trường: Việt Nam (ưu tiên Hà Nội), tiếng Việt, thanh toán/chốt đơn kiểu Việt (QR, Zalo, TikTok Shop/Shopee). Tôi làm một mình, thời gian có hạn.\n- Pháp lý/tuân thủ: Không đưa khuyến nghị đầu tư; nếu chia sẻ cần ghi rõ ‘không phải tư vấn đầu tư’. Với mọi điểm pháp lý, hãy nêu ‘cần tôi xác minh với cơ quan/luật sư’ thay vì khẳng định điều luật khi không chắc.\n- Rủi ro đã biết:\n- Một tuần tăng không phải xu hướng — dễ đọc sai tín hiệu.\n- Số liệu báo tổng hợp có thể sai lệch — cần đối chiếu nguồn sàn.\n- Chính sách TQ thay đổi nhanh.\n- Không phải tư vấn đầu tư.\n- Bộ công cụ đề xuất (hãy ưu tiên dùng đúng các công cụ này trong kế hoạch và sản phẩm; mỗi bước nói rõ dùng công cụ nào):\n- Claude (Anthropic): Tóm tắt tin, viết ghi chú tuần.\n- n8n: Gom RSS, cập nhật bảng, gửi nhắc.\n- GitHub Pages: Trang watchlist nội bộ tĩnh.\n  Bản tiết kiệm: Claude (Anthropic), GitHub Pages, Zapier. Bản cao cấp: Claude (Anthropic), n8n, Cloudflare Pages / Workers.\n  Không tự nêu giá hay tính năng của công cụ; nếu cần, ghi ‘[cần xác minh trên trang chính thức]’. Công cụ miễn phí có thể không cho dùng thương mại — nhắc tôi kiểm tra điều khoản.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp của tôi — hãy rà soát, chỉnh cho thực tế hơn và gán việc theo ngày)\n- Ngày 1: liệt kê nguồn giá (sàn SHFE, DCE, SGX; trang giá nhà máy; báo VN) và tần suất cập nhật.\n- Ngày 2: dựng bảng tính và luồng n8n gom tin RSS về một chỗ.\n- Ngày 3: Claude viết mẫu ghi chú tuần một trang.\n- Ngày 4–6: chạy thử, so số liệu với ít nhất 2 nguồn.\n- Ngày 7: rà soát, đặt ngưỡng thảo luận cho nhóm.\n\n## 6. Sản phẩm bạn PHẢI tạo (viết đầy đủ, dùng được ngay, không nói chung chung)\n1. Danh sách nguồn giá (sàn, nhà máy, báo) và cách đối chiếu\n2. Cấu trúc bảng theo dõi tuần (cột, công thức, ngưỡng để trống)\n3. Luồng n8n gom tin RSS từng bước\n4. Mẫu ghi chú tuần một trang\n5. Danh sách câu hỏi để nhóm thảo luận khi giá vượt ngưỡng\n6. Tiêu chí đánh giá watchlist sau 7 ngày\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu làm rõ nếu thật sự cần; còn lại hãy nêu giả định rõ ràng rồi làm tiếp.\n- Không bịa số liệu, tên nhà cung cấp, giá thị trường hay đối thủ. Thứ gì chưa biết, ghi ‘[cần xác minh]’ và chỉ cho tôi cách kiểm tra (nguồn/cách tìm). Phân biệt rõ: dữ kiện có nguồn ở mục 2 / giả định của bạn / điều tôi cần tự kiểm tra.\n- Chỉ phân tích, KHÔNG đưa khuyến nghị mua/bán hay dự báo giá.\n\n## 8. Định dạng đầu ra\nTrả lời bằng tiếng Việt, theo thứ tự: (a) tóm tắt 5 dòng + các giả định; (b) kế hoạch 7 ngày dạng bảng (ngày – việc – kết quả đo được); (c) từng sản phẩm ở mục 6, mỗi sản phẩm một mục riêng, có nội dung/mã nguồn sẵn để sao chép; (d) chỉ số theo dõi và ngưỡng quyết định ‘đi tiếp / điều chỉnh / dừng’; (e) 5 rủi ro lớn nhất và cách giảm. Mã nguồn đặt trong khối code, kèm hướng dẫn chạy từng bước.",
+      "total_score": 5.72,
+      "rank": 7
+    },
+    {
+      "id": "20261129-05-hu-hanh-phuc-van-phong",
+      "date": "2026-11-29",
+      "title": "“Hũ hạnh phúc” cho văn phòng — bộ quà tất niên: mỗi người một hũ và xấp phiếu ghi điều vui mỗi ngày",
+      "pitch": "Bộ kit làm quà tất niên cho phòng nhân sự: hũ thủy tinh nhỏ in tên, xấp phiếu cỡ ngón tay đủ dùng cả năm, sổ hướng dẫn ‘tiết kiệm hạnh phúc’. Mỗi ngày ghi một điều vui, bỏ vào hũ; tất niên năm sau cả phòng mở hũ đọc cùng nhau. Bán theo đơn công ty, kèm bản cá nhân trên sàn.",
+      "type": "startup",
+      "category": [
+        "product",
+        "b2b",
+        "ecom"
+      ],
+      "tags": [
+        "quà tất niên",
+        "quà doanh nghiệp",
+        "nhật ký",
+        "sức khỏe tinh thần",
+        "văn phòng"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Tín hiệu yếu: ý ‘tiết kiệm hạnh phúc’ chỉ từ một bài Hàn (biên tập viên nhà sách mô tả cách dùng lịch), cộng xu hướng sổ tay ở TQ (một nguồn). Nhu cầu phòng nhân sự VN, giá, độ bền thói quen — đều là giả thuyết.",
+      "confidence": "thấp",
+      "image": "assets/ideas/20261129-05-hu-hanh-phuc-van-phong.webp",
+      "image_alt": "Hũ thủy tinh nắp gỗ chứa nhiều mảnh giấy cuộn màu cam, vàng, xanh ngọc, bên cạnh xấp phiếu và chiếc nơ",
+      "toolstack": {
+        "confidence": "trung bình",
+        "wow": "Cuối năm, phòng nhân sự nhận một video tổng hợp ‘điều vui của cả phòng’ dựng từ phiếu mọi người đồng ý chia sẻ.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Sổ hướng dẫn, câu gợi ý, thư chào phòng nhân sự.",
+            "why": "Viết tiếng Việt tự nhiên.",
+            "alt_ids": [
+              "chatgpt"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "canva",
+            "role": "Phiếu, nhãn hũ, hộp.",
+            "why": "Nhanh.",
+            "alt_ids": [],
+            "alt_note": "Giá gói trả phí Canva chưa xác minh."
+          },
+          {
+            "tool_id": "a1688",
+            "role": "Hỏi giá hũ, nút gỗ, hộp.",
+            "why": "Nhiều mẫu sỉ.",
+            "alt_ids": [
+              "alibaba"
+            ],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Video giới thiệu và video tổng hợp cuối năm.",
+            "why": "Dựng nhanh.",
+            "alt_ids": [],
+            "alt_note": ""
+          },
+          {
+            "tool_id": "shopee_seller",
+            "role": "Bán bản cá nhân.",
+            "why": "Kênh mua quà quen thuộc.",
+            "alt_ids": [
+              "tiktok_shop"
+            ],
+            "alt_note": ""
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "shopee_seller"
+          ],
+          "monthly_cost_note": "≈ $0/tháng với bản Free; phí Shopee chưa xác minh.",
+          "tradeoff": "Nguồn hàng trong nước giá cao hơn."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "a1688",
+            "capcut",
+            "tiktok_shop"
+          ],
+          "monthly_cost_note": "≈ $17–20/tháng (Claude Pro) + 290.000đ (CapCut Pro); phí TikTok Shop mặc định 14%.",
+          "tradeoff": "Giá vốn tốt hơn, có video tổng hợp."
+        },
+        "checked": "2026-11-29"
+      },
+      "regions": [
+        "KR",
+        "CN"
+      ],
+      "signal_text": "Hàn: 한국일보 (22/11) / Korea Times (28/11) — người dùng lịch xé viết ‘nhật ký hạnh phúc’ ở mặt sau, coi như ‘tích lũy hạnh phúc’; lịch xé thành món quà và đồ trang trí trong 20–30 tuổi. TQ: 消费日报 (20/11) — sổ tay và lịch kiểu sổ tay tăng trưởng trên Tmall, người mua chủ yếu nữ trẻ.",
+      "vn_youth_fit": "Nhân viên trẻ dùng mạng xã hội nhiều (fact mxh-top) — buổi mở hũ cuối năm là nội dung dễ chia sẻ; nhưng người mua thật là phòng nhân sự, nên điểm phù hợp chỉ trung bình.",
+      "vn_fit_refs": [
+        "mxh-top"
+      ],
+      "from_keywords": [
+        "kw-global-02"
+      ],
+      "key_facts": [
+        {
+          "text": "Người dùng lịch xé ở Hàn viết điều vui mỗi ngày ở mặt sau tờ lịch, coi như ‘tích lũy hạnh phúc’.",
+          "source_ids": [
+            "hankook_illyeok",
+            "kt_illyeok"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "TQ: Tmall 2025 sổ tay tăng hơn 30% GMV, người mua nữ 77%.",
+          "source_ids": [
+            "xfrb_shouzhang"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "hankook_illyeok",
+          "name": "한국일보 (Hankook Ilbo)",
+          "title": "일력 — 2030 ‘일력 인증’ (bài về lịch xé ngày)",
+          "url": "https://www.hankookilbo.com/news/article/A2026112020150004408",
+          "published": "2026-11-22",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        },
+        {
+          "id": "kt_illyeok",
+          "name": "The Korea Times",
+          "title": "Daily tear-off calendars win over young Koreans",
+          "url": "https://www.koreatimes.co.kr/lifestyle/20261128/daily-tear-off-calendars-win-over-young-koreans-stars-including-rm-jang-won-young",
+          "published": "2026-11-28",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang",
+          "note": "Bản tiếng Anh cùng nội dung với bài 한국일보 ngày 22/11 (cùng tập đoàn) — coi là một nguồn gốc."
+        },
+        {
+          "id": "xfrb_shouzhang",
+          "name": "消费日报 (bản báo giấy)",
+          "title": "手账日历 — người trẻ chuộng lịch 365 trang kiểu sổ tay",
+          "url": "https://dzb.xfrb.com.cn/Html/2026-11-20/77389.html",
+          "published": "2026-11-20",
+          "accessed": "2026-11-29",
+          "how_read": "mở trang"
+        }
+      ],
+      "localize_vn": "Chào phòng nhân sự/hành chính ở Hà Nội cho quà tất niên – đầu năm 2027; bản cá nhân bán trên Shopee. Giá, đơn vị cung cấp hũ — giả thuyết.",
+      "first_steps": [
+        "Ngày 1: Claude viết sổ hướng dẫn và 30 câu gợi ý ghi điều vui.",
+        "Ngày 2: Canva thiết kế phiếu, nhãn hũ; hỏi giá hũ thủy tinh nhỏ trên 1688 và chợ sỉ.",
+        "Ngày 3: làm 3 bộ mẫu.",
+        "Ngày 4–6: gửi thư chào 15 phòng nhân sự qua email/Zalo, chụp ảnh bộ mẫu.",
+        "Ngày 7: đếm phản hồi, đơn mẫu, quyết định."
+      ],
+      "capital": {
+        "vnd_min_m": 5,
+        "vnd_max_m": 15,
+        "usd_min": 192,
+        "usd_max": 577,
+        "note": "Ước tính: hũ, in phiếu, đóng gói mẫu; chưa có báo giá."
+      },
+      "risks": [
+        "Tín hiệu yếu, chỉ một nguồn cho mỗi vùng.",
+        "Hũ thủy tinh dễ vỡ khi giao.",
+        "Mùa quà tất niên ngắn, cạnh tranh nhiều quà doanh nghiệp.",
+        "Người dùng bỏ thói quen sau vài tuần."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 4,
+        "novelty": 5,
+        "lowcap": 7,
+        "signal": 4,
+        "vnfit": 5
+      },
+      "claude_prompt": "Bạn là chuyên gia quà tặng doanh nghiệp và gắn kết nhân viên tại Việt Nam. Hãy giúp tôi biến ý tưởng dưới đây thành một bản thử nghiệm MVP trong 1 tuần và tạo sẵn các sản phẩm tôi có thể dùng ngay.\n\n## 1. Ý tưởng & mục tiêu\nTên ý tưởng: “Hũ hạnh phúc” cho văn phòng — bộ quà tất niên: mỗi người một hũ và xấp phiếu ghi điều vui mỗi ngày\nTóm tắt: Bộ kit làm quà tất niên cho phòng nhân sự: hũ thủy tinh nhỏ in tên, xấp phiếu cỡ ngón tay đủ dùng cả năm, sổ hướng dẫn ‘tiết kiệm hạnh phúc’. Mỗi ngày ghi một điều vui, bỏ vào hũ; tất niên năm sau cả phòng mở hũ đọc cùng nhau. Bán theo đơn công ty, kèm bản cá nhân trên sàn.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam với vốn thấp, và ra quyết định ‘đi tiếp / điều chỉnh / dừng’ dựa trên số liệu, không dựa cảm tính.\n\n## 2. Tín hiệu đã có nguồn (chỉ được dùng các dữ kiện này; KHÔNG tự thêm số liệu, tên thương hiệu hay nguồn khác)\nVùng tín hiệu: KR, CN\nHàn: 한국일보 (22/11) / Korea Times (28/11) — người dùng lịch xé viết ‘nhật ký hạnh phúc’ ở mặt sau, coi như ‘tích lũy hạnh phúc’; lịch xé thành món quà và đồ trang trí trong 20–30 tuổi. TQ: 消费日报 (20/11) — sổ tay và lịch kiểu sổ tay tăng trưởng trên Tmall, người mua chủ yếu nữ trẻ.\nDữ kiện chi tiết (kèm mức xác minh):\n- Người dùng lịch xé ở Hàn viết điều vui mỗi ngày ở mặt sau tờ lịch, coi như ‘tích lũy hạnh phúc’. [1 nguồn gốc]\n- TQ: Tmall 2025 sổ tay tăng hơn 30% GMV, người mua nữ 77%. [1 nguồn gốc]\n\nLƯU Ý ĐỘ TIN CẬY: Tín hiệu yếu: ý ‘tiết kiệm hạnh phúc’ chỉ từ một bài Hàn (biên tập viên nhà sách mô tả cách dùng lịch), cộng xu hướng sổ tay ở TQ (một nguồn). Nhu cầu phòng nhân sự VN, giá, độ bền thói quen — đều là giả thuyết.\n\n## 3. Khách hàng mục tiêu (giới trẻ Việt Nam)\nNhân viên trẻ dùng mạng xã hội nhiều (fact mxh-top) — buổi mở hũ cuối năm là nội dung dễ chia sẻ; nhưng người mua thật là phòng nhân sự, nên điểm phù hợp chỉ trung bình.\nHướng áp dụng (đây là GIẢ THUYẾT cần kiểm tra, không phải sự thật đã xác nhận): Chào phòng nhân sự/hành chính ở Hà Nội cho quà tất niên – đầu năm 2027; bản cá nhân bán trên Shopee. Giá, đơn vị cung cấp hũ — giả thuyết.\n\n## 4. Ràng buộc\n- Vốn: khoảng 5–15 triệu VND (Ước tính: hũ, in phiếu, đóng gói mẫu; chưa có báo giá.)\n- Thị trường: Việt Nam (ưu tiên Hà Nội), tiếng Việt, thanh toán/chốt đơn kiểu Việt (QR, Zalo, TikTok Shop/Shopee). Tôi làm một mình, thời gian có hạn.\n- Pháp lý/tuân thủ: Bán cho doanh nghiệp cần hóa đơn hợp lệ; video tổng hợp chỉ dùng phiếu người viết đồng ý chia sẻ. Với mọi điểm pháp lý, hãy nêu ‘cần tôi xác minh với cơ quan/luật sư’ thay vì khẳng định điều luật khi không chắc.\n- Rủi ro đã biết:\n- Tín hiệu yếu, chỉ một nguồn cho mỗi vùng.\n- Hũ thủy tinh dễ vỡ khi giao.\n- Mùa quà tất niên ngắn, cạnh tranh nhiều quà doanh nghiệp.\n- Người dùng bỏ thói quen sau vài tuần.\n- Bộ công cụ đề xuất (hãy ưu tiên dùng đúng các công cụ này trong kế hoạch và sản phẩm; mỗi bước nói rõ dùng công cụ nào):\n- Claude (Anthropic): Sổ hướng dẫn, câu gợi ý, thư chào phòng nhân sự.\n- Canva: Phiếu, nhãn hũ, hộp.\n- 1688.com: Hỏi giá hũ, nút gỗ, hộp.\n- CapCut: Video giới thiệu và video tổng hợp cuối năm.\n- Shopee Việt Nam (Kênh Người Bán): Bán bản cá nhân.\n  Bản tiết kiệm: Claude (Anthropic), Canva, Shopee Việt Nam (Kênh Người Bán). Bản cao cấp: Claude (Anthropic), Canva, 1688.com, CapCut, TikTok Shop Việt Nam (Seller Center).\n  Không tự nêu giá hay tính năng của công cụ; nếu cần, ghi ‘[cần xác minh trên trang chính thức]’. Công cụ miễn phí có thể không cho dùng thương mại — nhắc tôi kiểm tra điều khoản.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp của tôi — hãy rà soát, chỉnh cho thực tế hơn và gán việc theo ngày)\n- Ngày 1: Claude viết sổ hướng dẫn và 30 câu gợi ý ghi điều vui.\n- Ngày 2: Canva thiết kế phiếu, nhãn hũ; hỏi giá hũ thủy tinh nhỏ trên 1688 và chợ sỉ.\n- Ngày 3: làm 3 bộ mẫu.\n- Ngày 4–6: gửi thư chào 15 phòng nhân sự qua email/Zalo, chụp ảnh bộ mẫu.\n- Ngày 7: đếm phản hồi, đơn mẫu, quyết định.\n\n## 6. Sản phẩm bạn PHẢI tạo (viết đầy đủ, dùng được ngay, không nói chung chung)\n1. Sổ hướng dẫn ngắn và bộ câu gợi ý ghi điều vui\n2. Thiết kế phiếu, nhãn hũ (nội dung chữ + bố cục)\n3. Thư chào phòng nhân sự + bảng báo giá (ô giá ‘[cần xác minh]’)\n4. Thư hỏi giá nhà cung cấp hũ (tiếng Việt và tiếng Trung)\n5. Kịch bản buổi mở hũ tất niên\n6. Bảng chỉ số 7 ngày\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu làm rõ nếu thật sự cần; còn lại hãy nêu giả định rõ ràng rồi làm tiếp.\n- Không bịa số liệu, tên nhà cung cấp, giá thị trường hay đối thủ. Thứ gì chưa biết, ghi ‘[cần xác minh]’ và chỉ cho tôi cách kiểm tra (nguồn/cách tìm). Phân biệt rõ: dữ kiện có nguồn ở mục 2 / giả định của bạn / điều tôi cần tự kiểm tra.\n- Ưu tiên cách rẻ nhất, nhanh nhất để có số liệu thật trong 7 ngày.\n\n## 8. Định dạng đầu ra\nTrả lời bằng tiếng Việt, theo thứ tự: (a) tóm tắt 5 dòng + các giả định; (b) kế hoạch 7 ngày dạng bảng (ngày – việc – kết quả đo được); (c) từng sản phẩm ở mục 6, mỗi sản phẩm một mục riêng, có nội dung/mã nguồn sẵn để sao chép; (d) chỉ số theo dõi và ngưỡng quyết định ‘đi tiếp / điều chỉnh / dừng’; (e) 5 rủi ro lớn nhất và cách giảm. Mã nguồn đặt trong khối code, kèm hướng dẫn chạy từng bước.",
+      "total_score": 5.32,
+      "rank": 8
+    }
+  ],
+  "keywords": [
+    {
+      "id": "kw-vn-05",
+      "region": "VN",
+      "rank": 5,
+      "keyword": "nguồn nhân lực",
+      "gloss": "Nguồn nhân lực — tin VN thúc đẩy việc làm tại Nhật theo chương trình mới",
+      "theme": "work",
+      "source_id": "gt-vn",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm (pubDate 29/11 06:20, UTC+7)"
+    },
+    {
+      "id": "kw-vn-07",
+      "region": "VN",
+      "rank": 7,
+      "keyword": "đinh mùi",
+      "gloss": "Năm Đinh Mùi 2027 — giai phẩm Tuổi Trẻ Xuân Đinh Mùi",
+      "theme": "society",
+      "source_id": "gt-vn",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ (06:10)",
+      "idea_ids": [
+        "20261129-04-lich-xe-nhat-ky-2027"
+      ]
+    },
+    {
+      "id": "kw-vn-08",
+      "region": "VN",
+      "rank": 8,
+      "keyword": "âm lịch",
+      "gloss": "Tra ngày âm lịch, dương lịch",
+      "theme": "society",
+      "source_id": "gt-vn",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ (06:10)",
+      "idea_ids": [
+        "20261129-04-lich-xe-nhat-ky-2027"
+      ]
+    },
+    {
+      "id": "kw-vn-09",
+      "region": "VN",
+      "rank": 9,
+      "keyword": "mưa",
+      "gloss": "Thời tiết: miền Trung tiếp tục mưa lớn, miền Nam chiều mưa to",
+      "theme": "society",
+      "source_id": "gt-vn",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "1000+ (05:50)"
+    },
+    {
+      "id": "kw-vn-10",
+      "region": "VN",
+      "rank": 10,
+      "keyword": "chi lợn",
+      "gloss": "Giá heo hơi — có địa phương tăng 3.000 đ/kg",
+      "theme": "food",
+      "source_id": "gt-vn",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ (05:40)"
+    },
+    {
+      "id": "kw-kr-03",
+      "region": "KR",
+      "rank": 3,
+      "keyword": "토익",
+      "gloss": "TOEIC — tin kèm theo: siết giám sát thi luận (cấm bút riêng, máy dò kim loại)",
+      "theme": "work",
+      "source_id": "gt-kr",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ (05:40)"
+    },
+    {
+      "id": "kw-kr-04",
+      "region": "KR",
+      "rank": 4,
+      "keyword": "어벤져스: 둠스데이",
+      "gloss": "Avengers: Doomsday — không chiếu IMAX tại Hàn",
+      "theme": "ent",
+      "source_id": "gt-kr",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ (05:40)"
+    },
+    {
+      "id": "kw-kr-06",
+      "region": "KR",
+      "rank": 6,
+      "keyword": "1박 2일",
+      "gloss": "Chương trình thực tế ‘1 đêm 2 ngày’",
+      "theme": "ent",
+      "source_id": "gt-kr",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ (05:10)"
+    },
+    {
+      "id": "kw-kr-07",
+      "region": "KR",
+      "rank": 7,
+      "keyword": "별자리",
+      "gloss": "Cung hoàng đạo — kèm bài ‘vận theo con giáp’ hằng ngày",
+      "theme": "society",
+      "source_id": "gt-kr",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ (04:50)",
+      "idea_ids": [
+        "20261129-04-lich-xe-nhat-ky-2027"
+      ]
+    },
+    {
+      "id": "kw-kr-09",
+      "region": "KR",
+      "rank": 9,
+      "keyword": "신발",
+      "gloss": "Giày — tin trẻ để giày trên ghế tàu điện ngầm",
+      "theme": "society",
+      "source_id": "gt-kr",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ (04:40)"
+    },
+    {
+      "id": "kw-jp-01",
+      "region": "JP",
+      "rank": 1,
+      "keyword": "中山秀征",
+      "gloss": "Người dẫn chương trình Nakayama Hidemasa",
+      "theme": "ent",
+      "source_id": "gt-jp",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "2000+ (06:50)"
+    },
+    {
+      "id": "kw-jp-03",
+      "region": "JP",
+      "rank": 3,
+      "keyword": "プリキュア 2027",
+      "gloss": "Phim hoạt hình PreCure phần 24 công bố tên mới",
+      "theme": "ent",
+      "source_id": "gt-jp",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ (06:50)"
+    },
+    {
+      "id": "kw-jp-06",
+      "region": "JP",
+      "rank": 6,
+      "keyword": "木村拓哉",
+      "gloss": "Kimura Takuya — áo phao da nâu của A BATHING APE mở bán, giá hơn 180.000 yên",
+      "theme": "fashion",
+      "source_id": "gt-jp",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ (06:40)",
+      "idea_ids": [
+        "20261129-01-ao-phao-doi-hai"
+      ]
+    },
+    {
+      "id": "kw-jp-07",
+      "region": "JP",
+      "rank": 7,
+      "keyword": "トヨタ・ハイラックス",
+      "gloss": "Xe Toyota Hilux",
+      "theme": "tech",
+      "source_id": "gt-jp",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ (06:40)"
+    },
+    {
+      "id": "kw-jp-08",
+      "region": "JP",
+      "rank": 8,
+      "keyword": "明石家サンタ",
+      "gloss": "Chương trình Giáng sinh ‘Akashiya Santa’ của Fuji TV trở lại",
+      "theme": "ent",
+      "source_id": "gt-jp",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ (06:40)"
+    },
+    {
+      "id": "kw-us-01",
+      "region": "US",
+      "rank": 1,
+      "keyword": "john cena",
+      "gloss": "Đô vật John Cena — sự kiện WWE",
+      "theme": "sport",
+      "source_id": "gt-us",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ (06:50)"
+    },
+    {
+      "id": "kw-us-02",
+      "region": "US",
+      "rank": 2,
+      "keyword": "new christmas movies 2026",
+      "gloss": "Phim Giáng sinh mới 2026 trên các nền tảng",
+      "theme": "ent",
+      "source_id": "gt-us",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "1000+ (06:50)"
+    },
+    {
+      "id": "kw-us-03",
+      "region": "US",
+      "rank": 3,
+      "keyword": "pittsburgh vs california",
+      "gloss": "Bóng bầu dục đại học Pitt – Cal",
+      "theme": "sport",
+      "source_id": "gt-us",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "2000+ (06:40)"
+    },
+    {
+      "id": "kw-us-05",
+      "region": "US",
+      "rank": 5,
+      "keyword": "peter porte",
+      "gloss": "Diễn viên phim Giáng sinh Hallmark Peter Porte",
+      "theme": "ent",
+      "source_id": "gt-us",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ (06:40)"
+    },
+    {
+      "id": "kw-cn-03",
+      "region": "CN",
+      "rank": 3,
+      "keyword": "30万亿市场大调整：大额存单10万能买",
+      "gloss": "Ngưỡng mua chứng chỉ tiền gửi lớn hạ từ 200.000 xuống 100.000 tệ, cho chuyển nhượng qua nền tảng thứ ba",
+      "theme": "money",
+      "source_id": "baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Điểm nóng 7.713.953"
+    },
+    {
+      "id": "kw-cn-04",
+      "region": "CN",
+      "rank": 4,
+      "keyword": "冰雪季来了 解锁今年新玩法",
+      "gloss": "Mùa băng tuyết 2026–2027: thiết bị đeo AI, trải nghiệm XR",
+      "theme": "travel",
+      "source_id": "baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Điểm nóng 7.617.208"
+    },
+    {
+      "id": "kw-cn-05",
+      "region": "CN",
+      "rank": 5,
+      "keyword": "这次的国务院常务会议很不寻常",
+      "gloss": "Họp thường vụ Quốc vụ viện 27/11 về cải cách thị trường vốn",
+      "theme": "money",
+      "source_id": "baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Điểm nóng 7.522.871",
+      "idea_ids": [
+        "20261129-08-watchlist-quang-sat-thep"
+      ]
+    },
+    {
+      "id": "kw-cn-08",
+      "region": "CN",
+      "rank": 8,
+      "keyword": "每台车亏3.2万 小米汽车由盈转亏",
+      "gloss": "Xiaomi ô tô chuyển sang lỗ, khoảng 32.000 tệ mỗi xe",
+      "theme": "tech",
+      "source_id": "baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Điểm nóng 7.231.636"
+    },
+    {
+      "id": "kw-cn-10",
+      "region": "CN",
+      "rank": 10,
+      "keyword": "冯骥8千字长文刷屏：AI时代人该怎么办",
+      "gloss": "Nhà sản xuất Black Myth: Wukong viết 8.000 chữ về con người trong thời AI",
+      "theme": "tech",
+      "source_id": "baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Điểm nóng 7.042.067"
+    },
+    {
+      "id": "kw-cn-11",
+      "region": "CN",
+      "rank": 11,
+      "keyword": "宇树机器人杀进美国达人秀总决赛",
+      "gloss": "Robot Unitree vào chung kết America’s Got Talent",
+      "theme": "tech",
+      "source_id": "baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Điểm nóng 6.950.745"
+    },
+    {
+      "id": "kw-cn-19",
+      "region": "CN",
+      "rank": 19,
+      "keyword": "海南推139元高铁一日票 不限次数",
+      "gloss": "Vé tàu cao tốc Hải Nam 139 tệ/ngày, không giới hạn lượt",
+      "theme": "travel",
+      "source_id": "baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Điểm nóng 6.177.309",
+      "idea_ids": [
+        "20261129-06-ho-chieu-ga-tau"
+      ]
+    },
+    {
+      "id": "kw-cn-23",
+      "region": "CN",
+      "rank": 23,
+      "keyword": "中国电视开机率降至30%",
+      "gloss": "Tỷ lệ bật TV ở TQ giảm còn khoảng 30%",
+      "theme": "ent",
+      "source_id": "baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Điểm nóng 5.809.886"
+    },
+    {
+      "id": "kw-cn-30",
+      "region": "CN",
+      "rank": 30,
+      "keyword": "多平台下架“纸质短剧”",
+      "gloss": "Nhiều nền tảng gỡ ‘phim ngắn bản giấy’",
+      "theme": "ent",
+      "source_id": "baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Điểm nóng 5.124.460",
+      "idea_ids": [
+        "20261129-03-truyen-gap-bo-tui"
+      ]
+    },
+    {
+      "id": "kw-cn-38",
+      "region": "CN",
+      "rank": 38,
+      "keyword": "旧羽绒服“焕新”走俏",
+      "gloss": "Tân trang áo phao cũ đắt khách",
+      "theme": "fashion",
+      "source_id": "baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Điểm nóng 4.356.080",
+      "idea_ids": [
+        "20261129-01-ao-phao-doi-hai",
+        "20261129-02-chan-long-vu-ca-nha"
+      ]
+    },
+    {
+      "id": "kw-cn-39",
+      "region": "CN",
+      "rank": 39,
+      "keyword": "黄金销量暴增",
+      "gloss": "Giá vàng hồi, doanh số vàng tăng mạnh ở chợ sỉ Thủy Bối (Thâm Quyến)",
+      "theme": "money",
+      "source_id": "baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Điểm nóng 4.267.627"
+    },
+    {
+      "id": "kw-cn-44",
+      "region": "CN",
+      "rank": 44,
+      "keyword": "日本多家食品企业拟涨价 最高涨20%",
+      "gloss": "Nhiều hãng thực phẩm Nhật định tăng giá tới 20%",
+      "theme": "food",
+      "source_id": "baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Điểm nóng 3.804.487"
+    },
+    {
+      "id": "kw-global-01",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "Áo phao & đồ giữ ấm mùa đông",
+      "gloss": "TQ tìm ‘tân trang áo phao cũ’, Nhật tìm Kimura Takuya và áo phao da BAPE mở bán",
+      "theme": "fashion",
+      "derived_from": [
+        "kw-cn-38",
+        "kw-jp-06"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Có mặt trong danh sách thịnh hành của TQ và Nhật ngày 29/11/2026",
+      "note": "Suy ra từ nhiều vùng, không phải số đo trực tiếp.",
+      "idea_ids": [
+        "20261129-01-ao-phao-doi-hai",
+        "20261129-02-chan-long-vu-ca-nha"
+      ]
+    },
+    {
+      "id": "kw-global-02",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "Lịch, ngày âm & vận con giáp",
+      "gloss": "VN tìm ‘đinh mùi’, ‘âm lịch’; Hàn tìm ‘별자리’ (kèm vận theo con giáp hằng ngày)",
+      "theme": "society",
+      "derived_from": [
+        "kw-vn-07",
+        "kw-vn-08",
+        "kw-kr-07"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Có mặt ở VN và Hàn ngày 29/11/2026",
+      "note": "Suy ra, không phải số đo.",
+      "idea_ids": [
+        "20261129-04-lich-xe-nhat-ky-2027",
+        "20261129-05-hu-hanh-phuc-van-phong"
+      ]
+    }
+  ],
+  "keyword_sources": [
+    {
+      "id": "gt-vn",
+      "name": "Google Trends — Daily Search Trends (Việt Nam)",
+      "title": "Google Trends RSS geo=VN",
+      "url": "https://trends.google.com/trending/rss?geo=VN",
+      "published": null,
+      "accessed": "2026-11-29",
+      "captured_at": "2026-11-29T07:08:00+07:00",
+      "how_read": "mở trang",
+      "region": "VN",
+      "note": "Nguồn gốc: RSS ‘Daily Search Trends’ của Google, chỉ trả 10 mục; lượt tìm là ngưỡng ước lượng; thiên về thể thao/tin nóng. Giờ trong cột chỉ số là pubDate quy đổi UTC+7."
+    },
+    {
+      "id": "gt-kr",
+      "name": "Google Trends — Daily Search Trends (Hàn Quốc)",
+      "title": "Google Trends RSS geo=KR",
+      "url": "https://trends.google.com/trending/rss?geo=KR",
+      "published": null,
+      "accessed": "2026-11-29",
+      "captured_at": "2026-11-29T07:08:00+07:00",
+      "how_read": "mở trang",
+      "region": "KR",
+      "note": "Nguồn gốc: RSS ‘Daily Search Trends’ của Google, chỉ trả 10 mục; lượt tìm là ngưỡng ước lượng; thiên về thể thao/tin nóng. Giờ trong cột chỉ số là pubDate quy đổi UTC+7. Một nửa danh sách là bóng đá (Real Madrid – Alavés)."
+    },
+    {
+      "id": "gt-jp",
+      "name": "Google Trends — Daily Search Trends (Nhật Bản)",
+      "title": "Google Trends RSS geo=JP",
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "published": null,
+      "accessed": "2026-11-29",
+      "captured_at": "2026-11-29T07:08:00+07:00",
+      "how_read": "mở trang",
+      "region": "JP",
+      "note": "Nguồn gốc: RSS ‘Daily Search Trends’ của Google, chỉ trả 10 mục; lượt tìm là ngưỡng ước lượng; thiên về thể thao/tin nóng. Giờ trong cột chỉ số là pubDate quy đổi UTC+7."
+    },
+    {
+      "id": "gt-us",
+      "name": "Google Trends — Daily Search Trends (Mỹ)",
+      "title": "Google Trends RSS geo=US",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "published": null,
+      "accessed": "2026-11-29",
+      "captured_at": "2026-11-29T07:08:00+07:00",
+      "how_read": "mở trang",
+      "region": "US",
+      "note": "Nguồn gốc: RSS ‘Daily Search Trends’ của Google, chỉ trả 10 mục; lượt tìm là ngưỡng ước lượng; thiên về thể thao/tin nóng. Giờ trong cột chỉ số là pubDate quy đổi UTC+7. Hôm nay gần hết là thể thao/giải trí."
+    },
+    {
+      "id": "baidu",
+      "name": "Baidu 百度热搜",
+      "title": "百度热搜 实时榜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "published": null,
+      "accessed": "2026-11-29",
+      "captured_at": "2026-11-29T07:09:00+07:00",
+      "how_read": "mở trang",
+      "region": "CN",
+      "note": "Bảng realtime đo trực tiếp; ‘điểm nóng’ là hotScore. Chọn các mục liên quan kinh doanh/tiêu dùng/công nghệ, bỏ bớt tin chính trị – quân sự – giải trí."
+    }
+  ],
+  "keyword_unreachable": [
+    {
+      "region": "CN",
+      "source": "Weibo 热搜",
+      "reason": "Thử lại 29/11 07:15: chuyển sang trang ‘Sina Visitor System’ (đăng nhập khách), không đọc được bảng."
+    },
+    {
+      "region": "CN",
+      "source": "Douyin/Xiaohongshu hot list",
+      "reason": "Thử lại Douyin 29/11: trang trả về khung JavaScript, không có dữ liệu từ khóa; Xiaohongshu cần đăng nhập."
+    },
+    {
+      "region": "VN",
+      "source": "Shopee/TikTok Shop/Lazada VN trending",
+      "reason": "Chưa thử lại 29/11 (danh sách nằm sau JavaScript/đăng nhập)."
+    },
+    {
+      "region": "KR",
+      "source": "Naver DataLab",
+      "reason": "Thử lại 29/11: trang bảng realtime trả 404 (đã ngừng); dùng Google Trends KR."
+    },
+    {
+      "region": "US",
+      "source": "Amazon Movers & Shakers",
+      "reason": "Thử lại 29/11: trang tải được nhưng không có danh sách sản phẩm (JS/chặn bot)."
+    },
+    {
+      "region": "JP",
+      "source": "Yahoo! JAPAN リアルタイム検索",
+      "reason": "Đã mở 29/11 07:10 nhưng chỉ đọc được tiêu đề chủ đề (giải trí, chuyển nhượng bóng chày…), không có chỉ số; không đưa vào bảng."
+    },
+    {
+      "region": "GLOBAL",
+      "source": "TikTok Creative Center",
+      "reason": "Chưa thử lại 29/11 (JS shell)."
+    }
+  ]
+}
