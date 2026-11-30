@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29",
-  "latest": "2026-11-29",
+  "updated": "2026-12-01",
+  "latest": "2026-12-01",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2026-12-01",
+      "file": "2026-12-01.json",
+      "headline": "Đọc báo 01/12/2026: Luật Đấu thầu sửa đổi có hiệu lực 1/3/2027, thiếu nhựa đường ở Long Thành, AI bóc khối lượng ở Nhật; Anthropic lùi mô hình mới, Nvidia siết kiểm soát chip",
+      "item_count": 23,
+      "topics": {
+        "ai_xd": 9,
+        "chuoi_cung_ung": 3,
+        "cong_nghe": 2,
+        "ai_toan_cau": 6,
+        "vn": 3
+      }
+    },
     {
       "date": "2026-11-29",
       "file": "2026-11-29.json",

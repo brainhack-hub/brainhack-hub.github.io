@@ -1,0 +1,794 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T09:00:00+07:00",
+  "headline": "Đọc báo 01/12/2026: Luật Đấu thầu sửa đổi có hiệu lực 1/3/2027, thiếu nhựa đường ở Long Thành, AI bóc khối lượng ở Nhật; Anthropic lùi mô hình mới, Nvidia siết kiểm soát chip",
+  "digest": [
+    {
+      "title": "AI & công nghệ toàn cầu: an toàn mô hình, kiểm soát chip và rủi ro nhà cung cấp",
+      "text": "Anthropic lùi mô hình kế tiếp sang tháng 1 và Amodei kêu gọi luật cho phép kiểm thử mô hình tiên phong; Nvidia siết kiểm soát chip, bắt khách neocloud ngoài Mỹ chạy phần mềm theo dõi GPU; Amazon dự định bán chip Trainium cho trung tâm dữ liệu ngoài từ cuối 2027; startup lập trình bằng AI Rocket đóng cửa 31/12. Lưu ý: các tin này chỉ đọc được đoạn trích/tóm tắt, chưa đối chiếu trang gốc.",
+      "item_ids": [
+        "n-20261201-17-anthropic-hoan-mo-hinh-keu-goi-luat",
+        "n-20261201-18-nvidia-mo-rong-tuan-thu-xuat-khau",
+        "n-20261201-19-amazon-ban-chip-trainium-ben-ngoai",
+        "n-20261201-22-rocket-startup-vibe-coding-dong-cua"
+      ]
+    },
+    {
+      "title": "Đấu thầu & định mức Việt Nam: luật mới và dự thảo hơn 1.000 định mức",
+      "text": "Luật Đấu thầu (sửa đổi) có hiệu lực từ 1/3/2027 với chỉ định thầu giới hạn có kiểm soát; Bộ Xây dựng lấy ý kiến dự thảo sửa, bổ sung hơn 1.000 định mức xây dựng; Bộ ban hành kế hoạch phát triển nhân lực AI đến 2030.",
+      "item_ids": [
+        "n-20261201-01-luat-dau-thau-sua-doi",
+        "n-20261201-04-dinh-muc-xay-dung-du-thao",
+        "n-20261201-07-bxd-ke-hoach-nhan-luc-ai"
+      ]
+    },
+    {
+      "title": "AI xây dựng: bóc khối lượng, BIM và robot thi công",
+      "text": "KKG (Nhật) trình bày AI bóc khối lượng và lập dự toán từ bản vẽ (theo demo của hãng); Hyundai E&C giành 3 giải Smart Construction Challenge; Kume Sekkei đặt mục tiêu 100% kiến trúc sư dùng BIM từ năm tài chính 2027; Weijian (Thượng Hải) gọi hơn 100 triệu NDT cho robot trát tường; bauma CHINA trình diễn máy xúc tích hợp AI. Phần lớn số liệu do hãng tự nêu.",
+      "item_ids": [
+        "n-20261201-05-kkg-ai-boc-khoi-luong",
+        "n-20261201-06-hyundai-ec-smart-challenge",
+        "n-20261201-11-kume-sekkei-revit-ai",
+        "n-20261201-13-weijian-robot-trat-tuong",
+        "n-20261201-12-bauma-china-ai-excavators"
+      ]
+    },
+    {
+      "title": "AI cho an toàn, giám sát và tài sản xây dựng",
+      "text": "Caelus Space (Israel) gọi 3 triệu USD dùng AI và ảnh vệ tinh cảnh báo sớm chuyển động đất, công trình; Teletrac Navman ra cảm biến AI phát hiện lái xe mệt cho đội xe công trường; Singtel và GovTech thử nền tảng số mở có AI ở One Comcentre (mới ở mức biên bản ghi nhớ).",
+      "item_ids": [
+        "n-20261201-08-caelus-space-satellite-ai",
+        "n-20261201-15-teletrac-navman-ai-fatigue",
+        "n-20261201-14-singtel-govtech-comcentre"
+      ]
+    },
+    {
+      "title": "Chuỗi cung ứng & vật liệu: nhựa đường thiếu, thép nhập tăng, giá thép đi ngang",
+      "text": "Nhựa đường vẫn căng ở sân bay Long Thành và cao tốc (ACV chấp thuận nguồn Malaysia); thép kết cấu nhập khẩu tăng gấp 8 lần từ 2022 và Yuanta dự báo mở rộng điều tra chống bán phá giá thép Trung Quốc; giá thép trong nước ổn định ngày 30/11; hàng qua cảng biển 11 tháng vượt 1,14 tỷ tấn.",
+      "item_ids": [
+        "n-20261201-02-nhua-duong-thieu-cung",
+        "n-20261201-03-thep-trung-quoc-ket-cau",
+        "n-20261201-10-gia-thep-30-11",
+        "n-20261201-09-cang-bien-11-thang"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "n-20261201-01-luat-dau-thau-sua-doi",
+      "title": "Ban hành Luật Đấu thầu (sửa đổi): Bảo đảm hài hòa nhiều mục tiêu",
+      "title_vi": "Luật Đấu thầu (sửa đổi): mở rộng chỉ định thầu có kiểm soát, siết hợp đồng, hiệu lực từ 1/3/2027",
+      "source": {
+        "name": "Báo Đấu thầu",
+        "kind": "báo ngành"
+      },
+      "url": "https://baodauthau.vn/ban-hanh-luat-dau-thau-sua-doi-bao-dam-hai-hoa-nhieu-muc-tieu-post213631.html",
+      "published": "2026-11-25T09:12:00+07:00",
+      "time_known": true,
+      "date_basis": "dòng đăng/meta của trang bài: 25/11/2026 09:12 (+07:00)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Báo Đấu thầu tổng hợp nội dung Luật Đấu thầu (sửa đổi) mà Quốc hội đã thông qua với 487/489 đại biểu có mặt tán thành; luật gồm 8 chương, 59 điều, có hiệu lực từ 1/3/2027 (riêng khoản 4 Điều 35 từ 1/7/2027). Chỉ định thầu được giới hạn ở các trường hợp cấp bách, quốc phòng – an ninh, bí mật nhà nước, gói cần kỹ năng đặc thù hoặc chỉ một nhà cung cấp, và mở rộng sang dự án chiến lược, khoa học công nghệ, đổi mới sáng tạo, chuyển đổi số; ngưỡng giá trị do Chính phủ quy định bằng nghị định. Luật thêm hình thức đàm phán cạnh tranh cho gói phức tạp, yêu cầu hợp đồng phải khớp hồ sơ mời thầu và kết quả lựa chọn (chỉ sửa trong các trường hợp luật cho phép), không khống chế cứng tỷ lệ thầu phụ nhưng nhà thầu chính vẫn chịu trách nhiệm toàn bộ, và thu hẹp việc dùng một báo giá duy nhất để lập giá gói thầu. Bài không đề cập đấu thầu qua mạng hay AI.",
+      "why_it_matters": "Đây là khung pháp lý mới cho mọi gói mua sắm của chủ đầu tư từ 2027: cần rà soát quy trình chỉ định thầu, mẫu hợp đồng (điều khoản điều chỉnh/thầu phụ) và cách lập giá gói thầu từ nhiều báo giá để kịp trước hiệu lực. Chi tiết ngưỡng và quy trình còn chờ nghị định hướng dẫn nên nên theo dõi dự thảo.",
+      "tags": [
+        "Luật Đấu thầu",
+        "chỉ định thầu",
+        "đàm phán cạnh tranh",
+        "hợp đồng",
+        "thầu phụ",
+        "mua sắm công"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn; đối chiếu số phiếu, ngày hiệu lực với 3 bài khác (VietnamPlus, Tin nhanh chứng khoán, MarketTimes, cùng đăng 21/11).",
+      "accessed": "2026-12-01",
+      "note": "Quốc hội thông qua luật chiều 21/11/2026 (theo VietnamPlus); bài này đăng 25/11 là bản tổng hợp nguyên tắc – nội dung chính. Các báo ghi tỷ lệ tán thành 97,6% không khớp 487/489 nên không dùng con số phần trăm."
+    },
+    {
+      "id": "n-20261201-02-nhua-duong-thieu-cung",
+      "title": "Căng thẳng nguồn cung nhựa đường tại dự án hạ tầng giao thông",
+      "title_vi": "Thiếu nhựa đường ở dự án hạ tầng: sân bay Long Thành, cao tốc ĐBSCL chịu áp lực giá và tiến độ",
+      "source": {
+        "name": "Tin nhanh chứng khoán (theo Báo Đầu tư)",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://www.tinnhanhchungkhoan.vn/cang-thang-nguon-cung-nhua-duong-tai-du-an-ha-tang-giao-thong-post401991.html",
+      "published": "2026-11-24T10:43:00+07:00",
+      "time_known": true,
+      "date_basis": "meta published time của trang bài: 24/11/2026 10:43 (+07:00)",
+      "topic": "chuoi_cung_ung",
+      "region": "VN",
+      "summary_vi": "Nguồn cung nhựa đường vẫn căng ở nhiều dự án giao thông. Cao tốc mở rộng TP.HCM – Long Thành đã qua giai đoạn thiếu nhất nhưng còn khoảng 6.000 tấn cho mặt đường và mặt cầu; riêng gói 4.8 sân bay Long Thành (ACV) còn khoảng 258.733 tấn trong tổng thiết kế khoảng 355.130 tấn, nguồn Singapore đã cạn nên ACV chấp thuận nguồn Malaysia và xem xét Trung Quốc. Bài nêu nguyên nhân là xung đột Trung Đông làm đội cước biển, phí bảo hiểm và khiến các nhà máy lọc dầu châu Á thiếu dầu nặng; giá nhựa đường theo VEC đã tăng 1,5–2 lần so với đầu năm, trong khi chỉ số giá và hệ số điều chỉnh chưa theo kịp. Bộ Xây dựng yêu cầu các địa phương báo cáo nhu cầu, nguồn cung 2026 và dự báo 2027–2030.",
+      "why_it_matters": "Vật liệu có nguồn nhập khẩu hẹp như nhựa đường cần được đặt trong kế hoạch mua sắm sớm (đa dạng nguồn, tồn kho đệm, chốt khối lượng) và cơ chế điều chỉnh giá hợp đồng rõ ràng, nếu không rủi ro chậm tiến độ và tranh chấp giá sẽ dồn về chủ đầu tư.",
+      "tags": [
+        "nhựa đường",
+        "Long Thành",
+        "VEC",
+        "ACV",
+        "điều chỉnh giá",
+        "nhập khẩu",
+        "cước biển"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn (bài đăng lại từ Báo Đầu tư).",
+      "accessed": "2026-12-01",
+      "note": "Giá nhựa đường bình quân tháng 10 (+16,7%) đã đăng ở bản tin 12/11 và 25/11; mục này là góc độ thiếu hụt nguồn cung và tiến độ."
+    },
+    {
+      "id": "n-20261201-03-thep-trung-quoc-ket-cau",
+      "title": "Chuyên gia: Hàng loạt sản phẩm thép Trung Quốc có thể sắp bị điều tra chống bán phá giá tại Việt Nam",
+      "title_vi": "Thép kết cấu nhập khẩu tăng gấp 8 lần từ 2022; Yuanta dự báo mở rộng điều tra chống bán phá giá thép Trung Quốc",
+      "source": {
+        "name": "Người Quan Sát",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://nguoiquansat.vn/chuyen-gia-hang-loat-san-pham-thep-trung-quoc-co-the-sap-bi-dieu-tra-chong-ban-pha-gia-tai-viet-nam-329969.html",
+      "published": "2026-11-25T12:05:01+07:00",
+      "time_known": true,
+      "date_basis": "meta published_time của trang bài: 2026-11-25T12:05:01+07:00",
+      "topic": "chuoi_cung_ung",
+      "region": "VN",
+      "summary_vi": "Theo số liệu VAMI dẫn trong bài, lượng thép kết cấu nhập khẩu tăng từ hơn 30.000 tấn năm 2022 lên ước gần 250.000 tấn năm 2026; nhiều dự án cần 1.300–20.000 tấn đã chọn hàng nhập thay vì trong nước. Giá HRC Trung Quốc 10 tháng đầu năm thấp hơn giá Việt Nam khoảng 6,34% (theo Yuanta), và Yuanta cho rằng danh mục thép Trung Quốc bị điều tra chống bán phá giá sẽ tăng đáng kể. Bài cũng nhắc Quyết định 2948/QĐ-BCT ngày 6/11/2026 khởi xướng vụ AD25 với thép không gỉ cán nguội từ Trung Quốc, Indonesia và Đài Loan (Trung Quốc). Đây là nhận định của công ty chứng khoán, chưa phải kế hoạch chính thức của cơ quan quản lý.",
+      "why_it_matters": "Nếu mua thép kết cấu nhập khẩu giá thấp, nên tính trước rủi ro bị áp thuế phòng vệ thương mại giữa chừng hợp đồng và rủi ro kiểm tra xuất xứ/trị giá; hồ sơ mời thầu nên có điều khoản chia sẻ rủi ro thay đổi thuế và yêu cầu chứng từ xuất xứ rõ ràng.",
+      "tags": [
+        "thép kết cấu",
+        "chống bán phá giá",
+        "AD25",
+        "nhập khẩu thép",
+        "VAMI",
+        "Yuanta"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "n-20261201-04-dinh-muc-xay-dung-du-thao",
+      "title": "Tiếp tục rà soát, bổ sung định mức xây dựng",
+      "title_vi": "Bộ Xây dựng lấy ý kiến dự thảo thông tư sửa đổi, bổ sung hơn 1.000 định mức xây dựng",
+      "source": {
+        "name": "Báo Đấu thầu",
+        "kind": "báo ngành"
+      },
+      "url": "https://baodauthau.vn/tiep-tuc-ra-soat-bo-sung-dinh-muc-xay-dung-post213992.html",
+      "published": "2026-11-30T09:18:01+07:00",
+      "time_known": true,
+      "date_basis": "meta published time của trang bài: 30/11/2026 09:18 (+07:00)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Cục Kinh tế và Quản lý đầu tư xây dựng (Bộ Xây dựng) đang lấy ý kiến dự thảo thông tư sửa đổi một số định mức xây dựng ban hành theo Thông tư 38/2026/TT-BXD ngày 26/6/2026; dự thảo sửa hoặc bổ sung hơn 1.000 định mức, chủ yếu là bổ sung mới, theo phương pháp tại Phụ lục I Thông tư 37/2026/TT-BXD. Các đơn vị đề xuất thêm định mức: EVN (lắp giàn mái thép không gian bằng cẩu 80–125 tấn, hoàn trả vỉa hè khi đi cáp ngầm), Viettel (thí nghiệm nén tĩnh cọc O-Cell), TEDI (khung chi phí BIM, ván khuôn leo trụ cầu cao, khoan địa chất dưới nước). Cục An ninh kinh tế (Bộ Công an) yêu cầu làm rõ nguồn dữ liệu và phương pháp tính với các thay đổi tác động lớn đến chi phí đầu tư; Bộ cho biết đã lập hồ sơ nguồn dữ liệu cho từng định mức và sẽ rà soát định kỳ.",
+      "why_it_matters": "Định mức quyết định dự toán và giá gói thầu: chủ đầu tư nên đối chiếu dự thảo với các hạng mục đang lập dự toán (cọc, ván khuôn, BIM…) để biết đơn giá nào sẽ có căn cứ mới, tránh dự toán đúng quy định cũ nhưng lệch công nghệ thi công thực tế.",
+      "tags": [
+        "định mức xây dựng",
+        "dự toán",
+        "Thông tư 38/2026/TT-BXD",
+        "BIM",
+        "Bộ Xây dựng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "n-20261201-05-kkg-ai-boc-khoi-luong",
+      "title": "図面を数十万件学習したKKGの「国産建設AI」 2D図からBIMや見積書を自動生成の実力【動画で確認】：第10回 JAPAN BUILD OSAKA",
+      "title_vi": "KKG (Nhật): AI xây dựng huấn luyện trên hàng trăm nghìn bản vẽ, bóc khối lượng và lập báo giá từ bản vẽ 2D",
+      "source": {
+        "name": "BUILT (ITmedia)",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://built.itmedia.co.jp/bt/articles/2611/25/news056.html",
+      "published": "2026-11-25T12:43:00+09:00",
+      "time_known": true,
+      "date_basis": "dòng đăng/meta của trang bài: 25/11/2026 12:43 (JST)",
+      "topic": "ai_xd",
+      "region": "JP",
+      "summary_vi": "Bài giới thiệu dịch vụ AI của KK Generation (KKG), được huấn luyện trên hàng trăm nghìn bản vẽ và tài liệu xây dựng trong nước. Có bốn mô-đun: tạo bản vẽ (2D/3D, bảng tính thử, ước tính sơ bộ), rà soát bản vẽ (đối chiếu giữa các bộ bản vẽ, luật và tiêu chuẩn, cả sai lệch giữa bản vẽ và dự toán), bóc khối lượng – lập dự toán và tạo BIM tự động. Theo bài, bóc khối lượng là tính năng được dùng nhiều nhất: AI đọc bản vẽ, thuyết minh và bảng đơn giá, đọc diện tích phòng, vị trí cửa và bảng hoàn thiện rồi xuất theo mẫu của từng công ty. Bài không nêu độ chính xác, giá bán hay lịch triển khai.",
+      "why_it_matters": "Bóc khối lượng bằng AI có thể rút ngắn khâu lập và thẩm tra dự toán, nhưng nên yêu cầu thử trên bản vẽ thật của dự án và đối chiếu với QTO thủ công trước khi đưa vào quy trình; điểm đáng học là khả năng tùy biến theo mẫu và đơn giá nội bộ của chủ đầu tư.",
+      "tags": [
+        "KKG",
+        "bóc khối lượng",
+        "QTO",
+        "dự toán",
+        "BIM",
+        "AI bản vẽ",
+        "Nhật Bản"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch; đọc trang 1 của bài 2 trang (phần BIM tự động ở trang 2 không đọc được).",
+      "accessed": "2026-12-01",
+      "note": "Nội dung dựa trên demo tại JAPAN BUILD OSAKA (26–28/8/2026); bài đăng 25/11."
+    },
+    {
+      "id": "n-20261201-06-hyundai-ec-smart-challenge",
+      "title": "현대건설, ‘스마트건설 챌린지’ 3관왕…AI 설계·디지털 현장관리 성과",
+      "title_vi": "Hyundai E&C giành 3 giải Smart Construction Challenge: thiết kế AI sinh tạo gắn BIM, quản lý chất lượng bê tông số",
+      "source": {
+        "name": "PointDaily (포인트데일리)",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=327752",
+      "published": "2026-11-27T13:44:00+09:00",
+      "time_known": true,
+      "date_basis": "dòng đăng/meta của trang bài: 27/11/2026 13:44 (KST)",
+      "topic": "ai_xd",
+      "region": "KR",
+      "summary_vi": "Tại cuộc thi Smart Construction Challenge lần thứ 7 do Bộ Đất đai – Hạ tầng – Giao thông Hàn Quốc tổ chức (trao giải ngày 25/11), Hyundai E&C nhận 3 giải ở hạng mục nhà ở, BIM và đường sắt. Giải nhà ở là hệ thống Q-Pocket quản lý chất lượng trên di động/web, chia sẻ dữ liệu thời gian thực giữa chủ đầu tư, giám sát, nhà thầu và thầu phụ, nối với hệ thống QCON v3 để dự đoán cường độ bê tông và lên kế hoạch đổ/bảo dưỡng theo thời tiết. Giải BIM là hệ thống thiết kế cộng tác dùng AI sinh tạo cho dự án mở rộng nhà máy xử lý nước, tự động hóa dựng mô hình 3D nền và kết cấu cùng mô phỏng thiết bị thi công. Giải đường sắt gắn thiết kế tự động bằng AI với quản lý thi công và vận hành, kèm cảm biến IoT/CCTV phát hiện ngập hầm.",
+      "why_it_matters": "Là ví dụ cụ thể một nhà thầu lớn đưa dữ liệu chất lượng (vật liệu, bê tông) vào một nền tảng chung với chủ đầu tư và giám sát; có thể dùng làm mẫu yêu cầu trong hồ sơ mời thầu (CDE, báo cáo chất lượng thời gian thực, truy xuất lô vật liệu).",
+      "tags": [
+        "Hyundai E&C",
+        "BIM",
+        "AI sinh tạo",
+        "quản lý chất lượng",
+        "bê tông",
+        "Hàn Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch, đọc toàn bộ; đối chiếu với bài insight.co.kr cùng ngày.",
+      "accessed": "2026-12-01",
+      "note": "Phần lớn thông tin xuất phát từ Hyundai E&C; chưa có đánh giá độc lập. Insight.co.kr cùng ngày đưa tin tương tự."
+    },
+    {
+      "id": "n-20261201-07-bxd-ke-hoach-nhan-luc-ai",
+      "title": "Bộ Xây dựng ban hành kế hoạch phát triển nhân lực trí tuệ nhân tạo đến năm 2030",
+      "title_vi": "Bộ Xây dựng ban hành Quyết định 2032/QĐ-BXD: kế hoạch phát triển nhân lực AI đến 2030, định hướng 2035",
+      "source": {
+        "name": "Báo Xây dựng",
+        "kind": "báo ngành"
+      },
+      "url": "https://baoxaydung.vn/bo-xay-dung-ban-hanh-ke-hoach-phat-trien-nhan-luc-tri-tue-nhan-tao-den-nam-2030-192261128140039554.htm",
+      "published": "2026-11-28T14:40:00+07:00",
+      "time_known": true,
+      "date_basis": "meta published time của trang bài: 28/11/2026 14:40 (+07:00)",
+      "topic": "ai_xd",
+      "region": "VN",
+      "summary_vi": "Bộ Xây dựng ban hành Quyết định 2032/QĐ-BXD ngày 26/11/2026 triển khai Chương trình quốc gia phát triển nhân lực AI đến 2030, định hướng 2035. Mục tiêu đến 2030: ít nhất 90% cán bộ, công chức, viên chức và người lao động trong các cơ quan của Bộ được đào tạo/cập nhật về AI; 100% sinh viên đại học được học AI cơ bản; ít nhất 80% người học nghề được đào tạo AI cơ bản. Kế hoạch có 7 nhóm nhiệm vụ như xác định nhu cầu nhân lực AI theo lĩnh vực, đào tạo đại trà, hợp tác doanh nghiệp, xây dựng đội ngũ chuyên gia AI ngành xây dựng. Bài nêu các lĩnh vực ứng dụng gồm quy hoạch đô thị, đô thị thông minh, bản sao số, quản lý hạ tầng, đường sắt tốc độ cao và đô thị; không nhắc cụ thể BIM hay AI trong thiết kế.",
+      "why_it_matters": "Đây là tín hiệu chính sách ngành chứ chưa phải quy định bắt buộc với chủ đầu tư; hữu ích để đưa yêu cầu năng lực AI/dữ liệu của nhân sự vào tiêu chí đánh giá tư vấn, nhà thầu và để lập kế hoạch đào tạo nội bộ ban mua sắm.",
+      "tags": [
+        "Bộ Xây dựng",
+        "Quyết định 2032/QĐ-BXD",
+        "nhân lực AI",
+        "bản sao số",
+        "chuyển đổi số"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "n-20261201-08-caelus-space-satellite-ai",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "title_vi": "Caelus Space (Israel) gọi vốn 3 triệu USD: dùng AI và ảnh vệ tinh cảnh báo sớm sụp đổ nhà, cầu",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "published": "2026-11-30T14:23:00Z",
+      "time_known": true,
+      "date_basis": "meta article:published_time của trang bài: 30/11/2026 14:23 UTC",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Startup Caelus Space (Israel, thành lập 2025) huy động 3 triệu USD vốn pre-seed từ Verdict Capital. Mô hình AI phát hiện chuyển động rất nhỏ của đất, đá và công trình từ dữ liệu vệ tinh hiện có (làm mới khoảng 6 ngày/lần) và, theo công ty, đạt độ chính xác 2 mm, từ đó đánh giá rủi ro dựa trên cơ sở dữ liệu về các dạng hỏng hóc địa kỹ thuật. Khách hàng gồm công ty bảo hiểm, tái bảo hiểm và đơn vị khai thác đường cao tốc/đường sắt; hiện có 3 khách trả phí. Công ty nói mô hình có thể đã phát hiện bất ổn hơn một năm trước vụ sập Champlain Towers South (2021), nhưng đây là phân tích hồi cứu, không phải dự báo thực tế.",
+      "why_it_matters": "Giám sát biến dạng bằng vệ tinh có thể bổ sung cho quan trắc lún, nghiêng công trình ở dự án lớn hoặc tòa nhà đang vận hành; cần yêu cầu thử trên dữ liệu thật và so sánh với quan trắc hiện trường trước khi đưa vào hợp đồng tư vấn.",
+      "tags": [
+        "Caelus Space",
+        "vệ tinh",
+        "an toàn kết cấu",
+        "giám sát công trình",
+        "gọi vốn"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "accessed": "2026-12-01",
+      "note": "Các số liệu về độ chính xác là tuyên bố của công ty."
+    },
+    {
+      "id": "n-20261201-09-cang-bien-11-thang",
+      "title": "Hàng qua cảng vượt 1,14 tỷ tấn, tăng trưởng hai con số",
+      "title_vi": "11 tháng 2026: hàng qua cảng biển và cảng thủy nội địa vượt 1,14 tỷ tấn, container 34,03 triệu TEU",
+      "source": {
+        "name": "Báo Xây dựng",
+        "kind": "báo ngành"
+      },
+      "url": "https://baoxaydung.vn/hang-qua-cang-vuot-114-ty-tan-tang-truong-hai-con-so-192261126221424241.htm",
+      "published": "2026-11-27T15:42:00+07:00",
+      "time_known": true,
+      "date_basis": "meta published time của trang bài: 27/11/2026 15:42 (+07:00)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Theo số liệu Cục Hàng hải và Đường thủy Việt Nam dẫn trong bài, 11 tháng 2026 hàng qua cảng biển và cảng thủy nội địa vượt 1,14 tỷ tấn (tăng 15%), riêng container đạt 34,03 triệu TEU (tăng 8%). Cụm cảng nước sâu Cái Mép – Thị Vải và Lạch Huyện xử lý 1,09 triệu TEU trong tháng 10, chiếm khoảng 40% sản lượng tháng và đóng góp khoảng ba phần tư mức tăng so với cùng kỳ. Cục yêu cầu các cảng đẩy nhanh giải phóng hàng, đơn giản thủ tục và tăng giám sát giá dịch vụ cảng, vận tải container. Bài không đưa dự báo.",
+      "why_it_matters": "Sản lượng container tăng và dồn về hai cụm cảng nước sâu là tín hiệu nên lưu ý khi lập kế hoạch nhập thiết bị, vật tư dự án (thời gian lưu bãi, phí dịch vụ cảng); việc cơ quan quản lý siết giám sát giá dịch vụ cảng có thể giảm một phần rủi ro chi phí logistics.",
+      "tags": [
+        "cảng biển",
+        "container",
+        "logistics",
+        "Cái Mép – Thị Vải",
+        "Lạch Huyện",
+        "giá dịch vụ cảng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "n-20261201-10-gia-thep-30-11",
+      "title": "Giá thép hôm nay 30/11/2026: Thép thanh tăng nhẹ, quặng sắt chững lại",
+      "title_vi": "Giá thép 30/11/2026: giá trong nước ổn định, thép thanh Thượng Hải nhích lên, quặng sắt đi ngang; nhập than luyện cốc của Trung Quốc tháng 10 +19,3% so cùng kỳ",
+      "source": {
+        "name": "Tạp chí Doanh nghiệp và Hội nhập",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://doanhnghiephoinhap.vn/gia-thep-hom-nay-30112026-thep-thanh-tang-nhe-quang-sat-chung-lai-155423.html",
+      "published": "2026-11-30T09:00:52+07:00",
+      "time_known": true,
+      "date_basis": "meta published time của trang bài: 30/11/2026 09:00 (+07:00)",
+      "topic": "chuoi_cung_ung",
+      "region": "VN",
+      "summary_vi": "Bản tin giá thép cho biết giá thép trong nước ổn định ở cả ba miền; thép cuộn CB240 dao động 14.650–15.150 đồng/kg và thép thanh D10 CB300 khoảng 13.840–14.720 đồng/kg tùy hãng và vùng (ví dụ Hòa Phát miền Bắc 14.920 và 14.210 đồng/kg). Trên thị trường Trung Quốc, thép thanh kỳ hạn tháng 1/2027 trên sàn Thượng Hải tăng 0,29% lên 3.082 NDT/tấn trong phiên sáng, quặng sắt Đại Liên tăng 0,61% lên 659,5 NDT/tấn. Bài cũng nêu nhập khẩu than luyện cốc của Trung Quốc tháng 10 đạt 12,64 triệu tấn (giảm 6,1% so với tháng 9, tăng 19,3% so với cùng kỳ).",
+      "why_it_matters": "Giá thép nội địa đang đi ngang nên có thể dùng làm mốc đàm phán và chốt khối lượng cho gói thép; nên theo dõi quặng sắt và than luyện cốc vì đây là yếu tố đầu vào thường dẫn dắt giá thép sau vài tuần.",
+      "tags": [
+        "giá thép",
+        "thép thanh",
+        "quặng sắt",
+        "than luyện cốc",
+        "Hòa Phát"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "bảng giá tổng hợp",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn, kể cả bảng giá theo hãng.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "n-20261201-11-kume-sekkei-revit-ai",
+      "title": "2027年度にユーザ率100％で「二人羽織BIM」を脱却 その先に久米設計が目指すRevit×AI活用：Design & Make Summit Japan 2026",
+      "title_vi": "Kume Sekkei (Nhật) đặt mục tiêu 100% kiến trúc sư dùng BIM từ năm tài chính 2027, tiến tới kết hợp Revit và AI",
+      "source": {
+        "name": "BUILT (ITmedia)",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news049.html",
+      "published": "2026-11-30T10:23:00+09:00",
+      "time_known": true,
+      "date_basis": "dòng đăng/meta của trang bài: 30/11/2026 10:23 (JST)",
+      "topic": "ai_xd",
+      "region": "JP",
+      "summary_vi": "Công ty tư vấn thiết kế Kume Sekkei trình bày tại Design & Make Summit Japan 2026 (tổ chức tháng 7) chiến lược đưa toàn bộ người thiết kế vào BIM: cuối năm tài chính 2025 khoảng 30% người dùng BIM, mục tiêu 70% năm tới và 100% từ năm tài chính 2027. Lãnh đạo công ty cho rằng người thiết kế đang chuyển từ vẽ sang tổng hợp thông tin, còn AI đóng vai trò hỗ trợ; công ty cũng nhắc việc Bộ Đất đai – Hạ tầng – Giao thông Nhật bắt đầu thẩm tra bản vẽ BIM trên toàn quốc từ tháng 4/2026. Các sáng kiến khác gồm văn phòng DX mới, bản đồ kỹ năng, dùng Autodesk Forma và phương pháp thiết kế kết hợp Revit với AI.",
+      "why_it_matters": "Cho thấy hướng đi khi cơ quan quản lý yêu cầu hồ sơ BIM: tư vấn thiết kế phải chuẩn hóa dữ liệu trước khi dùng AI. Với chủ đầu tư VN, nên đưa yêu cầu BIM/dữ liệu bàn giao vào hồ sơ mời thầu thiết kế để sẵn sàng cho các công cụ AI sau này.",
+      "tags": [
+        "Kume Sekkei",
+        "BIM",
+        "Revit",
+        "Autodesk Forma",
+        "thiết kế",
+        "Nhật Bản"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch; đọc trang 1 của bài 2 trang (một số nội dung chi tiết về công cụ AI ở trang 2 không đọc).",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "n-20261201-12-bauma-china-ai-excavators",
+      "title": "At bauma CHINA, NetEase Lingdong and Zoomlion Showed AI Excavators.",
+      "title_vi": "bauma CHINA 2026: NetEase Lingdong và Zoomlion trình diễn máy xúc tích hợp AI",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "báo ngành"
+      },
+      "url": "https://www.constructionindustry.ai/product/netease-lingdong-zoomlion-bauma-china-2026-ai-excavators/",
+      "published": "2026-11-27",
+      "time_known": false,
+      "date_basis": "ngày đăng ghi trên trang bài (27/11/2026); trang không có giờ đăng đáng tin",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Bài tổng hợp hai trình diễn tại bauma CHINA (Thượng Hải). NetEase Lingdong giới thiệu máy xúc LingJue 2.0 dùng mô hình dự đoán kết quả chuyển động; theo công ty, hơn 100 dự án đang dùng và trong quý 3/2026 AI hoàn thành trên 85% nhiệm vụ sản xuất của máy xúc lật ở các tình huống cốt lõi mà không cần người can thiệp. Zoomlion ra mắt ngày 24/11 robot xúc đào AI, nhận diện vật thể bằng mô hình thị giác – ngôn ngữ – hành động, đặt vị trí chính xác cỡ centimet khi ghép với phụ kiện thủy lực; chưa nêu khách hàng hay số lượng triển khai. Tác giả lưu ý mọi số liệu đều lấy từ thông cáo của hãng, chưa được kiểm chứng độc lập.",
+      "why_it_matters": "Máy thi công tự động hóa từ Trung Quốc sẽ sớm xuất hiện trong chào hàng thiết bị cho nhà thầu; khi đánh giá nhà thầu/thuê thiết bị, cần yêu cầu bằng chứng vận hành thực tế, dữ liệu an toàn và dịch vụ hậu mãi thay vì chỉ dựa vào số liệu trình diễn.",
+      "tags": [
+        "bauma CHINA",
+        "máy xúc AI",
+        "Zoomlion",
+        "NetEase Lingdong",
+        "thi công tự động"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn; bài tổng hợp từ thông cáo của các hãng.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "n-20261201-13-weijian-robot-trat-tuong",
+      "title": "Weijian Raised More Than RMB 100M for Plastering Robots.",
+      "title_vi": "Weijian (Thượng Hải) huy động trên 100 triệu NDT cho robot trát tường và gia công thép",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "báo ngành"
+      },
+      "url": "https://www.constructionindustry.ai/funding/weijian-technology-rmb-100m-caitong-capital-plastering-robots-embodied-ai/",
+      "published": "2026-11-26",
+      "time_known": false,
+      "date_basis": "ngày đăng ghi trên trang bài (26/11/2026); trang không có giờ đăng đáng tin",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Công ty Weijian Technology (Thượng Hải) nhận hơn 100 triệu NDT từ Caitong Capital; các báo gọi vòng này là vòng 5 hoặc Series B, không nêu giá trị cụ thể. Sản phẩm gồm robot trát và phun tường, trung tâm gia công thép cốt linh hoạt. Theo công ty (qua 36Kr): trát trung bình 300–350 m²/ngày, độ phẳng đứng trong 2 mm trên 2 m; nhà máy gia công thép công suất 20.000 tấn/năm, tiết kiệm nhân công 90%. Khách hàng gồm các tập đoàn xây dựng Trung Quốc, Takenaka (Nhật), các nhà thầu Trung Đông và Cơ quan Phát triển Nhà ở Singapore (HDB) mua robot qua đấu thầu tập trung.",
+      "why_it_matters": "Robot hoàn thiện đã được mua qua đấu thầu ở Singapore, cho thấy có thể đưa robot trát tường vào yêu cầu kỹ thuật các gói hoàn thiện lặp lại (nhà ở, chung cư); khi chào giá cần so sánh năng suất cam kết và chi phí vận hành với nhân công thực tế.",
+      "tags": [
+        "Weijian",
+        "robot trát tường",
+        "gia công cốt thép",
+        "gọi vốn",
+        "HDB Singapore"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "accessed": "2026-12-01",
+      "note": "Các chỉ số năng suất và đơn hàng là số liệu do công ty cung cấp (qua 36Kr, 42HOW), chưa được kiểm chứng độc lập."
+    },
+    {
+      "id": "n-20261201-14-singtel-govtech-comcentre",
+      "title": "Singtel, GovTech bring AI platform to One Comcentre",
+      "title_vi": "Singtel và GovTech đưa nền tảng số mở có AI vào tòa nhà One Comcentre, thử nghiệm bản sao số",
+      "source": {
+        "name": "TechNode Global",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://technode.global/2026/11/26/singtel-govtech-smart-buildings/",
+      "published": "2026-11-26T07:42:35Z",
+      "time_known": true,
+      "date_basis": "meta article:published_time của trang bài: 26/11/2026 07:42 UTC",
+      "topic": "ai_xd",
+      "region": "SEA",
+      "summary_vi": "Singtel và GovTech Singapore ký biên bản ghi nhớ để đưa Nền tảng Số mở (Open Digital Platform, do GovTech và JTC phát triển) vào One Comcentre, tổ hợp văn phòng – thương mại sẽ hoàn thành cuối 2028. Nền tảng này là lớp tích hợp dữ liệu và hệ thống tòa nhà, không tự ra quyết định vận hành; Singtel sẽ kết hợp 5G+, trí tuệ mạng và AI để thử nghiệm bảo trì chủ động, giao nhận, vệ sinh, tuần tra an ninh và bản sao số thời gian thực, phối hợp robot trong khu vực chung với sự giám sát của người vận hành. Bài nêu nền tảng đã kết nối hơn 20.000 cảm biến và hệ thống tại khu Punggol Digital District.",
+      "why_it_matters": "Mô hình nền tảng dữ liệu mở dùng chung giúp tránh phụ thuộc một nhà cung cấp; khi mua hệ thống tòa nhà thông minh cho dự án, nên yêu cầu chuẩn tích hợp mở và quyền sở hữu dữ liệu ngay từ hồ sơ mời thầu.",
+      "tags": [
+        "Singtel",
+        "GovTech",
+        "bản sao số",
+        "tòa nhà thông minh",
+        "Singapore",
+        "tích hợp dữ liệu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "accessed": "2026-12-01",
+      "note": "Hiện mới ở mức biên bản ghi nhớ và kế hoạch khám phá, chưa phải triển khai hoàn chỉnh."
+    },
+    {
+      "id": "n-20261201-15-teletrac-navman-ai-fatigue",
+      "title": "Teletrac Navman launches AI fatigue sensor",
+      "title_vi": "Teletrac Navman ra cảm biến AI phát hiện lái xe mệt mỏi cho đội xe công trường và vận tải",
+      "source": {
+        "name": "The Construction Index",
+        "kind": "báo ngành"
+      },
+      "url": "https://www.theconstructionindex.co.uk/news/view/teletrac-navman-launches-ai-fatigue-sensor",
+      "published": "2026-11-30",
+      "time_known": false,
+      "date_basis": "trang bài ghi ngày 30/11/2026 và mốc tương đối '6 hours'; không có giờ đăng chính xác",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Teletrac Navman giới thiệu cảm biến giám sát tài xế (DMS) trong hệ thống camera hành trình Smart Dashcam Quad. Theo hãng, cảm biến gắn trên táp-lô dùng AI theo dõi mắt, mặt và đầu để nhận biết buồn ngủ, nhắm mắt kéo dài, ngủ gật vi mô, có hồng ngoại để hoạt động khi thiếu sáng và đối chiếu với dữ liệu ADAS (lệch làn) để giảm cảnh báo sai. Khi phát hiện, hệ thống cảnh báo âm thanh trong cabin, rung ghế (nếu có) và gửi cảnh báo theo mức độ cho quản lý; bảng điều khiển lưu lịch sử làm bằng chứng nghĩa vụ chăm sóc. Bài không nêu giá, ngày bán hay khu vực.",
+      "why_it_matters": "Có thể đưa yêu cầu giám sát mệt mỏi tài xế vào hợp đồng vận chuyển vật liệu nặng (xe ben, bê tông) như một tiêu chí an toàn; cần xem xét kỹ quy định bảo vệ dữ liệu cá nhân khi thu thập hình ảnh khuôn mặt.",
+      "tags": [
+        "Teletrac Navman",
+        "an toàn",
+        "mệt mỏi tài xế",
+        "camera AI",
+        "đội xe"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn; nội dung chủ yếu theo thông tin của hãng.",
+      "accessed": "2026-12-01",
+      "note": "Chưa kiểm chứng độc lập; chưa có số liệu hiệu quả."
+    },
+    {
+      "id": "n-20261201-16-paris-tour-triangle-safety",
+      "title": "Paris's first skyscraper in 50 years gets wireless safety system",
+      "title_vi": "Tháp Triangle (Paris) lắp hệ thống báo cháy và sơ tán không dây tạm thời, kết nối đám mây",
+      "source": {
+        "name": "Construction Briefing",
+        "kind": "báo ngành"
+      },
+      "url": "https://www.constructionbriefing.com/news/pariss-first-skyscraper-in-50-years-gets-wireless-safety-system/8137532.article",
+      "published": "2026-11-25T09:00:00+00:00",
+      "time_known": true,
+      "date_basis": "metadata của trang bài: 25/11/2026 09:00 UTC",
+      "topic": "cong_nghe",
+      "region": "EU",
+      "summary_vi": "Tour Triangle (42 tầng, cao 180 m, Herzog & de Meuron, tổ hợp 91.000 m² tại Porte de Versailles) đã lắp hệ thống báo cháy và sơ tán không dây tạm thời WES3 của Ramtech cùng đối tác Prodomo. Hệ thống gồm khoảng 210 thiết bị (180 nút báo tay, 30 đầu báo khói), có thể di chuyển khi công trình tiến triển nên không cần đi dây cố định; nền tảng đám mây REACT gửi thông báo khẩn cho người quản lý công trường và lưu hồ sơ số về các cảnh báo. Bài không nói đến AI; công trình đã đạt chiều cao tối đa tháng 4/2026 và dự kiến hoàn thành 2027.",
+      "why_it_matters": "Là ví dụ số hóa an toàn phòng cháy giai đoạn thi công (thiết bị di dời được, lưu vết cảnh báo) — có thể đưa vào yêu cầu biện pháp an toàn của nhà thầu cho tòa cao tầng; mục này chỉ liên quan gián tiếp đến AI.",
+      "tags": [
+        "an toàn công trường",
+        "báo cháy không dây",
+        "Ramtech",
+        "cao tầng",
+        "Paris"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "accessed": "2026-12-01",
+      "note": "Tin về số hóa an toàn công trường, không phải ứng dụng AI; xếp ở ai_xd vì thuộc nhóm công nghệ xây dựng/an toàn. Đây là tin số hóa an toàn công trường, không phải ứng dụng AI nên xếp ở nhóm công nghệ."
+    },
+    {
+      "id": "n-20261201-17-anthropic-hoan-mo-hinh-keu-goi-luat",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "title_vi": "Anthropic lùi mô hình kế tiếp sang tháng 1, Amodei kêu gọi luật cho phép cơ quan nhà nước kiểm thử và chặn mô hình rủi ro",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "published": "2026-11-30",
+      "time_known": false,
+      "date_basis": "ngày trong đường dẫn URL (2026/11/30) và bản tin tổng hợp ngày 30/11; chưa đọc được meta của trang bài",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo bản tóm tắt, CEO Dario Amodei cho biết Anthropic dời giai đoạn tiền huấn luyện mô hình kế tiếp từ tháng 11 sang tháng 1, tức chậm ít nhất sáu tuần, và chuyển hơn 100 nhân sự kỹ thuật sang mảng căn chỉnh, an ninh và biện pháp bảo vệ. Ông nói không có sự cố nào gây ra việc hoãn này. Ông cũng đề xuất luật cho phép cơ quan chính phủ kiểm thử mô hình tiên phong và chặn bản phát hành thiếu biện pháp an toàn tương xứng.",
+      "why_it_matters": "Nếu luật kiểu này thành hình, nhịp ra mô hình mới của nhà cung cấp AI có thể chậm lại và phải qua kiểm định; khi ký hợp đồng công cụ AI nên tránh phụ thuộc vào một lộ trình nâng cấp cố định.",
+      "tags": [
+        "Anthropic",
+        "Dario Amodei",
+        "quy định AI",
+        "an toàn AI"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Không mở được trang gốc (WebFetch bị chặn quyền truy cập); chỉ đọc đoạn tóm tắt trong bản tin tổng hợp dev.to “Dev News Digest: 30 Nov 2026, 18:00”, đối chiếu URL bài gốc từ bản tin.",
+      "accessed": "2026-12-01",
+      "note": "Trang gốc TechCrunch và bài của Amodei (darioamodei.com/post/we-must-pace-the-frontier-part-2) không mở được; tiêu đề lấy từ slug URL, nội dung từ bản tóm tắt tổng hợp, cần đối chiếu lại trước khi đăng."
+    },
+    {
+      "id": "n-20261201-18-nvidia-mo-rong-tuan-thu-xuat-khau",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "title_vi": "Nvidia siết kiểm soát chip: thêm giám đốc tuân thủ và an ninh, bắt khách neocloud ngoài Mỹ chạy phần mềm giám sát GPU",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "published": "2026-11-30",
+      "time_known": false,
+      "date_basis": "ngày trong đường dẫn URL (2026/11/30) và bản tin tổng hợp ngày 30/11; chưa đọc được meta của trang bài",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo hãng, Nvidia lập thêm hai chức danh giám đốc tuân thủ và giám đốc an ninh, đồng thời yêu cầu khách hàng neocloud ngoài Mỹ chạy Fleet Intelligence, phần mềm mã nguồn mở theo dõi GPU, cung cấp dữ liệu chứng thực giúp cơ quan quản lý xác minh vị trí chip. Động thái diễn ra trước khi CEO Jensen Huang điều trần trước Quốc hội Mỹ trong tuần này.",
+      "why_it_matters": "Chip và máy chủ AI ngày càng bị gắn điều kiện truy vết vị trí; doanh nghiệp mua hạ tầng AI qua nhà cung cấp đám mây nên hỏi rõ điều khoản tuân thủ có thể ảnh hưởng thời gian giao hàng.",
+      "tags": [
+        "Nvidia",
+        "kiểm soát xuất khẩu",
+        "GPU",
+        "tuân thủ"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Không mở được trang gốc (WebFetch bị chặn quyền truy cập); chỉ đọc đoạn tóm tắt trong bản tin tổng hợp dev.to “Dev News Digest: 30 Nov 2026, 18:00”, đối chiếu URL bài gốc từ bản tin.",
+      "accessed": "2026-12-01",
+      "note": "Trang gốc TechCrunch và thông cáo nvidianews.nvidia.com không mở được; chưa đối chiếu ngày giờ chính xác. Bối cảnh điều trần của Huang đã có trong tin 27/11 và 29/11."
+    },
+    {
+      "id": "n-20261201-19-amazon-ban-chip-trainium-ben-ngoai",
+      "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+      "title_vi": "Amazon dự định bán trực tiếp chip Trainium cho trung tâm dữ liệu bên ngoài từ cuối 2027",
+      "source": {
+        "name": "The Decoder (dẫn Bloomberg)",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+      "published": "2026-11-30",
+      "time_known": false,
+      "date_basis": "ngày của bản tin tổng hợp 30/11 liệt kê bài; ngày đăng của chính trang bài chưa xác minh",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo Bloomberg qua The Decoder, từ cuối 2027 Amazon sẽ giao chip Trainium cho trung tâm dữ liệu của các công ty khác, trong khi hiện chỉ có thể thuê qua AWS. Amazon cũng đang xây công cụ chuyển mã PyTorch sang Trainium nhằm cạnh tranh với hệ sinh thái CUDA của Nvidia.",
+      "why_it_matters": "Thêm một nguồn chip AI ngoài Nvidia sẽ làm thị trường máy chủ AI đa dạng hơn nhưng chưa có hàng trước cuối 2027; kế hoạch mua sắm hạ tầng AI ngắn hạn chưa nên tính đến.",
+      "tags": [
+        "Amazon",
+        "Trainium",
+        "chip AI",
+        "Nvidia",
+        "hạ tầng AI"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "tin độc lập",
+      "how_read": "Không mở được trang gốc (WebFetch bị chặn quyền truy cập); chỉ đọc đoạn tóm tắt trong bản tin tổng hợp dev.to “Dev News Digest: 30 Nov 2026, 18:00”, đối chiếu URL bài gốc từ bản tin.",
+      "accessed": "2026-12-01",
+      "note": "Ngày đăng của bài gốc chưa xác minh; trang The Decoder không mở được."
+    },
+    {
+      "id": "n-20261201-20-google-tach-lich-su-tim-kiem-khoi-huan-luyen-ai",
+      "title": "Google backtracks on controversial AI training policy",
+      "title_vi": "Google thêm tùy chọn riêng để hoạt động Tìm kiếm không bị dùng huấn luyện AI",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "published": "2026-11-30",
+      "time_known": false,
+      "date_basis": "ngày trong đường dẫn URL (2026/11/30) và bản tin tổng hợp ngày 30/11; chưa đọc được meta của trang bài",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo bản tóm tắt, Google bổ sung một cài đặt độc lập để chặn hoạt động Tìm kiếm trong tương lai bị dùng huấn luyện các mô hình AI tạo sinh. Trước đây cách duy nhất để từ chối là tắt hẳn lịch sử tìm kiếm. Tính năng được triển khai toàn cầu trong những tháng tới, theo blog của Google.",
+      "why_it_matters": "Doanh nghiệp có thể rà soát chính sách quyền riêng tư của nhân viên khi dùng Google trên thiết bị công việc, đặc biệt nếu truy vấn có thông tin dự án hay giá thầu.",
+      "tags": [
+        "Google",
+        "quyền riêng tư",
+        "huấn luyện AI",
+        "Tìm kiếm"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Không mở được trang gốc (WebFetch bị chặn quyền truy cập); chỉ đọc đoạn tóm tắt trong bản tin tổng hợp dev.to “Dev News Digest: 30 Nov 2026, 18:00”, đối chiếu URL bài gốc từ bản tin.",
+      "accessed": "2026-12-01",
+      "note": "Trang TechCrunch và blog.google không mở được; tiêu đề lấy từ slug URL."
+    },
+    {
+      "id": "n-20261201-21-china-telecom-xing4-1-preview",
+      "title": "Xing4.1 Preview",
+      "title_vi": "China Telecom ra mô hình mã nguồn mở Xing4.1 Preview 285 tỷ tham số, huấn luyện trên 8.192 chip Huawei Ascend 910C",
+      "source": {
+        "name": "Hugging Face (model card, qua bản tin Sam on AI)",
+        "kind": "blog công ty"
+      },
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+      "published": "2026-11-30",
+      "time_known": false,
+      "date_basis": "ngày của bản tin tổng hợp Sam on AI 30/11; ngày đăng model card chưa xác minh",
+      "topic": "ai_toan_cau",
+      "region": "CN",
+      "summary_vi": "Theo bản tin tổng hợp, đơn vị Xing của China Telecom công bố mô hình trọng số mở với 285 tỷ tham số (17 tỷ kích hoạt cho mỗi token), cửa sổ ngữ cảnh 1 triệu token, huấn luyện trên 8.192 chip Huawei Ascend 910C. Hãng nói mô hình cạnh tranh tốt ở tác vụ tác tử nhưng bản tin cho biết chưa có kiểm chứng độc lập.",
+      "why_it_matters": "Cho thấy Trung Quốc có thể huấn luyện mô hình lớn bằng chip nội địa dù bị hạn chế xuất khẩu; tuy vậy cần chờ đánh giá độc lập trước khi coi là lựa chọn thay thế.",
+      "tags": [
+        "China Telecom",
+        "Huawei",
+        "mô hình mở",
+        "chip nội địa"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Không mở được trang gốc (WebFetch bị chặn quyền truy cập); chỉ đọc đoạn tóm tắt trong bản tin tổng hợp Sam on AI “AI Brief – November 30, 2026”, đối chiếu URL bài gốc từ bản tin.",
+      "accessed": "2026-12-01",
+      "note": "Chỉ đọc bản tin tổng hợp samonai.substack.com; model card không mở được. Tiêu đề lấy từ tên mô hình. The Register/CNBC được bản tin dẫn nhưng không mở."
+    },
+    {
+      "id": "n-20261201-22-rocket-startup-vibe-coding-dong-cua",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "title_vi": "Rocket, startup lập trình bằng AI của Ấn Độ, đóng cửa vào 31/12 sau khi nhà đầu tư hủy vòng gọi vốn",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published": "2026-11-29",
+      "time_known": false,
+      "date_basis": "ngày trong đường dẫn URL (2026/11/29) và bản tin tổng hợp; chưa đọc được meta của trang bài",
+      "topic": "ai_toan_cau",
+      "region": "SEA",
+      "summary_vi": "Theo bản tóm tắt, Rocket, đối thủ của Lovable và Replit, sẽ đóng cửa ngày 31/12 và đề nghị người dùng tải mã nguồn, dữ liệu về trước. Nguyên nhân được nêu là nhà đầu tư hủy vòng gọi vốn khi công ty chỉ còn vài tháng tiền mặt. Bản tin cũng ghi có báo cáo nghi vấn về doanh thu định kỳ, còn công ty phủ nhận.",
+      "why_it_matters": "Bài học rủi ro nhà cung cấp: startup công cụ AI có thể ngừng dịch vụ trong vài tuần, nên cần điều khoản xuất dữ liệu và kế hoạch dự phòng trước khi đưa vào quy trình dự án.",
+      "tags": [
+        "startup AI",
+        "rủi ro nhà cung cấp",
+        "lập trình bằng AI"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "tin độc lập",
+      "how_read": "Không mở được trang gốc (WebFetch bị chặn quyền truy cập); chỉ đọc đoạn tóm tắt trong bản tin tổng hợp bản tin Sam on AI 30/11 và aitoolly.com 30/11, đối chiếu URL bài gốc từ bản tin.",
+      "accessed": "2026-12-01",
+      "note": "Trang TechCrunch không mở được; tiêu đề lấy từ slug URL. Các số liệu doanh thu trong bản tin không được đưa vào tóm tắt vì chưa kiểm chứng."
+    },
+    {
+      "id": "n-20261201-23-ibm-granite-docling-v2-chuyen-tai-lieu",
+      "title": "Granite Docling V2: compact vision-language models for document conversion",
+      "title_vi": "IBM ra Granite Docling V2: mô hình nhỏ chuyển trang tài liệu thành dữ liệu có cấu trúc (bảng, công thức, thứ tự đọc)",
+      "source": {
+        "name": "Hugging Face Blog (IBM Granite)",
+        "kind": "blog công ty"
+      },
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "published": "2026-11-30",
+      "time_known": false,
+      "date_basis": "ngày của bản tin tổng hợp 30/11; ngày đăng bài blog chưa xác minh",
+      "topic": "cong_nghe",
+      "region": "US",
+      "summary_vi": "Theo hãng (qua bản tóm tắt), IBM phát hành hai mô hình thị giác-ngôn ngữ nhỏ, 2 tỷ và 500 triệu tham số, chuyển các trang tài liệu thành văn bản có cấu trúc, giữ bảng, công thức, mã và thứ tự đọc, xuất ra Markdown, HTML hoặc JSON. Hãng nói bản 500M xử lý khoảng 18 trang mỗi giây trên một GPU.",
+      "why_it_matters": "Có thể thử cho việc số hóa hồ sơ thầu, bảng khối lượng và hợp đồng dạng PDF/scan chạy nội bộ, nhưng cần thử trên tài liệu tiếng Việt thực tế trước khi áp dụng.",
+      "tags": [
+        "IBM",
+        "Granite",
+        "OCR",
+        "số hóa tài liệu",
+        "mã nguồn mở"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Không mở được trang gốc (WebFetch bị chặn quyền truy cập); chỉ đọc đoạn tóm tắt trong bản tin tổng hợp dev.to “Dev News Digest: 30 Nov 2026, 18:00”, đối chiếu URL bài gốc từ bản tin.",
+      "accessed": "2026-12-01",
+      "note": "Chưa mở được bài gốc nên chưa biết mô hình hỗ trợ tiếng Việt hay không; tiêu đề lấy từ slug URL."
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "https://www.enr.com/topics/3-technology (WebFetch)",
+      "status": "bị chặn: PROVENANCE_REQUIRED (không được cấp quyền truy cập trong phiên)",
+      "impact": "Không duyệt được danh sách tin công nghệ ENR; các bài ENR tìm thấy qua tìm kiếm đều quá 7 ngày nên không dùng."
+    },
+    {
+      "source": "https://www.freightwaves.com/news (WebFetch)",
+      "status": "bị chặn: PROVENANCE_REQUIRED",
+      "impact": "Không có tin cước/vận tải từ FreightWaves; phần logistics dùng nguồn trong nước."
+    },
+    {
+      "source": "https://www.supplychaindive.com/ (trang chủ, lần đầu)",
+      "status": "bị chặn: PROVENANCE_REQUIRED; trang chuyên mục /topic/logistics/ mở được",
+      "impact": "Chỉ duyệt được danh mục Logistics; không dùng bài nào của Supply Chain Dive (bài thuế Mục 301 ngày 25/11 trùng sự kiện đã đăng 26–27/11; bài FedEx/UPS ngày 24/11 ít liên quan vật liệu)."
+    },
+    {
+      "source": "https://news.google.com/rss/search (hai truy vấn)",
+      "status": "bị chặn: PROVENANCE_REQUIRED",
+      "impact": "Không dùng được RSS tổng hợp để quét tin."
+    },
+    {
+      "source": "https://baoxaydung.vn/ (trang chủ)",
+      "status": "bị chặn: PROVENANCE_REQUIRED; từng bài báo cụ thể mở được",
+      "impact": "Không quét được trang chủ; chỉ lấy các bài tìm thấy qua tìm kiếm."
+    },
+    {
+      "source": "theconstructionindex.co.uk: bài 'TRA proposes hiking Chinese excavator duties', 'Cement and lime sector calls for government support', 'Is India set to be the new China?'",
+      "status": "bị chặn: PROVENANCE_REQUIRED (chỉ biết tiêu đề và mốc 'khoảng 3 ngày/14 giờ trước' từ trang danh sách)",
+      "impact": "Bỏ 3 tin về thuế chống bán phá giá máy xúc Trung Quốc tại Anh, ngành xi măng Anh, thị trường Ấn Độ; không đủ cơ sở tóm tắt."
+    },
+    {
+      "source": "gulfconstructiononline.com (Mulk robotic factory) và constructionbriefing.com (India US$1,2 tỷ thiết bị xây dựng)",
+      "status": "bị chặn: PROVENANCE_REQUIRED (chỉ thấy tiêu đề qua bản tin Bricks & Bytes 27/11)",
+      "impact": "Bỏ 2 tin về nhà máy robot tiền chế ở Sharjah và gói khuyến khích sản xuất thiết bị xây dựng của Ấn Độ."
+    },
+    {
+      "source": "dnews.co.kr (Smart Construction Day 2026)",
+      "status": "không mở được: robots_disallowed",
+      "impact": "Bỏ tin Hàn Quốc về Ngày Xây dựng thông minh; dùng bài của PointDaily/Insight về Hyundai E&C thay thế."
+    },
+    {
+      "source": "bricks-bytes.com/daily-blueprint/30-nov-2026",
+      "status": "lỗi client_error",
+      "impact": "Không đọc được bản tin tổng hợp 30/11; bản 27/11 mở được và chỉ dùng để dò tin."
+    },
+    {
+      "source": "vietnam.vn (bài về chống tham nhũng bằng AI trong hồ sơ)",
+      "status": "lỗi client_error",
+      "impact": "Bỏ bài này."
+    },
+    {
+      "source": "Các bài có ngày đăng quá hạn 7 ngày (ví dụ Procore AI agents trên ENR 21/10, Buildots 14/9, Stoa 16/11, VietnamPlus/Vietstock/Công Thương về giá vật liệu 10–20/11, Luật Đấu thầu thông qua ngày 21/11 trên VietnamPlus/MarketTimes) và các bài Construction Index không có ngày đăng (Buildots Dot, APM AI 75%)",
+      "status": "đã mở và loại vì ngày đăng ngoài khoảng hoặc không xác định được ngày",
+      "impact": "Không đưa vào danh sách; riêng Luật Đấu thầu dùng bài Báo Đấu thầu đăng 25/11."
+    },
+    {
+      "source": "techcrunch.com (3 bài ngày 30/11 + bài Rocket 29/11)",
+      "status": "WebFetch bị chặn, yêu cầu quyền truy cập không được trả lời kịp",
+      "impact": "Tin 17, 18, 20, 22 chỉ dựa tóm tắt trong bản tin tổng hợp, verification 'chỉ đọc đoạn trích'; chưa xác minh giờ đăng và tiêu đề chính xác"
+    },
+    {
+      "source": "darioamodei.com, nvidianews.nvidia.com, blog.google, theverge.com (Huang điều trần), the-decoder.com, huggingface.co",
+      "status": "WebFetch bị chặn như trên",
+      "impact": "Không có nguồn gốc để đối chiếu cho các tin AI toàn cầu và tin công nghệ"
+    },
+    {
+      "source": "vnexpress.net và toàn bộ nguồn tiếng Việt (CafeF, VIR, Báo Xây dựng, Tuổi Trẻ, VnEconomy, Reatimes)",
+      "status": "WebFetch bị chặn; WebSearch chỉ trả tiêu đề, không có ngày",
+      "impact": "Không có tin chủ đề vn trong file này; cần chạy lại khi WebFetch hoạt động"
+    }
+  ]
+}
