@@ -1,0 +1,716 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T09:00:00+07:00",
+  "headline": "Đọc báo 02/12/2026: TP.HCM miễn giấy phép xây dựng cho thêm ba nhóm công trình, ba tuyến cao tốc hơn 162.400 tỷ đồng chuẩn bị khởi công; khảo sát cho thấy AI vào xây dựng nhanh hơn quản trị; OpenAI hưởng ứng ‘điều tiết nhịp AI’",
+  "digest": [
+    {
+      "title": "AI & công nghệ toàn cầu: OpenAI hưởng ứng ‘điều tiết nhịp AI’, Nvidia xáo trộn quản trị, Amazon đẩy mạnh mô hình mở và bộ công cụ văn phòng AI",
+      "text": "Altman và Brockman (OpenAI) đăng bài đề xuất ‘giới hạn tiến hóa’ cho siêu trí tuệ nhưng không có cơ chế cưỡng chế, trong khi Anthropic đề xuất luật; mô hình mới của OpenAI tìm ra tác giả một cuốn sổ phác thảo năm 1808 trong khoảng 20 phút. Hai tin về Nvidia (cân nhắc thay đổi hội đồng quản trị), Amazon (bộ Docs/Sheets/Slides AI-native, mô hình mở Ergo) và Apple (thỏa thuận với nhà xuất bản cho Siri) chỉ đọc được tiêu đề hoặc đoạn trích, chưa đối chiếu bài gốc.",
+      "item_ids": [
+        "n-20261202-16-openai-altman-brockman-gioi-han-tien-hoa",
+        "n-20261202-17-openai-astra-giai-ma-so-phac-thao-1808",
+        "n-20261202-18-nvidia-can-nhac-thay-doi-hoi-dong-quan-tri",
+        "n-20261202-19-amazon-ra-docs-sheets-slides-ai-native",
+        "n-20261202-21-amazon-phat-hanh-ergo-mo-hinh-open-weight",
+        "n-20261202-20-apple-ky-thoa-thuan-nha-xuat-ban-cho-siri"
+      ]
+    },
+    {
+      "title": "Khảo sát cho thấy AI vào xây dựng nhanh hơn quản trị: thiếu chính sách, điều khoản hợp đồng và kiểm soát bảo mật",
+      "text": "Khảo sát Jones Walker (125 lãnh đạo Mỹ): mọi doanh nghiệp đều dùng hoặc thử AI nhưng chỉ 47% có chính sách bằng văn bản, 18% có hợp đồng nêu rõ quyền sở hữu sản phẩm AI và 7% thường xuyên đưa điều khoản AI vào hợp đồng. Chỉ số của PlanRadar (hãng bán phần mềm) cho thấy tin cậy giảm từ +43 xuống +20 khi AI tự ra quyết định; bài ý kiến trên pbctoday đề xuất ba chốt chặn con người cho tác tử AI trong BIM. Đây là khảo sát/ý kiến, không phải kết quả đo độc lập.",
+      "item_ids": [
+        "n-20261202-07-jones-walker-khao-sat-ai-xay-dung-2026",
+        "n-20261202-08-planradar-construction-ai-confidence-index",
+        "n-20261202-06-the-human-checkpoint-ai-agents-in-bim"
+      ]
+    },
+    {
+      "title": "AI cho thiết kế BIM và mua sắm: Revit có trợ lý chính thức, tác tử AI soạn hồ sơ thầu, AI nhiều nhất ở khâu giao dịch mua hàng",
+      "text": "Autodesk Assistant trong Revit ra mắt chính thức (theo mô tả của hãng, kèm nhật ký và bước soát lại của người). Khảo sát 150 lãnh đạo mua hàng do Staples Business tài trợ cho rằng AI mang lại giá trị rõ nhất ở xử lý đơn đặt hàng và hóa đơn (43%). Ba mục cũ hơn 7 ngày vẫn liên quan: Mott MacDonald dùng tác tử AI soạn hồ sơ dự thầu, khảo sát FMB/CIOB cho thấy 42% người dùng AI dùng cho báo giá và hồ sơ thầu, Qonic mở MCP cho trợ lý AI truy vấn mô hình BIM.",
+      "item_ids": [
+        "n-20261202-05-autodesk-assistant-revit-ra-mat-chinh-thuc",
+        "n-20261202-09-staples-khao-sat-ai-doi-mua-hang",
+        "n-20261202-10-mott-macdonald-8000-tac-tu-ai",
+        "n-20261202-11-fmb-ciob-state-of-trade-ai",
+        "n-20261202-12-qonic-ai-tac-tu-trong-nen-tang-bim"
+      ]
+    },
+    {
+      "title": "Hợp đồng và năng lực nhà thầu: bốn điều khoản nhà thầu Mỹ từ chối ký, nhà thầu lớn chọn lọc gói thầu",
+      "text": "Một lãnh đạo Frampton Construction nêu bốn nhóm điều khoản rủi ro cao (điều kiện ẩn, trách nhiệm không có quyền hạn, thời hạn thông báo 24–36 giờ so với mẫu ngành 21 ngày, trách nhiệm vượt bảo hiểm) và cho biết đã từ chối dự án thiếu miễn trừ thiệt hại hệ quả hai chiều. Jacobs, Skanska, Tutor Perini, AECOM, Fluor cho biết đang đa dạng hóa khỏi trung tâm dữ liệu và thấy khoảng cách dài hơn giữa trao thầu và khởi công. Cả hai là tin về thị trường Mỹ, dùng làm tham chiếu.",
+      "item_ids": [
+        "n-20261202-13-4-dieu-khoan-hop-dong-khong-bao-gio-ky",
+        "n-20261202-14-ceo-nha-thau-trung-tam-du-lieu-ha-tang"
+      ]
+    },
+    {
+      "title": "Việt Nam: miễn giấy phép xây dựng ở TP.HCM, ba tuyến cao tốc hơn 162.400 tỷ đồng, tổ hợp đường sắt 250 ha",
+      "text": "TP.HCM miễn giấy phép cho nhà ở riêng lẻ dưới 7 tầng/dưới 500 m² trong khu đã có quy hoạch, công trình tạm và trạm sạc xe điện (hiệu lực từ 30/11/2026). Bộ Xây dựng giục ba tuyến cao tốc đầu tư công khởi công năm 2027 (sơ bộ hơn 162.400 tỷ đồng), tạo cầu lớn về vật liệu; Hà Nội và Bộ thống nhất lập quy hoạch tổ hợp công nghiệp đường sắt khoảng 250 ha. Khảo sát tổng hợp về người mua nhà trẻ dùng số liệu nhiều năm và mẫu nhỏ nên chỉ mang tính tham khảo.",
+      "item_ids": [
+        "n-20261202-01-hcm-mien-giay-phep-xay-dung",
+        "n-20261202-02-tay-bac-cao-toc-bxd-yeu-cau-trien-khai",
+        "n-20261202-03-to-hop-cong-nghiep-duong-sat-250ha",
+        "n-20261202-04-nguoi-tre-mua-nha-khao-sat-tong-hop"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "Chính thức từ nay, loạt công trình này tại TP.HCM sẽ không phải xin giấy phép xây dựng",
+      "title_vi": "TP.HCM bổ sung ba nhóm công trình được miễn giấy phép xây dựng (hiệu lực từ 30/11/2026)",
+      "source": {
+        "name": "Người Quan Sát",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://nguoiquansat.vn/chinh-thuc-tu-nay-loat-cong-trinh-nay-tai-tp-hcm-se-khong-phai-xin-giay-phep-xay-dung-331073.html",
+      "published": "2026-12-01T13:09:00+07:00",
+      "time_known": true,
+      "date_basis": "dòng đăng/meta của trang bài: 01/12/2026 13:09 (UTC+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Quyết định 102/2026/QĐ-UBND của UBND TP.HCM, ký ngày 20/11/2026 và có hiệu lực từ 30/11/2026, bổ sung ba nhóm công trình được miễn giấy phép xây dựng bên cạnh các trường hợp đã nêu trong Luật Xây dựng 135/2025/QH15. Ba nhóm gồm nhà ở riêng lẻ dưới 7 tầng và dưới 500 m² sàn nằm trong khu vực đã có quy hoạch hoặc quy chế kiến trúc được duyệt, công trình tạm không theo quy hoạch, và trạm sạc xe điện, tủ đổi pin trên đất phi nông nghiệp hoặc đất do nhà nước quản lý. Miễn giấy phép không miễn nghĩa vụ tuân thủ quy hoạch, kiến trúc, phòng cháy, môi trường, giao thông; chủ công trình phải tự kiểm tra chỉ tiêu quy hoạch và gửi thông báo khởi công cho UBND cấp xã.",
+      "why_it_matters": "Quy định có thể rút ngắn thủ tục pháp lý cho các hạng mục nhỏ như nhà ở thấp tầng hay trạm sạc quanh dự án, nhưng trách nhiệm tự kiểm tra quy hoạch và thông báo khởi công dồn về chủ công trình. Nên cập nhật quy trình nội bộ và điều khoản hợp đồng với nhà thầu cho các hạng mục thuộc diện miễn giấy phép.",
+      "tags": [
+        "giấy phép xây dựng",
+        "TP.HCM",
+        "Quyết định 102/2026",
+        "trạm sạc xe điện",
+        "quy hoạch"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn; số văn bản, ngày ký, ngày hiệu lực và các ngưỡng 7 tầng/500 m² lấy từ bài.",
+      "note": "Tiêu đề gốc dựng lại từ slug URL (bản đọc được không trả đúng dấu câu); bài tóm tắt quyết định của UBND TP.HCM, chưa đối chiếu văn bản gốc.",
+      "id": "n-20261202-01-hcm-mien-giay-phep-xay-dung",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Vùng Tây Bắc sắp có thêm gần 300km đường cao tốc, tổng vốn đầu tư hơn 114.000 tỷ đồng",
+      "title_vi": "Bộ Xây dựng giục 4 tỉnh triển khai 3 tuyến cao tốc (Sơn La, Lai Châu, Quảng Ngãi – Kon Tum), tổng sơ bộ hơn 162.400 tỷ đồng, khởi công từ 2027",
+      "source": {
+        "name": "Người Quan Sát",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://nguoiquansat.vn/vung-tay-bac-sap-co-them-gan-300km-duong-cao-toc-tong-von-dau-tu-hon-114-000-ty-dong-331067.html",
+      "published": "2026-12-01T12:00:00+07:00",
+      "time_known": true,
+      "date_basis": "dòng đăng/meta của trang bài: 01/12/2026 12:00 (UTC+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Bộ Xây dựng đề nghị UBND các tỉnh Sơn La, Lào Cai, Lai Châu và Quảng Ngãi sớm triển khai các nghị quyết của Quốc hội về ba tuyến cao tốc: Mộc Châu – Sơn La – Điện Biên (đoạn Sơn La, khoảng 179,5 km, sơ bộ khoảng 63.120 tỷ đồng), Bảo Hà – Lai Châu (đoạn Bảo Hà – Tân Phong, khoảng 119 km, khoảng 51.000 tỷ đồng) và Quảng Ngãi – Kon Tum (đoạn Quảng Ngãi, khoảng 132 km, 48.283 tỷ đồng). Tổng chiều dài khoảng 430,5 km, vốn sơ bộ hơn 162.400 tỷ đồng hoàn toàn từ đầu tư công; dự kiến khởi công năm 2027, cơ bản hoàn thành năm 2030 và thông xe năm 2031. Các địa phương được yêu cầu ưu tiên giải phóng mặt bằng, xây khu tái định cư và xác định sớm bãi thải. Con số gần 300 km và hơn 114.000 tỷ đồng ở tiêu đề chỉ tính hai tuyến Tây Bắc, tuyến Quảng Ngãi – Kon Tum nằm ở miền Trung.",
+      "why_it_matters": "Một cụm cao tốc đầu tư công lớn sắp bước vào giai đoạn chuẩn bị sẽ kéo nhu cầu thép, xi măng, đá, cát và nhựa đường, cạnh tranh nguồn cung với dự án của chủ đầu tư tư nhân. Nên đưa vào kịch bản mua sắm sớm và theo dõi việc cấp mỏ vật liệu ở các địa phương liên quan.",
+      "tags": [
+        "cao tốc",
+        "đầu tư công",
+        "Bộ Xây dựng",
+        "Sơn La",
+        "Lai Châu",
+        "Quảng Ngãi",
+        "vật liệu xây dựng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn; đối chiếu tổng chiều dài và vốn với bảng ba tuyến trong bài (63.120 + 51.000 tỷ cho hai tuyến Tây Bắc).",
+      "note": "Tiêu đề gốc dựng lại từ slug URL. Tiêu đề bài nói gần 300 km/114.000 tỷ đồng, chỉ gồm hai tuyến Tây Bắc; tổng ba tuyến là con số trong chính văn.",
+      "id": "n-20261202-02-tay-bac-cao-toc-bxd-yeu-cau-trien-khai",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Hà Nội chuẩn bị quy hoạch tổ hợp 250ha là nơi sản xuất linh kiện, lắp ráp đầu máy, toa xe",
+      "title_vi": "Hà Nội và Bộ Xây dựng thống nhất lập quy hoạch Tổ hợp công nghiệp đường sắt khoảng 250 ha tại Chuyên Mỹ và Ứng Hòa",
+      "source": {
+        "name": "Người Quan Sát",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://nguoiquansat.vn/ha-noi-chuan-bi-quy-hoach-to-hop-250ha-la-noi-san-xuat-linh-kien-lap-rap-dau-may-toa-xe-331059.html",
+      "published": "2026-12-01T11:00:00+07:00",
+      "time_known": true,
+      "date_basis": "dòng đăng/meta của trang bài: 01/12/2026 11:00 (UTC+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Chiều 30/11, Bộ trưởng Bộ Xây dựng Trần Hồng Minh chủ trì cuộc họp với lãnh đạo thành phố Hà Nội, cơ quan chuyên môn và doanh nghiệp, thống nhất lập quy hoạch Tổ hợp công nghiệp đường sắt khoảng 250 ha tại xã Chuyên Mỹ và xã Ứng Hòa. Tổ hợp phục vụ chung cho đường sắt quốc gia, đô thị, tốc độ cao, địa phương và tàu du lịch, sản xuất linh kiện, vật tư, thiết bị và lắp ráp đầu máy, toa xe. Bộ Xây dựng lập nhiệm vụ quy hoạch giao Cục Đường sắt triển khai, UBND Hà Nội lập quy hoạch chi tiết; bài cũng nhắc Vingroup từng đề xuất khu công nghiệp đường sắt 280 ha tại xã Phú Xuyên.",
+      "why_it_matters": "Nếu tổ hợp được hình thành, chuỗi cung ứng nội địa cho đường sắt đô thị và tốc độ cao có thể mở thêm cơ hội mua sắm trong nước. Hiện mới ở bước thống nhất chủ trương quy hoạch nên chưa có tiến độ hay nhà đầu tư cụ thể để đưa vào kế hoạch.",
+      "tags": [
+        "đường sắt",
+        "quy hoạch",
+        "Hà Nội",
+        "Bộ Xây dựng",
+        "công nghiệp đường sắt",
+        "Vingroup"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "note": "Tiêu đề gốc dựng lại từ slug URL.",
+      "id": "n-20261202-03-to-hop-cong-nghiep-duong-sat-250ha",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "64% người có ý định mua bất động sản ở độ tuổi 22-39: Giải mã thế hệ tích sản mới của Việt Nam",
+      "title_vi": "Người trẻ 22–39 tuổi và nhu cầu mua nhà: tổng hợp các khảo sát 2024–2026, ưu tiên vùng ven có hạ tầng tốt",
+      "source": {
+        "name": "Người Quan Sát (đăng lại Kiến thức Đầu tư)",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://nguoiquansat.vn/64-nguoi-co-y-dinh-mua-bat-dong-san-o-do-tuoi-22-39-giai-ma-the-he-tich-san-moi-cua-viet-nam-331079.html",
+      "published": "2026-12-01T14:00:00+07:00",
+      "time_known": true,
+      "date_basis": "dòng đăng/meta của trang bài: 01/12/2026 14:00 (UTC+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Bài tổng hợp nhiều khảo sát cho thấy người trẻ đang trở thành lực lượng mua nhà đáng kể dù giá cao, có xu hướng vay có tính toán và dịch chuyển ra vùng ven có hạ tầng tốt. Con số 64% người dự định mua nhà ở độ tuổi 22–39 đến từ khảo sát đầu năm 2024 của Batdongsan.com.vn trên 645 người có dự định mua trong 12 tháng tới. Một khảo sát người tiêu dùng TP.HCM quý II/2026 (1.000 người) cho thấy 69% sẵn sàng chuyển ra vùng ven hoặc khu đô thị mới để có không gian rộng hơn, và 72% người mua để ở ưu tiên khu vực có hạ tầng, giao thông mới. Phần lớn số liệu đến từ một nền tảng thương mại, nhiều mẫu nhỏ hoặc không nêu cỡ mẫu và thuộc các năm khác nhau.",
+      "why_it_matters": "Với nhóm khách hàng trẻ mua để ở, hạ tầng giao thông và tiện ích quanh dự án vùng ven quan trọng không kém giá bán. Vì dữ liệu gộp nhiều nguồn, nhiều năm nên chỉ nên xem là tín hiệu tham khảo khi định vị sản phẩm.",
+      "tags": [
+        "người mua nhà trẻ",
+        "khảo sát",
+        "bất động sản",
+        "vùng ven",
+        "Batdongsan.com.vn"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn; ghi lại năm và cỡ mẫu của từng khảo sát được dẫn (645 người năm 2024; 1.000 người quý II/2026).",
+      "note": "Tiêu đề gốc dựng lại từ slug URL. Bài tổng hợp khảo sát cũ (2023–2025) lẫn khảo sát 2026; nhận định về chiến lược chủ đầu tư là của tác giả bài, không phải kết quả khảo sát.",
+      "id": "n-20261202-04-nguoi-tre-mua-nha-khao-sat-tong-hop",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Prompt to Practice: What Autodesk Assistant in Revit Does Well Today and How to Check Its Work",
+      "title_vi": "Autodesk: trợ lý AI trong Revit đã ra mắt chính thức, nêu việc làm tốt hiện tại và cách kiểm tra kết quả",
+      "source": {
+        "name": "Autodesk AEC Tech Drop (blog)",
+        "kind": "blog hãng"
+      },
+      "url": "https://www.autodesk.com/blogs/aec/2026/11/25/prompt-to-practice-what-autodesk-assistant-in-revit-does-well-today-and-how-to-check-its-work/",
+      "published": "2026-11-25",
+      "date_basis": "dòng đăng của trang bài: 25/11/2026 (chưa thấy giờ)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Autodesk cho biết Autodesk Assistant trong Revit đã ra mắt chính thức, thay đổi đáng kể so với bản thử nghiệm tháng 4/2026; công cụ có sẵn trong Revit 2027 trở lên tùy khu vực và được cập nhật theo lịch riêng, tách khỏi chu kỳ phát hành Revit. Trợ lý trả lời câu hỏi cách dùng kèm trích tài liệu chính thức, trả lời về mô hình và thực hiện thay đổi trên mô hình ở chín nhóm việc như tìm và kiểm tra phần tử, sửa tham số, view, phòng, bảng thống kê, sheet, xuất file và kiểm tra sức khỏe mô hình. Hãng khuyên viết yêu cầu theo bốn phần hành động – đối tượng – phạm vi – kết quả và cho trợ lý liệt kê phần tử trước khi sửa hàng loạt; trợ lý chỉ làm việc trong tệp đang mở, hỏi lại trước thay đổi lớn, ghi vào nhật ký Revit và người dùng vẫn chịu trách nhiệm về độ chính xác. Theo bài, hội thoại và prompt lưu cùng tài khoản Autodesk và không dùng để huấn luyện mô hình ngôn ngữ.",
+      "why_it_matters": "Với chủ đầu tư, trợ lý AI trong Revit chủ yếu giúp đội thiết kế và BIM làm nhanh các việc lặp lại như đánh số, kiểm tra tham số. Điều đáng yêu cầu ở tư vấn và nhà thầu là nhật ký thay đổi và bước soát lại của con người, vì mọi thay đổi hàng loạt vẫn thuộc trách nhiệm người dùng.",
+      "tags": [
+        "Autodesk",
+        "Revit",
+        "trợ lý AI",
+        "BIM",
+        "kiểm soát chất lượng mô hình"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn; mọi lợi ích và giới hạn là theo mô tả của hãng.",
+      "note": "Blog của hãng, không có số liệu độc lập về độ chính xác hay tiết kiệm thời gian.",
+      "id": "n-20261202-05-autodesk-assistant-revit-ra-mat-chinh-thuc",
+      "accessed": "2026-12-02",
+      "time_known": false
+    },
+    {
+      "title": "The human checkpoint: AI agents in BIM. Who signs off the drawings?",
+      "title_vi": "Điểm chốt của con người: tác tử AI trong BIM — ai ký duyệt bản vẽ?",
+      "source": {
+        "name": "Planning, Building & Construction Today (pbctoday)",
+        "kind": "báo ngành"
+      },
+      "url": "https://www.pbctoday.co.uk/news/digital-construction-news/human-checkpoint-ai-agents-in-bim-who-signs-off-drawings/168132/",
+      "published": "2026-12-01",
+      "date_basis": "meta của trang bài: 01/12/2026 (chưa thấy giờ)",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Bài ý kiến của kiến trúc sư Eleni Stefania Kalapoda cho rằng tác tử AI đang đi vào công cụ BIM và có thể sửa trực tiếp mô hình, nên câu hỏi là con người phải giữ quyền kiểm soát ở đâu chứ không phải có dùng hay không. Tác giả nêu những việc phù hợp giao cho tác tử như dọn sức khỏe mô hình, lập tài liệu, phân loại va chạm và kiểm tra theo tiêu chuẩn, đồng thời cảnh báo một lệnh bị hiểu sai có thể lan ra hàng trăm phần tử chỉ trong vài giây. Bà đề xuất ba chốt chặn: ghi lại mọi thay đổi do tác tử thực hiện, cổng phê duyệt của người trước khi đổi trạng thái thông tin theo ISO 19650, và phạm vi tác tử được tự làm phải ghi trong kế hoạch thực hiện BIM. Bài đặt trong bối cảnh Anh (Đạo luật An toàn Công trình và ‘golden thread’ thông tin) và không có số liệu thống kê.",
+      "why_it_matters": "Khi soạn yêu cầu BIM trong hợp đồng với tư vấn và nhà thầu, nên cân nhắc ghi rõ phạm vi tác tử AI được tự thay đổi, nhật ký thay đổi và người ký duyệt. Hạng mục liên quan an toàn cháy, kết cấu hay lối thoát nạn cần phê duyệt tường minh của người có thẩm quyền.",
+      "tags": [
+        "BIM",
+        "tác tử AI",
+        "ISO 19650",
+        "trách nhiệm ký duyệt",
+        "Anh",
+        "kế hoạch thực hiện BIM"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "ý kiến",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "note": "Bài ý kiến theo bối cảnh pháp lý Anh; metadata trang ghi tác giả khác với chữ ký trong bài (Andy Jowett so với Kalapoda).",
+      "id": "n-20261202-06-the-human-checkpoint-ai-agents-in-bim",
+      "accessed": "2026-12-02",
+      "time_known": false
+    },
+    {
+      "title": "Jones Walker Unveils 2026 AI and Cybersecurity Survey Highlighting AI Governance Gap in the Construction Industry",
+      "title_vi": "Khảo sát Jones Walker 2026: ngành xây dựng Mỹ ai cũng dùng AI nhưng thiếu chính sách, điều khoản hợp đồng và kiểm soát bảo mật",
+      "source": {
+        "name": "GroundBreak Carolinas (thông cáo Jones Walker)",
+        "kind": "thông cáo"
+      },
+      "url": "https://groundbreakcarolinas.com/jones-walker-unveils-2026-ai-and-cybersecurity-survey-highlighting-ai-governance-gap-in-the-construction-industry/",
+      "published": "2026-12-01T19:23:00Z",
+      "time_known": true,
+      "date_basis": "meta của trang bài: 01/12/2026 19:23 UTC",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Văn phòng luật Jones Walker công bố khảo sát AI và an ninh mạng ngành xây dựng Mỹ năm 2026 trên 125 lãnh đạo, quản lý của tổng thầu, thầu thiết kế – thi công, thầu phụ và nhà cung cấp. Mọi doanh nghiệp được hỏi đều đang dùng, thử nghiệm hoặc tìm hiểu AI, nhưng chỉ 47% có chính sách dùng AI bằng văn bản, chỉ 18% nói hợp đồng nêu rõ quyền sở hữu đầu vào và đầu ra của AI, và chỉ 7% thường xuyên đưa điều khoản riêng về AI vào hợp đồng dự án hoặc nhà cung cấp. Có 62% từng gặp nhân viên dùng AI trái phép với thông tin dự án hoặc chủ đầu tư, 92% rất lo lộ thông tin mật nhưng chỉ 41% có kiểm soát chính thức, và 18% từng gặp lỗi đầu ra AI ảnh hưởng đến hồ sơ thầu, tiến độ hoặc quyết định. Bóc khối lượng là việc AI hữu ích nhất ở nhóm doanh thu dưới 1 tỷ USD (44%), còn nhóm từ 1 tỷ USD trở lên có 44% đang triển khai và mở rộng AI so với 3% ở nhóm dưới 100 triệu USD.",
+      "why_it_matters": "Khảo sát cho thấy khoảng trống quản trị AI (hợp đồng, bảo mật, đào tạo) lớn hơn khoảng trống công nghệ. Chủ đầu tư nên cân nhắc đưa điều khoản về dữ liệu, sở hữu sản phẩm AI và công khai việc dùng AI vào hồ sơ mời thầu và hợp đồng, lưu ý đây là mẫu của Mỹ do một văn phòng luật thực hiện.",
+      "tags": [
+        "khảo sát AI",
+        "quản trị AI",
+        "hợp đồng",
+        "bảo mật dữ liệu",
+        "bóc khối lượng",
+        "Mỹ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ thông cáo; cỡ mẫu 125 lấy từ bài.",
+      "note": "Thông cáo của chính văn phòng luật thực hiện khảo sát, chưa xem báo cáo gốc; phương pháp chọn mẫu chỉ được nêu sơ lược (công ty nghiên cứu thị trường bên thứ ba).",
+      "id": "n-20261202-07-jones-walker-khao-sat-ai-xay-dung-2026",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "AI Confidence in Construction Drops When Humans Step Aside",
+      "title_vi": "Chỉ số tin cậy AI ngành xây dựng của PlanRadar: tin cậy giảm mạnh khi AI tự ra quyết định",
+      "source": {
+        "name": "Wisevoter (đăng lại, có dẫn Construction Briefing)",
+        "kind": "trang tổng hợp tin"
+      },
+      "url": "https://wisevoter.com/world/2026/12/01/construction-ai-confidence-drops-when-humans-step-aside",
+      "published": "2026-12-01T10:26:00Z",
+      "time_known": true,
+      "date_basis": "meta của trang bài: 01/12/2026 10:26 UTC",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Theo bản tin đăng lại tại Wisevoter, hãng phần mềm PlanRadar công bố Construction AI Confidence Index: giới chuyên môn chấm trung bình +43 khi AI chuẩn bị công việc hoặc tư vấn quyết định, nhưng chỉ +20 khi AI tự ra quyết định. Chỉ một trong năm người trả lời cho biết AI đã được đưa vào quy trình làm việc qua tự động hóa hoặc tác tử, con số gần như không đổi so với khảo sát chín tháng trước. Lo ngại phổ biến nhất là độ chính xác và nhu cầu phán đoán của con người (70%), và 53% nêu AI thiếu hiểu biết về điều kiện công trường.",
+      "why_it_matters": "Kết quả gợi ý mô hình ‘AI chuẩn bị, con người quyết định’ phù hợp với tâm lý ngành hơn là AI tự quyết. Khi đánh giá nhà cung cấp phần mềm xây dựng nên hỏi cách họ giữ con người trong vòng kiểm soát, và nhớ rằng số liệu do chính hãng phần mềm công bố.",
+      "tags": [
+        "PlanRadar",
+        "chỉ số tin cậy AI",
+        "khảo sát",
+        "tác tử AI",
+        "công trường"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bài qua WebFetch và đọc toàn bộ bản tin; chưa mở báo cáo gốc của PlanRadar hay bài Construction Briefing.",
+      "note": "Nguồn thứ cấp (bản tin viết lại); chưa thấy cỡ mẫu khảo sát trong phần đọc được. PlanRadar là hãng bán phần mềm nên nên đối chiếu báo cáo gốc.",
+      "id": "n-20261202-08-planradar-construction-ai-confidence-index",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Leaders say AI is making room for a new kind of procurement team",
+      "title_vi": "Khảo sát 150 lãnh đạo mua hàng (Staples Business): AI giải phóng việc giao dịch, đội mua hàng chuyển sang chiến lược và quan hệ nhà cung cấp",
+      "source": {
+        "name": "Supply Chain Dive (nội dung tài trợ bởi Staples Business)",
+        "kind": "báo ngành"
+      },
+      "url": "https://www.supplychaindive.com/spons/leaders-say-ai-is-making-room-for-a-new-kind-of-procurement-team/875581/",
+      "published": "2026-11-30",
+      "date_basis": "dòng đăng của trang bài: 30/11/2026 05:00 (múi giờ không nêu)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Bài tài trợ của Staples Business trên Supply Chain Dive dẫn khảo sát 150 lãnh đạo mua hàng do Staples Business và studio của Supply Chain Dive thực hiện: 37% thiếu quy trình chuẩn và đường duyệt, 41% nói công cụ mua hàng ít tích hợp, 47% đang gánh khối lượng tăng với đội ngũ gọn. AI mang lại giá trị rõ nhất ở xử lý đơn đặt hàng, hóa đơn và giao dịch (43%); 99% kỳ vọng cơ cấu đội mua hàng thay đổi trong ba đến năm năm tới, với 52% dự báo ít vị trí giao dịch – tác nghiệp hơn và 53% dự báo nhiều vị trí lai phân tích hơn. Các kỹ năng được xem là quan trọng gồm lập kịch bản, tư duy chiến lược, phán đoán đạo đức, quản trị rủi ro và khả năng kiểm chứng kết quả do AI tạo ra.",
+      "why_it_matters": "Đây là thông tin trực tiếp cho bộ phận mua sắm: AI hiện thể hiện giá trị rõ nhất ở khâu giao dịch (đơn đặt hàng, hóa đơn), nên lộ trình tự động hóa mua sắm có thể bắt đầu từ đó cùng với chuẩn hóa quy trình duyệt và tích hợp công cụ. Lưu ý đây là nội dung tài trợ, hướng tới bán dịch vụ.",
+      "tags": [
+        "mua sắm",
+        "AI trong mua hàng",
+        "khảo sát",
+        "nội dung tài trợ",
+        "kỹ năng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn; chưa mở báo cáo đầy đủ mà bài liên kết tới.",
+      "note": "Nội dung tài trợ (sponsored) của Staples Business; khảo sát 150 người do chính nhà tài trợ thực hiện nên cần dè dặt khi suy rộng.",
+      "id": "n-20261202-09-staples-khao-sat-ai-doi-mua-hang",
+      "accessed": "2026-12-02",
+      "time_known": false
+    },
+    {
+      "title": "Mott MacDonald has 8,000 AI agents",
+      "title_vi": "Mott MacDonald: nhân viên đã tạo hơn 8.000 tác tử AI bằng Copilot, gồm tác tử soạn hồ sơ dự thầu và rà yêu cầu dự án",
+      "source": {
+        "name": "Construction Management (Anh)",
+        "kind": "báo ngành"
+      },
+      "url": "https://constructionmanagement.co.uk/mottmac-has-8000-ai-agents/",
+      "published": "2026-11-04T15:26:00Z",
+      "time_known": true,
+      "date_basis": "meta của trang bài: 04/11/2026 15:26 UTC",
+      "older_than_7d": true,
+      "older_note": "Bài ngày 4/11/2026 (khoảng 4 tuần trước). Giữ lại vì là ví dụ hiếm về tác tử AI soạn hồ sơ dự thầu và rà yêu cầu ở quy mô công ty tư vấn lớn.",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Theo Construction Management, nhân viên Mott MacDonald đã tạo hơn 8.000 tác tử AI bằng Microsoft Copilot cho việc như đảm bảo dự án, làm việc với các bên liên quan, tự động hóa thiết kế và ra quyết định theo dữ liệu. Ở một dự án sân bay, một tác tử giúp đội dự án xử lý khoảng 220.000 yêu cầu và gắn cờ khoảng 200 xung đột; một nhóm thủy điện dùng tác tử soạn hồ sơ dự thầu với mục tiêu rút quy trình trung bình từ một tuần xuống 48 giờ. Thách thức gồm giải pháp chồng chéo, tác tử bị bỏ không dùng và mất kiến thức khi người tạo chuyển vai trò, nên hãng xây thư viện AI trung tâm và triển khai Copilot cho toàn bộ 20.000 nhân viên.",
+      "why_it_matters": "Ví dụ cho thấy tác tử AI hữu ích ở khâu rà soát yêu cầu và soạn hồ sơ dự thầu, hai việc cũng có ở phía bên mua. Bài còn chỉ ra rủi ro quản trị như tác tử trùng lặp hay bị bỏ rơi, nên chủ đầu tư có thể hỏi tư vấn về cơ chế kiểm soát khi họ dùng AI trên hồ sơ của dự án.",
+      "tags": [
+        "Mott MacDonald",
+        "tác tử AI",
+        "Copilot",
+        "hồ sơ dự thầu",
+        "rà yêu cầu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "note": "Bài dựa trên phỏng vấn do Microsoft thực hiện với lãnh đạo AI của hãng; số liệu hiệu quả do hãng tự nêu.",
+      "id": "n-20261202-10-mott-macdonald-8000-tac-tu-ai",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Contractors increase AI use as economic pressures bite",
+      "title_vi": "Khảo sát State of Trade (FMB, CIOB): 57% doanh nghiệp xây dựng Anh dùng AI nhiều hơn năm trước, 42% dùng cho báo giá và hồ sơ thầu",
+      "source": {
+        "name": "Construction Management (Anh)",
+        "kind": "báo ngành"
+      },
+      "url": "https://constructionmanagement.co.uk/contractors-increase-ai-use-as-economic-pressures-bite/",
+      "published": "2026-11-10T12:11:00Z",
+      "time_known": true,
+      "date_basis": "meta của trang bài: 10/11/2026 12:11 GMT",
+      "older_than_7d": true,
+      "older_note": "Bài ngày 10/11/2026 (khoảng 3 tuần trước). Giữ lại vì hiếm có số liệu tỷ lệ dùng AI cho báo giá, dự toán và hồ sơ thầu trong ngành xây dựng.",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Khảo sát State of Trade của FMB và CIOB cho thấy 57% doanh nghiệp xây dựng dùng AI nhiều hơn một năm trước, còn 22% chưa dùng. Trong nhóm đã dùng, 80% dùng cho hành chính văn phòng, 42% cho báo giá, dự toán và hồ sơ thầu, 33% cho vận hành công trường, an toàn và chất lượng. Trong nửa đầu 2026, khối lượng việc, việc làm và số lượt hỏi việc đều giảm; 75% nói chi phí vật liệu tăng, 68% báo thiếu kỹ năng và 47% báo công việc bị trễ.",
+      "why_it_matters": "Số liệu cho thấy ở nhóm nhà thầu nhỏ, AI chủ yếu hỗ trợ hành chính và báo giá chứ chưa vào sâu thi công. Khi nhận báo giá từ nhà thầu nhỏ có thể gặp quy trình lập giá có AI hỗ trợ, nên giữ bước thẩm tra giá và khối lượng độc lập.",
+      "tags": [
+        "FMB",
+        "CIOB",
+        "khảo sát",
+        "AI báo giá",
+        "chi phí vật liệu",
+        "Anh"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn; chưa mở báo cáo gốc của FMB/CIOB.",
+      "note": "Bài không nêu cỡ mẫu trong phần đọc được.",
+      "id": "n-20261202-11-fmb-ciob-state-of-trade-ai",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Qonic AI launches inside BIM platform",
+      "title_vi": "Qonic ra mắt Qonic AI: tác tử chạy ngay trong nền tảng BIM và máy chủ MCP cho trợ lý AI bên ngoài",
+      "source": {
+        "name": "AEC Magazine",
+        "kind": "báo ngành"
+      },
+      "url": "https://aecmag.com/bim/qonic-ai-launches-inside-bim-platform/",
+      "published": "2026-11-05",
+      "date_basis": "dòng đăng của trang bài: 05/11/2026 (chỉnh sửa 06/11/2026)",
+      "older_than_7d": true,
+      "older_note": "Bài ngày 5/11/2026 (gần 4 tuần trước). Giữ lại vì liên quan trực tiếp đến cách trợ lý AI truy vấn dữ liệu BIM và khối lượng qua MCP.",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Qonic ra mắt Qonic AI, bộ tác tử chạy ngay trong nền tảng mô hình BIM trên đám mây, cùng một máy chủ MCP cho phép người dùng kết nối trợ lý AI của riêng mình. Người dùng gõ yêu cầu bằng ngôn ngữ thường để tìm, kiểm tra và sửa phần tử, ví dụ kiểm tra cửa sổ nào thiếu cấp chịu lửa rồi gán giá trị F60, lập báo cáo chất lượng bê tông theo công trình và loại bê tông, hoặc nới rộng cửa sổ thêm 0,5 m. Tác tử chỉ sửa được mô hình mà người dùng có quyền chỉnh sửa và mọi thay đổi hoàn tác được; dịch vụ tính theo token, gói miễn phí có thể mua gói token từ 50 euro, và bài chủ yếu dựa trên mô tả, demo của hãng, chưa có kiểm thử độc lập.",
+      "why_it_matters": "Máy chủ MCP nghĩa là dữ liệu mô hình BIM có thể được trợ lý AI bên ngoài truy vấn (tính khối lượng, xuất IFC). Khi chọn nền tảng BIM dùng chung cho dự án nên hỏi rõ phân quyền, nhật ký thao tác và nơi dữ liệu được xử lý.",
+      "tags": [
+        "Qonic",
+        "BIM",
+        "MCP",
+        "tác tử AI",
+        "khối lượng",
+        "IFC"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn; các tính năng là theo mô tả và demo của hãng.",
+      "note": "AEC Magazine cho biết nội dung biên tập độc lập nhưng có HP và NVIDIA hỗ trợ; bài chưa kiểm thử độc lập độ chính xác.",
+      "id": "n-20261202-12-qonic-ai-tac-tu-trong-nen-tang-bim",
+      "accessed": "2026-12-02",
+      "time_known": false
+    },
+    {
+      "title": "4 construction contract provisions I'll never sign",
+      "title_vi": "Nhà thầu Mỹ nêu 4 nhóm điều khoản hợp đồng rủi ro cao sẽ không ký: điều kiện ẩn, trách nhiệm không đi kèm quyền hạn, thời hạn phi thực tế, trách nhiệm vượt bảo hiểm",
+      "source": {
+        "name": "Construction Dive",
+        "kind": "báo ngành"
+      },
+      "url": "https://www.constructiondive.com/news/4-construction-contract-provisions-ill-never-sign/875516/",
+      "published": "2026-11-24",
+      "date_basis": "dòng đăng của trang bài: 24/11/2026 09:57 (múi giờ không nêu)",
+      "older_than_7d": true,
+      "older_note": "Bài ý kiến ngày 24/11/2026 (8 ngày trước, vừa quá ngưỡng 7 ngày). Giữ lại vì liên quan trực tiếp đến cách phân bổ rủi ro trong hợp đồng mua sắm xây dựng.",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Tom Black, phó chủ tịch điều hành Frampton Construction (Mỹ), viết rằng đội đấu thầu thường muốn thắng việc hơn là bảo vệ sức khỏe dài hạn của công ty, và nêu bốn nhóm điều khoản rủi ro cao mà công ty đã thương lượng được điểm chung với chủ đầu tư. Bốn nhóm là điều kiện chưa biết (nhà thầu gánh điều kiện ẩn), trách nhiệm không đi kèm quyền hạn (rủi ro thiết kế và thầu phụ bị đẩy xuống), yêu cầu phi thực tế (thông báo trong 24–36 giờ so với mẫu ngành 21 ngày, phạt chậm tiến độ cao không được miễn khi chủ đầu tư chậm quyết định) và trách nhiệm vượt khả năng bảo hiểm, tài chính. Tác giả coi mức tốt nhất là bồi thường trong hạn mức bảo hiểm cùng miễn trừ thiệt hại hệ quả hai chiều, và cho biết công ty từng từ chối dự án thiếu điều khoản đó.",
+      "why_it_matters": "Bài viết từ phía nhà thầu cho thấy những điều khoản họ coi là quá sức. Chủ đầu tư nên cân nhắc rằng đẩy rủi ro điều kiện ẩn, thời hạn thông báo quá ngắn hay phạt chậm tiến độ không có ngoại lệ có thể khiến nhà thầu cộng dự phòng vào giá hoặc rút khỏi gói thầu.",
+      "tags": [
+        "hợp đồng xây dựng",
+        "phân bổ rủi ro",
+        "điều kiện ẩn",
+        "phạt chậm tiến độ",
+        "bồi thường",
+        "mua sắm"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "ý kiến",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "note": "Bài ý kiến của một lãnh đạo nhà thầu Mỹ; khung hợp đồng Mỹ khác Việt Nam, dùng làm tham chiếu.",
+      "id": "n-20261202-13-4-dieu-khoan-hop-dong-khong-bao-gio-ky",
+      "accessed": "2026-12-02",
+      "time_known": false
+    },
+    {
+      "title": "Construction CEOs highlight risk in data centers, get bullish on infrastructure",
+      "title_vi": "Lãnh đạo nhà thầu, tư vấn lớn: trung tâm dữ liệu rủi ro hơn, lạc quan với hạ tầng công",
+      "source": {
+        "name": "Construction Dive",
+        "kind": "báo ngành"
+      },
+      "url": "https://www.constructiondive.com/news/construction-ceos-risk-data-centers-bullish-on-infrastructure/875952/",
+      "published": "2026-12-01",
+      "date_basis": "dòng đăng của trang bài: 01/12/2026 08:52 (múi giờ không nêu)",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Sau mùa báo cáo quý, lãnh đạo các nhà thầu và tư vấn niêm yết cho biết trung tâm dữ liệu vẫn là nguồn doanh thu lớn nhưng họ muốn đa dạng hóa và lạc quan về hạ tầng công. Tại Jacobs, trung tâm dữ liệu chỉ khoảng 5% hoạt động quý IV tài khóa và CEO kêu gọi cần có ‘hàng rào bảo vệ’; Skanska từ chối một số gói thầu trung tâm dữ liệu khi thiếu quan hệ thầu phụ hoặc lao động phù hợp; Tutor Perini cho biết trung tâm dữ liệu khoảng 0,2% backlog. AECOM nói hơn một nửa nguồn vốn IIJA tại các thị trường của hãng vẫn chưa chi và ghi nhận khoảng cách dài hơn giữa trao thầu và khởi công, còn Fluor cho rằng rào cản lớn nhất để thắng việc là phê duyệt của hội đồng khách hàng và tính khả thi tài chính.",
+      "why_it_matters": "Việc nhà thầu lớn chọn lọc gói thầu theo năng lực thầu phụ và lao động, cùng khoảng cách dài giữa trao thầu và khởi công, là tín hiệu về nguồn lực và giá thầu. Bối cảnh Mỹ khác Việt Nam nên chỉ nên xem như tham chiếu về hành vi của nhà thầu lớn.",
+      "tags": [
+        "nhà thầu",
+        "trung tâm dữ liệu",
+        "hạ tầng công",
+        "năng lực thầu phụ",
+        "backlog",
+        "Mỹ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "note": "Tin về thị trường Mỹ, dùng để theo dõi xu hướng nhà thầu quốc tế; không phải tin VN.",
+      "id": "n-20261202-14-ceo-nha-thau-trung-tam-du-lieu-ha-tang",
+      "accessed": "2026-12-02",
+      "time_known": false
+    },
+    {
+      "title": "New AI-driven chemistry discovery points the way to 'alien science'",
+      "title_vi": "Molecule.one và Google DeepMind: tác tử AI cùng phòng thí nghiệm tự động tìm ra phản ứng hóa học mới trong khoảng một tháng",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "published": "2026-11-30T09:00:00-08:00",
+      "time_known": true,
+      "date_basis": "meta của trang bài: 30/11/2026 09:00 PST (chỉnh sửa 01/12/2026)",
+      "topic": "cong_nghe",
+      "region": "Global",
+      "summary_vi": "Molecule.one và Google DeepMind ghép Gemini 4 Argon với nền tảng Maria của Molecule.one và một phòng thí nghiệm tự động; trong khoảng một tháng, hệ thống tự chọn hướng nghiên cứu, lập kế hoạch thí nghiệm, chạy trên thiết bị tự động và phân tích kết quả, con người vẫn tham gia nhưng bớt được một phần đáng kể công việc. Mục tiêu ban đầu là gỡ một nguyên tử nitơ khỏi phân tử, đợt đầu thất bại vì hai nguyên liệu có mặt ở gần như mọi thí nghiệm không tương thích mà cả người lẫn AI không phát hiện trước. Sau đó AI đề xuất phản ứng ‘một bình’ nối hai khối xây dựng phân tử phổ biến bằng liên kết carbon–carbon, và vòng tự động thứ hai thành công 37 trên 96 lần. Người giám sát ghi nhận AI từng ‘ảo giác’ khi diễn giải bài báo khoa học, kết quả mới ở dạng bản thảo trên ChemRxiv, và bài nhắc đến ứng dụng tiềm năng như vật liệu pin, độ bền công trình và thuốc.",
+      "why_it_matters": "Đây là ví dụ về tác tử AI chạy trọn vòng thí nghiệm ở quy mô nhỏ. Với ngành xây dựng, ý nghĩa gián tiếp là hướng phát triển vật liệu mới, nhưng kết quả còn là bản thảo chưa phản biện và chưa gắn với sản phẩm vật liệu cụ thể.",
+      "tags": [
+        "Google DeepMind",
+        "Gemini 4 Argon",
+        "Molecule.one",
+        "phòng thí nghiệm tự động",
+        "khoa học vật liệu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn; chưa mở bản thảo ChemRxiv.",
+      "note": "Tin khoa học ngách, xếp vào công nghệ chung thay vì tin AI lớn nhất trong 48 giờ.",
+      "id": "n-20261202-15-ai-phong-thi-nghiem-tu-dong-hoa-hoc",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "OpenAI echoes Anthropic's call to pace AI, minus the details",
+      "title_vi": "OpenAI hưởng ứng lời kêu gọi ‘điều tiết nhịp phát triển AI’ của Anthropic nhưng ít chi tiết, không đề xuất cơ chế cưỡng chế",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "published": "2026-11-30T13:17:00-08:00",
+      "time_known": true,
+      "date_basis": "meta của trang bài: 30/11/2026 13:17 PST (21:17 UTC; chỉnh sửa 01/12/2026)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Vài giờ sau khi CEO Anthropic Dario Amodei đăng bài đề xuất luật để điều tiết nhịp phát triển mô hình tiên phong, CEO OpenAI Sam Altman và Chủ tịch Greg Brockman đăng một bài blog cùng tinh thần nhưng ít chi tiết hơn và không nhắc đến vai trò của chính phủ. Họ đề xuất ‘giới hạn tiến hóa’ về mức thông minh của siêu trí tuệ so với con người, thay đổi theo mức tin cậy vào các kỹ thuật an toàn, bảo mật và căn chỉnh, và cho rằng công ty cần chứng minh đủ biện pháp bảo vệ ở từng ngưỡng năng lực. OpenAI cho biết đã tạm dừng huấn luyện và đánh giá các mô hình mạnh nhất từ tháng 9 với cái giá cạnh tranh thực sự rồi huấn luyện lại từ 1/10; khác với Amodei, hai ông không đề xuất cơ chế cưỡng chế, còn số liệu OpenAI đưa ra lấy từ kho mã nội bộ nên bên ngoài khó kiểm chứng.",
+      "why_it_matters": "Hai hãng AI lớn cùng nói về việc điều tiết nhịp phát triển, nhưng chỉ Anthropic đề xuất cơ chế thực thi qua luật. Với doanh nghiệp dùng AI, đây là tín hiệu rằng lộ trình nâng cấp mô hình và chuẩn an toàn có thể thay đổi, nên tránh khóa chặt vào một nhà cung cấp.",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "quy định AI",
+        "an toàn AI",
+        "Sam Altman"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "note": "Khác sự kiện Anthropic hoãn mô hình đã đăng 01/12: đây là phản hồi của OpenAI bằng bài blog riêng của Altman và Brockman.",
+      "id": "n-20261202-16-openai-altman-brockman-gioi-han-tien-hoa",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "OpenAI's latest model cracked a historical mystery. That's a warning for the future.",
+      "title_vi": "Mô hình mới của OpenAI tìm ra tác giả cuốn sổ phác thảo vô danh năm 1808 trong khoảng 20 phút",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "published": "2026-11-30T12:09:00-08:00",
+      "time_known": true,
+      "date_basis": "meta của trang bài: 30/11/2026 12:09 PST (20:09 UTC)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Mô hình mới nhất của OpenAI (bài gọi là ‘ChatGPT 6.2 Astra’) mất khoảng 20 phút để xác định tác giả có khả năng cao của một cuốn sổ phác thảo vô danh năm 1808 về Canada thời thuộc địa: Vicomte de Chabot, một quý tộc Pháp ít người biết. Sử gia Mark Humphries (Đại học Wilfrid Laurier) được thử sớm và tự kiểm chứng; manh mối then chốt là chú thích trong một luận án tiến sĩ năm 2014 trích nhật ký của de Chabot, và ông tìm thấy trong nhật ký đó đoạn tự mô tả việc phác thảo một bức. Ông cho biết viết lại phát hiện mất khoảng ba ngày làm việc, so sánh thời điểm này với toán học 11 tháng trước, vừa hứng thú vừa lo, nhưng cho rằng AI hiện chưa làm được diễn giải lịch sử ở mức cao.",
+      "why_it_matters": "Cho thấy mô hình có thể nối dữ liệu rời rạc từ nhiều kho lưu trữ nhanh hơn người rất nhiều. Với việc thẩm tra hồ sơ pháp lý, lịch sử dự án hay nhà cung cấp, giá trị nằm ở truy vết nguồn, nhưng kết quả vẫn cần người kiểm chứng như chính sử gia đã làm.",
+      "tags": [
+        "OpenAI",
+        "GPT-6.2 Astra",
+        "nghiên cứu lịch sử",
+        "truy vết nguồn",
+        "kiểm chứng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài gốc qua WebFetch và đọc toàn bộ chính văn.",
+      "note": "Mô hình GPT-6.2 Astra đã ra mắt ngày 19/11; mục này là tin về một kết quả sử dụng mới, không phải sự kiện ra mắt.",
+      "id": "n-20261202-17-openai-astra-giai-ma-so-phac-thao-1808",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Nvidia is reportedly considering 'sweeping changes' to its board following the Jensen Huang crisis",
+      "title_vi": "Nvidia được cho là cân nhắc thay đổi sâu rộng hội đồng quản trị sau khủng hoảng liên quan đến Jensen Huang",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "published": "2026-11-30",
+      "date_basis": "ngày trong đường dẫn URL (2026/11/30) và nhãn ‘10 giờ trước’ trên trang danh sách TechCrunch; chưa mở được trang bài",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo tiêu đề bài TechCrunch ngày 30/11, Nvidia được cho là đang cân nhắc những thay đổi sâu rộng ở hội đồng quản trị sau cuộc khủng hoảng liên quan đến Jensen Huang. Chưa mở được nội dung bài nên không rõ phạm vi thay đổi, nguồn tin hay thời điểm.",
+      "why_it_matters": "Quản trị của nhà cung cấp chip AI lớn nhất ảnh hưởng đến độ tin cậy lộ trình sản phẩm và nguồn cung. Doanh nghiệp phụ thuộc hạ tầng AI nên theo dõi diễn biến thay vì suy đoán khi chưa có chi tiết.",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "hội đồng quản trị",
+        "quản trị doanh nghiệp"
+      ],
+      "verification": "chỉ đọc tiêu đề",
+      "source_type": "tin độc lập",
+      "how_read": "Chỉ đọc tiêu đề và ngày trên trang danh sách TechCrunch (latest/AI); trang bài báo lỗi PROVENANCE_REQUIRED nên không mở được.",
+      "note": "Cùng chuỗi sự kiện Huang từ chức rồi trở lại (đã đưa 13/11 và 24/11); mục này là diễn biến mới về hội đồng quản trị, chưa kiểm chứng nội dung.",
+      "id": "n-20261202-18-nvidia-can-nhac-thay-doi-hoi-dong-quan-tri",
+      "accessed": "2026-12-02",
+      "time_known": false
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "title_vi": "Amazon ra mắt bộ Docs, Sheets, Slides ‘AI-native’ cạnh tranh Microsoft và Google",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "published": "2026-11-30",
+      "date_basis": "ngày trong đường dẫn URL (2026/11/30) và nhãn ‘17 giờ trước’ trên trang danh sách TechCrunch; chưa mở được trang bài",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo tiêu đề bài TechCrunch ngày 30/11, Amazon ra mắt bộ Docs, Sheets và Slides xây sẵn AI để cạnh tranh với Microsoft và Google. Chưa mở được nội dung bài nên chưa rõ giá, thời điểm phát hành hay đối tượng khách hàng.",
+      "why_it_matters": "Thêm một đối thủ vào thị trường bộ công cụ văn phòng tích hợp AI có thể tạo sức ép về giá và tính năng. Doanh nghiệp đang cân nhắc gói năng suất nên chờ thông tin chính thức về bảo mật dữ liệu và giá trước khi so sánh.",
+      "tags": [
+        "Amazon",
+        "bộ công cụ văn phòng",
+        "AI-native",
+        "Microsoft",
+        "Google"
+      ],
+      "verification": "chỉ đọc tiêu đề",
+      "source_type": "tin độc lập",
+      "how_read": "Chỉ đọc tiêu đề và ngày trên trang danh sách TechCrunch (AI); trang bài báo lỗi PROVENANCE_REQUIRED nên không mở được.",
+      "note": "Chưa kiểm chứng nội dung; cần đọc bài gốc hoặc thông cáo của Amazon trước khi dùng.",
+      "id": "n-20261202-19-amazon-ra-docs-sheets-slides-ai-native",
+      "accessed": "2026-12-02",
+      "time_known": false
+    },
+    {
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "title_vi": "Apple ký thỏa thuận với các nhà xuất bản tin tức để Siri AI hữu ích hơn",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "published": "2026-11-30",
+      "date_basis": "ngày trong đường dẫn URL (2026/11/30) và nhãn ‘16 giờ trước’ trên trang danh sách TechCrunch; chưa mở được trang bài",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo tiêu đề bài TechCrunch ngày 30/11, Apple ký thỏa thuận với các nhà xuất bản tin tức để Siri AI hữu ích hơn. Chưa mở được nội dung bài nên chưa rõ các nhà xuất bản, điều khoản hay thời điểm triển khai.",
+      "why_it_matters": "Cho thấy các hãng công nghệ chuyển sang trả phí cho nội dung có bản quyền để đưa vào trợ lý AI thay vì chỉ thu thập dữ liệu. Điều này có thể ảnh hưởng đến chi phí và chất lượng thông tin của các sản phẩm AI mà doanh nghiệp sử dụng.",
+      "tags": [
+        "Apple",
+        "Siri",
+        "nhà xuất bản tin",
+        "bản quyền nội dung",
+        "trợ lý AI"
+      ],
+      "verification": "chỉ đọc tiêu đề",
+      "source_type": "tin độc lập",
+      "how_read": "Chỉ đọc tiêu đề và ngày trên trang danh sách TechCrunch (latest/AI); trang bài báo lỗi PROVENANCE_REQUIRED nên không mở được.",
+      "note": "Chưa kiểm chứng nội dung; cần đọc bài gốc trước khi dùng.",
+      "id": "n-20261202-20-apple-ky-thoa-thuan-nha-xuat-ban-cho-siri",
+      "accessed": "2026-12-02",
+      "time_known": false
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise exhaust",
+      "title_vi": "Amazon phát hành Ergo, mô hình trọng số mở đầu tiên, 1,1 nghìn tỷ tham số",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "published": "2026-12-01",
+      "date_basis": "ngày trong đường dẫn URL (2026/12/01) và mục tóm tắt ngày 1/12 trên trang AI Weekly; chưa mở được trang bài",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo mục tóm tắt trên AI Weekly ngày 1/12, Amazon phát hành Ergo, mô hình trọng số mở theo kiến trúc hỗn hợp chuyên gia (mixture-of-experts) với 1,1 nghìn tỷ tham số, và cho rằng nó xếp ở hoặc gần đầu các mô hình mở về lập trình. Đây là nhận định do hãng nêu, chưa có đối chiếu độc lập và chưa mở được bài gốc của TechCrunch.",
+      "why_it_matters": "Nếu Amazon đưa mô hình mở cỡ lớn vào hệ sinh thái của mình, doanh nghiệp có thêm lựa chọn tự lưu trữ mô hình thay vì phụ thuộc API đóng. Cần chờ kiểm thử độc lập và điều khoản giấy phép trước khi đánh giá.",
+      "tags": [
+        "Amazon",
+        "Ergo",
+        "mô hình trọng số mở",
+        "mixture-of-experts",
+        "lập trình"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Chỉ đọc đoạn tóm tắt một dòng về bài này trên trang AI Weekly (aiweekly.co/ai-news-today) vì trang bài TechCrunch báo lỗi PROVENANCE_REQUIRED; chưa đọc phần thân bài.",
+      "note": "Tiêu đề dựng từ slug URL nên có thể không khớp tiêu đề gốc; nhận định xếp hạng là của hãng, chưa kiểm chứng.",
+      "id": "n-20261202-21-amazon-phat-hanh-ergo-mo-hinh-open-weight",
+      "accessed": "2026-12-02",
+      "time_known": false
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "Các bài TechCrunch ngày 30/11–1/12 (Nvidia board, Amazon Docs/Sheets/Slides, Apple–nhà xuất bản/Siri, Amazon Ergo; ngoài ra Gigabyte–Nvidia, vụ tấn công mạng ‘AI-enabled’ vào cơ quan phúc lợi Anh, Nuvacore, Google điều chỉnh chính sách huấn luyện AI, Automattic, kiểm tra tuổi bằng ID số, Sakana AI)",
+      "status": "bị chặn: PROVENANCE_REQUIRED (trang danh sách techcrunch.com/latest và /category/artificial-intelligence mở được, nhiều trang bài thì không)",
+      "impact": "Bốn tin đưa vào dưới nhãn ‘chỉ đọc tiêu đề/đoạn trích’; các tin còn lại bị bỏ vì không có đủ cơ sở tóm tắt."
+    },
+    {
+      "source": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date; https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243; https://pulseaugur.com/cluster/380875-google-doubles-gemini-4-pricing-impacting-flagship-llm-costs",
+      "status": "bị chặn: PROVENANCE_REQUIRED hoặc lỗi phía trang (client_error)",
+      "impact": "Bỏ 3 tin toàn cầu (UK AISI về GPT-6 Astra, hợp đồng thuê trung tâm dữ liệu của Hut 8, Google tăng giá Gemini 4) vì chỉ biết tiêu đề qua trang tổng hợp."
+    },
+    {
+      "source": "https://www.pbctoday.co.uk/... (3 bài: ‘Construction's AI challenge isn't just technological. It's human’, ‘AI construction project checks’, ‘From repetitive tasks to intelligent workflows’), https://aecmag.com/bim/buro-happold-and-motif-bridge-the-bim-collaboration-divide/, https://roboticsandautomationnews.com (bài tuân thủ nước mưa công trường California), https://www.nomic.ai/newsletter/ai-in-the-built-world/december-2026, https://bricks-bytes.com/daily-blueprint/01-dec-2026/",
+      "status": "bị chặn: PROVENANCE_REQUIRED hoặc client_error",
+      "impact": "Bỏ các tin AI xây dựng này; bản tin Bricks & Bytes và bản tin Nomic tháng 12 không đọc được nên không có thêm nguồn tổng hợp cho 1–2/12."
+    },
+    {
+      "source": "https://moc.gov.vn/ (2 bài về AI giám sát công trình và hệ sinh thái dữ liệu hạ tầng giao thông), https://www.tinnhanhchungkhoan.vn/thep-tag87469.html, https://www.tinnhanhchungkhoan.vn/hang-hoa-chuyen-dong-cung-thi-truong/, https://nguoiquansat.vn/bo-truong-tai-chinh-thong-tin-ve-muc-thue-hang-xuat-my-330733.html, https://vneconomy.vn/them-4-du-an-nha-o-tai-tp-ho-chi-minh-cho-phep-nguoi-nuoc-ngoai-so-huu.htm, https://www.g-enews.com/ko/section/real-estate",
+      "status": "bị chặn: ROBOTS_UNREACHABLE (moc.gov.vn), SERVER_ERROR (trang thẻ thép tinnhanhchungkhoan) hoặc PROVENANCE_REQUIRED",
+      "impact": "Không có tin thép/hàng hóa VN mới trong ngày và không có tin AI xây dựng VN; các tin giá vật liệu cuối tháng 11 tìm được đều trùng sự kiện đã đăng (dự báo của Bộ Xây dựng 10–12/11, giá nhựa đường) hoặc cũ hơn 7 ngày."
+    },
+    {
+      "source": "https://news.metal.com/en/newscontent/103643800, https://news.metal.com/newscontent/103646289/..., https://www.steelorbis.com/... (iron ore 1424195)",
+      "status": "mở được nhưng là bài tháng 11–12/2025 (kết quả tìm kiếm lẫn năm cũ)",
+      "impact": "Loại bỏ, không dùng; không có tin giá thép/quặng thế giới đáng tin của tuần này."
+    },
+    {
+      "source": "ENR, FreightWaves, Reuters/Bloomberg, Trimble/Procore newsroom (chưa thử mở trực tiếp trong phiên này)",
+      "status": "chưa truy cập",
+      "impact": "Phần tin chuỗi cung ứng/logistics chủ yếu dựa Supply Chain Dive và Construction Dive; các bài logistics của Supply Chain Dive tuần này đã đăng ngày trước hoặc ít liên quan vật liệu xây dựng."
+    }
+  ]
+}
