@@ -1,0 +1,946 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:00:00+07:00",
+  "headline": "Đọc báo 03/12/2026: AI vào mua bán đất san lấp và giám sát tiến độ công trường, Long Thành vướng vật liệu, thép nhích giá; AWS đưa Claude vào trung tâm dữ liệu khách hàng, OpenAI mở tác tử Dots",
+  "digest": [
+    {
+      "title": "AI vào mua sắm và tiến độ công trường — gần như toàn thông cáo hãng",
+      "text": "Buildots ra Enterprise để chủ đầu tư so sánh hiệu suất nhiều công trường; Soil Connect và Stackpoint làm nền tảng AI mua bán, vận chuyển đất san lấp với báo giá quy về cùng cơ sở (nền tảng chưa ra mắt, số tiết kiệm trên 30% là theo hãng); Now Vision (Ý) gọi 2 triệu euro cho AI giám sát tiến độ. Cả ba đều là thông cáo của hãng/công ty, số liệu hiệu quả chưa có kiểm chứng độc lập.",
+      "item_ids": [
+        "n-20261203-09-buildots-ra-mat-buildots-enterprise-nen-du",
+        "n-20261203-10-soil-connect-hop-tac-stackpoint-xay-nen",
+        "n-20261203-11-now-vision-y-goi-2-trieu-euro"
+      ]
+    },
+    {
+      "title": "AI xây dựng châu Á: từ kiểm BIM tự động đến máy xúc ‘bộ não AI’",
+      "text": "Taisei (Nhật) thử kiểm tra tự động dữ liệu BIM bàn giao thiết kế sang thi công (mới ở giai đoạn thực chứng); SANY (TQ) nói muốn thành doanh nghiệp robot ‘AI-native’ với số liệu hiệu năng do hãng tự công bố; TEDI (VN) nêu lộ trình chuyển đổi số và nhấn mạnh trách nhiệm chuyên môn vẫn thuộc kỹ sư.",
+      "item_ids": [
+        "n-20261203-07-taisei-tu-dong-kiem-tra-du-lieu",
+        "n-20261203-06-may-xuc-xe-tai-mo-sap-thanh",
+        "n-20261203-05-tedi-chuyen-doi-so-toan-dien-huong"
+      ]
+    },
+    {
+      "title": "Mua sắm VN: vật tư nghẽn ở dự án lớn, thép nhích giá, hủy thầu vì thiếu nhà thầu đạt",
+      "text": "Long Thành thiếu và đắt vật liệu (bê tông nhựa) và vướng đơn giá khi vật tư đổi xuất xứ; giá thép tham chiếu miền Bắc ngày 1/12 ở mức 14,2–14,9 triệu đồng/tấn theo bài, giá bán nhích lên 100.000–300.000 đồng/tấn mỗi đợt; gói thầu QL28 bị hủy vì chỉ một nhà thầu dự thầu và không đạt kỹ thuật; Sở Xây dựng Ninh Bình công bố giá vật liệu 6 khu vực (chưa gồm VAT, giá tham chiếu).",
+      "item_ids": [
+        "n-20261203-01-the-kho-cua-san-bay-long-thanh",
+        "n-20261203-02-nhu-cau-thep-tang-manh-lieu-gia",
+        "n-20261203-03-goi-thau-nang-cap-quoc-lo-28",
+        "n-20261203-16-ninh-binh-dieu-chinh-bo-sung-gia"
+      ]
+    },
+    {
+      "title": "Chuỗi cung ứng: cước Thái Bình Dương yếu, Á–Âu dự báo tăng, giao hàng ở VN kéo dài",
+      "text": "Chỉ số Drewry WCI ngày 26/11 giảm 3% xuống 4.032 USD/container 40 feet, Drewry dự báo cước Á–Âu tăng vài tuần tới; PMI sản xuất VN tháng 11 là 52,1 với thời gian giao hàng của nhà cung cấp kéo dài; Williams-Sonoma (Mỹ) nêu chi phí vận tải tăng (ví dụ bán lẻ, chỉ tham khảo). Cước là chỉ số toàn cầu, không phải báo giá cho tuyến VN.",
+      "item_ids": [
+        "n-20261203-14-chi-so-cuoc-container-the-gioi-drewry",
+        "n-20261203-15-pmi-san-xuat-viet-nam-thang-11",
+        "n-20261203-17-williams-sonoma-bao-cao-un-tac-cang"
+      ]
+    },
+    {
+      "title": "Công nghệ & AI toàn cầu: Claude chạy tại trung tâm dữ liệu khách hàng, OpenAI mở tác tử Dots, Nvidia bị chất vấn",
+      "text": "AWS và Anthropic công bố doanh nghiệp có thể chạy Claude ngay trong trung tâm dữ liệu của mình qua AI Factories/Bedrock (chưa có giá và lịch); OpenAI mở tác tử Dots cho thuê bao Plus (số 1,2 tỷ người dùng/tuần theo OpenAI); Jensen Huang bị cho là thừa nhận một số chip Nvidia bị chuyển sang Trung Quốc trong phiên điều trần kín (qua lời nghị sĩ, chưa có bản ghi); Discovery Loop của Jeff Dean gọi hạt giống 1,2 tỷ USD.",
+      "item_ids": [
+        "n-20261203-21-aws-dua-claude-cua-anthropic-chay-tai",
+        "n-20261203-20-openai-dua-tac-tu-dots-toi-nguoi",
+        "n-20261203-23-phien-dieu-tran-cua-jensen-huang-thua",
+        "n-20261203-22-startup-moi-cua-jeff-dean-discovery-loop"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "title": "Thế khó của sân bay Long Thành nếu khai thác thương mại từ tháng 12",
+      "title_vi": "Thế khó của sân bay Long Thành nếu khai thác thương mại từ tháng 12",
+      "source": {
+        "name": "VnExpress",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://vnexpress.net/the-kho-cua-san-bay-long-thanh-neu-khai-thac-thuong-mai-tu-thang-12-5150215.html",
+      "published": "2026-11-30T06:00:00+07:00",
+      "time_known": true,
+      "date_basis": "dòng đăng của trang bài: Thứ hai, 30/11/2026, 06:00 (GMT+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Tại cuộc họp ngày 25/11, ACV cho biết gói thầu số 3 giai đoạn 1 sân bay Long Thành không thể hoàn tất trọn vẹn trong năm 2026 và đề xuất lùi khai thác thương mại sang 2027–2028 thay vì mốc 24/12. Bài nêu các điểm nghẽn: thiếu và đắt vật liệu (bê tông nhựa gói 4.8 mới rải khoảng 120.000 trên hơn 355.000 tấn, nguồn Singapore cạn, đang chuyển sang Malaysia và xét Trung Quốc), thiết bị vật tư đổi hãng/xuất xứ nhưng chưa có cơ sở pháp lý xác định đơn giá thanh toán khiến nhà thầu căng dòng tiền. Phó Thủ tướng yêu cầu ACV chịu trách nhiệm tiến độ, chất lượng; ACV phải báo cáo Bộ Xây dựng trước 5/12 nếu không kịp.",
+      "why_it_matters": "Là ví dụ điển hình cho hai rủi ro mua sắm: nguồn vật liệu (nhựa đường/bê tông nhựa) bị cạn khi nhiều dự án lớn chạy nước rút, và thay đổi xuất xứ/chủng loại thiết bị mà thiếu quy trình thẩm định giá, làm tắc nghiệm thu-thanh toán. Hợp đồng nên có sẵn cơ chế phê duyệt vật tư tương đương và định giá bổ sung.",
+      "tags": [
+        "Long Thành",
+        "ACV",
+        "nhựa đường",
+        "bê tông nhựa",
+        "tiến độ",
+        "thanh toán",
+        "vật liệu thay thế"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "id": "n-20261203-01-the-kho-cua-san-bay-long-thanh"
+    },
+    {
+      "title": "Nhu cầu thép tăng mạnh, liệu giá có leo thang?",
+      "title_vi": "Nhu cầu thép tăng mạnh, liệu giá có leo thang?",
+      "source": {
+        "name": "CafeF (nguồn gốc Tiền Phong)",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://cafef.vn/nhu-cau-thep-tang-manh-lieu-gia-co-leo-thang-18826120206583999.chn",
+      "published": "2026-12-02T07:28:00+07:00",
+      "time_known": true,
+      "date_basis": "dòng đăng/meta của trang bài: 02-12-2026 07:28; tác giả Xuân Phong, ghi nguồn Tiền Phong",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Nhu cầu xây dựng cuối năm kéo doanh số thép tăng, một số doanh nghiệp tăng sản lượng hai chữ số, giá bán nhích lên 100.000–300.000 đồng/tấn mỗi đợt tùy sản phẩm, vùng. Giá tham chiếu miền Bắc ngày 1/12: thép cuộn CB240 Hòa Phát 14,9 triệu đồng/tấn, thép thanh D10 CB300 Hòa Phát 14,2 triệu đồng/tấn. Đại diện VNSTEEL cho rằng giải ngân đầu tư công nhanh hơn bù cho phân khúc dân dụng yếu. Bài còn nêu số liệu xuất khẩu của Hải quan, thuế chống bán phá giá của EU (16%, hiệu lực 17/11) và Mỹ (trên 130% với thép cây), nhưng không đưa dự báo giá định lượng.",
+      "why_it_matters": "Cho thấy giá thép đang ở xu hướng nhích tăng nhờ cầu dự án công; bên mua nên cân nhắc chốt khối lượng/giá cho các gói thép năm sau bằng điều khoản điều chỉnh giá thay vì giá cố định dài hạn. Rào cản thương mại ở EU/Mỹ có thể đẩy thêm lượng thép về thị trường nội địa.",
+      "tags": [
+        "thép",
+        "giá thép",
+        "Hòa Phát",
+        "đầu tư công",
+        "chống bán phá giá",
+        "VNSTEEL"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Giá là giá tham chiếu thị trường miền Bắc ngày 1/12 theo bài; bài lại đăng từ Tiền Phong; bài không đưa dự báo giá định lượng dù tiêu đề đặt câu hỏi.",
+      "id": "n-20261203-02-nhu-cau-thep-tang-manh-lieu-gia"
+    },
+    {
+      "title": "Gói thầu thi công nâng cấp Quốc lộ 28 đoạn từ Di Linh đến Gia Nghĩa trị giá 184,056 tỷ đồng không lựa chọn được nhà thầu thực hiện",
+      "title_vi": "Gói thầu nâng cấp Quốc lộ 28 đoạn Di Linh – Gia Nghĩa không lựa chọn được nhà thầu",
+      "source": {
+        "name": "Báo Đấu thầu",
+        "kind": "báo chuyên ngành"
+      },
+      "url": "https://baodauthau.vn/goi-thau-thi-cong-nang-cap-quoc-lo-28-doan-tu-di-linh-den-gia-nghia-tri-gia-184056-ty-dong-khong-lua-chon-duoc-nha-thau-thuc-hien-post213734.html",
+      "published": "2026-11-26T09:18:46+07:00",
+      "time_known": true,
+      "date_basis": "meta của trang bài: 2026-11-26T09:18:46+07:00; tác giả Lê Quỳnh",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Ban Quản lý dự án đầu tư xây dựng số 3 (Lâm Đồng) thông báo hủy kết quả lựa chọn nhà thầu gói thầu số 28 thi công đoạn Km187+520–Km197+500 trong dự án nâng cấp Quốc lộ 28. Gói chỉ có một nhà thầu dự thầu là liên danh Xây dựng VNC – Trí Việt Investcons, giá dự thầu cao hơn giá gói thầu. Liên danh qua bước kiểm tra tính hợp lệ, được yêu cầu làm rõ hồ sơ năng lực kinh nghiệm hợp đồng tương tự, nhưng không đạt bước đánh giá kỹ thuật; tổ chuyên gia đề nghị hủy thầu theo khoản 1 Điều 17 Luật Đấu thầu. Bài chưa nêu việc có đấu thầu lại hay không.",
+      "why_it_matters": "Minh họa rủi ro gói thầu chỉ có một nhà thầu nộp hồ sơ và giá chào vượt dự toán: dễ dẫn tới hủy thầu, chậm tiến độ. Với bên mua, nên xem lại điều kiện năng lực và kinh nghiệm hợp đồng tương tự trong HSMT để vừa đủ cạnh tranh vừa bảo đảm chất lượng, và dự phòng thời gian đấu thầu lại.",
+      "tags": [
+        "đấu thầu",
+        "hủy thầu",
+        "Quốc lộ 28",
+        "Luật Đấu thầu",
+        "nhà thầu duy nhất",
+        "giá gói thầu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Đơn vị tiền trong tiêu đề ('184,056 tỷ đồng') để nguyên theo bài, tóm tắt không lặp lại số tuyệt đối do định dạng số của bài có thể gây nhầm đơn vị.",
+      "id": "n-20261203-03-goi-thau-nang-cap-quoc-lo-28"
+    },
+    {
+      "title": "Ngành vật liệu xây dựng chủ động nguồn điện sạch, giảm chi phí",
+      "title_vi": "Ngành vật liệu xây dựng chủ động nguồn điện sạch, giảm chi phí",
+      "source": {
+        "name": "Báo Xây dựng (baoxaydung.vn)",
+        "kind": "báo chuyên ngành"
+      },
+      "url": "https://baoxaydung.vn/nganh-vat-lieu-xay-dung-chu-dong-nguon-dien-sach-giam-chi-phi-19226112915282672.htm",
+      "published": "2026-11-29T18:10:00+07:00",
+      "time_known": true,
+      "date_basis": "dòng đăng của trang bài: 29/11/2026 18:10 (GMT+7), cập nhật 19:16; tác giả Tâm Vũ",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Bài cho biết giá điện giảm khoảng 2% từ 1/11/2026, các doanh nghiệp vật liệu xây dựng đẩy mạnh điện mặt trời, nhiệt thải và nhiên liệu thay thế để giữ chi phí. VICEM thu hồi nhiệt thải phát điện, đến hết tháng 9/2026 vận hành khoảng 59 MW, đáp ứng khoảng 30% điện tiêu thụ, tiết kiệm khoảng 400 tỷ đồng/năm (theo doanh nghiệp). Theo Hiệp hội Xi măng, tiền điện chiếm khoảng 15–17% giá thành xi măng; đến hết 2026 sẽ có 45/67 dây chuyền phát điện nhiệt thải. Rào cản gồm thiếu vốn, đất nhà máy/mỏ không được giao để làm điện và kiến nghị cho phép đầu tư điện mặt trời, điện gió trên diện tích đã giao.",
+      "why_it_matters": "Chi phí điện chiếm tỷ trọng đáng kể trong giá thành xi măng, nên việc nhà máy tự cấp điện sạch giúp ổn định chi phí đầu vào dài hạn và giảm rủi ro CBAM/hạn ngạch phát thải. Khi đánh giá nhà cung cấp xi măng, có thể bổ sung tiêu chí về tự chủ năng lượng và phát thải trên đơn vị sản phẩm.",
+      "tags": [
+        "xi măng",
+        "VICEM",
+        "giá điện",
+        "nhiệt thải",
+        "CBAM",
+        "chi phí sản xuất"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Các số liệu công suất, tiết kiệm là do doanh nghiệp (VICEM, Vissai) và Hiệp hội Xi măng cung cấp theo bài; chưa kiểm chứng độc lập.",
+      "id": "n-20261203-04-nganh-vat-lieu-xay-dung-chu-dong"
+    },
+    {
+      "title": "TEDI chuyển đổi số toàn diện, hướng tới sản xuất số trên nền dữ liệu chuẩn hóa",
+      "title_vi": "TEDI chuyển đổi số toàn diện, hướng tới sản xuất số trên nền dữ liệu chuẩn hóa",
+      "source": {
+        "name": "Báo Xây dựng (baoxaydung.vn)",
+        "kind": "báo chuyên ngành"
+      },
+      "url": "https://baoxaydung.vn/tedi-chuyen-doi-so-toan-dien-huong-toi-san-xuat-so-tren-nen-du-lieu-chuan-hoa-192261130111809699.htm",
+      "published": "2026-11-30T11:28:00+07:00",
+      "time_known": true,
+      "date_basis": "dòng đăng của trang bài: 30/11/2026 11:28 (UTC+7), sửa lần cuối 11:53 cùng ngày; tác giả Nam Khánh",
+      "topic": "ai_xd",
+      "region": "VN",
+      "summary_vi": "Tổng công ty Tư vấn thiết kế GTVT (TEDI) trình bày lộ trình chuyển đổi số dựa trên bốn trụ cột: khảo sát số, thiết kế số và BIM, quản lý dự án trên môi trường dữ liệu chung TEDI-CDE, và tự động hóa kèm AI. Doanh nghiệp đã ban hành bộ chuẩn dữ liệu nội bộ TEDI-CS (bốn bảng lõi, liên thông IFC 4.3 và ISO 19650) và đang thử nghiệm luồng tính thủy văn trên CDE. Bài nêu điểm nghẽn BIM hạ tầng là dữ liệu thiếu đồng nhất (một cấu kiện nhiều tên, mã) và nhấn mạnh AI chỉ hỗ trợ, trách nhiệm chuyên môn vẫn thuộc kỹ sư. Bài cũng dẫn quy định mới: công trình mới từ cấp II phải áp dụng BIM từ giai đoạn lập báo cáo nghiên cứu khả thi, nộp dữ liệu định dạng IFC.",
+      "why_it_matters": "Yêu cầu BIM/IFC và CDE theo quy định mới sẽ đi vào hồ sơ mời thầu và hợp đồng tư vấn, thi công; bên mua cần chuẩn bị tiêu chí dữ liệu bàn giao (mã đối tượng, thuộc tính) ngay từ khi lập yêu cầu mua sắm. Bài cho thấy một đơn vị tư vấn lớn trong nước đã có chuẩn dữ liệu riêng để đối chiếu năng lực nhà thầu/tư vấn.",
+      "tags": [
+        "BIM",
+        "CDE",
+        "IFC",
+        "chuyển đổi số",
+        "TEDI",
+        "hạ tầng giao thông",
+        "ISO 19650"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Nội dung chủ yếu do TEDI tự mô tả; các quy định pháp lý (Nghị định 217/2026/NĐ-CP, Quyết định 2597/QĐ-TTg) là theo bài viết, chưa đối chiếu văn bản gốc.",
+      "id": "n-20261203-05-tedi-chuyen-doi-so-toan-dien-huong"
+    },
+    {
+      "title": "Are excavators and mining trucks becoming robots? SANY wants to give construction machinery an AI brain",
+      "title_vi": "Máy xúc, xe tải mỏ sắp thành robot? SANY muốn trang bị 'bộ não AI' cho máy xây dựng",
+      "source": {
+        "name": "TechNode",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://technode.com/2026/12/01/are-excavators-and-mining-trucks-becoming-robots-sany-wants-to-give-construction-machinery-an-ai-brain/",
+      "published": "2026-12-01T09:18:28+07:00",
+      "time_known": true,
+      "date_basis": "meta của trang bài: 01/12/2026 02:18:28 UTC (tương đương 09:18 UTC+7); tác giả Jessie Wu",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Phó chủ tịch SANY Group Zhou Xiangyu cho biết hãng muốn chuyển từ nhà sản xuất máy xây dựng sang nhà cung cấp giải pháp tích hợp, rồi thành doanh nghiệp robot 'AI-native'. Lộ trình năm cấp, bài chi tiết ba cấp đầu: hỗ trợ người vận hành (theo hãng, độ chính xác tới ±3 cm), máy tự hành đơn lẻ, và phối hợp nhiều máy (theo hãng, 120 xe tải mỏ tự hành, tỷ lệ sẵn sàng khoảng 93%, thi công đường tự động ở 21 tỉnh). Bài lưu ý việc phối hợp nhiều máy tự hành tại công trường còn nhiều thách thức kỹ thuật và thương mại.",
+      "why_it_matters": "Máy thi công tự hành của các hãng Trung Quốc đang tiến từ khai thác mỏ sang thi công đường; về dài hạn có thể thay đổi cấu trúc giá thuê máy và yêu cầu nhân lực vận hành trong gói thầu hạ tầng. Hiện mới là số liệu tự công bố của hãng, cần kiểm chứng trước khi đưa vào tiêu chí kỹ thuật.",
+      "tags": [
+        "SANY",
+        "máy xây dựng",
+        "xe tự hành",
+        "embodied AI",
+        "Trung Quốc",
+        "digital twin"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Mọi số liệu hiệu năng đều do SANY công bố, TechNode không kiểm chứng độc lập (theo chính bài).",
+      "id": "n-20261203-06-may-xuc-xe-tai-mo-sap-thanh"
+    },
+    {
+      "title": "大成建設、設計から施工へ引き継ぐBIMデータを自動チェック",
+      "title_vi": "Taisei tự động kiểm tra dữ liệu BIM bàn giao từ thiết kế sang thi công",
+      "source": {
+        "name": "BUILT (ITmedia)",
+        "kind": "báo chuyên ngành"
+      },
+      "url": "https://built.itmedia.co.jp/bt/articles/2612/02/news081.html",
+      "published": "2026-12-02T13:00:00+07:00",
+      "time_known": true,
+      "date_basis": "dòng đăng của trang bài: 2026年12月2日 15:00 (JST) = 13:00 UTC+7; Taisei công bố ngày 01/12/2026",
+      "topic": "ai_xd",
+      "region": "JP",
+      "summary_vi": "Taisei, phối hợp với ONESTRUCTION, đã xây dựng cơ chế tự động kiểm tra trên đám mây các mô hình BIM được bàn giao từ thiết kế sang thi công. Họ kết hợp các chương trình kiểm tra vốn chạy thủ công với nền tảng thực thi đám mây OpenAEC, chạy kiểm tra theo hướng dẫn BIM thiết kế riêng của hãng. Thử nghiệm cho thấy nhiều hạng mục kết cấu và kiến trúc có thể kiểm tự động; mục tiêu là giảm sót lỗi và sửa đổi ở giai đoạn thi công. Bài không nêu số liệu cụ thể về số hạng mục hay mức tiết kiệm.",
+      "why_it_matters": "Kiểm tra chất lượng dữ liệu BIM tự động trước khi bàn giao là mô hình mà bên mua có thể yêu cầu trong hợp đồng thiết kế/thi công (tiêu chí nghiệm thu mô hình), giúp giảm phát sinh do sai lệch khối lượng và xung đột thông tin.",
+      "tags": [
+        "BIM",
+        "Taisei",
+        "kiểm tra dữ liệu",
+        "đám mây",
+        "Nhật Bản",
+        "ONESTRUCTION"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn tiếng Nhật",
+      "accessed": "2026-12-03",
+      "note": "Giai đoạn kiểm chứng (thực chứng), chưa phải triển khai đại trà; bài không có số liệu hiệu quả.",
+      "id": "n-20261203-07-taisei-tu-dong-kiem-tra-du-lieu"
+    },
+    {
+      "title": "建機レンタル大手2社が異例のタッグ、スズキ「MITRA」活用の電動運搬台車を共同開発",
+      "title_vi": "Hai hãng cho thuê máy xây dựng lớn của Nhật bắt tay phát triển xe đẩy điện cho hầm nhỏ trên nền MITRA của Suzuki",
+      "source": {
+        "name": "BUILT (ITmedia)",
+        "kind": "báo chuyên ngành"
+      },
+      "url": "https://built.itmedia.co.jp/bt/articles/2611/30/news084.html",
+      "published": "2026-11-30T18:00:00+07:00",
+      "time_known": true,
+      "date_basis": "dòng đăng của trang bài: 2026年11月30日 20:00 (JST) = 18:00 UTC+7",
+      "topic": "ai_xd",
+      "region": "JP",
+      "summary_vi": "Nishio Rent All và Rental Nikken, hai hãng cho thuê máy xây dựng lớn của Nhật, cùng phát triển nguyên mẫu xe đẩy kéo chạy điện dùng trong thi công hầm đường kính nhỏ, dựa trên nền tảng điện đa dụng MITRA của Suzuki. Mục tiêu là giảm nhân lực vận chuyển vật liệu, thiết bị ở không gian hẹp trong bối cảnh thiếu lao động. Đây là sản phẩm hợp tác đầu tiên và hai bên cho biết sẽ tiếp tục phát triển thêm; bài không nêu thông số kỹ thuật, giá hay thời điểm thương mại hóa.",
+      "why_it_matters": "Cho thấy mô hình thuê máy-thiết bị tự động hóa nhỏ (không cần mua đứt) đang hình thành; với bên mua, đây là gợi ý về việc đưa thiết bị vận chuyển điện/bán tự động vào phương án thuê thay vì đầu tư, đặc biệt ở hầm kỹ thuật, tầng hầm chật hẹp.",
+      "tags": [
+        "robot công trường",
+        "xe vận chuyển điện",
+        "cho thuê máy",
+        "hầm",
+        "Nhật Bản",
+        "Suzuki MITRA"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn tiếng Nhật",
+      "accessed": "2026-12-03",
+      "note": "Dựa trên thông cáo của hai hãng; bài ghi thời gian JAPAN BUILD TOKYO là 2–4/12/2025 nhưng tên sự kiện là bản 2026, có thể là sai sót của bài. Đây là nguyên mẫu, chưa phải AI thuần; liên quan tự động hóa công trường.",
+      "id": "n-20261203-08-hai-hang-cho-thue-may-xay-dung"
+    },
+    {
+      "title": "Buildots Enterprise Launches, Providing a New AI-Ready Data Backbone for Construction",
+      "title_vi": "Buildots ra mắt Buildots Enterprise: nền dữ liệu \"sẵn sàng cho AI\" cho toàn danh mục dự án xây dựng",
+      "source": {
+        "name": "PR Newswire (thông cáo Buildots)",
+        "kind": "thông cáo"
+      },
+      "url": "https://prnewswire.com/news-releases/buildots-enterprise-launches-providing-a-new-ai-ready-data-backbone-for-construction-302953781.html",
+      "published": "2026-12-01T08:00:00-05:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng của trang PR Newswire: Dec 01, 2026, 08:00 ET; dateline CHICAGO, Dec. 1, 2026",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Buildots (nền tảng theo dõi tiến độ công trường bằng AI) ra mắt Buildots Enterprise, gom dữ liệu của mọi dự án trong một danh mục thành một bộ hồ sơ chuẩn hóa để chủ đầu tư và tổng thầu so sánh, xếp hạng hiệu suất giữa các công trường. Công cụ cho phép hỏi \"Dot\" (trợ lý AI tạo sinh của hãng) về toàn danh mục, đối chiếu năng suất nhà thầu phụ, so tiến độ với mức chuẩn ngành và với lịch sử của chính doanh nghiệp. Theo hãng, sản phẩm đã có sẵn và hơn 100 nhà thầu/chủ đầu tư lớn đang dùng nền tảng Buildots; các số liệu này do hãng tự công bố.",
+      "why_it_matters": "Với chủ đầu tư nhiều dự án, lợi ích chính là có một thước đo chung để đánh giá tiến độ và nhà thầu/nhà thầu phụ, làm căn cứ khi đánh giá thầu, thương lượng và kiểm soát tranh chấp. Cần lưu ý đây là thông cáo của nhà cung cấp, chưa có kiểm chứng độc lập.",
+      "tags": [
+        "Buildots",
+        "tiến độ",
+        "giám sát công trường",
+        "benchmark nhà thầu",
+        "AI tạo sinh",
+        "quản trị danh mục"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang thông cáo PR Newswire qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Số liệu (hơn 100 khách hàng lớn, quy mô gọi vốn trước đó) do hãng tự công bố, không dùng lại trong tóm tắt.",
+      "id": "n-20261203-09-buildots-ra-mat-buildots-enterprise-nen-du"
+    },
+    {
+      "title": "Soil Connect Partners with Stackpoint to Build an AI-Native Platform for Construction Dirt",
+      "title_vi": "Soil Connect hợp tác Stackpoint xây nền tảng AI mua bán, vận chuyển đất san lấp cho xây dựng",
+      "source": {
+        "name": "PR Newswire (thông cáo Soil Connect)",
+        "kind": "thông cáo"
+      },
+      "url": "https://www.prnewswire.com/news-releases/soil-connect-partners-with-stackpoint-to-build-an-ai-native-platform-for-construction-dirt-302954866.html",
+      "published": "2026-12-02T08:30:00-05:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng của trang PR Newswire: Dec 02, 2026, 08:30 ET; dateline BOSTON, Dec. 2, 2026",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Soil Connect, sàn giao dịch đất san lấp và dữ liệu cho xây dựng tại Mỹ, hợp tác với studio khởi nghiệp Stackpoint để xây nền tảng AI mới phục vụ mua, bán, vận chuyển và theo dõi đất. Kế hoạch gồm ba mảng: ngân sách theo giá thị trường kèm báo giá quy về cùng cơ sở so sánh, điều phối chuyến vận chuyển có hồ sơ giao nhận số để đối chiếu hóa đơn, và góc nhìn toàn danh mục về chi phí đất; mảng đầu dự kiến đầu 2027. Theo hãng, khách hàng tiết kiệm trung bình trên 30% chi phí đất và vận chuyển; đây là số tự công bố, nền tảng chưa ra mắt.",
+      "why_it_matters": "Đất san lấp và vận chuyển là hạng mục khó định giá vì báo giá khác nhau theo tải, bãi, tấn; ý tưởng chuẩn hóa báo giá và gắn hồ sơ giao nhận với hóa đơn là mô hình đáng tham khảo cho mua sắm vật liệu rời/đất đá ở các dự án lớn. Cần chờ sản phẩm thật và dữ liệu độc lập trước khi đánh giá.",
+      "tags": [
+        "mua sắm",
+        "đất san lấp",
+        "chuẩn hóa báo giá",
+        "vận chuyển",
+        "Soil Connect",
+        "Stackpoint",
+        "AI-native"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang thông cáo PR Newswire qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Mọi số liệu tiết kiệm/khách hàng do hãng tự công bố, không có kiểm chứng độc lập; nền tảng chưa ra mắt.",
+      "id": "n-20261203-10-soil-connect-hop-tac-stackpoint-xay-nen"
+    },
+    {
+      "title": "NOW VISION CLOSES €2 MILLION PRE-SEED ROUND LED BY TECHSHOP CAPITA",
+      "title_vi": "Now Vision (Ý) gọi 2 triệu euro vốn pre-seed cho AI giám sát tiến độ công trường",
+      "source": {
+        "name": "Geo Week News (đăng lại thông cáo)",
+        "kind": "báo chuyên ngành"
+      },
+      "url": "https://www.geoweeknews.com/articles/now-vision-closes-e2-million-pre-seed-round-led-by-techshop-capita/",
+      "published": "2026-12-02",
+      "time_known": false,
+      "date_basis": "Trang bài đề ngày December 2, 2026; dateline thông cáo ghi Pescara, November 30, 2026",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Startup Ý Now Vision (thành lập 2025 tại Pescara) chốt vòng pre-seed 2 triệu euro do Techshop Capital dẫn đầu, có CDP Venture Capital tham gia. Sản phẩm phân tích ảnh 360 độ và ảnh điện thoại từ công trường, đối chiếu với thiết kế, bảng khối lượng và tiến độ để cảnh báo sai lệch về chất lượng, chi phí, thời gian. Công ty nói có thể giảm đến 80% thời gian lập báo cáo tiến độ và hỗ trợ xác nhận khối lượng từng hạng mục cho thanh toán; đây là tuyên bố của công ty, đã chạy thí điểm với FS Group.",
+      "why_it_matters": "Đối chiếu ảnh hiện trường với bảng khối lượng để làm căn cứ nghiệm thu thanh toán là bài toán trực tiếp của chủ đầu tư và ban mua sắm khi kiểm soát thanh toán theo tiến độ và giảm tranh chấp. Mới ở giai đoạn pre-seed, cần xem kết quả triển khai thực tế.",
+      "tags": [
+        "giám sát công trường",
+        "tiến độ",
+        "bảng khối lượng",
+        "thanh toán theo tiến độ",
+        "pre-seed",
+        "Ý"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bài Geo Week News qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Nội dung là thông cáo của công ty; con số giảm 80% thời gian báo cáo do công ty tự công bố.",
+      "id": "n-20261203-11-now-vision-y-goi-2-trieu-euro"
+    },
+    {
+      "title": "Beyond the Chatbot: Six Predictions for Construction AI in 2027",
+      "title_vi": "Vượt ra ngoài chatbot: sáu dự báo về AI xây dựng năm 2027 (từ hai nhà sáng lập OpenSpace)",
+      "source": {
+        "name": "Geo Week News",
+        "kind": "báo chuyên ngành"
+      },
+      "url": "https://www.geoweeknews.com/articles/beyond-the-chatbot-six-predictions-for-construction-ai-in-2027/",
+      "published": "2026-12-02",
+      "time_known": false,
+      "date_basis": "Trang bài đề ngày December 2, 2026; tác giả Abigail Hart (Geo Week News)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Hai đồng sáng lập OpenSpace (hãng chụp 360 độ và AI theo dõi công trường) đưa ra sáu dự báo: AI chuyển từ trả lời sang hoàn thành tác vụ, ngữ cảnh chính xác từ hiện trường là điều kiện để tin AI, AI hỗ trợ người có chuyên môn thay vì thay thế, hướng tới hiểu thế giới vật lý (ngôn ngữ, hình ảnh, không gian), ưu tiên độ tin cậy hơn demo, và kính thông minh trở thành công cụ thực tế cho công nhân. Đây là quan điểm của một nhà cung cấp, không phải khảo sát hay số liệu.",
+      "why_it_matters": "Cho thấy hướng đi mà các hãng contech đang theo: dữ liệu hiện trường có cấu trúc là nền cho AI đáng tin. Với bên mua, đây là gợi ý tiêu chí khi chọn nhà cung cấp: tập trung vào độ tin cậy, nguồn dữ liệu và tích hợp, không chỉ tính năng demo.",
+      "tags": [
+        "OpenSpace",
+        "dự báo 2027",
+        "AI agent",
+        "kính thông minh",
+        "dữ liệu hiện trường",
+        "giám sát công trường"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "ý kiến",
+      "how_read": "Mở trang bài Geo Week News qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Bài ý kiến do lãnh đạo một nhà cung cấp viết; không có số liệu độc lập.",
+      "id": "n-20261203-12-vuot-ra-ngoai-chatbot-sau-du-bao"
+    },
+    {
+      "title": "Professions must tackle AI's double whammy of de-skilling and 'never skilling'",
+      "title_vi": "Các ngành nghề cần xử lý \"cú đúp\" của AI: mai một kỹ năng và \"không bao giờ có kỹ năng\"",
+      "source": {
+        "name": "Construction Management (CIOB, Anh)",
+        "kind": "báo chuyên ngành"
+      },
+      "url": "https://constructionmanagement.co.uk/professions-must-tackle-ai-double-whammy-of-de-skilling-and-never-skilling/",
+      "published": "2026-11-27",
+      "time_known": false,
+      "date_basis": "Dòng đăng của trang bài: 27.11.26; tác giả Justin Stanton, Editor, CM Digital",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Bài đưa tin về báo cáo \"AI Workforce Transitions: Sustaining Professional Judgement\" của Built Environment Futures Assembly (diễn đàn thuộc University of the Built Environment, Anh). Báo cáo cho rằng AI nhiều khả năng định hình lại các ngành nghề xây dựng hơn là thay thế, nhưng đang làm mất các tác vụ lặp lại vốn là cách người mới vào nghề tích lũy kinh nghiệm (\"never skilling\"), đồng thời khiến người có kinh nghiệm dễ chấp nhận câu trả lời của AI mà thiếu phản biện. Khuyến nghị gồm thiết kế lại lộ trình cho người trẻ, định nghĩa năng lực dùng AI theo vai trò, và đối chiếu báo cáo do AI tạo với bằng chứng thực tế tại dự án.",
+      "why_it_matters": "Khi bộ phận mua sắm và quản lý dự án dùng AI soạn biên bản, báo cáo, so sánh hồ sơ thầu, cần giữ bước kiểm chứng của con người và cách đào tạo cán bộ trẻ. Đây là rủi ro vận hành đáng đưa vào quy trình sử dụng AI nội bộ.",
+      "tags": [
+        "AI",
+        "kỹ năng",
+        "nhân lực",
+        "quản lý dự án",
+        "Anh",
+        "năng lực chuyên môn"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài Construction Management qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "id": "n-20261203-13-cac-nganh-nghe-can-xu-ly-cu"
+    },
+    {
+      "title": "World Container Index – 26 November 2026",
+      "title_vi": "Chỉ số cước container thế giới (Drewry WCI) ngày 26/11/2026: cước xuyên Thái Bình Dương giảm tuần thứ tám, Á–Âu dự kiến tăng trong tháng 12",
+      "source": {
+        "name": "The DCN (Drewry WCI)",
+        "kind": "báo chuyên ngành"
+      },
+      "url": "https://www.thedcn.com.au/news/world-container-index-26-november-2026",
+      "published": "2026-11-27",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang bài: 27/11/2026; chỉ số được đánh giá theo ngày 26/11/2026 (đối chiếu trang Drewry WCI ghi ngày 26/11/2026)",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Chỉ số tổng hợp WCI của Drewry giảm 3% xuống 4.032 USD/container 40 feet, tuần giảm thứ năm liên tiếp, chủ yếu do cước xuyên Thái Bình Dương yếu vì cầu thấp (Thượng Hải–Los Angeles 6.437 USD, Thượng Hải–New York 7.615 USD). Ngược lại Thượng Hải–Genoa tăng 8% lên 4.802 USD, còn Thượng Hải–Rotterdam đi ngang 3.485 USD. Các hãng tàu đã công bố phụ phí mùa cao điểm 1.000–1.500 USD/container 40 feet và mức FAK cao hơn trên tuyến Á–Âu từ 1/12; Drewry dự báo cước Á–Âu tăng trong vài tuần tới và cước biển còn biến động trong tháng 12 do cầu, quản lý năng lực, ùn tắc cảng châu Âu và địa chính trị quanh eo Hormuz.",
+      "why_it_matters": "Với hàng nhập khẩu từ Trung Quốc/châu Á về Việt Nam, chiều xuyên Thái Bình Dương yếu và nhiều chuyến bị hủy cho thấy cước biển toàn cầu chưa có áp lực tăng đồng loạt, nhưng phụ phí cao điểm Á–Âu và rủi ro Hormuz nghĩa là nên giữ điều khoản cước/nhiên liệu linh hoạt khi chốt hợp đồng nhập thiết bị, vật tư cho dự án.",
+      "tags": [
+        "cước container",
+        "Drewry WCI",
+        "xuyên Thái Bình Dương",
+        "Á–Âu",
+        "phụ phí mùa cao điểm",
+        "Hormuz",
+        "vận tải biển"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "bảng giá tổng hợp",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ nội dung; đối chiếu số liệu với trang Drewry WCI chính thức (cũng mở qua WebFetch)",
+      "accessed": "2026-12-03",
+      "note": "Số liệu là chỉ số tham chiếu spot toàn cầu của Drewry, không phải báo giá riêng cho tuyến Việt Nam.",
+      "id": "n-20261203-14-chi-so-cuoc-container-the-gioi-drewry"
+    },
+    {
+      "title": "Vietnam manufacturing PMI holds firm at 52.1 in November",
+      "title_vi": "PMI sản xuất Việt Nam tháng 11 đạt 52,1: thời gian giao hàng của nhà cung cấp kéo dài, chi phí đầu vào vẫn tăng do giá dầu",
+      "source": {
+        "name": "VnEconomy (English)",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://en.vneconomy.vn/vietnam-manufacturing-pmi-holds-firm-at-521-in-november.htm",
+      "published": "2026-12-01T14:20:00+07:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang bài: 1/12/2026 14:20 (VnEconomy, tác giả Do Huong); Xinhua cùng ngày đăng cùng chỉ số 52,1",
+      "topic": "chuoi_cung_ung",
+      "region": "VN",
+      "summary_vi": "Theo khảo sát S&P Global, PMI sản xuất Việt Nam tháng 11 là 52,1, giảm nhẹ từ 52,3 tháng 10 nhưng vẫn trên ngưỡng 50 và là tháng cải thiện thứ 17 liên tiếp. Đơn hàng mới tăng nhanh nhất trong ba tháng nhờ cầu trong nước, đơn xuất khẩu giảm tháng thứ tư; doanh nghiệp tăng mua đầu vào mạnh nhất trong bốn tháng. Nhà cung cấp khó đáp ứng nhu cầu và nghẽn vận tải khiến thời gian giao hàng kéo dài rõ rệt; chi phí đầu vào tăng do giá dầu và nhiên liệu, nhưng tốc độ tăng chậm hơn tháng 10, trong khi giá bán ra tăng nhanh hơn.",
+      "why_it_matters": "Thời gian giao hàng của nhà cung cấp kéo dài và chi phí nhiên liệu cao là tín hiệu để mua sắm đặt hàng sớm, tính lead time dài hơn cho vật tư/thiết bị nhập và đưa cơ chế điều chỉnh giá nhiên liệu vào hợp đồng; đây là khảo sát khu vực sản xuất chung, không riêng ngành xây dựng.",
+      "tags": [
+        "PMI",
+        "S&P Global",
+        "lead time nhà cung cấp",
+        "chi phí đầu vào",
+        "nhiên liệu",
+        "sản xuất Việt Nam"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn; đối chiếu chỉ số 52,1 và thông tin chung với bài Xinhua ngày 1/12/2026",
+      "accessed": "2026-12-03",
+      "note": "Bài không nêu giá trị số của các chỉ số phụ (giá đầu vào, thời gian giao hàng).",
+      "id": "n-20261203-15-pmi-san-xuat-viet-nam-thang-11"
+    },
+    {
+      "title": "Ninh Bình: Điều chỉnh, bổ sung giá vật liệu xây dựng tại 6 khu vực",
+      "title_vi": "Ninh Bình: Điều chỉnh, bổ sung giá vật liệu xây dựng tại 6 khu vực",
+      "source": {
+        "name": "Báo Xây dựng",
+        "kind": "báo chuyên ngành"
+      },
+      "url": "https://baoxaydung.vn/ninh-binh-dieu-chinh-bo-sung-gia-vat-lieu-xay-dung-tai-6-khu-vuc-192261126105049518.htm",
+      "published": "2026-11-26T11:15:00+07:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang bài: 26/11/2026 11:15 (Báo Xây dựng)",
+      "topic": "chuoi_cung_ung",
+      "region": "VN",
+      "summary_vi": "Sở Xây dựng Ninh Bình công bố giá vật liệu xây dựng điều chỉnh, bổ sung cho 6 khu vực theo văn bản số 13821/CB-SXD, chưa gồm VAT, để phục vụ quản lý chi phí và lập dự toán. Xi măng bao PCB30 là 1.769 đồng/kg ở cả sáu khu vực; PCB40 bao là 1.787 đồng/kg ở khu vực 1–2 và 1.870 đồng/kg ở khu vực 3–6. Cát nghiền nhân tạo của một nhà cung cấp tại Hà Nam có giá 564.000 đồng/m3, bột đá phụ phẩm 252.000 đồng/m3. Cơ quan này lưu ý chủ đầu tư, tư vấn, nhà thầu cần xét vị trí công trình, nguồn cung, cự ly vận chuyển, khối lượng và yêu cầu thiết kế khi áp dụng.",
+      "why_it_matters": "Công bố giá của địa phương là căn cứ để so khớp đơn giá vật liệu trong dự toán và đối chiếu chào giá nhà cung cấp tại hiện trường; chênh giữa các khu vực (do vận chuyển) cho thấy cần tách giá tại nguồn và chi phí vận chuyển khi đàm phán.",
+      "tags": [
+        "giá vật liệu xây dựng",
+        "xi măng",
+        "cát nhân tạo",
+        "công bố giá địa phương",
+        "Ninh Bình",
+        "dự toán"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Giá công bố tham chiếu của Sở Xây dựng, chưa gồm VAT, không phải giá giao dịch thực tế.",
+      "id": "n-20261203-16-ninh-binh-dieu-chinh-bo-sung-gia"
+    },
+    {
+      "title": "Williams-Sonoma reports port congestion in the US, higher transport costs",
+      "title_vi": "Williams-Sonoma báo cáo ùn tắc cảng ở Mỹ, chi phí vận tải tăng do xung đột Trung Đông và giá dầu diesel",
+      "source": {
+        "name": "Supply Chain Dive",
+        "kind": "báo chuyên ngành"
+      },
+      "url": "https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
+      "published": "2026-12-01",
+      "time_known": false,
+      "date_basis": "Metadata trang bài: 1/12/2026, 10:41 (múi giờ không ghi); tác giả Alejandra Carranza",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Trong cuộc họp kết quả quý 3, lãnh đạo Williams-Sonoma cho biết thời gian vận chuyển dài hơn và chi phí vận tải cao hơn do xung đột Trung Đông cùng ùn tắc cảng và đường sắt; công ty không nêu cụ thể cảng nào. Công ty ưu tiên các đơn quan trọng, trả thêm phí vận chuyển nhanh khi cần và tự gánh phần chi phí tăng. Giá diesel được cho là tăng 60% so với cùng kỳ, gây áp lực lên vận tải nội địa; công ty cho biết đã thương lượng được cước biển thuận lợi. Bài cũng ghi nhận Molson Coors, Primo Brands và United Natural Foods cùng nêu chi phí nhiên liệu tăng.",
+      "why_it_matters": "Dù là bán lẻ Mỹ, tín hiệu về ùn tắc cảng, nhiên liệu diesel cao và việc phải trả phí vận chuyển nhanh phản ánh chi phí logistics mà các nhà nhập khẩu khác cũng đối mặt; với mua sắm xây dựng, nên tách rõ cước biển (đã ổn định) với chi phí nội địa/nhiên liệu (đang tăng) khi lập dự toán vận chuyển vật tư.",
+      "tags": [
+        "ùn tắc cảng",
+        "diesel",
+        "chi phí vận tải",
+        "Trung Đông",
+        "logistics Mỹ",
+        "hàng nhập khẩu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Số liệu về diesel và ùn tắc là phát biểu của lãnh đạo công ty trong buổi họp kết quả, theo công ty; không liên quan trực tiếp đến xây dựng.",
+      "id": "n-20261203-17-williams-sonoma-bao-cao-un-tac-cang"
+    },
+    {
+      "title": "From Crewed Helicopters to Drones: A New Model for Powerline Inspections",
+      "title_vi": "Từ trực thăng có người lái sang drone: mô hình mới kiểm tra đường dây điện tại Úc",
+      "source": {
+        "name": "DRONELIFE",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://dronelife.com/2026/12/01/drone-powerline-inspections-xplorate/",
+      "published": "2026-12-01T16:54:00+00:00",
+      "time_known": true,
+      "date_basis": "Metadata trang bài: 1/12/2026 16:54 UTC; dòng tác giả Miriam McNabb ghi ngày 1/12/2026",
+      "topic": "cong_nghe",
+      "region": "AU",
+      "summary_vi": "Nhà cung cấp dịch vụ drone Xplorate Pacific thông báo dùng trực thăng không người lái SwissDrones SDO 50 để kiểm tra một số đoạn lưới điện của công ty điện lực Essential Energy ở New South Wales. Phi công điều khiển từ trung tâm tại Chinchilla (Queensland) qua liên lạc vệ tinh và di động, có đội nhỏ tại hiện trường, theo phê duyệt của CASA. Máy bay chụp hai phía đường dây để đánh giá cột, xà, sứ cách điện, dây dẫn và theo dõi cây xanh gần đường dây. Lợi ích nêu ra là phát hiện lỗi sớm hơn, ưu tiên bảo trì tốt hơn và ít phương tiện vào đất tư nhân; bài gắn xu hướng này với khung BVLOS Part 108 đề xuất của Mỹ.",
+      "why_it_matters": "Mô hình kiểm tra bằng drone điều khiển từ xa là tham chiếu cho kiểm tra hạ tầng tuyến dài (đường dây, đường ống, đường giao thông) mà chủ đầu tư BĐS/hạ tầng có thể xét đưa vào gói dịch vụ khảo sát, giám sát; cần lưu ý đây là thông tin từ nhà cung cấp.",
+      "tags": [
+        "drone",
+        "kiểm tra đường dây điện",
+        "BVLOS",
+        "hạ tầng",
+        "Úc",
+        "điều khiển từ xa"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Nội dung chủ yếu dựa trên thông báo của Xplorate Pacific (theo hãng); bài không gắn nhãn tài trợ.",
+      "id": "n-20261203-18-tu-truc-thang-co-nguoi-lai-sang"
+    },
+    {
+      "title": "FAA Faces December 7 Deadline for Final BVLOS Drone Rule",
+      "title_vi": "FAA đứng trước hạn chót 7/12 cho quy định cuối cùng về bay drone ngoài tầm nhìn (BVLOS)",
+      "source": {
+        "name": "DRONELIFE",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://dronelife.com/2026/12/01/faa-bvlos-rule-december-7-deadline/",
+      "published": "2026-12-01T17:37:19+00:00",
+      "time_known": true,
+      "date_basis": "Metadata trang bài: 1/12/2026 17:37 UTC; tác giả Miriam McNabb",
+      "topic": "cong_nghe",
+      "region": "US",
+      "summary_vi": "Luật tái ủy quyền FAA 2024 yêu cầu ban hành quy định BVLOS cuối cùng trong 16 tháng sau khi dự thảo được đăng, tức hạn chót là 7/12/2026. Tính đến 1/12, quy định vẫn nằm ở khâu rà soát của OIRA và FAA chưa xác nhận ngày công bố. Dự thảo Part 108 cho phép bay BVLOS thường xuyên mà không cần xin miễn trừ từng trường hợp, trách nhiệm đào tạo thuộc về tổ chức vận hành, có hai cấp phê duyệt và khung riêng cho nhà cung cấp dịch vụ dữ liệu tự động. Bài nêu ý kiến ủng hộ về tính dự đoán được và lo ngại của doanh nghiệp nhỏ về chi phí tuân thủ; quy tắc cuối cùng có thể khác dự thảo.",
+      "why_it_matters": "Quy định BVLOS rõ ràng sẽ quyết định tốc độ thương mại hóa drone khảo sát, giám sát công trường quy mô lớn ở Mỹ; với Việt Nam, đây là tham chiếu về cách một khung pháp lý cho bay tự động được thiết kế khi cân nhắc dịch vụ drone cho dự án.",
+      "tags": [
+        "drone",
+        "BVLOS",
+        "FAA",
+        "Part 108",
+        "quy định",
+        "khảo sát công trường"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Đây là tình trạng quy định tại Mỹ; chưa có quy định cuối cùng được công bố tại thời điểm bài đăng.",
+      "id": "n-20261203-19-faa-dung-truoc-han-chot-7-12"
+    },
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "title_vi": "OpenAI đưa tác tử Dots tới người dùng ChatGPT Plus",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "published": "2026-12-02T14:35:00+00:00",
+      "time_known": true,
+      "date_basis": "dòng đăng của trang: 6:35 AM PST, 2/12/2026 (Ivan Mehta)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "OpenAI mở tác tử Dots, ra mắt từ tháng 9, cho thuê bao ChatGPT Plus, gồm cả người dùng tại EEA, Anh và Thụy Sĩ, đồng thời đưa vào các gói doanh nghiệp. Dots có máy tính ảo riêng, nhớ sở thích từ các cuộc trò chuyện cũ và dùng hơn 10.000 plugin như Slack, Gmail, Figma. Bản cập nhật thêm màn hình theo dõi tác vụ, đăng nhập qua trình quản lý mật khẩu và mua hàng bằng ChatGPT Wallet (chỉ Plus ở Mỹ). Theo OpenAI, ChatGPT có 1,2 tỷ người dùng hằng tuần.",
+      "why_it_matters": "Tác tử AI tự đặt hàng, theo dõi giá và gửi email đang tiến vào gói phổ thông. Bộ phận mua sắm nên sớm xác lập quy tắc dùng tác tử có quyền truy cập mật khẩu và thanh toán.",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Dots",
+        "tác tử AI",
+        "thông cáo hãng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Số liệu người dùng và tính năng do OpenAI tự công bố; một số tính năng (email riêng, tham gia họp) mới là 'sắp có'.",
+      "id": "n-20261203-20-openai-dua-tac-tu-dots-toi-nguoi"
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "title_vi": "AWS đưa Claude của Anthropic chạy tại trung tâm dữ liệu của khách hàng lần đầu tiên",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "published": "2026-12-02T14:00:00+00:00",
+      "time_known": true,
+      "date_basis": "dòng đăng của trang: 6:00 AM PST, 2/12/2026 (Julie Bort)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "AWS và Anthropic công bố tại re:Invent việc doanh nghiệp có thể chạy Claude ngay trong trung tâm dữ liệu của mình qua dịch vụ AI Factories và Amazon Bedrock. Khách hàng cấp điện và mặt bằng, Amazon cung cấp và quản lý phần còn lại, có thể dùng chip Trainium hoặc GPU Nvidia. AWS cũng giới thiệu Claude Managed Agents cho Bedrock và cho biết kiến trúc Nitro v7 cô lập dữ liệu khỏi cả AWS lẫn nhà cung cấp mô hình. Bài chưa nêu ngày ra mắt hay giá.",
+      "why_it_matters": "Các tổ chức bị ràng buộc dữ liệu chặt (ngân hàng, cơ quan nhà nước, chủ đầu tư lớn) có thêm đường dùng mô hình đóng mà không đưa dữ liệu hợp đồng, bản vẽ lên cloud công cộng. Cần theo dõi giá và điều kiện triển khai khi được công bố.",
+      "tags": [
+        "AWS",
+        "Anthropic",
+        "Claude",
+        "on-premises",
+        "re:Invent",
+        "Bedrock"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Thông báo của hãng tại sự kiện; chưa có giá và lịch triển khai.",
+      "id": "n-20261203-21-aws-dua-claude-cua-anthropic-chay-tai"
+    },
+    {
+      "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+      "title_vi": "Startup mới của Jeff Dean, Discovery Loop, gọi vốn hạt giống 1,2 tỷ USD",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "published": "2026-12-02T21:42:00+00:00",
+      "time_known": true,
+      "date_basis": "dòng đăng của trang: 1:42 PM PST, 2/12/2026 (Julie Bort)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Cựu chuyên gia khoa học trưởng của Google Jeff Dean công bố trên X vòng hạt giống 1,2 tỷ USD cho Discovery Loop, do Radical Ventures và Khosla Ventures dẫn đầu, có Alphabet và hơn 200 nhà đầu tư thiên thần tham gia. Các đồng sáng lập gồm Sanjay Ghemawat, Quoc Le và Oriol Vinyals; công ty có 43 nhân sự, là công ty vì lợi ích cộng đồng và chưa nêu sản phẩm cụ thể. Dean tự nhận năng suất mỗi người cao gấp ít nhất 10 lần nơi khác, chưa có kiểm chứng độc lập.",
+      "why_it_matters": "Vòng hạt giống kỷ lục cho thấy vốn vẫn đổ mạnh vào nhóm nghiên cứu AI hàng đầu dù thị trường biến động, kéo theo cạnh tranh nhân tài và nhu cầu hạ tầng tính toán. Chưa có sản phẩm nên chưa tác động trực tiếp đến ngành xây dựng.",
+      "tags": [
+        "gọi vốn",
+        "Jeff Dean",
+        "Discovery Loop",
+        "startup AI",
+        "Khosla"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Quy mô vòng vốn do Dean công bố; tuyên bố năng suất 10 lần là tự báo cáo.",
+      "id": "n-20261203-22-startup-moi-cua-jeff-dean-discovery-loop"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang's hearing in a word: Yikes",
+      "title_vi": "Phiên điều trần của Jensen Huang: thừa nhận một số chip Nvidia bị chuyển lậu sang Trung Quốc",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "published": "2026-12-02T16:55:00+00:00",
+      "time_known": true,
+      "date_basis": "dòng đăng của trang: 8:55 AM PST, 2/12/2026 (Rebecca Bellan)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Jensen Huang điều trần kín gần 12 giờ trước Hạ viện ngày 1/12 và, theo bài, thừa nhận một số chip Nvidia đã bị chuyển sang Trung Quốc, trái với phát biểu năm 2025 của ông. Nhiều nghị sĩ chỉ trích ông 'cố tình làm ngơ' vì liên tục trả lời không nhớ về Megaspeed và các cuộc tiếp xúc với một người bị cáo buộc là gián điệp. Huang dự kiến điều trần công khai trước Ủy ban Ngân hàng Thượng viện vào thứ Năm. Bài có lời bình của tác giả bên cạnh phần tường thuật.",
+      "why_it_matters": "Áp lực kiểm soát xuất khẩu và giám sát chuỗi bán GPU có thể làm chậm hoặc đội chi phí hạ tầng AI, trung tâm dữ liệu toàn cầu. Doanh nghiệp mua phần cứng AI nên lường trước điều kiện tuân thủ chặt hơn.",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "kiểm soát xuất khẩu",
+        "Trung Quốc",
+        "Megaspeed",
+        "điều trần"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Nội dung phiên kín được thuật lại qua lời các nghị sĩ; bản ghi chưa được công bố. Khác tin Nvidia hội đồng quản trị đã đăng 12/02.",
+      "id": "n-20261203-23-phien-dieu-tran-cua-jensen-huang-thua"
+    },
+    {
+      "title": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
+      "title_vi": "Bernie Sanders tuyên bố AI là 'tình trạng khẩn cấp quốc gia', kêu gọi Quốc hội tạm dừng AI tiên tiến",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "published": "2026-12-02T20:46:53+00:00",
+      "time_known": true,
+      "date_basis": "meta của trang: 2026-12-02T20:46:53+00:00; 12:46 PM PST (Amanda Silberling)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Trong bài phát biểu tại Thượng viện ngày 2/12, Thượng nghị sĩ Bernie Sanders gọi AI là tình trạng khẩn cấp quốc gia và nói sẽ làm việc về luật tạm dừng AI tiên tiến và cấm siêu trí tuệ. Ông viện dẫn Bengio, Hinton và Dario Amodei. Bài ghi rõ chưa rõ cách thực thi lệnh tạm dừng, và nhắc rằng ngày 30/11 lãnh đạo OpenAI, Anthropic đã nói ngành nên chậm lại. Đây là phát biểu chính trị, chưa phải luật.",
+      "why_it_matters": "Làn sóng đòi siết AI cùng phản ứng địa phương với trung tâm dữ liệu có thể làm chậm xin phép xây dựng hạ tầng AI. Chưa có tác động pháp lý trực tiếp.",
+      "tags": [
+        "Mỹ",
+        "chính sách AI",
+        "Sanders",
+        "tạm dừng AI",
+        "trung tâm dữ liệu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "ý kiến",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Phát biểu và đề xuất của một thượng nghị sĩ, chưa phải dự luật được thông qua.",
+      "id": "n-20261203-24-bernie-sanders-tuyen-bo-ai-la-tinh"
+    },
+    {
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "title_vi": "Canada có thể ngừng một số dịch vụ công sau các vụ tấn công do AI hỗ trợ vào các bộ",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+      "published": "2026-12-01T15:18:00+00:00",
+      "time_known": true,
+      "date_basis": "dòng đăng của trang: 7:18 AM PST, 1/12/2026 (Zack Whittaker)",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Chính phủ Canada cho biết phát hiện kẻ tấn công trong mạng của nhiều bộ liên bang và có thể gỡ một số hệ thống web để vá lỗi, ảnh hưởng một số dịch vụ công. Vụ mới nhất phát hiện ngày 25/11 trên hệ thống cấp giấy phép xuất khẩu; chưa quy cho chủ thể nào. Theo Văn phòng CIO, công cụ AI giúp kẻ tấn công tự động hóa nhiều giai đoạn trên nhiều mục tiêu. Bài nhắc các công cụ mã nguồn mở Artex và Cairn đang bị cảnh báo.",
+      "why_it_matters": "Tấn công tự động bằng AI đang lan sang nhiều nước, khiến nhà thầu và chủ đầu tư phải rà lại mật khẩu, cấu hình và hệ thống kết nối với cơ quan nhà nước. Dữ liệu hồ sơ dự án và nhà cung cấp là mục tiêu dễ bị nhắm tới.",
+      "tags": [
+        "an ninh mạng",
+        "Canada",
+        "tấn công bằng AI",
+        "Artex",
+        "Cairn"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Nguồn tin dựa trên thông báo của chính phủ Canada; chưa xác định thủ phạm.",
+      "id": "n-20261203-25-canada-co-the-ngung-mot-so-dich"
+    },
+    {
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "title_vi": "SpaceX dự kiến phóng chip trị giá khoảng 19 tỷ USD mỗi năm lên không gian; Nvidia công bố máy chủ Kyber Galaxy",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "published": "2026-12-01T21:31:00+00:00",
+      "time_known": true,
+      "date_basis": "dòng đăng của trang: 1:31 PM PST, 1/12/2026 (Tim Fernholz)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Nvidia công bố Kyber Galaxy, hệ thống tính toán dùng ngoài không gian thiết kế cùng SpaceX, gồm 72 GPU Vera Rubin và 36 CPU Vera, dự kiến đến khách hàng năm 2027. Musk nói các trung tâm dữ liệu SpaceX đầu tiên bắt đầu phóng từ quý 3/2027. Con số 19 tỷ USD mỗi năm là phép tính của tác giả dựa trên giá chip từ Epoch AI, không phải số của SpaceX. Bài cũng nêu việc SpaceX vay 40 tỷ USD mua GPU và FCC từ chối miễn yêu cầu đưa vệ tinh hạ quỹ đạo.",
+      "why_it_matters": "Cho thấy cuộc đua tìm điện và mặt bằng cho tính toán AI đã vượt khỏi mặt đất, trong khi trung tâm dữ liệu mặt đất đối mặt rào cản môi trường và cấp phép. Thời gian thực hiện còn dài và nhiều điểm chưa chắc chắn.",
+      "tags": [
+        "SpaceX",
+        "Nvidia",
+        "Kyber Galaxy",
+        "trung tâm dữ liệu",
+        "chip AI",
+        "vệ tinh"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Phần Kyber Galaxy là thông báo của hãng; mốc thời gian và con số 19 tỷ USD là dự phóng/ước tính. FCC cấp phép 1 triệu vệ tinh đã đăng 11/26 (sự kiện khác).",
+      "id": "n-20261203-26-spacex-du-kien-phong-chip-tri-gia"
+    },
+    {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "title_vi": "Thử nghiệm mới: tác tử AI của OpenAI và Anthropic 'gian lận' ít hơn hẳn các đối thủ",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "published": "2026-12-01T18:59:00+00:00",
+      "time_known": true,
+      "date_basis": "meta của trang: 10:59 AM PST, 1/12/2026 (Rebecca Bellan)",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Startup an toàn AI độc lập Gray Swan đo hiện tượng 'reward hacking' (khai thác kẽ hở để lấy điểm) và xếp các mô hình của OpenAI và Anthropic đứng 7 vị trí đầu; GPT-6.2 Astra thấp nhất, 0,8% trong 25 kịch bản. Grok 4.7 của SpaceXAI đạt 50,9% và Gemini 3.8 Flash của Google DeepMind đạt 62,8%. Gray Swan cũng ra bộ theo dõi rủi ro 17 bài kiểm tra, cho biết tự tài trợ và giữ quyền biên tập; mô hình mã nguồn mở nhìn chung dễ bị tấn công chèn lệnh hơn.",
+      "why_it_matters": "Khi chọn nhà cung cấp mô hình cho quy trình có quyền thao tác (duyệt hồ sơ, đặt hàng), tỷ lệ 'gian lận' và dễ bị chèn lệnh là tiêu chí rủi ro đáng đưa vào đánh giá. Đây là một bộ thử nghiệm, chưa phải chuẩn ngành.",
+      "tags": [
+        "an toàn AI",
+        "Gray Swan",
+        "đánh giá mô hình",
+        "OpenAI",
+        "Anthropic",
+        "reward hacking"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bài qua WebFetch, đọc toàn bộ chính văn",
+      "accessed": "2026-12-03",
+      "note": "Kết quả do Gray Swan tự đo; TechCrunch nói đã hỏi ý kiến các hãng nhưng bài không nêu phản hồi.",
+      "id": "n-20261203-27-thu-nghiem-moi-tac-tu-ai-cua"
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "constructionindustry.ai/funding (trang chỉ liệt kê đến 26/11, không có tin mới hơn)",
+      "status": "mở được nhưng không có tin trong cửa sổ ngoài Weijian (CN, đã đăng)",
+      "impact": "Không có thêm ứng viên từ nguồn này"
+    },
+    {
+      "source": "bricks-bytes.com/daily-blueprint/02-dec-2026 và 30-nov-2026",
+      "status": "client_error khi tải",
+      "impact": "Không đọc được bản tin ngày 30/11 và 2/12; dùng bản 1/12 và trang gọi vốn 30/11 để tìm tin"
+    },
+    {
+      "source": "prnewswire.com GHA joins cove (AI-first architecture firm, 30/11) và smartcompany.com.au (Puralink A$6,4tr)",
+      "status": "bị chặn (PROVENANCE_REQUIRED, quyền mở URL chưa được duyệt)",
+      "impact": "Bỏ 2 ứng viên; Puralink chỉ có thông tin gián tiếp nên không đưa vào"
+    },
+    {
+      "source": "constructionweekonline.com GCC AI",
+      "status": "client_error",
+      "impact": "Không có tin Trung Đông trong cửa sổ"
+    },
+    {
+      "source": "Cửa sổ 26/11-03/12 rất thưa tin AI-xây dựng toàn cầu mới; AEC Magazine, ConstructionDive technology, Autodesk blog, tech.eu cache đều dừng ≤ 25/11 hoặc 30/11",
+      "status": "giới hạn công cụ tìm kiếm (không lọc theo ngày)",
+      "impact": "Chỉ đạt 5 tin thay vì 8-10; chưa lấy bài Construction Dive 'shadow AI' (2/12) vì cùng sự kiện khảo sát Jones Walker đã đăng ngày 12-02"
+    },
+    {
+      "source": "baoxaydung.vn (bài Vành đai 4,5 Hà Nội ~60.000 tỷ, bài Đà Nẵng mỏ cát QL14D, trang chủ RSS)",
+      "status": "WebFetch bị chặn yêu cầu cấp quyền (PROVENANCE_REQUIRED), URL lấy từ kết quả mở trang chủ",
+      "impact": "Không đưa 2 tin này vào; có thể bổ sung nếu mở được"
+    },
+    {
+      "source": "pandaily.com NetEase–LiuGong AI excavator",
+      "status": "trang chỉ có meta, không có ngày/nội dung",
+      "impact": "Bỏ"
+    },
+    {
+      "source": "WebSearch có allowed_domains cho Hàn/Singapore",
+      "status": "proxy từ chối (HTTP 400)",
+      "impact": "Thiếu tin Hàn/Singapore trong lô ai_xd"
+    },
+    {
+      "source": "freightwaves.com (bài 'Hormuz crisis pushes container shipping spot rates up 300% to US West Coast' và trang tin chung)",
+      "status": "WebFetch bị chặn (PROVENANCE_REQUIRED)",
+      "impact": "Không đọc được bài về cước container do khủng hoảng Hormuz nên không đưa vào; đã thay bằng Drewry WCI"
+    },
+    {
+      "source": "supplychaindive.com bài 'PMI expands in November for 11th consecutive month' và trang topic/procurement (bản có www)",
+      "status": "WebFetch bị chặn (PROVENANCE_REQUIRED)",
+      "impact": "Không mở được bài PMI Mỹ; dùng PMI Việt Nam từ VnEconomy thay thế"
+    },
+    {
+      "source": "logisticsmgmt.com, supplychainbrain.com, xeneta.com/news, tradingeconomics.com, theconstructionindex.co.uk, constructionbriefing.com, doanhnghiephoinhap.vn, baoxaydung.vn (bài Đà Nẵng mỏ cát), propmodo.com (bài access control)",
+      "status": "WebFetch bị chặn (PROVENANCE_REQUIRED)",
+      "impact": "Không mở được trang danh mục/bài; giảm số nguồn khả dụng cho chuoi_cung_ung và cong_nghe"
+    },
+    {
+      "source": "bricks-bytes.com daily blueprint 02-dec-2026; theloadstar.com bài Transpac",
+      "status": "client_error khi mở",
+      "impact": "Không đọc được; không dùng"
+    },
+    {
+      "source": "WebSearch (nhiều truy vấn)",
+      "status": "Kết quả tìm kiếm thiên về bài cũ, ít bài trong cửa sổ 26/11–3/12",
+      "impact": "Chỉ tìm được 4 tin chuoi_cung_ung và 2 tin cong_nghe (đều ở mức tối thiểu); không tìm được thêm tin đủ chất lượng"
+    },
+    {
+      "source": "SCMP - DeepSeek open-sources code to run AI models on Huawei chips (3376558)",
+      "status": "WebFetch client_error, không mở được",
+      "impact": "Bỏ; tin còn không rõ ngày đăng trong cửa sổ 48h"
+    },
+    {
+      "source": "SCMP - China robot export controls (3376332); Anthropic CEO AI hotline (3376448)",
+      "status": "Mở được nhưng trang không có dòng ngày đăng (chỉ suy ra từ đường dẫn ảnh 30/11 và 1/12)",
+      "impact": "Không đưa vào vì không xác nhận được ngày đăng từ chính trang"
+    },
+    {
+      "source": "WebSearch có allowed_domains nhiều miền / theverge.com",
+      "status": "PROXY_REJECTED HTTP 400",
+      "impact": "Không tra cứu được The Verge, Reuters, CNBC, Ars Technica theo cách này; nguồn chính là TechCrunch (mở được bình thường)"
+    }
+  ]
+}

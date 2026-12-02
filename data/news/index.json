@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02",
-  "latest": "2026-12-02",
+  "updated": "2026-12-03",
+  "latest": "2026-12-03",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2026-12-03",
+      "file": "2026-12-03.json",
+      "headline": "Đọc báo 03/12/2026: AI vào mua bán đất san lấp và giám sát tiến độ công trường, Long Thành vướng vật liệu, thép nhích giá; AWS đưa Claude vào trung tâm dữ liệu khách hàng, OpenAI mở tác tử Dots",
+      "item_count": 27,
+      "topics": {
+        "ai_xd": 9,
+        "chuoi_cung_ung": 4,
+        "cong_nghe": 2,
+        "ai_toan_cau": 8,
+        "vn": 4
+      }
+    },
     {
       "date": "2026-12-02",
       "file": "2026-12-02.json",
