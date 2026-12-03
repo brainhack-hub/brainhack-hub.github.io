@@ -1,7 +1,7 @@
 {
   "title": "Chân dung giới trẻ Việt Nam (Gen Z & Millennials)",
-  "verified_at": "2026-11-27",
-  "next_review": "2026-12-04",
+  "verified_at": "2026-12-04",
+  "next_review": "2026-12-11",
   "definition": "Gen Z ≈ dưới 28 tuổi, Gen Y ≈ 28–43 tuổi (cách chia của Decision Lab, qua VTV). Các nguồn khác chia khác nhau (ví dụ Gen Z sinh 1997–2012).",
   "summary_points": [
     "Đông và rất ‘số’: ~24 triệu người 18–34 tuổi; 87% dùng internet, 99,7 triệu danh tính MXH (số quảng cáo, DataReportal 2027); Zalo 81 triệu, Facebook 78 triệu — gần như phủ kín.",
@@ -19,7 +19,7 @@
     "Tỷ lệ đô thị khác nhau giữa NSO (38,6%) và LHQ (41,1%); DataReportal 2027 ghi 87,7% theo phương pháp ‘Degree of Urbanisation’ mới của LHQ — khác định nghĩa, không so được. Cách chia thế hệ khác nhau giữa các nguồn; số ‘Gen Z ~15 triệu’ không khớp cơ cấu tuổi nên bị loại.",
     "Các chỉ số có nhãn ‘chưa xác minh’ chỉ đọc đoạn trích tìm kiếm và không dùng để chấm điểm.",
     "Số liệu e-Conomy SEA 2025 và 2026 được đọc qua báo (VietnamPlus/TTXVN), chưa đọc báo cáo gốc; hai bài báo trích số AI tạo sinh 2026 khác nhau nên dữ kiện ai-2026 tạm ‘chưa xác minh’.",
-    "Kiểm lại 27/11/2026 (WebFetch qua tác tử, chỉ mở được URL hiện trong kết quả tìm kiếm): mở lại 7/15 nguồn — nso, dr, metric, vtv, tt, vplus khớp; agoda (VOV) không mở được, thay bằng bài Nhân Dân cùng gốc. Cập nhật số mới: DataReportal Digital 2027, NSO quý III/2026, e-Conomy SEA 2026 (qua TTXVN), Metric quý III/2026 (qua VnBusiness); bỏ câu ‘Shop Mall 2,12%/32,6%’ vì không thấy trên trang Metric. Chưa mở lại: vnn-econ26, gblog-econ26, dlf, vneco, danviet, mcst, zlab, zenodo."
+    "Kiểm lại 04/12/2026 (WebFetch qua tác tử, chỉ mở được URL hiện trong kết quả tìm kiếm): mở lại được 14/20 nguồn — nso (qua bản sao URL), dr, dr27, nso-q3-26, vnn-econ26, gblog-econ26, vplus-en-econ26, vnbiz-metric-q3-26, tt, dlf, vneco, nhandan-agoda, mcst, zenodo; số liệu khớp, không có ấn bản mới hơn của DataReportal, NSO, e-Conomy SEA, Metric; thêm Decision Lab H1 2026 (qua Vietnam News) vào san-tmdt. Chưa mở lại được: vplus (e-Conomy 2025), vtv (Decision Lab Q4/2025), metric (báo cáo 2025), danviet, agoda (VOV), zlab — các dữ kiện chỉ dựa vào đó (ai, video-commerce, genz-app, thu-cung, lam-dep-suc-khoe) tạm ‘chưa xác minh’ và mxh-top, vi-dien-tu, xa-xi-vua-tui hạ xuống ‘1 nguồn gốc’; các ý trong summary_points dựa vào chúng (video commerce, thú cưng, làm đẹp/sức khỏe, 30–36 triệu ví) chưa được xác minh lại."
   ],
   "sections": [
     {
@@ -33,9 +33,9 @@
           "title": "Thông cáo báo chí về tình hình dân số, lao động, việc làm quý IV và năm 2025",
           "url": "https://www.nso.gov.vn/tin-tuc-thong-ke/2026/01/thong-cao-bao-chi-ve-tinh-hinh-dan-so-lao-dong-viec-lam-quy-iv-va-nam-2025/",
           "published": "2026-01",
-          "accessed": "2026-11-27",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
-          "note": "Trang chỉ ghi tháng 01/2026."
+          "note": "Trang chỉ ghi tháng 01/2026. 04/12: mở được qua bản sao cùng tiêu đề nso.gov.vn/?p=59530 (URL gốc trả lỗi máy chủ); số liệu cả năm 2025 khớp."
         },
         {
           "id": "dr",
@@ -43,7 +43,7 @@
           "title": "Digital 2026: Vietnam",
           "url": "https://datareportal.com/reports/digital-2026-vietnam",
           "published": "2025-11-08",
-          "accessed": "2026-11-27",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
           "note": "Dữ liệu tới 10/2025; lượng người dùng MXH là số liệu quảng cáo, không phải người thật duy nhất."
         },
@@ -53,7 +53,7 @@
           "title": "Digital 2027: Vietnam",
           "url": "https://datareportal.com/reports/digital-2027-vietnam",
           "published": "2026-11-05",
-          "accessed": "2026-11-27",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
           "note": "Dữ liệu chủ yếu tới 10/2026. Số người dùng MXH/nền tảng là số quảng cáo, không phải người thật duy nhất (TikTok 18+ = 133,5% người trưởng thành). Tỷ lệ đô thị nay dùng phương pháp 'Degree of Urbanisation' của LHQ (87,7%) — không so được với 41,1% của bản 2026."
         },
@@ -63,7 +63,7 @@
           "title": "Thông cáo báo chí về tình hình lao động việc làm quý III và 9 tháng năm 2026",
           "url": "https://www.nso.gov.vn/tin-tuc-thong-ke/2026/10/thong-cao-bao-chi-ve-tinh-hinh-lao-dong-viec-lam-quy-iii-va-9-thang-nam-2026/",
           "published": "2026-10-03",
-          "accessed": "2026-11-27",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
           "note": "Trang ghi ngày đăng 03/10/2026. Phân tách nam/nữ, thành thị/nông thôn chỉ có cho 9 tháng."
         }
@@ -126,7 +126,7 @@
           "title": "Digital 2026: Vietnam",
           "url": "https://datareportal.com/reports/digital-2026-vietnam",
           "published": "2025-11-08",
-          "accessed": "2026-11-27",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
           "note": "Dữ liệu tới 10/2025; lượng người dùng MXH là số liệu quảng cáo, không phải người thật duy nhất."
         },
@@ -137,7 +137,8 @@
           "url": "https://vtv.vn/3-ung-dung-duoc-coi-khong-the-thieu-doi-voi-gen-z-100260212170546189.htm",
           "published": "2026-02-13",
           "accessed": "2026-11-27",
-          "how_read": "mở trang"
+          "how_read": "mở trang",
+          "note": "Thử lại 04/12/2026: không mở được (WebFetch bị chặn/URL không có trong kết quả tìm kiếm) — giữ ngày truy cập cũ."
         },
         {
           "id": "vplus",
@@ -147,7 +148,7 @@
           "published": "2025-11-25",
           "accessed": "2026-11-27",
           "how_read": "mở trang",
-          "note": "Báo cáo gốc không đọc trực tiếp; đọc qua báo. Các chỉ số AI là người dùng tự khai."
+          "note": "Báo cáo gốc không đọc trực tiếp; đọc qua báo. Các chỉ số AI là người dùng tự khai. Thử lại 04/12/2026: không mở được (WebFetch bị chặn/URL không có trong kết quả tìm kiếm) — giữ ngày truy cập cũ."
         },
         {
           "id": "vnn-econ26",
@@ -155,7 +156,7 @@
           "title": "Southeast Asia's digital economy to hit $368 billion as Vietnam leads in AI use",
           "url": "https://vietnamnet.vn/en/southeast-asia-s-digital-economy-to-hit-368-billion-as-vietnam-leads-in-ai-use-2567330.html",
           "published": "2026-10-23",
-          "accessed": "2026-11-11",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
           "note": "Đưa tin báo cáo e-Conomy SEA 2026 (Google, Temasek, Bain) công bố 21/10/2026."
         },
@@ -165,7 +166,7 @@
           "title": "Southeast Asia digital economy to hit $1 trillion by 2035",
           "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/",
           "published": "2026-10-21",
-          "accessed": "2026-11-11",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
           "note": "Trang chính thức của Google; số liệu cấp khu vực (243 triệu người, 58% lực lượng lao động); số liệu riêng VN lấy từ VietNamNet."
         },
@@ -175,7 +176,7 @@
           "title": "Digital 2027: Vietnam",
           "url": "https://datareportal.com/reports/digital-2027-vietnam",
           "published": "2026-11-05",
-          "accessed": "2026-11-27",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
           "note": "Dữ liệu chủ yếu tới 10/2026. Số người dùng MXH/nền tảng là số quảng cáo, không phải người thật duy nhất (TikTok 18+ = 133,5% người trưởng thành). Tỷ lệ đô thị nay dùng phương pháp 'Degree of Urbanisation' của LHQ (87,7%) — không so được với 41,1% của bản 2026."
         },
@@ -185,7 +186,7 @@
           "title": "Vietnam’s digital economy to reach 49 billion USD in 2026, fastest-growing in Southeast Asia",
           "url": "https://en.vietnamplus.vn/vietnams-digital-economy-to-reach-49-billion-usd-in-2026-fastest-growing-in-southeast-asia-post354926.vnp",
           "published": "2026-11-06",
-          "accessed": "2026-11-27",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
           "note": "Tin TTXVN (Hanoi, VNA). Vietnam News (VNS) đăng cùng số liệu — cùng một hãng tin, không tính là nguồn độc lập. Báo cáo gốc chưa đọc trực tiếp."
         }
@@ -209,8 +210,8 @@
             "dr",
             "vtv"
           ],
-          "verification": "2+ nguồn độc lập",
-          "note": "Hai phép đo khác nhau nhưng cùng thứ hạng."
+          "verification": "1 nguồn gốc",
+          "note": "Hai phép đo khác nhau nhưng cùng thứ hạng. 04/12: DataReportal (2026 và 2027) khớp thứ hạng độ phủ — DataReportal 2027 xếp Zalo 81,3 triệu MAU trên Facebook 77,6 triệu, nhưng cả hai vẫn trong top 3 cùng YouTube; tỷ lệ 94/89/87% của Decision Lab chỉ có ở VTV (chưa mở lại được) nên tạm hạ xuống 1 nguồn."
         },
         {
           "id": "genz-app",
@@ -219,8 +220,8 @@
           "source_ids": [
             "vtv"
           ],
-          "verification": "1 nguồn gốc",
-          "note": "Một infographic khác trích cùng báo cáo liệt kê top 3 là TikTok, Instagram, Facebook — chưa đối chiếu được; coi thành phần top 3 là chưa thống nhất."
+          "verification": "chưa xác minh",
+          "note": "Một infographic khác trích cùng báo cáo liệt kê top 3 là TikTok, Instagram, Facebook — chưa đối chiếu được; coi thành phần top 3 là chưa thống nhất. 04/12: VTV chưa mở lại được. Trang Decision Lab Q4/2025 (decisionlab.co) khớp định tính ‘Zalo vượt YouTube vào top 3 của Gen Z’ nhưng không có số %. Decision Lab H1 2026 (VNS): Zalo là app nhắn tin ưu tiên của 34% Gen Z, so với 55% Gen Y và 71% Gen X."
         },
         {
           "id": "ai",
@@ -229,8 +230,8 @@
           "source_ids": [
             "vplus"
           ],
-          "verification": "1 nguồn gốc",
-          "note": "Người dùng tự khai (khảo sát), không phải đo hành vi; đọc qua báo. · 2/11: đã có e-Conomy SEA 2026 (xem fact ai-2026); số 2025 giữ nguyên để tham chiếu."
+          "verification": "chưa xác minh",
+          "note": "Người dùng tự khai (khảo sát), không phải đo hành vi; đọc qua báo. · 2/11: đã có e-Conomy SEA 2026 (xem fact ai-2026); số 2025 giữ nguyên để tham chiếu. 04/12: nguồn VietnamPlus 2025 chưa mở lại được — tạm ‘chưa xác minh’, đã xác minh lần trước 27/11; mở lại được thì khôi phục ‘1 nguồn gốc’."
         },
         {
           "id": "ai-2026",
@@ -259,7 +260,7 @@
           "published": "2026-01-14",
           "accessed": "2026-11-27",
           "how_read": "mở trang",
-          "note": "Chỉ tính 4 sàn: Shopee, TikTok Shop, Lazada, Tiki."
+          "note": "Chỉ tính 4 sàn: Shopee, TikTok Shop, Lazada, Tiki. Thử lại 04/12/2026: không mở được (WebFetch bị chặn/URL không có trong kết quả tìm kiếm) — giữ ngày truy cập cũ."
         },
         {
           "id": "vtv",
@@ -268,7 +269,8 @@
           "url": "https://vtv.vn/3-ung-dung-duoc-coi-khong-the-thieu-doi-voi-gen-z-100260212170546189.htm",
           "published": "2026-02-13",
           "accessed": "2026-11-27",
-          "how_read": "mở trang"
+          "how_read": "mở trang",
+          "note": "Thử lại 04/12/2026: không mở được (WebFetch bị chặn/URL không có trong kết quả tìm kiếm) — giữ ngày truy cập cũ."
         },
         {
           "id": "vplus",
@@ -278,7 +280,7 @@
           "published": "2025-11-25",
           "accessed": "2026-11-27",
           "how_read": "mở trang",
-          "note": "Báo cáo gốc không đọc trực tiếp; đọc qua báo. Các chỉ số AI là người dùng tự khai."
+          "note": "Báo cáo gốc không đọc trực tiếp; đọc qua báo. Các chỉ số AI là người dùng tự khai. Thử lại 04/12/2026: không mở được (WebFetch bị chặn/URL không có trong kết quả tìm kiếm) — giữ ngày truy cập cũ."
         },
         {
           "id": "vnbiz-metric-q3-26",
@@ -286,7 +288,7 @@
           "title": "Thương mại điện tử tăng trưởng 45%, vì sao hàng chục nghìn shop vẫn “hụt đơn”?",
           "url": "https://vnbusiness.vn/thuong-mai-dien-tu-tang-truong-45-vi-sao-hang-chuc-nghin-shop-van-hut-don.html",
           "published": "2026-10-29",
-          "accessed": "2026-11-27",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
           "note": "Chỉ 4 sàn (Shopee, TikTok Shop, Lazada, Tiki); đọc qua báo, chưa mở báo cáo Metric gốc. Bài dùng 'doanh số'. Các tỷ trọng nhóm giá và khoảng cách thị phần không ghi rõ kỳ so sánh."
         },
@@ -296,23 +298,34 @@
           "title": "Vietnam’s digital economy to reach 49 billion USD in 2026, fastest-growing in Southeast Asia",
           "url": "https://en.vietnamplus.vn/vietnams-digital-economy-to-reach-49-billion-usd-in-2026-fastest-growing-in-southeast-asia-post354926.vnp",
           "published": "2026-11-06",
-          "accessed": "2026-11-27",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
           "note": "Tin TTXVN (Hanoi, VNA). Vietnam News (VNS) đăng cùng số liệu — cùng một hãng tin, không tính là nguồn độc lập. Báo cáo gốc chưa đọc trực tiếp."
+        },
+        {
+          "id": "vns-dl-h1-26",
+          "name": "Vietnam News (trích Decision Lab Connected Consumer – Digital Platforms H1 2026)",
+          "title": "Digital platform leaders differ in popularity across generations",
+          "url": "https://vietnamnews.vn/economy/1803453/digital-platform-leaders-differ-in-popularity-across-generations.html",
+          "published": null,
+          "accessed": "2026-12-04",
+          "how_read": "mở trang",
+          "note": "Khảo sát trực tuyến 4–6/2026, 1.477 người tiêu dùng ở 6 vùng (cỡ mẫu theo bài báo). Trang không ghi ngày đăng trong phần đọc được; đọc qua báo, chưa mở báo cáo Decision Lab gốc."
         }
       ],
       "facts": [
         {
           "id": "san-tmdt",
           "label": "Shopee dẫn đầu, TikTok Shop tăng nhanh",
-          "text": "Metric (GMV 2025): Shopee 56,04% (từ 64%), TikTok Shop 41,31% (từ 29%). Decision Lab Q4/2025: Shopee thâm nhập 83%, ưa thích 64%; TikTok Shop thâm nhập 58%, ưa thích 19% — Shopee cho mua có chủ đích, TikTok Shop cho mua sắm kết hợp giải trí/ngẫu hứng. Quý III/2026 (Metric, qua VnBusiness): doanh số TikTok Shop tăng ~76%, Shopee ~26%; khoảng cách thị phần doanh số giữa hai sàn thu hẹp từ ~14,3 xuống 1,7 điểm phần trăm.",
+          "text": "Metric (GMV 2025): Shopee 56,04% (từ 64%), TikTok Shop 41,31% (từ 29%). Decision Lab Q4/2025: Shopee thâm nhập 83%, ưa thích 64%; TikTok Shop thâm nhập 58%, ưa thích 19% — Shopee cho mua có chủ đích, TikTok Shop cho mua sắm kết hợp giải trí/ngẫu hứng. Quý III/2026 (Metric, qua VnBusiness): doanh số TikTok Shop tăng ~76%, Shopee ~26%; khoảng cách thị phần doanh số giữa hai sàn thu hẹp từ ~14,3 xuống 1,7 điểm phần trăm. Decision Lab H1 2026 (khảo sát 1.477 người, 4–6/2026, qua Vietnam News): Shopee dùng 82%, là sàn chính của 61% (ưa thích cao nhất ở Gen Z: 67%); TikTok Shop dùng 60%, là sàn chính của 22%.",
           "source_ids": [
             "metric",
             "vtv",
-            "vnbiz-metric-q3-26"
+            "vnbiz-metric-q3-26",
+            "vns-dl-h1-26"
           ],
           "verification": "2+ nguồn độc lập",
-          "note": "Nhãn 2+ giữ cho xu hướng chung (Metric 2025 + Decision Lab). Số quý III/2026 chỉ 1 nguồn gốc (Metric qua báo); bài không ghi kỳ so sánh của khoảng cách 14,3→1,7 điểm."
+          "note": "Nhãn 2+ giữ cho xu hướng chung (Metric 2025 + Decision Lab). Số quý III/2026 chỉ 1 nguồn gốc (Metric qua báo); bài không ghi kỳ so sánh của khoảng cách 14,3→1,7 điểm. 04/12: thêm số Decision Lab H1 2026 (mới hơn Q4/2025) và mở lại được phần Metric quý III/2026; phần Metric 2025 (metric.vn) và Decision Lab Q4/2025 (VTV) chưa mở lại được — số cũ giữ nguyên từ lần mở 27/11."
         },
         {
           "id": "tmdt-quy-mo",
@@ -323,7 +336,7 @@
             "vnbiz-metric-q3-26"
           ],
           "verification": "1 nguồn gốc",
-          "note": "Chỉ 4 sàn. Số 2026 đọc qua báo; tỷ trọng nhóm giá không ghi rõ kỳ so sánh. Câu cũ 'Shop Mall 2,12% số shop nhưng 32,6% doanh số' không có trên trang Metric đã dẫn → bỏ."
+          "note": "Chỉ 4 sàn. Số 2026 đọc qua báo; tỷ trọng nhóm giá không ghi rõ kỳ so sánh. Câu cũ 'Shop Mall 2,12% số shop nhưng 32,6% doanh số' không có trên trang Metric đã dẫn → bỏ. 04/12: phần 9 tháng/quý III/2026 (VnBusiness) khớp; phần Metric 2025 chưa mở lại được (số giữ từ 27/11)."
         },
         {
           "id": "video-commerce",
@@ -332,8 +345,8 @@
           "source_ids": [
             "vplus"
           ],
-          "verification": "1 nguồn gốc",
-          "note": "Đọc qua báo; Metric cũng nhận định mua sắm qua livestream/video ngắn là động lực của TikTok Shop (cùng hướng nhưng không phải số liệu độc lập)."
+          "verification": "chưa xác minh",
+          "note": "Đọc qua báo; Metric cũng nhận định mua sắm qua livestream/video ngắn là động lực của TikTok Shop (cùng hướng nhưng không phải số liệu độc lập). 04/12: nguồn VietnamPlus 2025 chưa mở lại được — tạm ‘chưa xác minh’, đã xác minh lần trước 27/11; mở lại được thì khôi phục ‘1 nguồn gốc’."
         },
         {
           "id": "kinh-te-so-2026",
@@ -358,7 +371,7 @@
           "title": "Gen Z dẫn dắt thanh toán không tiền mặt",
           "url": "https://tuoitre.vn/gen-z-dan-dat-thanh-toan-khong-tien-mat-20260605075811876.htm",
           "published": "2026-06-05",
-          "accessed": "2026-11-27",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
           "note": "Trích khảo sát của Mastercard/Visa/JCB và khảo sát nhỏ của báo; không công bố cỡ mẫu."
         },
@@ -370,7 +383,7 @@
           "published": "2025-11-25",
           "accessed": "2026-11-27",
           "how_read": "mở trang",
-          "note": "Báo cáo gốc không đọc trực tiếp; đọc qua báo. Các chỉ số AI là người dùng tự khai."
+          "note": "Báo cáo gốc không đọc trực tiếp; đọc qua báo. Các chỉ số AI là người dùng tự khai. Thử lại 04/12/2026: không mở được (WebFetch bị chặn/URL không có trong kết quả tìm kiếm) — giữ ngày truy cập cũ."
         }
       ],
       "facts": [
@@ -382,8 +395,8 @@
             "vplus",
             "tt"
           ],
-          "verification": "2+ nguồn độc lập",
-          "note": "Hai mốc thời gian/định nghĩa khác nhau nên khoảng 30–36 triệu."
+          "verification": "1 nguồn gốc",
+          "note": "Hai mốc thời gian/định nghĩa khác nhau nên khoảng 30–36 triệu. 04/12: Tuổi Trẻ/NHNN (36,2 triệu ví, 30–40%/năm, ~4,7 tỷ giao dịch) khớp; con số ~30 triệu ví của e-Conomy SEA 2025 (VietnamPlus) chưa mở lại được nên tạm 1 nguồn."
         },
         {
           "id": "tre-thanh-toan",
@@ -408,9 +421,9 @@
           "title": "Vietnamese consumers prioritise savings while dining out remains essential (F&B Trends 2024)",
           "url": "https://www.decisionlab.co/blog/vietnamese-consumers-prioritise-savings-while-dining-out-remains-essential",
           "published": null,
-          "accessed": "2026-11-11",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
-          "note": "Trang không ghi ngày đăng; báo cáo F&B Trends 2024."
+          "note": "Trang không ghi ngày đăng; báo cáo F&B Trends 2024. 04/12: số khớp; trang xếp ‘đáng tiền’ (45%) là một yếu tố chính cùng chất lượng món ăn (44%), an toàn nguyên liệu (41%)."
         },
         {
           "id": "vneco",
@@ -418,9 +431,9 @@
           "title": "Nghịch lý tiêu dùng đang định hình phân khúc “xa xỉ vừa túi tiền”",
           "url": "https://vneconomy.vn/nghich-ly-tieu-dung-dang-dinh-hinh-phan-khuc-xa-xi-vua-tui-tien.htm",
           "published": "2026-04-16",
-          "accessed": "2026-11-11",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
-          "note": "Trích NielsenIQ 2024 (cả Đông Nam Á) và Decision Lab; không có số liệu gốc."
+          "note": "Trích NielsenIQ 2024 (cả Đông Nam Á) và Decision Lab; không có số liệu gốc. 04/12: khớp; mức 1,5–4 triệu đồng là giá TB của một số thương hiệu thời trang cụ thể trong bài."
         },
         {
           "id": "metric",
@@ -430,30 +443,30 @@
           "published": "2026-01-14",
           "accessed": "2026-11-27",
           "how_read": "mở trang",
-          "note": "Chỉ tính 4 sàn: Shopee, TikTok Shop, Lazada, Tiki."
+          "note": "Chỉ tính 4 sàn: Shopee, TikTok Shop, Lazada, Tiki. Thử lại 04/12/2026: không mở được (WebFetch bị chặn/URL không có trong kết quả tìm kiếm) — giữ ngày truy cập cũ."
         }
       ],
       "facts": [
         {
           "id": "ngan-sach",
           "label": "Có ngân sách, Gen Z siết nhất",
-          "text": "Decision Lab (F&B Trends 2024): 84% đặt hạn mức chi ăn uống ngoài, trong đó 49% Gen Z tuân thủ nghiêm ngặt — cao nhất mọi nhóm tuổi (trung bình 44%). 57% thích uống ở quán cà phê/trà sữa; 45% coi ‘đáng tiền’ là yếu tố quyết định.",
+          "text": "Decision Lab (F&B Trends 2024): 84% đặt hạn mức chi ăn uống ngoài, trong đó 49% Gen Z tuân thủ nghiêm ngặt — cao nhất mọi nhóm tuổi (trung bình 44%). 57% thích uống ở quán cà phê/trà sữa; 45% coi ‘đáng tiền’ là một yếu tố chính.",
           "source_ids": [
             "dlf"
           ],
           "verification": "1 nguồn gốc",
-          "note": "Khảo sát F&B 2024 (có thể đã cũ)."
+          "note": "Khảo sát F&B 2024 (có thể đã cũ). 04/12: sửa ‘quyết định’ thành ‘một yếu tố chính’ cho sát trang Decision Lab."
         },
         {
           "id": "xa-xi-vua-tui",
           "label": "‘Xa xỉ vừa túi tiền’",
-          "text": "Decision Lab (qua VnEconomy 04/2026): hơn một nửa Gen Z sẵn sàng trả cho sản phẩm/dịch vụ ‘cảm giác cao cấp’ nếu giá hợp lý; thương hiệu 1,5–4 triệu đồng và mini-size cao cấp được ưa chuộng. Metric cùng chiều: người mua ‘nâng cấp giỏ hàng’ (phân khúc 350–500 nghìn tăng từ 8,5% lên 9,1%).",
+          "text": "Decision Lab (qua VnEconomy 04/2026): hơn một nửa Gen Z sẵn sàng trả cho sản phẩm/dịch vụ ‘cảm giác cao cấp’ nếu giá hợp lý; một số thương hiệu thời trang tầm 1,5–4 triệu đồng và nhóm mini-size cao cấp giữ sức mua cao. Metric cùng chiều: người mua ‘nâng cấp giỏ hàng’ (phân khúc 350–500 nghìn tăng từ 8,5% lên 9,1%).",
           "source_ids": [
             "vneco",
             "metric"
           ],
-          "verification": "2+ nguồn độc lập",
-          "note": "Nguồn VnEconomy chỉ trích lại Decision Lab/NielsenIQ (không có số gốc); Metric đo hành vi thật trên sàn → hai hướng độc lập nhưng khác phép đo."
+          "verification": "1 nguồn gốc",
+          "note": "Nguồn VnEconomy chỉ trích lại Decision Lab/NielsenIQ (không có số gốc); Metric đo hành vi thật trên sàn → hai hướng độc lập nhưng khác phép đo. 04/12: VnEconomy khớp (đã chỉnh câu chữ sát bài); số Metric 350–500 nghìn (8,5%→9,1%) chưa mở lại được nên tạm 1 nguồn."
         }
       ]
     },
@@ -470,7 +483,7 @@
           "published": "2026-08-19",
           "accessed": "2026-11-11",
           "how_read": "mở trang",
-          "note": "Số liệu bán hàng là khảo sát riêng của nhà sáng lập Pety (người bán); Mordor Intelligence là nguồn thứ cấp."
+          "note": "Số liệu bán hàng là khảo sát riêng của nhà sáng lập Pety (người bán); Mordor Intelligence là nguồn thứ cấp. Thử lại 04/12/2026: không mở được (WebFetch bị chặn/URL không có trong kết quả tìm kiếm) — giữ ngày truy cập cũ."
         },
         {
           "id": "agoda",
@@ -480,7 +493,7 @@
           "published": "2026-04-22",
           "accessed": "2026-11-11",
           "how_read": "mở trang",
-          "note": "Thử lại 2/11: VOV trả HTTP 403 cho curl — giữ ngày truy cập cũ."
+          "note": "Thử lại 2/11: VOV trả HTTP 403 cho curl — giữ ngày truy cập cũ. Thử lại 04/12/2026: không mở được (WebFetch bị chặn/URL không có trong kết quả tìm kiếm) — giữ ngày truy cập cũ."
         },
         {
           "id": "tt",
@@ -488,7 +501,7 @@
           "title": "Gen Z dẫn dắt thanh toán không tiền mặt",
           "url": "https://tuoitre.vn/gen-z-dan-dat-thanh-toan-khong-tien-mat-20260605075811876.htm",
           "published": "2026-06-05",
-          "accessed": "2026-11-27",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
           "note": "Trích khảo sát của Mastercard/Visa/JCB và khảo sát nhỏ của báo; không công bố cỡ mẫu."
         },
@@ -498,9 +511,9 @@
           "title": "The Growing Popularity and Diversification of Hallyu (Overseas Hallyu Survey 2025)",
           "url": "https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=511",
           "published": "2025-04-08",
-          "accessed": "2026-11-02",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
-          "note": "Khảo sát 28 vùng, 26.400 người đã từng dùng nội dung Hàn; số theo riêng Việt Nam chỉ có ở một chỉ số. Thử lại 11/11: hết thời gian chờ — giữ ngày truy cập cũ."
+          "note": "Khảo sát 28 vùng, 26.400 người đã từng dùng nội dung Hàn; số theo riêng Việt Nam chỉ có ở một chỉ số. 04/12: mở lại được, số liệu khớp (Việt Nam đồng hạng với Trung Quốc ở 26,9%)."
         },
         {
           "id": "zlab",
@@ -510,17 +523,17 @@
           "published": null,
           "accessed": "2026-10-25",
           "how_read": "tìm kiếm (snippet)",
-          "note": "PDF không đọc được bằng công cụ; chỉ có đoạn trích tìm kiếm."
+          "note": "PDF không đọc được bằng công cụ; chỉ có đoạn trích tìm kiếm. Thử lại 04/12/2026: tìm kiếm không trả về PDF — giữ nguyên."
         },
         {
           "id": "zenodo",
           "name": "Zenodo (bài nghiên cứu)",
           "title": "The consumer trends of secondhand clothing in young people – the case of Generation Z of Vietnam",
           "url": "https://doi.org/10.5281/zenodo.8088905",
-          "published": null,
-          "accessed": "2026-10-25",
-          "how_read": "tìm kiếm (snippet)",
-          "note": "Trang không mở được (timeout); chỉ đọc đoạn trích tìm kiếm; cỡ mẫu nhỏ, chưa rõ năm."
+          "published": "2023-06-28",
+          "accessed": "2026-12-04",
+          "how_read": "mở trang",
+          "note": "04/12: mở được qua zenodo.org/records/8088906 (cùng tiêu đề, GPH-IJBM 06(06), 06/2023); phần mô tả chỉ nêu định tính (tiết kiệm chi tiêu, sở thích cá nhân), KHÔNG thấy các số % hay cỡ mẫu — số liệu có thể nằm trong PDF chưa đọc."
         },
         {
           "id": "metric",
@@ -530,7 +543,7 @@
           "published": "2026-01-14",
           "accessed": "2026-11-27",
           "how_read": "mở trang",
-          "note": "Chỉ tính 4 sàn: Shopee, TikTok Shop, Lazada, Tiki."
+          "note": "Chỉ tính 4 sàn: Shopee, TikTok Shop, Lazada, Tiki. Thử lại 04/12/2026: không mở được (WebFetch bị chặn/URL không có trong kết quả tìm kiếm) — giữ ngày truy cập cũ."
         },
         {
           "id": "vplus",
@@ -540,7 +553,7 @@
           "published": "2025-11-25",
           "accessed": "2026-11-27",
           "how_read": "mở trang",
-          "note": "Báo cáo gốc không đọc trực tiếp; đọc qua báo. Các chỉ số AI là người dùng tự khai."
+          "note": "Báo cáo gốc không đọc trực tiếp; đọc qua báo. Các chỉ số AI là người dùng tự khai. Thử lại 04/12/2026: không mở được (WebFetch bị chặn/URL không có trong kết quả tìm kiếm) — giữ ngày truy cập cũ."
         },
         {
           "id": "vplus-en-econ26",
@@ -548,7 +561,7 @@
           "title": "Vietnam’s digital economy to reach 49 billion USD in 2026, fastest-growing in Southeast Asia",
           "url": "https://en.vietnamplus.vn/vietnams-digital-economy-to-reach-49-billion-usd-in-2026-fastest-growing-in-southeast-asia-post354926.vnp",
           "published": "2026-11-06",
-          "accessed": "2026-11-27",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
           "note": "Tin TTXVN (Hanoi, VNA). Vietnam News (VNS) đăng cùng số liệu — cùng một hãng tin, không tính là nguồn độc lập. Báo cáo gốc chưa đọc trực tiếp."
         },
@@ -558,7 +571,7 @@
           "title": "Xu hướng du lịch của Gen Z Việt: Ưu tiên chuyến đi ngắn ngày, giàu trải nghiệm và tối ưu chi phí",
           "url": "https://nhandan.vn/xu-huong-du-lich-cua-gen-z-viet-uu-tien-chuyen-di-ngan-ngay-giau-trai-nghiem-va-toi-uu-chi-phi-post957629.html",
           "published": "2026-04-22",
-          "accessed": "2026-11-27",
+          "accessed": "2026-12-04",
           "how_read": "mở trang",
           "note": "Cùng nguồn gốc Agoda với bài VOV (không phải nguồn độc lập với 'agoda'); dùng làm link thay thế vì VOV không mở được. Không công bố cỡ mẫu."
         }
@@ -571,8 +584,8 @@
           "source_ids": [
             "danviet"
           ],
-          "verification": "1 nguồn gốc",
-          "note": "Số liệu bán hàng do một người bán/nhà phân phối tự khảo sát."
+          "verification": "chưa xác minh",
+          "note": "Số liệu bán hàng do một người bán/nhà phân phối tự khảo sát. 04/12: Dân Việt chưa mở lại được — tạm ‘chưa xác minh’ (đã xác minh 11/11); mở lại được thì khôi phục ‘1 nguồn gốc’."
         },
         {
           "id": "du-lich",
@@ -614,7 +627,7 @@
             "zenodo"
           ],
           "verification": "chưa xác minh",
-          "note": "Trang không mở được; cỡ mẫu nhỏ; chưa đối chiếu nguồn thứ hai."
+          "note": "Trang không mở được; cỡ mẫu nhỏ; chưa đối chiếu nguồn thứ hai. 04/12: trang Zenodo mở được nhưng không thấy các số % — vẫn ‘chưa xác minh’."
         },
         {
           "id": "lam-dep-suc-khoe",
@@ -623,7 +636,8 @@
           "source_ids": [
             "metric"
           ],
-          "verification": "1 nguồn gốc"
+          "verification": "chưa xác minh",
+          "note": "04/12: Metric.vn chưa mở lại được — tạm ‘chưa xác minh’ (đã xác minh 27/11); mở lại được thì khôi phục ‘1 nguồn gốc’."
         },
         {
           "id": "game",
@@ -634,7 +648,7 @@
             "vplus"
           ],
           "verification": "1 nguồn gốc",
-          "note": "Cả hai năm cùng một báo cáo gốc (Google–Temasek–Bain), đọc qua báo."
+          "note": "Cả hai năm cùng một báo cáo gốc (Google–Temasek–Bain), đọc qua báo. 04/12: số truyền thông trực tuyến 2026 (7 tỷ USD, +17%) khớp; phần 2025 (6 tỷ, 3 nhà phát triển top 15) từ VietnamPlus 2025 chưa mở lại được."
         }
       ]
     }

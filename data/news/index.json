@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03",
-  "latest": "2026-12-03",
+  "updated": "2026-12-04",
+  "latest": "2026-12-04",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2026-12-04",
+      "file": "2026-12-04.json",
+      "headline": "Đọc báo 04/12/2026: AI vào bóc khối lượng–báo giá (Contex, Nhật) và robot san lấp TerraFirma gọi 290 triệu USD; chi phí đầu vào xây dựng Mỹ +13,3%, nhân công VN vượt đơn giá; Cognition 78 tỷ USD, NSA thúc mã hóa hậu lượng tử",
+      "item_count": 21,
+      "topics": {
+        "ai_xd": 8,
+        "chuoi_cung_ung": 3,
+        "cong_nghe": 1,
+        "ai_toan_cau": 6,
+        "vn": 3
+      }
+    },
     {
       "date": "2026-12-03",
       "file": "2026-12-03.json",
