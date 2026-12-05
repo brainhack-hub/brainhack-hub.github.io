@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05",
-  "latest": "2026-12-05",
+  "updated": "2026-12-06",
+  "latest": "2026-12-06",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2026-12-06",
+      "file": "2026-12-06.json",
+      "headline": "Đọc báo 06/12/2026: AI đối chiếu hóa đơn–đơn mua (Trimble), bóc khối lượng (Field24), sửa tiến độ (ALICE) — thông cáo hãng; VN: xi măng Hà Tiên +50.000 đ/tấn, thép Vinasteel +100.000 đ/tấn; OpenAI doanh thu thấp hơn mục tiêu, Nvidia trễ 10-Q",
+      "item_count": 26,
+      "topics": {
+        "ai_xd": 8,
+        "chuoi_cung_ung": 6,
+        "cong_nghe": 1,
+        "ai_toan_cau": 7,
+        "vn": 4
+      }
+    },
     {
       "date": "2026-12-05",
       "file": "2026-12-05.json",

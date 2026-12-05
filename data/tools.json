@@ -85,7 +85,7 @@
       "vn_availability": "đã xác minh",
       "vn_note": "Việt Nam có trong danh sách quốc gia được hỗ trợ (anthropic.com/supported-countries).",
       "vi_support": "Dùng tiếng Việt tốt trong thực tế; trang chính thức không nêu cam kết riêng — chưa xác minh.",
-      "how_read": "mở trang (claude.com/pricing, docs.claude.com pricing, supported-countries) · mở lại claude.com/pricing 29/10: Free, Pro $17 (năm)/$20 (tháng), Max từ $100 — khớp · mở lại claude.com/pricing 31/10: Free $0, Pro $17 (năm, $200 trả trước)/$20 (tháng), Max từ $100 — khớp · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 10/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): mọi mức giá trong facts vẫn hiển thị — khớp",
+      "how_read": "mở trang (claude.com/pricing, docs.claude.com pricing, supported-countries) · mở lại claude.com/pricing 29/10: Free, Pro $17 (năm)/$20 (tháng), Max từ $100 — khớp · mở lại claude.com/pricing 31/10: Free $0, Pro $17 (năm, $200 trả trước)/$20 (tháng), Max từ $100 — khớp · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 10/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): mọi mức giá trong facts vẫn hiển thị — khớp · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-27"
     },
     {
@@ -173,7 +173,7 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh khả dụng/thanh toán tại VN (Model Studio có nhiều vùng; kiểm tra vùng Quốc tế khi đăng ký).",
       "vi_support": null,
-      "how_read": "mở trang (Model Studio pricing + free quota) · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 10/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp",
+      "how_read": "mở trang (Model Studio pricing + free quota) · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 10/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-20"
     },
     {
@@ -532,7 +532,7 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh.",
       "vi_support": null,
-      "how_read": "mở trang · mở lại trang giá 29/10: Hobby miễn phí, Pro $20/tháng — khớp · mở lại vercel.com/pricing 31/10: Hobby, Pro $20/tháng — khớp · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 10/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch qua tác tử): cập nhật nội dung theo trang (https://vercel.com/pricing)",
+      "how_read": "mở trang · mở lại trang giá 29/10: Hobby miễn phí, Pro $20/tháng — khớp · mở lại vercel.com/pricing 31/10: Hobby, Pro $20/tháng — khớp · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 10/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch qua tác tử): cập nhật nội dung theo trang (https://vercel.com/pricing) · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-27"
     },
     {
@@ -551,7 +551,7 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh.",
       "vi_support": null,
-      "how_read": "mở trang · mở lại trang giá 29/10: Free 50.000 MAU, 500 MB; Pro từ $25 — khớp · mở lại supabase.com/pricing 31/10: Free 50.000 MAU, 500 MB — khớp (giá Pro không đọc được hôm nay) · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 10/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): mọi mức giá trong facts vẫn hiển thị — khớp",
+      "how_read": "mở trang · mở lại trang giá 29/10: Free 50.000 MAU, 500 MB; Pro từ $25 — khớp · mở lại supabase.com/pricing 31/10: Free 50.000 MAU, 500 MB — khớp (giá Pro không đọc được hôm nay) · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 10/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): mọi mức giá trong facts vẫn hiển thị — khớp · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-27"
     },
     {
@@ -589,7 +589,7 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh (GitHub truy cập được từ VN trên thực tế nhưng chưa có trang chính thức nêu).",
       "vi_support": null,
-      "how_read": "mở trang (docs.github.com) · mở lại 2/11 (curl): trang mở được (HTTP 200), nội dung facts không đổi · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá",
+      "how_read": "mở trang (docs.github.com) · mở lại 2/11 (curl): trang mở được (HTTP 200), nội dung facts không đổi · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-20"
     },
     {
@@ -608,7 +608,7 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh.",
       "vi_support": null,
-      "how_read": "mở trang · mở lại n8n.io/pricing 26/10: Starter 20€/tháng (trả năm), 2.5K lượt chạy — khớp · thử lại 2/11: chưa đọc được số trên trang bằng curl — giữ ngày kiểm cũ · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): không thấy €20, €50 trong HTML tĩnh (có thể do JS/giá theo vùng) — giữ ngày kiểm cũ, chưa xác nhận lại các mức này · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): mọi mức giá trong facts vẫn hiển thị — khớp",
+      "how_read": "mở trang · mở lại n8n.io/pricing 26/10: Starter 20€/tháng (trả năm), 2.5K lượt chạy — khớp · thử lại 2/11: chưa đọc được số trên trang bằng curl — giữ ngày kiểm cũ · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): không thấy €20, €50 trong HTML tĩnh (có thể do JS/giá theo vùng) — giữ ngày kiểm cũ, chưa xác nhận lại các mức này · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): mọi mức giá trong facts vẫn hiển thị — khớp · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-27"
     },
     {
@@ -627,7 +627,7 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh.",
       "vi_support": null,
-      "how_read": "mở trang · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 10/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch): chỉ khớp một phần — Khớp: Free \"$0 /month\", \"Two-step Zaps\"; Professional \"Starting from $19.99 /month\" với \"Multi-step Zaps\" và \"Webhooks\". Không thấy: '100 task/tháng' gắn với gói Free (bộ chọn task bắt đầu từ \"100 tasks /mo\" nhưng trang … → giữ ngày kiểm cũ",
+      "how_read": "mở trang · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 10/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch): chỉ khớp một phần — Khớp: Free \"$0 /month\", \"Two-step Zaps\"; Professional \"Starting from $19.99 /month\" với \"Multi-step Zaps\" và \"Webhooks\". Không thấy: '100 task/tháng' gắn với gói Free (bộ chọn task bắt đầu từ \"100 tasks /mo\" nhưng trang … → giữ ngày kiểm cũ · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-20"
     },
     {
@@ -654,7 +654,7 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh giá/tính năng theo nước (thực tế dùng được ở VN nhưng trang chính thức không nêu).",
       "vi_support": null,
-      "how_read": "mở trang · mở lại trang giá 29/10: Pro USD 19,99/tháng — khớp · mở lại capcut.com/pricing 31/10 (hiển thị cho VN): Pro 290.000đ/tháng hoặc 1.890.000đ/năm; Ultra 2.049.000đ/tháng · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): không thấy $19.99, $79 trong HTML tĩnh (có thể do JS/giá theo vùng) — giữ ngày kiểm cũ, chưa xác nhận lại các mức này · mở lại 27/11 (WebFetch): chỉ khớp một phần — Khớp (hiển thị USD): Free \"USD0\"; Pro \"USD19.99\"/month, \"1200 monthly AI credits\", \"1 TB of space storage\"; Ultra \"USD79\"/month (8645 credit/tháng). Fact 3 khớp: Pro \"Seedance 2.5 from $0.12/sec (first month)\", Ultra \"Se… → giữ ngày kiểm cũ",
+      "how_read": "mở trang · mở lại trang giá 29/10: Pro USD 19,99/tháng — khớp · mở lại capcut.com/pricing 31/10 (hiển thị cho VN): Pro 290.000đ/tháng hoặc 1.890.000đ/năm; Ultra 2.049.000đ/tháng · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): không thấy $19.99, $79 trong HTML tĩnh (có thể do JS/giá theo vùng) — giữ ngày kiểm cũ, chưa xác nhận lại các mức này · mở lại 27/11 (WebFetch): chỉ khớp một phần — Khớp (hiển thị USD): Free \"USD0\"; Pro \"USD19.99\"/month, \"1200 monthly AI credits\", \"1 TB of space storage\"; Ultra \"USD79\"/month (8645 credit/tháng). Fact 3 khớp: Pro \"Seedance 2.5 from $0.12/sec (first month)\", Ultra \"Se… → giữ ngày kiểm cũ · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-02"
     },
     {
@@ -673,7 +673,7 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh.",
       "vi_support": null,
-      "how_read": "không mở được trang giá · thử lại canva.com/pricing 26/10: trang trả nội dung rỗng (JS) — vẫn không nêu giá · thử lại canva.com/pricing 31/10: trang tải bằng JavaScript, không đọc được giá · thử lại 2/11: chưa đọc được số trên trang bằng curl — giữ ngày kiểm cũ · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · thử lại 27/11 (WebFetch): không đọc được trang chính thức (lỗi client/robots) → giữ ngày kiểm cũ, không nêu giá mới",
+      "how_read": "không mở được trang giá · thử lại canva.com/pricing 26/10: trang trả nội dung rỗng (JS) — vẫn không nêu giá · thử lại canva.com/pricing 31/10: trang tải bằng JavaScript, không đọc được giá · thử lại 2/11: chưa đọc được số trên trang bằng curl — giữ ngày kiểm cũ · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · thử lại 27/11 (WebFetch): không đọc được trang chính thức (lỗi client/robots) → giữ ngày kiểm cũ, không nêu giá mới · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-20"
     },
     {
@@ -692,7 +692,7 @@
       "vn_availability": "đã xác minh",
       "vn_note": "Sàn hoạt động tại Việt Nam (trang seller-vn.tiktok.com). Mô tả trang ghi “0% commission fee” nhưng bài Học viện nêu phí mặc định 14%/16% từ 03/08/2026 — có thể là ưu đãi người bán mới, chưa xác minh.",
       "vi_support": null,
-      "how_read": "mở trang (đăng nhập; chỉ đọc tiêu đề) · mở lại seller-vn.tiktok.com 26/10: tiêu đề “Sell More on TikTok Shop Vietnam”; phí vẫn không đọc được · mở lại 2/11 (curl): trang mở được (HTTP 200), nội dung facts không đổi · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · mở lại 27/11 (WebFetch qua tác tử): cập nhật nội dung theo trang (https://seller-vn.tiktok.com/account/register ; https://seller-vn.tiktok.com/university/essay?knowledge_id=3396736626312961&default_language=vi-VN)",
+      "how_read": "mở trang (đăng nhập; chỉ đọc tiêu đề) · mở lại seller-vn.tiktok.com 26/10: tiêu đề “Sell More on TikTok Shop Vietnam”; phí vẫn không đọc được · mở lại 2/11 (curl): trang mở được (HTTP 200), nội dung facts không đổi · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · mở lại 27/11 (WebFetch qua tác tử): cập nhật nội dung theo trang (https://seller-vn.tiktok.com/account/register ; https://seller-vn.tiktok.com/university/essay?knowledge_id=3396736626312961&default_language=vi-VN) · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-27"
     },
     {
@@ -768,7 +768,7 @@
       "vn_availability": "đã xác minh",
       "vn_note": "Dịch vụ cho ngân hàng Việt Nam.",
       "vi_support": null,
-      "how_read": "mở trang · mở lại 29/10: img.vietqr.io tạo ảnh QR hoạt động — khớp · mở lại vietqr.io 31/10: tạo QR bằng URL img.vietqr.io; thông báo thay đổi API tháng 10/2026 · mở lại 2/11 (curl): trang mở được (HTTP 200), nội dung facts không đổi · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): mọi mức giá trong facts vẫn hiển thị — khớp",
+      "how_read": "mở trang · mở lại 29/10: img.vietqr.io tạo ảnh QR hoạt động — khớp · mở lại vietqr.io 31/10: tạo QR bằng URL img.vietqr.io; thông báo thay đổi API tháng 10/2026 · mở lại 2/11 (curl): trang mở được (HTTP 200), nội dung facts không đổi · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): mọi mức giá trong facts vẫn hiển thị — khớp · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-27"
     },
     {
@@ -787,7 +787,7 @@
       "vn_availability": "đã xác minh",
       "vn_note": "Dịch vụ Việt Nam.",
       "vi_support": null,
-      "how_read": "mở trang · mở lại trang chủ 29/10: ‘Cổng thanh toán miễn phí’ — khớp · mở lại payos.vn 31/10: ‘Cổng thanh toán miễn phí payOS’ · mở lại 2/11 (curl): trang mở được (HTTP 200), nội dung facts không đổi · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): mọi mức giá trong facts vẫn hiển thị — khớp",
+      "how_read": "mở trang · mở lại trang chủ 29/10: ‘Cổng thanh toán miễn phí’ — khớp · mở lại payos.vn 31/10: ‘Cổng thanh toán miễn phí payOS’ · mở lại 2/11 (curl): trang mở được (HTTP 200), nội dung facts không đổi · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): mọi mức giá trong facts vẫn hiển thị — khớp · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-27"
     },
     {
@@ -806,7 +806,7 @@
       "vn_availability": "đã xác minh",
       "vn_note": "Dịch vụ Việt Nam; phí & điều kiện chưa xác minh.",
       "vi_support": null,
-      "how_read": "không đọc được · thử lại 2/11: chưa đọc được số trên trang bằng curl — giữ ngày kiểm cũ · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu",
+      "how_read": "không đọc được · thử lại 2/11: chưa đọc được số trên trang bằng curl — giữ ngày kiểm cũ · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-10"
     },
     {
@@ -825,7 +825,7 @@
       "vn_availability": "đã xác minh",
       "vn_note": "Dịch vụ Việt Nam.",
       "vi_support": null,
-      "how_read": "mở trang · mở lại oa.zalo.me 26/10: trang chủ đọc được; bảng giá vẫn chưa đọc · mở lại oa.zalo.me 31/10: trang chủ đọc được, bảng giá gói vẫn chưa đọc số · mở lại 2/11 (curl): trang mở được (HTTP 200), nội dung facts không đổi · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): trang mở được, không nêu giá, nội dung khớp",
+      "how_read": "mở trang · mở lại oa.zalo.me 26/10: trang chủ đọc được; bảng giá vẫn chưa đọc · mở lại oa.zalo.me 31/10: trang chủ đọc được, bảng giá gói vẫn chưa đọc số · mở lại 2/11 (curl): trang mở được (HTTP 200), nội dung facts không đổi · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): trang mở được, không nêu giá, nội dung khớp · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-27"
     },
     {
@@ -844,7 +844,7 @@
       "vn_availability": "đã xác minh",
       "vn_note": "Dịch vụ Việt Nam.",
       "vi_support": null,
-      "how_read": "mở trang · mở lại zalo.cloud/zns 26/10: tiêu đề “Giải pháp tin nhắn Doanh nghiệp trên Zalo”; giá chưa đọc · mở lại 2/11 (curl): trang mở được (HTTP 200), nội dung facts không đổi · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · thử lại 27/11 (WebFetch): không đọc được trang chính thức (lỗi client/robots) → giữ ngày kiểm cũ, không nêu giá mới",
+      "how_read": "mở trang · mở lại zalo.cloud/zns 26/10: tiêu đề “Giải pháp tin nhắn Doanh nghiệp trên Zalo”; giá chưa đọc · mở lại 2/11 (curl): trang mở được (HTTP 200), nội dung facts không đổi · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · thử lại 27/11 (WebFetch): không đọc được trang chính thức (lỗi client/robots) → giữ ngày kiểm cũ, không nêu giá mới · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
       "checked": "2026-11-20"
     }
   ]
