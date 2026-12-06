@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06",
-  "latest": "2026-12-06",
+  "updated": "2026-12-07",
+  "latest": "2026-12-07",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2026-12-07",
+      "file": "2026-12-07.json",
+      "headline": "Nhà Trắng đặt hạn 31/12 kiểm toán an toàn AI; F5 mua Zenity; khảo sát 2.330 người: xây dựng tin AI khi chuẩn bị thông tin, ít tin khi AI tự quyết; thuế Section 301 dự thảo cho Việt Nam; đồng, thép, Brent; giải ngân đầu tư công 83,5%",
+      "item_count": 27,
+      "topics": {
+        "ai_xd": 9,
+        "chuoi_cung_ung": 5,
+        "cong_nghe": 2,
+        "ai_toan_cau": 7,
+        "vn": 4
+      }
+    },
     {
       "date": "2026-12-06",
       "file": "2026-12-06.json",
