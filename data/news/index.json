@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "latest": "2026-12-07",
+  "updated": "2026-12-09",
+  "latest": "2026-12-09",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2026-12-09",
+      "file": "2026-12-09.json",
+      "headline": "Precoro ra tác tử AI tạo PO, 62% nhà thầu Mỹ có AI dùng chưa duyệt; TerraFirma gọi 290 triệu USD; NYT kiện SpaceXSI, EU gắn ‘gatekeeper’ cho AWS/Azure; cước Á–Âu tăng 7%; giải ngân đầu tư công 83,5%",
+      "item_count": 26,
+      "topics": {
+        "ai_xd": 9,
+        "chuoi_cung_ung": 4,
+        "cong_nghe": 1,
+        "ai_toan_cau": 7,
+        "vn": 5
+      }
+    },
     {
       "date": "2026-12-07",
       "file": "2026-12-07.json",

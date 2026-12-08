@@ -1,7 +1,7 @@
 {
   "title": "Danh mục công cụ AI & vận hành (đã kiểm tra với trang chính thức)",
-  "verified_at": "2026-12-07",
-  "next_review": "2026-12-09",
+  "verified_at": "2026-12-09",
+  "next_review": "2026-12-16",
   "notes": [
     "Giá/tính năng đọc từ trang chính thức ngày 25/10/2026 (giờ UTC+7), giá USD niêm yết, chưa gồm thuế; nhiều trang đổi giá/khuyến mãi theo tuần — kiểm lại trước khi mua.",
     "Mục “chưa xác minh” = không mở được trang chính thức hoặc không đọc được số liệu; trong trường hợp đó KHÔNG nêu giá.",
@@ -13,7 +13,8 @@
     "Kiểm lại 13/11/2026 (curl, các công cụ dùng trong ý tưởng ngày 13/11): 9 công cụ khớp mọi mức giá (claude, deepseek, qwen, nano_banana, vercel, supabase, cloudflare_pages, n8n, zapier); 10 công cụ không nêu giá, trang mở được đúng nội dung (ideogram, github_pages, canva, tiktok_shop, alibaba, a1688, vietqr, payos, zalo_oa, zalo_zns) → checked=2026-11-13; chỉ khớp một phần — giữ ngày kiểm cũ (gemini, capcut); không đọc được (chatgpt 403, momo 403, shopee_seller chỉ JS). Các công cụ còn lại không kiểm lại hôm nay.",
     "Kiểm lại hằng tuần 20/11/2026 (curl trang giá/trang chủ của 38 công cụ): 15 công cụ khớp mọi mức giá (claude, deepseek, qwen, huggingface, nano_banana, flux, runway, wan, elevenlabs, fish_audio, suno, vercel, supabase, zapier, zalo_zns); 12 công cụ không nêu giá, trang mở được (seedream, ideogram, kling, hailuo, github_pages, canva, tiktok_shop, alibaba, a1688, vietqr, payos, zalo_oa) → checked=2026-11-20; chỉ khớp một phần — giữ ngày kiểm cũ (gemini, seedance, google_flow, capcut, cloudflare_pages, n8n); không đọc được (chatgpt, midjourney, meshy, momo: 403; shopee_seller chỉ khung JS).",
     "Kiểm lại hằng tuần 27/11/2026 (WebFetch qua tác tử; curl bị proxy chặn và chỉ mở được URL hiện trong kết quả tìm kiếm): 22 công cụ được kiểm. Khớp mọi mức giá/không nêu giá, trang mở được → checked=2026-11-27: claude, zalo_oa, vietqr, payos, n8n, supabase, deepseek, suno; cập nhật nội dung theo trang (không đổi giá): a1688 (trang chủ đọc được), tiktok_shop (đọc được phí mặc định 14%/16% từ 03/08/2026), vercel (đổi câu mô tả Hobby); gemini: sửa fact API (không còn thấy ‘Gemini 4 Argon’ trên trang giá), giá VND chưa kiểm lại; chỉ khớp một phần — giữ ngày cũ: capcut, nano_banana, zapier, elevenlabs, google_flow, seedance; không đọc được: canva, kling, zalo_zns, chatgpt (bản máy đọc giống trang cũ). Chưa kiểm hôm nay (hết lượt tìm): shopee_seller, github_pages, qwen, huggingface, flux, seedream, midjourney, ideogram, runway, hailuo, wan, fish_audio, meshy, cloudflare_pages, alibaba, momo.",
-    "Kiểm lại hằng tuần 7/12/2026 (WebFetch qua tác tử; hết lượt WebSearch giữa chừng nên chỉ mở được URL đã hiện trong kết quả tìm kiếm): chỉ 5/38 công cụ kiểm đủ → checked=2026-12-07 (claude, deepseek, qwen, huggingface, seedream); cập nhật nội dung: deepseek thêm deepseek-v4-pro, qwen sửa fact hạn mức miễn phí, seedream đổi tên model theo trang; chỉ khớp một phần — giữ ngày cũ: gemini, nano_banana, flux, seedance, kling; không mở được (PROVENANCE_REQUIRED/lỗi trang): vercel, supabase, elevenlabs, runway, chatgpt, bfl.ai/pricing; các công cụ còn lại chưa kiểm hôm nay. Không phải đa số nên next_review rút ngắn còn 9/12/2026."
+    "Kiểm lại hằng tuần 7/12/2026 (WebFetch qua tác tử; hết lượt WebSearch giữa chừng nên chỉ mở được URL đã hiện trong kết quả tìm kiếm): chỉ 5/38 công cụ kiểm đủ → checked=2026-12-07 (claude, deepseek, qwen, huggingface, seedream); cập nhật nội dung: deepseek thêm deepseek-v4-pro, qwen sửa fact hạn mức miễn phí, seedream đổi tên model theo trang; chỉ khớp một phần — giữ ngày cũ: gemini, nano_banana, flux, seedance, kling; không mở được (PROVENANCE_REQUIRED/lỗi trang): vercel, supabase, elevenlabs, runway, chatgpt, bfl.ai/pricing; các công cụ còn lại chưa kiểm hôm nay. Không phải đa số nên next_review rút ngắn còn 9/12/2026.",
+    "Kiểm lại hằng tuần 9/12/2026 (WebFetch qua tác tử; URL gốc trong registry bị PROVENANCE_REQUIRED nên dùng URL chính thức lấy từ kết quả tìm kiếm; nhiều kết quả là bản lưu): 14 công cụ được thử. Khớp → checked=2026-12-09: claude, supabase, n8n; canva: đọc được trang giá, thêm fact giá (1 nguồn gốc), vn_availability vẫn chưa xác minh; elevenlabs: giá khớp, ưu đãi $1 tháng đầu nay ghi ‘Ends December 15’, giữ ngày kiểm cũ; chỉ khớp một phần hoặc chưa đọc lại — giữ ngày cũ: capcut (giá VND không thấy), kling, chatgpt (bản lưu cũ), github_pages (bản lưu 27/10), a1688, vietqr, tiktok_shop; không mở được: zalo_oa, payos (PROVENANCE_REQUIRED). 24 công cụ còn lại chưa kiểm hôm nay. Chỉ làm một phần nên next_review 16/12/2026."
   ],
   "categories": [
     {
@@ -86,8 +87,8 @@
       "vn_availability": "đã xác minh",
       "vn_note": "Việt Nam có trong danh sách quốc gia được hỗ trợ (anthropic.com/supported-countries).",
       "vi_support": "Dùng tiếng Việt tốt trong thực tế; trang chính thức không nêu cam kết riêng — chưa xác minh.",
-      "how_read": "mở trang (claude.com/pricing, docs.claude.com pricing, supported-countries) · mở lại 29/10–27/11 (curl, rồi WebFetch qua tác tử): Free, Pro $17 (năm)/$20 (tháng), Max từ $100 và giá API — khớp mọi lần · mở lại 7/12 (WebFetch qua tác tử): claude.com/pricing — Free $0; Pro $17/tháng (năm, $200 trả trước)/$20 (tháng); Max $100 (mức thấp nhất); API Opus 5.5 $4/$20, Sonnet 5.5 $2/$10, Haiku 5.5 $0.10/$0.50 (≤100K token) — khớp (công cụ ghi bản lưu 6/12; lần thử 6/12 bị chặn đã được thay bằng lần mở này)",
-      "checked": "2026-12-07"
+      "how_read": "mở trang (claude.com/pricing, docs.claude.com pricing, supported-countries) · mở lại 29/10–27/11 (curl, rồi WebFetch qua tác tử): Free, Pro $17 (năm)/$20 (tháng), Max từ $100 và giá API — khớp mọi lần · mở lại 7/12 (WebFetch qua tác tử): claude.com/pricing — Free $0; Pro $17/tháng (năm, $200 trả trước)/$20 (tháng); Max $100 (mức thấp nhất); API Opus 5.5 $4/$20, Sonnet 5.5 $2/$10, Haiku 5.5 $0.10/$0.50 (≤100K token) — khớp (công cụ ghi bản lưu 6/12; lần thử 6/12 bị chặn đã được thay bằng lần mở này) · mở lại 9/12 (WebFetch qua tác tử, bản lưu/trích xuất): claude.com/pricing — Free $0; Pro $17 (năm)/$20 (tháng); Max $100; API Opus 5.5 $4/$20, Sonnet 5.5 $2/$10, Haiku 5.5 $0.10/$0.50 (≤100K token) — khớp (bản lưu 8/12 19:05 UTC)",
+      "checked": "2026-12-09"
     },
     {
       "id": "chatgpt",
@@ -105,7 +106,7 @@
       "vn_availability": "đã xác minh",
       "vn_note": "Danh sách quốc gia hỗ trợ API của OpenAI có Việt Nam (platform.openai.com/docs/supported-countries); ứng dụng ChatGPT: chưa kiểm riêng.",
       "vi_support": null,
-      "how_read": "mở trang (openai.com/chatgpt/pricing, supported-countries) · thử lại 2/11: HTTP 403 — giữ nguyên, không nêu giá · thử lại 10/11 (curl): HTTP 403 — chưa đọc được, giữ ngày kiểm cũ · thử lại 27/11 (WebFetch): bản đọc bằng máy giống trang cũ (Team, DALL·E; không có Go/Pro/Business) — nghi bản cache cho bot, không áp dụng; giữ ngày kiểm cũ · 7/12 (WebFetch chatgpt.com/en-us/pricing và /chatgpt/pricing): lỗi phía trang, không đọc được → vẫn không nêu giá, giữ ngày kiểm cũ",
+      "how_read": "mở trang (openai.com/chatgpt/pricing, supported-countries) · thử lại 2/11: HTTP 403 — giữ nguyên, không nêu giá · thử lại 10/11 (curl): HTTP 403 — chưa đọc được, giữ ngày kiểm cũ · thử lại 27/11 (WebFetch): bản đọc bằng máy giống trang cũ (Team, DALL·E; không có Go/Pro/Business) — nghi bản cache cho bot, không áp dụng; giữ ngày kiểm cũ · 7/12 (WebFetch chatgpt.com/en-us/pricing và /chatgpt/pricing): lỗi phía trang, không đọc được → vẫn không nêu giá, giữ ngày kiểm cũ · mở lại 9/12 (WebFetch qua tác tử, bản lưu/trích xuất): bản đọc được giống bản cũ đã ghi 27/11 (có vẻ là bản lưu cũ) — không áp dụng, vẫn không nêu giá",
       "checked": "2026-10-25"
     },
     {
@@ -350,7 +351,7 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh.",
       "vi_support": null,
-      "how_read": "mở trang chủ; trang giá không đọc được · mở lại 2/11 (curl): trang mở được (HTTP 200), nội dung facts không đổi · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · thử lại 27/11 (WebFetch): không đọc được trang chính thức (lỗi client/robots) → giữ ngày kiểm cũ, không nêu giá mới · 7/12 (WebFetch kling.ai/app/explore/kling_ai_pricing): trang mở được nhưng không hiện gói/giá (chỉ FAQ: có truy cập miễn phí cho một số tính năng; tính năng nâng cao, độ phân giải cao, tải không watermark có thể cần gói trả phí) → vẫn không nêu giá; trang chủ (Kling 4.0…) chưa đọc lại → giữ ngày kiểm cũ",
+      "how_read": "mở trang chủ; trang giá không đọc được · mở lại 2/11 (curl): trang mở được (HTTP 200), nội dung facts không đổi · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · thử lại 27/11 (WebFetch): không đọc được trang chính thức (lỗi client/robots) → giữ ngày kiểm cũ, không nêu giá mới · 7/12 (WebFetch kling.ai/app/explore/kling_ai_pricing): trang mở được nhưng không hiện gói/giá (chỉ FAQ: có truy cập miễn phí cho một số tính năng; tính năng nâng cao, độ phân giải cao, tải không watermark có thể cần gói trả phí) → vẫn không nêu giá; trang chủ (Kling 4.0…) chưa đọc lại → giữ ngày kiểm cũ · mở lại 9/12 (WebFetch qua tác tử, bản lưu/trích xuất): kling.ai (trang giá bản lưu 8/12) — không nêu gói/giá, khớp ‘không nêu giá’; mô tả Kling 4.0; trang chủ chưa đọc lại → giữ ngày kiểm cũ",
       "checked": "2026-11-20"
     },
     {
@@ -442,7 +443,7 @@
       "summary": "Giọng đọc/TTS, lồng tiếng, nhạc, hiệu ứng.",
       "facts": [
         {
-          "text": "Free $0 (10k credit/tháng); Starter $6/tháng (trang 2/11 vẫn hiện ưu đãi “$1 tháng đầu”, có đồng hồ đếm ngược — có thể đã hết hạn) có Commercial License; Creator $22/tháng; Pro $99/tháng.",
+          "text": "Free $0 (10k credit/tháng); Starter $6/tháng (ưu đãi “$1 tháng đầu” ghi ‘Ends December 15’ trên trang 9/12) có Commercial License; Creator $22/tháng; Pro $99/tháng.",
           "verification": "1 nguồn gốc"
         },
         {
@@ -453,7 +454,7 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh khả dụng/thanh toán tại VN.",
       "vi_support": "Có (flash_v2_5, v3)",
-      "how_read": "mở trang giá + đọc docs chính thức qua tìm kiếm · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 10/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch): chỉ khớp một phần — Khớp fact 1: Free $0/mo, 10k credit/tháng; Starter $6/mo, \"First month for $1\" (ghi 'ends December 1'), Commercial License liệt kê ở Starter; Creator $22/mo; Pro $99/mo. Thêm: Starter trả năm $60/năm; Creator/Pro có giá … → giữ ngày kiểm cũ · 7/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED; hết lượt tìm kiếm để lấy URL) → chưa đọc lại, giữ facts đã xác minh trước đó và ngày kiểm cũ",
+      "how_read": "mở trang giá + đọc docs chính thức qua tìm kiếm · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 10/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch): chỉ khớp một phần — Khớp fact 1: Free $0/mo, 10k credit/tháng; Starter $6/mo, \"First month for $1\" (ghi 'ends December 1'), Commercial License liệt kê ở Starter; Creator $22/mo; Pro $99/mo. Thêm: Starter trả năm $60/năm; Creator/Pro có giá … → giữ ngày kiểm cũ · 7/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED; hết lượt tìm kiếm để lấy URL) → chưa đọc lại, giữ facts đã xác minh trước đó và ngày kiểm cũ · mở lại 9/12 (WebFetch qua tác tử, bản lưu/trích xuất): elevenlabs.io/pricing — Free $0, Starter $6/tháng, Creator $22/tháng, Pro $99/tháng khớp; ưu đãi ‘$1 tháng đầu’ nay ghi ‘Ends December 15’ (không ghi năm); tiếng Việt không thấy trên trang giá — giữ fact docs, ngày kiểm cũ",
       "checked": "2026-11-20"
     },
     {
@@ -556,8 +557,8 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh.",
       "vi_support": null,
-      "how_read": "mở trang · mở lại trang giá 29/10: Free 50.000 MAU, 500 MB; Pro từ $25 — khớp · mở lại supabase.com/pricing 31/10: Free 50.000 MAU, 500 MB — khớp (giá Pro không đọc được hôm nay) · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 10/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): mọi mức giá trong facts vẫn hiển thị — khớp · 6/12 và 7/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED; chưa đọc lại được trang chính thức) → giữ nguyên facts đã xác minh trước đó và ngày kiểm cũ (7/12 chỉ thử lại vercel, supabase)",
-      "checked": "2026-11-27"
+      "how_read": "mở trang · mở lại trang giá 29/10: Free 50.000 MAU, 500 MB; Pro từ $25 — khớp · mở lại supabase.com/pricing 31/10: Free 50.000 MAU, 500 MB — khớp (giá Pro không đọc được hôm nay) · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 10/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): mọi mức giá trong facts vẫn hiển thị — khớp · 6/12 và 7/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED; chưa đọc lại được trang chính thức) → giữ nguyên facts đã xác minh trước đó và ngày kiểm cũ (7/12 chỉ thử lại vercel, supabase) · mở lại 9/12 (WebFetch qua tác tử, bản lưu/trích xuất): supabase.com/pricing — Free $0 (50.000 MAU, 500 MB cơ sở dữ liệu, 1 GB lưu trữ, 2 dự án hoạt động); Pro từ $25/tháng — khớp (bản lưu 8/12 08:59 UTC)",
+      "checked": "2026-12-09"
     },
     {
       "id": "cloudflare_pages",
@@ -613,8 +614,8 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh.",
       "vi_support": null,
-      "how_read": "mở trang · mở lại n8n.io/pricing 26/10: Starter 20€/tháng (trả năm), 2.5K lượt chạy — khớp · thử lại 2/11: chưa đọc được số trên trang bằng curl — giữ ngày kiểm cũ · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): không thấy €20, €50 trong HTML tĩnh (có thể do JS/giá theo vùng) — giữ ngày kiểm cũ, chưa xác nhận lại các mức này · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): mọi mức giá trong facts vẫn hiển thị — khớp · 6/12 và 7/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED; chưa đọc lại được trang chính thức) → giữ nguyên facts đã xác minh trước đó và ngày kiểm cũ (7/12 chưa thử lại)",
-      "checked": "2026-11-27"
+      "how_read": "mở trang · mở lại n8n.io/pricing 26/10: Starter 20€/tháng (trả năm), 2.5K lượt chạy — khớp · thử lại 2/11: chưa đọc được số trên trang bằng curl — giữ ngày kiểm cũ · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): không thấy €20, €50 trong HTML tĩnh (có thể do JS/giá theo vùng) — giữ ngày kiểm cũ, chưa xác nhận lại các mức này · mở lại 12/11 (curl): mọi mức giá trong facts vẫn hiển thị trên trang chính thức — khớp · mở lại 27/11 (WebFetch qua tác tử, URL từ kết quả tìm kiếm): mọi mức giá trong facts vẫn hiển thị — khớp · 6/12 và 7/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED; chưa đọc lại được trang chính thức) → giữ nguyên facts đã xác minh trước đó và ngày kiểm cũ (7/12 chưa thử lại) · mở lại 9/12 (WebFetch qua tác tử, bản lưu/trích xuất): n8n.io/pricing — Starter €20/tháng (trả năm), Pro €50/tháng (trả năm), có bản tự lưu trữ miễn phí — khớp (bản lưu 8/12 01:16 UTC)",
+      "checked": "2026-12-09"
     },
     {
       "id": "zapier",
@@ -659,7 +660,7 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh giá/tính năng theo nước (thực tế dùng được ở VN nhưng trang chính thức không nêu).",
       "vi_support": null,
-      "how_read": "mở trang · mở lại trang giá 29/10: Pro USD 19,99/tháng — khớp · mở lại capcut.com/pricing 31/10 (hiển thị cho VN): Pro 290.000đ/tháng hoặc 1.890.000đ/năm; Ultra 2.049.000đ/tháng · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): không thấy $19.99, $79 trong HTML tĩnh (có thể do JS/giá theo vùng) — giữ ngày kiểm cũ, chưa xác nhận lại các mức này · mở lại 27/11 (WebFetch): chỉ khớp một phần — Khớp (hiển thị USD): Free \"USD0\"; Pro \"USD19.99\"/month, \"1200 monthly AI credits\", \"1 TB of space storage\"; Ultra \"USD79\"/month (8645 credit/tháng). Fact 3 khớp: Pro \"Seedance 2.5 from $0.12/sec (first month)\", Ultra \"Se… → giữ ngày kiểm cũ · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
+      "how_read": "mở trang · mở lại trang giá 29/10: Pro USD 19,99/tháng — khớp · mở lại capcut.com/pricing 31/10 (hiển thị cho VN): Pro 290.000đ/tháng hoặc 1.890.000đ/năm; Ultra 2.049.000đ/tháng · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): không thấy $19.99, $79 trong HTML tĩnh (có thể do JS/giá theo vùng) — giữ ngày kiểm cũ, chưa xác nhận lại các mức này · mở lại 27/11 (WebFetch): chỉ khớp một phần — Khớp (hiển thị USD): Free \"USD0\"; Pro \"USD19.99\"/month, \"1200 monthly AI credits\", \"1 TB of space storage\"; Ultra \"USD79\"/month (8645 credit/tháng). Fact 3 khớp: Pro \"Seedance 2.5 from $0.12/sec (first month)\", Ultra \"Se… → giữ ngày kiểm cũ · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức) · mở lại 9/12 (WebFetch qua tác tử, bản lưu/trích xuất): capcut.com/pricing — Free $0, Pro $19.99/tháng, Ultra $79/tháng, Seedance 2.5 từ $0.12/giây (Pro) và $0.18/giây (Ultra, tháng đầu) khớp bản USD; giá VND (fact 2) không thấy ở lần đọc này → giữ ngày kiểm cũ",
       "checked": "2026-11-02"
     },
     {
@@ -673,13 +674,17 @@
         {
           "text": "Trang giá không đọc được từ công cụ (JS/404) → không nêu giá/tính năng.",
           "verification": "chưa xác minh"
+        },
+        {
+          "text": "Trang giá (canva.com/pricing, đọc 9/12/2026 qua WebFetch): Free US$0; Pro US$144/năm (một người); Business US$250/năm mỗi người; Enterprise liên hệ bán hàng; Canva Teams không còn nhận đăng ký mới.",
+          "verification": "1 nguồn gốc"
         }
       ],
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh.",
       "vi_support": null,
-      "how_read": "không mở được trang giá · thử lại canva.com/pricing 26/10: trang trả nội dung rỗng (JS) — vẫn không nêu giá · thử lại canva.com/pricing 31/10: trang tải bằng JavaScript, không đọc được giá · thử lại 2/11: chưa đọc được số trên trang bằng curl — giữ ngày kiểm cũ · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · thử lại 27/11 (WebFetch): không đọc được trang chính thức (lỗi client/robots) → giữ ngày kiểm cũ, không nêu giá mới · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức)",
-      "checked": "2026-11-20"
+      "how_read": "không mở được trang giá · thử lại canva.com/pricing 26/10: trang trả nội dung rỗng (JS) — vẫn không nêu giá · thử lại canva.com/pricing 31/10: trang tải bằng JavaScript, không đọc được giá · thử lại 2/11: chưa đọc được số trên trang bằng curl — giữ ngày kiểm cũ · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · thử lại 27/11 (WebFetch): không đọc được trang chính thức (lỗi client/robots) → giữ ngày kiểm cũ, không nêu giá mới · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức) · mở lại 9/12 (WebFetch qua tác tử, bản lưu/trích xuất): mở được canva.com/pricing (trang chủ vẫn bị chặn); trang không liệt kê Việt Nam, có liệt kê tiếng Việt trong ngôn ngữ Canva AI hỗ trợ — vn_availability vẫn ‘chưa xác minh’",
+      "checked": "2026-12-09"
     },
     {
       "id": "tiktok_shop",

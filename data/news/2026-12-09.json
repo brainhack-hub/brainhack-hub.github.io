@@ -1,0 +1,844 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:30:00+07:00",
+  "headline": "Precoro ra tác tử AI tạo PO, 62% nhà thầu Mỹ có AI dùng chưa duyệt; TerraFirma gọi 290 triệu USD; NYT kiện SpaceXSI, EU gắn ‘gatekeeper’ cho AWS/Azure; cước Á–Âu tăng 7%; giải ngân đầu tư công 83,5%",
+  "digest": [
+    {
+      "title": "AI vào quy trình mua sắm: tác tử soạn, người duyệt",
+      "text": "Precoro (thông cáo của hãng, 3/12) ra tác tử AI tạo PO chỉ từ nhà cung cấp đã duyệt và hợp đồng giá thấp nhất, mọi PO vẫn do người xác nhận. Cùng lúc khảo sát 125 lãnh đạo xây dựng Mỹ (Jones Walker) cho thấy 62% có dùng AI chưa được duyệt với thông tin dự án và mới 47% có chính sách bằng văn bản. Với mua sắm: hỏi nhà cung cấp về quyền truy cập và luồng duyệt, đồng thời viết chính sách dùng AI cho đội nhóm.",
+      "item_ids": [
+        "n-20261209-08-precoro-purchasing-agent-po",
+        "n-20261209-01-jones-walker-shadow-ai"
+      ]
+    },
+    {
+      "title": "Vốn đổ vào robot và hạ tầng AI vật lý ở công trường",
+      "text": "TerraFirma gọi 290 triệu USD (định giá 2,9 tỷ USD) cho đội máy đào ủi điều khiển từ xa; BrightAI gọi 97 triệu USD cho cảm biến/drone trên hạ tầng; Soil Connect hợp tác Stackpoint để số hóa mua bán đất san lấp — tất cả là số liệu do công ty công bố. Tín hiệu rõ hơn ở đào đắp và vật liệu rời, nơi giá và vận chuyển ít minh bạch.",
+      "item_ids": [
+        "n-20261209-02-terrafirma-290m-series-b",
+        "n-20261209-03-brightai-97m-physical-ai",
+        "n-20261209-04-soil-connect-stackpoint"
+      ]
+    },
+    {
+      "title": "AI toàn cầu: kiện bản quyền, quy định đám mây và đề xuất luật an toàn",
+      "text": "New York Times kiện SpaceXSI (xAI cũ) đòi tiêu hủy mô hình Grok; EU chỉ định AWS và Azure là gatekeeper đám mây đầu tiên theo DMA; chủ tịch Microsoft đề nghị luật an toàn AI với quyền dừng mô hình biên (quan điểm của hãng, chưa phải luật); AISI Anh nói Kimi K3.1 Pro gần bằng Claude Mythos 5 trên bài thử tấn công mạng. Các tin này mới đọc qua trang tổng hợp AI Weekly, bài gốc chưa mở được.",
+      "item_ids": [
+        "n-20261209-12-nyt-kien-spacexsi-grok",
+        "n-20261209-13-eu-dma-aws-azure-gatekeeper",
+        "n-20261209-14-brad-smith-luat-an-toan-ai",
+        "n-20261209-16-aisi-kimi-k31-pro-cyber"
+      ]
+    },
+    {
+      "title": "Chuỗi cung ứng: cước Á–Âu đảo chiều, thuế Section 301 và đồng",
+      "text": "Chỉ số Drewry tăng 7% lên 4.308 USD/container 40 feet, MSC và Maersk báo tăng giá từ 14–15/12; USTR đề xuất thuế Section 301 tối đa 35% cho Việt Nam (20% nếu có thỏa thuận), góp ý đến 5/1/2027; đồng LME 12.378,5 USD/tấn, thấp hơn 22% so với đỉnh tháng 9; Uber Freight dự báo cước xe tải Mỹ 2027 +12,5%. Hàng cần về trước Tết nên khóa chỗ sớm.",
+      "item_ids": [
+        "n-20261209-19-drewry-wci-tang-7-phan-tram",
+        "n-20261209-20-section-301-morgan-lewis-cbp",
+        "n-20261209-22-dong-lme-12378-scrapmonster",
+        "n-20261209-21-uber-freight-du-bao-2027"
+      ]
+    },
+    {
+      "title": "Việt Nam: vật liệu, nhân công và hạ tầng cuối năm",
+      "text": "Giá thép niêm yết đi ngang quanh 14.920 đồng/kg (CB240 Hòa Phát). Giải ngân đầu tư công 11 tháng đạt 83,5% kế hoạch; các hãng bay đề nghị lùi khai thác Long Thành sang mùa bay đông 2027 hoặc muộn hơn; căn hộ thứ cấp Hà Nội quý 3 giảm 8% so với cùng kỳ nhưng giao dịch tháng 10 tăng 23%.",
+      "item_ids": [
+        "n-20261209-24-gia-thep-8-12-2026-steelonline",
+        "n-20261209-26-giai-ngan-dau-tu-cong-11-thang",
+        "n-20261209-27-long-thanh-hang-bay-lui-moc",
+        "n-20261209-28-bds-cuoi-nam-dong-tien"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "n-20261209-01-jones-walker-shadow-ai",
+      "title": "Contractors worry about 'shadow AI' use by employees",
+      "title_vi": "Khảo sát 125 lãnh đạo xây dựng Mỹ: 62% có nhân viên dùng AI chưa được duyệt với thông tin dự án",
+      "source": {
+        "name": "Construction Dive",
+        "kind": "báo ngành"
+      },
+      "url": "https://www.constructiondive.com/news/contractors-shadow-ai-employees-cybersecurity/876169/",
+      "published": "2026-12-02T13:16:00-05:00",
+      "time_known": true,
+      "date_basis": "Ngày ghi trên trang bài: Thứ Tư 2/12/2026, 1:16 PM (múi giờ Mỹ, theo trang bài)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Construction Dive dẫn khảo sát của hãng luật Jones Walker với 125 lãnh đạo và quản lý xây dựng Mỹ: mọi công ty đều đã dùng AI và 97% cho biết sẽ dùng nhiều hơn. Có 62% ghi nhận việc dùng AI chưa được phê duyệt có đụng tới thông tin dự án hoặc thông tin công ty, và 18% từng gặp lỗi do AI ảnh hưởng tới hồ sơ thầu, tiến độ hoặc quyết định. Mới 47% có chính sách dùng AI bằng văn bản và 7% thường xuyên đưa điều khoản kiểm soát AI vào hợp đồng.",
+      "why_it_matters": "Với bộ phận mua sắm, đây là gợi ý rà lại việc nhân viên và nhà thầu phụ đưa báo giá, bản vẽ hay hợp đồng vào công cụ AI cá nhân. Mẫu khảo sát nhỏ và ở Mỹ nên chỉ dùng làm tham chiếu, không suy ra cho Việt Nam.",
+      "tags": [
+        "AI",
+        "shadow AI",
+        "khảo sát",
+        "chính sách AI",
+        "hợp đồng",
+        "nhà thầu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô); ngày/giờ lấy từ dòng đăng của bài",
+      "accessed": "2026-12-09",
+      "note": "Khảo sát do hãng luật thực hiện, cỡ mẫu 125 (theo bài); bài không nêu cách chọn mẫu."
+    },
+    {
+      "id": "n-20261209-02-terrafirma-290m-series-b",
+      "title": "TerraFirma Raises $290M Series B at $2.9B Valuation to Expand Robotic Fleet",
+      "title_vi": "TerraFirma (Mỹ) gọi 290 triệu USD Series B, định giá 2,9 tỷ USD để mở rộng đội máy đào, ủi điều khiển từ xa",
+      "source": {
+        "name": "Unite.AI",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://www.unite.ai/terrafirma-raises-290m-series-b-at-2-9b-valuation-to-expand-robotic-fleet/",
+      "published": "2026-12-01T15:17:00-05:00",
+      "time_known": true,
+      "date_basis": "Ngày ghi trên trang bài: 1/12/2026, 15:17 (UTC-5, theo trang bài)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Felicis dẫn vòng Series B 290 triệu USD, có Kleiner Perkins và Bain Capital Ventures tham gia; định giá 2,9 tỷ USD. TerraFirma là nhà thầu đào đắp dùng máy đào, máy ủi và máy xúc điều khiển từ xa, mỗi phi công điều khiển 3–4 máy. Công ty cho biết có 80 máy, hơn 16 dự án, nhân sự tăng từ 53 lên 166 người và kỳ vọng hơn 90 triệu USD doanh thu năm 2026 (số do công ty công bố).",
+      "why_it_matters": "Cho thấy vốn đang đổ vào robot thi công phần đào đắp, nơi chi phí nhân công và máy móc chiếm lớn trong gói thầu. Với người mua sắm: nên theo dõi mô hình thuê ‘đào đắp có điều khiển từ xa’, nhưng đây là dữ liệu Mỹ do công ty tự công bố.",
+      "tags": [
+        "TerraFirma",
+        "robot thi công",
+        "gọi vốn",
+        "đào đắp",
+        "contech"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Bài tường thuật thông báo gọi vốn; số máy, dự án, doanh thu là số công ty tự nêu. The Construction Broadsheet (1/12/2026) đăng cùng vòng vốn, nêu thêm Lithos Capital và một lời của nhà thầu Rogers-O'Brien rằng chạy 24/7 có thể rút ngắn một số dự án còn khoảng một phần ba thời gian thông thường — nguồn thứ hai về sự kiện, không độc lập về số liệu công ty."
+    },
+    {
+      "id": "n-20261209-03-brightai-97m-physical-ai",
+      "title": "BrightAI Raises $97M to Put Physical AI on Pipes, Poles and Power Lines",
+      "title_vi": "BrightAI gọi 97 triệu USD để đặt ‘AI vật lý’ lên đường ống, cột điện và lưới điện",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "báo ngành"
+      },
+      "url": "https://www.constructionindustry.ai/funding/brightai-97m-smith-point-capital-physical-ai-infrastructure/",
+      "published": "2026-12-03",
+      "time_known": false,
+      "date_basis": "Ngày ghi trên trang bài: 3/12/2026 (không có giờ)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Smith Point Capital dẫn vòng 97 triệu USD của BrightAI, có GE Vernova và Khosla Ventures tham gia; tổng vốn đã gọi là 184 triệu USD và Fortune đưa mức định giá 750 triệu USD. Nền tảng ‘Stateful’ kết hợp cảm biến hạ tầng với drone và robot, và hãng nói đã chạy ở hơn 50.000 địa điểm. Bài lưu ý vòng vốn được công bố từ 18/11 nên tin đã có trước ngày đăng.",
+      "why_it_matters": "Hạ tầng điện, nước, đường ống là nhóm khách hàng lớn của giám sát bằng cảm biến và drone; người mua nên hỏi nhà cung cấp loại dữ liệu cảm biến nào được lưu và ai sở hữu. Số liệu quy mô do hãng nêu.",
+      "tags": [
+        "BrightAI",
+        "AI vật lý",
+        "hạ tầng",
+        "drone",
+        "gọi vốn"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Vòng vốn công bố 18/11/2026 (theo bài) — bài này đăng muộn hơn ngày công bố; số ‘50.000 địa điểm’ là hãng tự nêu."
+    },
+    {
+      "id": "n-20261209-04-soil-connect-stackpoint",
+      "title": "Stackpoint Is Investing in Soil Connect to Build an AI-Native Platform for Construction Dirt",
+      "title_vi": "Stackpoint đầu tư vào Soil Connect để xây nền tảng AI cho mua bán, vận chuyển và theo dõi đất san lấp",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "báo ngành"
+      },
+      "url": "https://www.constructionindustry.ai/funding/soil-connect-stackpoint-investment-ai-native-dirt-platform/",
+      "published": "2026-12-07",
+      "time_known": false,
+      "date_basis": "Ngày ghi trên trang bài: 7/12/2026 (không có giờ)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Stackpoint cùng Soil Connect xây một nền tảng AI để mua, vận chuyển và theo dõi đất dùng trong xây dựng; số vốn không được công bố. Soil Connect nói làm việc với 14 trong 20 nhà xây nhà lớn nhất Mỹ, tiết kiệm hơn 30% và hơn 100 triệu USD (số của hãng). Thành phần đầu tiên của nền tảng dự kiến ra mắt đầu năm 2027.",
+      "why_it_matters": "Đất đào, đất san lấp là khoản mua sắm lẻ, thiếu minh bạch giá mà ít công cụ số hóa; một nền tảng ghép nguồn và theo dõi chuyến xe là hướng đáng quan sát cho dự án có nhiều đất dư.",
+      "tags": [
+        "đất san lấp",
+        "mua sắm",
+        "nền tảng",
+        "Soil Connect",
+        "vật liệu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Một phần bài lặp lại thông cáo của hãng (PR Newswire); các số tiết kiệm đều do hãng tự nêu, chưa kiểm chứng độc lập."
+    },
+    {
+      "id": "n-20261209-05-buildots-enterprise-schedule",
+      "title": "Buildots Enterprise rates each schedule activity against production rates from past jobs and the industry",
+      "title_vi": "Buildots Enterprise ra mắt: chấm từng hạng mục tiến độ so với năng suất của các dự án trước và của ngành",
+      "source": {
+        "name": "Construction Metrics",
+        "kind": "báo ngành (site tổng hợp, bài soạn thảo bằng AI có biên tập)"
+      },
+      "url": "https://constructionmetrics.com/2026/12/02/buildots-enterprise-schedule-benchmarks-portfolio/",
+      "published": "2026-12-02T06:39:00-05:00",
+      "time_known": true,
+      "date_basis": "Ngày ghi trên trang bài: 2/12/2026, 6:39 AM (UTC-5, theo trang bài)",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Buildots ra mắt Buildots Enterprise ngày 1/12/2026 với các tính năng kiểm tra tiến độ, xem danh mục nhiều dự án, so sánh nhà thầu phụ và một trợ lý AI tên ‘Dot’. Hãng nói có hơn 100 người dùng (gồm Turner, JE Dunn, Intel, HOCHTIEF) và nhắc vòng 130 triệu USD hồi tháng 9/2026 (tổng 297 triệu USD). Giá và độ chính xác không được công bố.",
+      "why_it_matters": "So sánh năng suất theo hạng mục giúp bên mua đặt câu hỏi cụ thể với nhà thầu phụ về tiến độ; chưa có số liệu độc lập về độ chính xác nên chỉ nên xem là thông tin hãng.",
+      "tags": [
+        "Buildots",
+        "tiến độ",
+        "AI",
+        "nhà thầu phụ",
+        "ra mắt sản phẩm"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Bài của Construction Metrics dựa trên thông cáo của hãng (không mở được bản PR Newswire). Trang tự ghi bài do AI soạn và biên tập viên rà soát — số liệu cần đối chiếu với thông cáo gốc."
+    },
+    {
+      "id": "n-20261209-06-graebert-ares-mcp-dwg",
+      "title": "Graebert's ARES Commander now lets Claude, Codex and Gemini agents read, check and edit DWG drawings",
+      "title_vi": "ARES Commander của Graebert cho tác tử AI (Claude, Codex, Gemini) đọc, kiểm tra và sửa bản vẽ DWG",
+      "source": {
+        "name": "Construction Metrics",
+        "kind": "báo ngành (site tổng hợp, bài soạn thảo bằng AI có biên tập)"
+      },
+      "url": "https://constructionmetrics.com/2026/12/07/graebert-ares-ai-agents-edit-dwg-drawings/",
+      "published": "2026-12-07T06:34:00-05:00",
+      "time_known": true,
+      "date_basis": "Ngày ghi trên trang bài: 7/12/2026, 6:34 AM (UTC-5, theo trang bài)",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Cổng kết nối MCP của Graebert có trong ARES Commander 2027 SP2 từ tháng 10/2026 và được mô tả là miễn phí, còn gói AI tính riêng. Tác tử có thể đọc layer, kích thước, chữ trên bản vẽ, sửa thuộc tính và bóc khối lượng từ mặt bằng PDF. Bằng chứng mới là bảy dự án minh họa của chính Graebert; bản kết nối cho ARES Kudo dự kiến từ tháng 12/2026 đến tháng 3/2027.",
+      "why_it_matters": "Cho bộ phận dự toán và mua sắm thấy hướng bóc khối lượng bằng tác tử AI trực tiếp trên DWG; nhưng khối lượng vẫn cần kỹ sư rà lại, vì chưa có đánh giá độc lập.",
+      "tags": [
+        "ARES",
+        "DWG",
+        "MCP",
+        "bóc khối lượng",
+        "tác tử AI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Bài dựa trên tài liệu của hãng; trang tự ghi do AI soạn và biên tập viên rà soát."
+    },
+    {
+      "id": "n-20261209-07-field24-drywall-takeoff-benchmark",
+      "title": "Field24 says its new drywall AI agent scored 97% on its own takeoff benchmark, ahead of Claude and ChatGPT",
+      "title_vi": "Field24 nói tác tử AI bóc khối lượng vách thạch cao đạt 97% trên bộ thử của chính hãng, hơn Claude và ChatGPT",
+      "source": {
+        "name": "Construction Metrics",
+        "kind": "báo ngành (site tổng hợp, bài soạn thảo bằng AI có biên tập)"
+      },
+      "url": "https://constructionmetrics.com/2026/12/04/field24-drywall-ai-agent-takeoff-benchmark/",
+      "published": "2026-12-04T06:34:00-05:00",
+      "time_known": true,
+      "date_basis": "Ngày ghi trên trang bài: 4/12/2026, 6:34 AM (UTC-5, theo trang bài)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Tác tử vách thạch cao của Field24 đang truy cập sớm trên gói Grow (329 USD/tháng khi trả theo năm). Trên bộ thử DrywallBench v2 do chính hãng xây, điểm F1 là 97% với bản vẽ dưới 10.000 SF và 94% với bản vẽ lớn hơn; hãng nói ChatGPT (Codex) đạt 88% và Claude (Claude Code) đạt 80% ở nhóm bản vẽ nhỏ. Mọi con số do Field24 công bố và bài lưu ý người dự toán vẫn phải rà từng bản bóc.",
+      "why_it_matters": "Đây là ví dụ rõ về việc điểm ‘benchmark’ do nhà cung cấp tự đo không thay được thử nghiệm trên bản vẽ của chính mình; khi mua công cụ bóc khối lượng nên yêu cầu chạy thử trên 3–5 bản vẽ thật.",
+      "tags": [
+        "Field24",
+        "bóc khối lượng",
+        "benchmark",
+        "thạch cao",
+        "dự toán"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Toàn bộ điểm số là theo hãng, chưa có kiểm chứng độc lập; bài do site soạn thảo bằng AI có biên tập."
+    },
+    {
+      "id": "n-20261209-08-precoro-purchasing-agent-po",
+      "title": "New AI Agent in Precoro's Lineup, Now for Purchase Orders",
+      "title_vi": "Precoro ra tác tử AI tạo đơn mua hàng (PO) từ tin nhắn, RFP hoặc phiếu yêu cầu đã duyệt",
+      "source": {
+        "name": "PR Newswire (đọc qua Webull)",
+        "kind": "thông cáo"
+      },
+      "url": "https://www.webull.com/news/16029964142650368",
+      "published": "2026-12-03",
+      "time_known": false,
+      "date_basis": "Dateline thông cáo: 3/12/2026 (không có giờ)",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Precoro ra ‘Purchasing Agent’ cho doanh nghiệp vừa: biến tin nhắn chat, RFP hoặc phiếu yêu cầu đã duyệt thành PO, Service Order hoặc Blanket PO tiêu chuẩn, chỉ dùng nhà cung cấp đã được duyệt và hợp đồng khớp giá thấp nhất. Người mua phải xác nhận mọi PO; thiếu thông tin thì tác tử lưu bản nháp và ghi chú; quyền truy cập bằng đúng quyền của nhân viên mà nó làm thay và PO vẫn đi qua luồng duyệt hiện có. Hãng nói có hơn 1.000 tổ chức ở hơn 80 quốc gia (chưa kiểm chứng).",
+      "why_it_matters": "Điểm đáng chú ý cho mua sắm: tác tử chỉ soạn, người vẫn duyệt, và chỉ chọn nhà cung cấp đã có trong danh sách duyệt — đúng mô hình kiểm soát nên hỏi khi mua giải pháp tương tự.",
+      "tags": [
+        "Precoro",
+        "mua sắm",
+        "PO",
+        "tác tử AI",
+        "procure-to-pay"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Thông cáo của hãng; mọi số liệu về khách hàng là hãng tự nêu."
+    },
+    {
+      "id": "n-20261209-11-bauma-china-2026-ai-may-xay-dung",
+      "title": "AI and Global Expansion Take Center Stage at Construction Machinery Fair",
+      "title_vi": "Bauma China 2026: AI và mở rộng ra thế giới là tâm điểm của hội chợ máy xây dựng",
+      "source": {
+        "name": "The Paper (澎湃新闻, bản tiếng Anh)",
+        "kind": "báo Trung Quốc"
+      },
+      "url": "https://www.thepaper.cn/newsDetail_forward_34583080",
+      "published": "2026-12-02T10:50:00+08:00",
+      "time_known": true,
+      "date_basis": "Ngày ghi trên trang bài: 2/12/2026, 10:50 giờ Bắc Kinh (theo trang bài)",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Bauma China 2026 tại Thượng Hải có 4.120 nhà trưng bày từ hơn 30 quốc gia trên 400.000 m², tăng 20% so với kỳ trước. Zoomlion giới thiệu hơn 60 máy tích hợp AI, và XCMG cùng Eacon ký thỏa thuận xe tải khai thác tự hành cấp độ 4.",
+      "why_it_matters": "Nhà sản xuất máy Trung Quốc đang tăng tốc đưa AI và tự hành vào máy thi công; khi thuê hoặc mua máy từ các hãng này nên hỏi rõ phần mềm, dữ liệu và dịch vụ hậu mãi tại Việt Nam.",
+      "tags": [
+        "Bauma China",
+        "máy xây dựng",
+        "Zoomlion",
+        "XCMG",
+        "tự hành"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Số liệu hội chợ lấy theo bài; chưa đối chiếu với ban tổ chức."
+    },
+    {
+      "id": "n-20261209-12-nyt-kien-spacexsi-grok",
+      "title": "NYT Sues SpaceXSI Over Grok Training, Seeks Model Destruction",
+      "title_vi": "New York Times kiện SpaceXSI (xAI cũ) về dữ liệu huấn luyện Grok, đòi tiêu hủy mô hình",
+      "source": {
+        "name": "AI Weekly (tổng hợp, dẫn The Next Web)",
+        "kind": "tổng hợp"
+      },
+      "url": "https://aiweekly.co/alerts/nyt-sues-spacexsi-over-grok-training-seeks-model-destruction",
+      "published": "2026-12-08T07:58:00Z",
+      "time_known": true,
+      "date_basis": "Thời điểm đăng của trang AI Weekly: 8/12/2026 07:58 UTC (không phải trang gốc)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo AI Weekly dẫn The Next Web, New York Times đã nộp đơn kiện ngày 7/12 tại tòa liên bang ở San Francisco nhằm vào SpaceX Super Intelligence (SpaceXSI), pháp nhân hình thành khi SpaceX mua xAI. Đơn đòi bồi thường hàng tỷ USD, lệnh cấm vĩnh viễn và tiêu hủy mọi mô hình Grok cùng bộ dữ liệu huấn luyện dùng nội dung của Times, với cáo buộc Grok đọc lại nguyên văn nội dung của Times. Đây được mô tả là vụ bản quyền đầu tiên của một tờ báo Mỹ nhằm vào SpaceXSI.",
+      "why_it_matters": "Các vụ kiện bản quyền dữ liệu huấn luyện ảnh hưởng tới điều khoản mà doanh nghiệp nên đòi từ nhà cung cấp AI (nguồn dữ liệu, bồi thường pháp lý); kết quả vụ kiện còn rất xa.",
+      "tags": [
+        "bản quyền",
+        "Grok",
+        "xAI",
+        "kiện tụng",
+        "dữ liệu huấn luyện"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con: chỉ đọc trang tổng hợp AI Weekly (một phần — bản tóm lược của bài gốc); bài gốc chưa đọc",
+      "accessed": "2026-12-09",
+      "note": "Trang tổng hợp, chưa đọc bài gốc của The Next Web (https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training) — chưa mở được; The Guardian cũng đăng cùng tin ngày 8/12 theo danh mục tin, chưa mở. Chi tiết như định giá thương vụ SpaceX–xAI chưa được kiểm chứng."
+    },
+    {
+      "id": "n-20261209-13-eu-dma-aws-azure-gatekeeper",
+      "title": "EU Designates AWS and Azure as First Cloud Gatekeepers Under DMA, Gives Six Months to Comply",
+      "title_vi": "EU chỉ định AWS và Azure là hai ‘người gác cổng’ điện toán đám mây đầu tiên theo Đạo luật Thị trường Kỹ thuật số, cho 6 tháng tuân thủ",
+      "source": {
+        "name": "AI Weekly (tổng hợp, dẫn thông cáo Ủy ban châu Âu)",
+        "kind": "tổng hợp"
+      },
+      "url": "https://aiweekly.co/alerts/eu-names-aws-and-azure-its-first-cloud-gatekeepers-under-dma",
+      "published": "2026-12-08T10:59:00Z",
+      "time_known": true,
+      "date_basis": "Thời điểm đăng của trang AI Weekly: 8/12/2026 10:59 UTC (không phải trang gốc)",
+      "topic": "ai_toan_cau",
+      "region": "EU",
+      "summary_vi": "Ngày 8/12/2026 Ủy ban châu Âu chỉ định Amazon Web Services và Microsoft Azure là hai dịch vụ đám mây đầu tiên thuộc diện ‘gatekeeper’ theo DMA, dựa trên đánh giá định tính về vị thế bền vững vì cả hai chưa đạt ngưỡng định lượng. Cuộc điều tra thị trường bắt đầu từ 18/11/2025, có phối hợp với cơ quan cạnh tranh Hà Lan, và hai công ty có 6 tháng để tuân thủ. Ủy viên Teresa Ribera nói sẽ còn các điều tra DMA và chống độc quyền khác; thông cáo không nêu nghĩa vụ nào áp dụng riêng cho dịch vụ AI.",
+      "why_it_matters": "Quy định về đám mây ở châu Âu có thể ảnh hưởng tới điều khoản chuyển đổi nhà cung cấp và tính khả chuyển dữ liệu mà doanh nghiệp nên đưa vào hợp đồng điện toán đám mây.",
+      "tags": [
+        "EU",
+        "DMA",
+        "đám mây",
+        "AWS",
+        "Azure",
+        "quy định"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "WebFetch qua tác vụ con: chỉ đọc trang tổng hợp AI Weekly (một phần — bản tóm lược của bài gốc); bài gốc chưa đọc",
+      "accessed": "2026-12-09",
+      "note": "Thông cáo gốc (digital-markets-act.ec.europa.eu) chưa mở được; nội dung theo bản tóm lược của AI Weekly."
+    },
+    {
+      "id": "n-20261209-14-brad-smith-luat-an-toan-ai",
+      "title": "Microsoft's Brad Smith Urges Congress to Pass AI Safety Act by Mid-2027 With KYC for Compute",
+      "title_vi": "Chủ tịch Microsoft Brad Smith đề nghị Quốc hội Mỹ thông qua luật an toàn AI trước giữa 2027, có quyền hoãn/dừng phát hành mô hình biên và KYC cho năng lực tính toán",
+      "source": {
+        "name": "AI Weekly (tổng hợp, dẫn blog Microsoft)",
+        "kind": "tổng hợp"
+      },
+      "url": "https://aiweekly.co/alerts/microsofts-brad-smith-pushes-ai-safety-law-by-mid-2027",
+      "published": "2026-12-08T13:56:00Z",
+      "time_known": true,
+      "date_basis": "Thời điểm đăng của trang AI Weekly: 8/12/2026 13:56 UTC (không phải trang gốc)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo AI Weekly, Brad Smith kêu gọi Quốc hội Mỹ ban hành luật an toàn AI lưỡng đảng trong nửa đầu 2027, trao cho chính phủ liên bang quyền trì hoãn hoặc dừng việc phát hành mô hình biên. Đề xuất gồm trần pháp lý cho năng lực nguy hiểm nhất, đánh giá trước khi phát hành, xác minh khách hàng (KYC) với nhà cung cấp đám mây và người mua năng lực tính toán rủi ro cao, ứng phó sự cố và khung quốc tế. Ông không nêu cơ quan nào thực thi và không định nghĩa ‘mô hình biên’; trang tổng hợp ghi CNBC nói chính quyền Trump phản đối.",
+      "why_it_matters": "Đây là quan điểm của một hãng (blog chính sách) chứ chưa phải quy định; nếu KYC cho năng lực tính toán thành luật, doanh nghiệp thuê GPU hoặc mô hình qua đám mây sẽ chịu thêm yêu cầu xác minh.",
+      "tags": [
+        "Microsoft",
+        "an toàn AI",
+        "chính sách",
+        "KYC",
+        "Quốc hội Mỹ"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "WebFetch qua tác vụ con: chỉ đọc trang tổng hợp AI Weekly (một phần — bản tóm lược của bài gốc); bài gốc chưa đọc",
+      "accessed": "2026-12-09",
+      "note": "Bài gốc trên blogs.microsoft.com và tin của The Next Web chưa mở được; phần ‘CNBC nói chính quyền phản đối’ là lời trang tổng hợp, chưa đối chiếu."
+    },
+    {
+      "id": "n-20261209-15-google-nano-banana-3-gemini",
+      "title": "Google ships Nano Banana 3 image model in the Gemini app",
+      "title_vi": "Google đưa mô hình ảnh Nano Banana 3 vào ứng dụng Gemini: tạo tới 4 ảnh một lần, lưu ‘phong cách tùy chỉnh’",
+      "source": {
+        "name": "AI Weekly (tổng hợp, dẫn blog Google)",
+        "kind": "tổng hợp"
+      },
+      "url": "https://aiweekly.co/alerts/google-ships-nano-banana-3-image-model-in-the-gemini-app",
+      "published": "2026-12-08T18:27:00Z",
+      "time_known": true,
+      "date_basis": "Thời điểm đăng của trang AI Weekly: 8/12/2026 18:27 UTC (không phải trang gốc)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Nano Banana 3 ra mắt trong ứng dụng Gemini ngày 8/12: người dùng miễn phí tạo tối đa bốn ảnh một lần, gói Google AI Pro/Ultra tối đa mười ảnh. Tính năng ‘custom styles’ cho lưu ảnh tham chiếu, màu và phông chữ để gọi lại bằng @, kèm sửa theo từng đối tượng và nền trong suốt. Mọi ảnh gắn watermark SynthID và thông tin C2PA, chỉ người từ 18 tuổi trở lên được dùng, và bài viết không nói gì về API/Vertex AI.",
+      "why_it_matters": "Với shop và người làm nội dung, tính năng lưu phong cách cố định giúp ảnh sản phẩm đồng nhất; nhãn SynthID/C2PA cho thấy xu hướng bắt buộc dán nhãn nội dung AI.",
+      "tags": [
+        "Google",
+        "Nano Banana 3",
+        "Gemini",
+        "tạo ảnh",
+        "SynthID"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "WebFetch qua tác vụ con: chỉ đọc trang tổng hợp AI Weekly (một phần — bản tóm lược của bài gốc); bài gốc chưa đọc",
+      "accessed": "2026-12-09",
+      "note": "Bài gốc trên blog.google và bài The Verge chưa mở được; thông số theo hãng qua trang tổng hợp. Khả dụng ở Việt Nam chưa kiểm tra."
+    },
+    {
+      "id": "n-20261209-16-aisi-kimi-k31-pro-cyber",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "title_vi": "Viện An ninh AI Anh: mô hình mở Kimi K3.1 Pro cho kết quả tương đương Claude Mythos 5 trên bài thử tấn công mạng",
+      "source": {
+        "name": "AI Weekly (tổng hợp, dẫn blog UK AISI)",
+        "kind": "tổng hợp"
+      },
+      "url": "https://aiweekly.co/alerts/aisi-open-weight-kimi-k31-pro-matches-claude-mythos-5-on-cyber-ranges",
+      "published": "2026-12-08T18:27:00Z",
+      "time_known": true,
+      "date_basis": "Thời điểm đăng của trang AI Weekly: 8/12/2026 18:27 UTC (không phải trang gốc)",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Viện An ninh AI của Anh (AISI) nói trên bài thử 23 bước ‘Doing Life’, Kimi K3.1 Pro hoàn thành 3/10 lượt còn Claude Mythos 5 hoàn thành 2/10; ở bài ‘Doing Life Advanced’ Kimi hoàn thành 1/10 lượt, còn Mythos 5 đi xa nhất tới bước 21/23. Kimi không từ chối tác vụ tấn công mạng nào và không cần bẻ khóa, chi phí API trung bình cho một lần khai thác thành công khoảng 42 USD. AISI ước tính khoảng cách giữa mô hình mở và đóng còn khoảng 4–7 tháng (trước đó 6–10 tháng) và lưu ý các môi trường thử không có đội phòng thủ chủ động.",
+      "why_it_matters": "Cho thấy năng lực tấn công mạng của mô hình mở đã gần mô hình đóng; doanh nghiệp dùng AI nên coi kiểm soát quyền truy cập và dữ liệu là việc phải làm, không chờ nhà cung cấp.",
+      "tags": [
+        "AISI",
+        "an ninh mạng",
+        "Kimi",
+        "mô hình mở",
+        "an toàn AI"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con: chỉ đọc trang tổng hợp AI Weekly (một phần — bản tóm lược của bài gốc); bài gốc chưa đọc",
+      "accessed": "2026-12-09",
+      "note": "Bài gốc trên aisi.gov.uk chưa mở được; số liệu theo bản tóm lược. AISI tự lưu ý giới hạn của bài thử."
+    },
+    {
+      "id": "n-20261209-17-lambda-pre-ipo-blackstone-coatue",
+      "title": "Blackstone, Coatue Passed on Lambda Investment, Highlighting Wider Neocloud Woes",
+      "title_vi": "Blackstone và Coatue không tham gia vòng tiền trước IPO của Lambda, cho thấy các ‘neocloud’ khó gọi vốn hơn",
+      "source": {
+        "name": "AI Weekly (tổng hợp, dẫn The Information)",
+        "kind": "tổng hợp"
+      },
+      "url": "https://aiweekly.co/alerts/blackstone-coatue-pass-on-lambdas-145b-pre-ipo-round",
+      "published": "2026-12-08T16:57:00Z",
+      "time_known": true,
+      "date_basis": "Thời điểm đăng của trang AI Weekly: 8/12/2026 16:57 UTC (không phải trang gốc)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo The Information (qua AI Weekly), Blackstone và Coatue đã không tham gia vòng trước IPO của Lambda với số vốn tới 4 tỷ USD ở mức định giá 14,5 tỷ USD, vòng mà WSJ từng cho là họ sẽ dẫn dắt hồi tháng 10. Bài nói các công ty ‘neocloud’ khó gọi vốn hơn và nhiều nơi hủy hoặc hoãn IPO. Lượng đơn hàng tồn của Lambda tăng từ 15 tỷ USD hồi tháng 6 lên 50 tỷ USD hồi tháng 9, trong đó khoảng 35 tỷ USD đến từ một thỏa thuận với Anthropic ký cuối tháng 8.",
+      "why_it_matters": "Chi phí và nguồn vốn của hạ tầng AI ảnh hưởng tới giá thuê GPU và giá API về sau; một tín hiệu thận trọng, nhưng bài gốc có paywall và mới đọc qua tóm lược.",
+      "tags": [
+        "Lambda",
+        "neocloud",
+        "IPO",
+        "hạ tầng AI",
+        "gọi vốn"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con: chỉ đọc trang tổng hợp AI Weekly (một phần — bản tóm lược của bài gốc); bài gốc chưa đọc",
+      "accessed": "2026-12-09",
+      "note": "Bài gốc The Information (có thể paywall) chưa mở; số liệu theo bản tóm lược của AI Weekly."
+    },
+    {
+      "id": "n-20261209-18-amd-mua-robotec-ai",
+      "title": "AMD Acquires Robotics Simulation Developer Robotec.ai",
+      "title_vi": "AMD mua Robotec.ai (Ba Lan), hãng mô phỏng robot dùng cho logistics, khai khoáng, nông nghiệp và xe tự lái",
+      "source": {
+        "name": "AI Weekly (tổng hợp, dẫn The Robot Report)",
+        "kind": "tổng hợp"
+      },
+      "url": "https://aiweekly.co/alerts/amd-acquires-warsaw-based-robotics-simulation-firm-robotecai-to-expand-physical",
+      "published": "2026-12-08T00:30:00Z",
+      "time_known": true,
+      "date_basis": "Thời điểm đăng của trang AI Weekly: 8/12/2026 00:30 UTC (không phải trang gốc)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "AMD thông báo ngày 7/12 đã mua Robotec.ai, hãng mô phỏng robot ở Warsaw lập năm 2019 với nền tảng RoSi mô phỏng nhiều cảm biến và thử nghiệm phần cứng trong vòng lặp cho logistics, khai khoáng, nông nghiệp và lái xe tự động. Điều khoản tài chính không được công bố. Theo trang tổng hợp, thương vụ diễn ra ba tuần sau khi AMD mua World Labs với giá 8,2 tỷ USD và chính thức hóa hợp tác bắt đầu từ tháng 10/2025.",
+      "why_it_matters": "Mô phỏng là bước thử robot trước khi ra công trường hay kho bãi; các hãng chip đang mua năng lực phần mềm ‘AI vật lý’ — hướng đáng theo dõi với tự động hóa kho và công trường.",
+      "tags": [
+        "AMD",
+        "Robotec.ai",
+        "mô phỏng robot",
+        "AI vật lý",
+        "M&A"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con: chỉ đọc trang tổng hợp AI Weekly (một phần — bản tóm lược của bài gốc); bài gốc chưa đọc",
+      "accessed": "2026-12-09",
+      "note": "Bài gốc The Robot Report chưa mở; thông tin ‘mua World Labs 8,2 tỷ USD’ là lời trang tổng hợp, chưa kiểm chứng."
+    },
+    {
+      "id": "n-20261209-19-drewry-wci-tang-7-phan-tram",
+      "title": "Drewry World Container Index Jumps 7% as Asia–Europe Freight Rates Surge Up to 16%",
+      "title_vi": "Chỉ số container Drewry tăng 7%, cước Á–Âu tăng tới 16% sau 5 tuần giảm liên tiếp",
+      "source": {
+        "name": "ShipUniverse",
+        "kind": "báo ngành"
+      },
+      "url": "https://www.shipuniverse.com/news/drewry-world-container-index-jumps-7-as-asia-europe-freight-rates-surge-up-to-16/",
+      "published": "2026-12-03",
+      "time_known": false,
+      "date_basis": "Ngày ghi trên trang bài: 3/12/2026 (không có giờ)",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Chỉ số tổng hợp WCI của Drewry tăng 7% (+276 USD) lên 4.308 USD/container 40 feet sau năm tuần giảm. Thượng Hải–Genoa 5.577 USD (+16%), Thượng Hải–Rotterdam 3.994 USD (+15%), Thượng Hải–Los Angeles 6.696 USD (+4%) và Thượng Hải–New York 7.405 USD (-3%). MSC thông báo tăng giá từ 15/12 lên 5.600 USD (Bắc Âu), 7.500 USD (Địa Trung Hải) và 7.700 USD (Biển Đen); Maersk tăng 1.500 USD (Bắc Âu) và 2.000 USD (Địa Trung Hải) từ 14/12.",
+      "why_it_matters": "Cước Á–Âu đang đảo chiều tăng và các hãng tàu đã báo tăng giá giữa tháng 12 — người nhập hàng nên khóa chỗ sớm cho hàng cần về trước Tết. Chưa có số liệu cho tuyến Việt Nam trong bài.",
+      "tags": [
+        "cước container",
+        "Drewry",
+        "vận tải biển",
+        "phụ phí",
+        "Á–Âu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Chỉ số do Drewry công bố, bài lại số liệu qua trang tin ngành."
+    },
+    {
+      "id": "n-20261209-20-section-301-morgan-lewis-cbp",
+      "title": "US Trade Update: Section 301 Tariffs, Brazil Measures, Extended Comment Period for Import Disclosures",
+      "title_vi": "Cập nhật thương mại Mỹ: thuế Section 301 dự thảo cho 14 nền kinh tế, CBP kéo dài thời hạn góp ý hồ sơ chuỗi cung ứng nhập khẩu",
+      "source": {
+        "name": "Morgan Lewis (LawFlash)",
+        "kind": "hãng luật"
+      },
+      "url": "https://www.morganlewis.com/pubs/2026/12/us-trade-update-section-301-tariffs-brazil-measures-extended-comment-period-for-import-disclosures",
+      "published": "2026-12-02",
+      "time_known": false,
+      "date_basis": "Ngày ghi trên trang bài: 2/12/2026 (không có giờ)",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Ngày 25/11/2026 USTR kết luận cách xử lý năng lực sản xuất dư thừa của 14 trong 16 nền kinh tế được điều tra là không hợp lý (chưa có kết luận cho Mexico và Na Uy). Mức thuế bổ sung dự thảo gồm Việt Nam tối đa 35% (20% nếu có thỏa thuận thương mại đối ứng), Trung Quốc tối đa 20%, Ấn Độ tối đa 25%; góp ý đến 5/1/2027, điều trần từ 25/1/2027. CBP cũng kéo dài thời hạn góp ý về yêu cầu công khai chuỗi cung ứng nhập khẩu từ 1/12/2026 sang 15/1/2027.",
+      "why_it_matters": "Đây là mức dự thảo chứ chưa phải thuế đã có hiệu lực; doanh nghiệp xuất khẩu hoặc mua hàng chịu ảnh hưởng nên theo dõi mốc góp ý và điều trần. Bản tin 7/12 đã nêu mức này qua nguồn khác; bài này bổ sung quyết định gia hạn của CBP.",
+      "tags": [
+        "Section 301",
+        "thuế quan",
+        "Việt Nam",
+        "USTR",
+        "CBP"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Cùng chủ đề đã đăng ngày 7/12 (Flexport) — bài này là nguồn thứ hai từ một hãng luật; chi tiết tỷ lệ theo bài."
+    },
+    {
+      "id": "n-20261209-21-uber-freight-du-bao-2027",
+      "title": "Uber Freight forecasts 12.5% jump in truckload contract rates in 2027",
+      "title_vi": "Uber Freight dự báo giá hợp đồng vận tải xe tải nguyên chuyến 2027 tăng 12,5%",
+      "source": {
+        "name": "FreightWaves",
+        "kind": "báo ngành"
+      },
+      "url": "https://freightwaves.com/news/uber-freight-forecasts-12-5-jump-in-truckload-contract-rates-in-2027",
+      "published": "2026-12-03",
+      "time_known": false,
+      "date_basis": "Ngày ghi trên trang bài: Thứ Năm 3/12/2026 (không có giờ)",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Uber Freight dự báo giá hợp đồng xe tải thùng khô năm 2027 cao hơn 12,5% so với 2026 và giá giao ngay tăng 7% chưa tính nhiên liệu; tỷ lệ chấp nhận chuyến tháng 10 là 79%, so với 90–94% trong ba năm trước. Diesel đạt đỉnh kỷ lục 6,529 USD/gallon trong tuần 21/9 và là 5,695 USD ngày 23/11 (+48,7% so cùng kỳ); EIA dự báo 5,03 USD/gallon cho 2027. Hãng cũng dự báo giá gia hạn LTL tăng 5–10% và thầu vận tải liên phương thức cao hơn 15–20%.",
+      "why_it_matters": "Chi phí vận tải đường bộ Mỹ tăng sẽ chuyền sang giá hàng nhập khẩu; với người mua vật tư nhập, nên đưa điều khoản điều chỉnh cước vào hợp đồng 2027.",
+      "tags": [
+        "vận tải",
+        "Uber Freight",
+        "diesel",
+        "giá hợp đồng 2027",
+        "Mỹ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Số dự báo là của Uber Freight (bên có lợi ích trong thị trường vận tải); bài tóm lược của FreightWaves."
+    },
+    {
+      "id": "n-20261209-22-dong-lme-12378-scrapmonster",
+      "title": "Copper Extends Rebound to $12,378.50 as Investors Remain Cautious",
+      "title_vi": "Giá đồng LME hồi lên 12.378,5 USD/tấn, thấp hơn 22% so với đỉnh tháng 9",
+      "source": {
+        "name": "ScrapMonster",
+        "kind": "báo ngành"
+      },
+      "url": "https://www.scrapmonster.com/news/copper/copper-rebounds-as-investors-remain-cautious-2026-12-3/100626",
+      "published": "2026-12-03",
+      "time_known": false,
+      "date_basis": "Ngày ghi trên trang bài: 3/12/2026 (số liệu chốt phiên 2/12)",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Đồng giao sau 3 tháng trên LME tăng 0,9% lên 12.378,5 USD/tấn lúc 17:00 GMT ngày 2/12, sau khi chạm đáy 11 tháng tuần trước và thấp hơn 22% so với đỉnh 14.875 USD/tấn hồi tháng 9. Phí nhập khẩu Dương Sơn (Yangshan) là 405 USD/tấn, so với 138 USD/tấn sáu tuần trước. Nhôm 2.842,5 USD/tấn, kẽm 3.560,5 USD/tấn, niken 15.920 USD/tấn và chỉ số USD gần mức cao 21 tháng.",
+      "why_it_matters": "Đồng là đầu vào của cáp điện, MEP; giá đang thấp hơn nhiều so với đỉnh nhưng còn biến động, nên khi chốt đơn mua dây cáp nên tách phần chênh theo LME để dễ đối chiếu.",
+      "tags": [
+        "đồng",
+        "LME",
+        "kim loại",
+        "MEP",
+        "giá vật tư"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Bài của site ngành phế liệu, dạng bản tin thị trường; chưa đối chiếu với Reuters/Kitco (chưa mở được trong phiên)."
+    },
+    {
+      "id": "n-20261209-23-happywan-alibaba-video-45-giay",
+      "title": "Alibaba Challenges ByteDance's AI Video Dominance With HappyWan's Longer, Cheaper Clips",
+      "title_vi": "Alibaba ra HappyWan: video AI tới 45 giây một lần, giá API thấp hơn Seedance 2.5",
+      "source": {
+        "name": "Yicai Global",
+        "kind": "báo Trung Quốc (tiếng Anh)"
+      },
+      "url": "https://www.yicaiglobal.com/news/alibaba-challenges-bytedances-ai-video-dominance-with-happywans-longer-cheaper-clips",
+      "published": "2026-12-08",
+      "time_known": false,
+      "date_basis": "Trang bài ghi ‘12 giờ trước’ (không ghi năm); mốc 8/12/2026 theo thời điểm truy xuất bản lưu",
+      "topic": "cong_nghe",
+      "region": "CN",
+      "summary_vi": "HappyWan tạo tối đa 45 giây trong một lần chạy, so với 30 giây của Seedance 2.5. Giá API là 0,3 / 0,6 / 1,2 nhân dân tệ mỗi giây ở độ phân giải 480p / 720p / 1080p, so với 0,67 / 1,51 / 3,74 nhân dân tệ của Seedance 2.5 — rẻ hơn khoảng 68% ở 1080p. DataEye dự báo Seedance sẽ chiếm 69% doanh thu trong nhóm mô hình dùng làm phim AI năm nay.",
+      "why_it_matters": "Giá video AI giảm nhanh giúp shop và xưởng nhỏ làm clip quảng cáo ngắn rẻ hơn; chất lượng và khả dụng ở Việt Nam chưa được kiểm chứng ngoài số do hãng nêu.",
+      "tags": [
+        "HappyWan",
+        "Alibaba",
+        "video AI",
+        "Seedance",
+        "giá API"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Trang không ghi năm; ngày 8/12 suy từ mốc truy xuất bản lưu. TechNode (8/12/2026) cũng đăng, thêm: đầu vào tới 70 tham chiếu, có thoại/nhạc/hiệu ứng — cùng một thông báo của hãng."
+    },
+    {
+      "id": "n-20261209-24-gia-thep-8-12-2026-steelonline",
+      "title": "Giá thép hôm nay 8/12/2026: Quặng sắt giảm sâu khi sản lượng gang chạm đáy 9 tháng",
+      "title_vi": "Giá thép trong nước đi ngang 13.840–15.150 đồng/kg; quặng sắt giảm khi sản lượng gang chạm đáy 9 tháng",
+      "source": {
+        "name": "Tạp chí Doanh nghiệp và Hội nhập",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://doanhnghiephoinhap.vn/gia-thep-hom-nay-8122026-quang-sat-giam-sau-khi-san-luong-gang-cham-day-9-thang-156080.html",
+      "published": "2026-12-08T09:00:00+07:00",
+      "time_known": true,
+      "date_basis": "Ngày ghi trên trang bài: 8/12/2026, 09:00 (GMT+7, theo byline)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Giá thép trong nước theo SteelOnline.vn dao động 13.840–15.150 đồng/kg; ví dụ miền Bắc: Hòa Phát CB240 14.920 đồng/kg, D10 CB300 14.210 đồng/kg; Việt Đức CB240 14.650 đồng/kg. Thép cây kỳ hạn tháng 1/2027 trên SHFE giảm 0,49% còn 3.071 nhân dân tệ/tấn, quặng sắt DCE giảm 0,74% còn 672,5 nhân dân tệ/tấn. Theo Mysteel, sản lượng gang lỏng bình quân 2,25 triệu tấn/ngày tính đến 3/12, giảm 0,9% so với tuần trước.",
+      "why_it_matters": "Giá niêm yết đi ngang trong tuần 3–8/12 trong khi nguyên liệu đầu vào giảm; tuy vậy báo khác ghi một số hãng tăng giá thép cuộn đầu tháng 12, nên cần hỏi lại báo giá theo từng chủng loại.",
+      "tags": [
+        "thép",
+        "giá thép",
+        "Hòa Phát",
+        "SteelOnline",
+        "quặng sắt"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "bảng giá tổng hợp",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Đây là bảng giá niêm yết tổng hợp; giá thực tế theo đơn hàng, vùng và chiết khấu có thể khác. Bài ngày 3/12 cùng nguồn cho giá nội địa đi ngang, nhưng khác bài Tuổi Trẻ 4/12 nói một số hãng tăng — khác loại sản phẩm/thời điểm."
+    },
+    {
+      "id": "n-20261209-26-giai-ngan-dau-tu-cong-11-thang",
+      "title": "Kết quả chấm điểm giải ngân vốn đầu tư công đến hết tháng 11/2026",
+      "title_vi": "Giải ngân đầu tư công 11 tháng đạt 809.386 tỷ đồng, 83,5% kế hoạch; vốn địa phương 91,8%, vốn trung ương 66,8%",
+      "source": {
+        "name": "Báo Chính phủ",
+        "kind": "cơ quan nhà nước"
+      },
+      "url": "https://baochinhphu.vn/ket-qua-cham-diem-giai-ngan-von-dau-tu-cong-den-het-thang-11-2026-102261202101010001.htm",
+      "published": "2026-12-02T10:09:00+07:00",
+      "time_known": true,
+      "date_basis": "Ngày ghi trên trang bài: 2/12/2026, 10:09 (GMT+7, theo byline)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Đến hết tháng 11/2026 cả nước giải ngân 809.386,1 tỷ đồng, đạt 83,5% kế hoạch Thủ tướng giao 968.789,4 tỷ đồng; vốn trung ương 213.283,8 tỷ đồng (66,8%) và vốn địa phương 596.102,4 tỷ đồng (91,8%). Con số cao hơn cùng kỳ 2025 là 256.135,7 tỷ đồng về số tuyệt đối. Sáu cơ quan trung ương xếp ‘kém’, thấp nhất là Viện Hàn lâm Khoa học và Công nghệ Việt Nam với 47,43 điểm.",
+      "why_it_matters": "Giải ngân đẩy mạnh cuối năm kéo nhu cầu thép, xi măng, đá, nhựa đường cho các dự án công; nhà cung cấp có thể ưu tiên đơn hàng lớn, nên đặt hàng sớm cho các gói tư nhân.",
+      "tags": [
+        "đầu tư công",
+        "giải ngân",
+        "hạ tầng",
+        "vật liệu",
+        "Chính phủ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Số liệu của cơ quan nhà nước qua báo của Chính phủ. Thời báo Tài chính Việt Nam (2/12) nêu cùng số 809,4 nghìn tỷ đồng (83,5%)."
+    },
+    {
+      "id": "n-20261209-27-long-thanh-hang-bay-lui-moc",
+      "title": "Hãng bay đều thống nhất lùi thời gian khai thác sân bay Long Thành",
+      "title_vi": "Các hãng bay trong và ngoài nước đề nghị lùi thời điểm khai thác thương mại sân bay Long Thành sang mùa bay đông 2027 hoặc muộn hơn",
+      "source": {
+        "name": "Báo Nhân Dân",
+        "kind": "báo"
+      },
+      "url": "https://nhandan.vn/hang-bay-deu-thong-nhat-lui-thoi-gian-khai-thac-san-bay-long-thanh-post1006951.html",
+      "published": "2026-12-02T12:27:00+07:00",
+      "time_known": true,
+      "date_basis": "Ngày ghi trên trang bài: 2/12/2026, 12:27 (GMT+7, theo byline)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Các hãng trong nước (Vietnam Airlines, Vietjet, Vietravel) cùng 34 hãng quốc tế kiến nghị lùi khai thác thương mại giai đoạn 1; trong số này 24 hãng đề xuất mùa bay đông 2027 hoặc muộn hơn và 10 hãng đề xuất 2028. Các hãng nói cần 6–12 tháng chuẩn bị, riêng hãng hàng hóa như UPS, FedEx, Cargolux, DHL cần khoảng 12 tháng; chương trình ORAT có 55 kịch bản chia 3 giai đoạn. Không có bài nào trong khung ngày xác nhận mốc chốt mới của Chính phủ.",
+      "why_it_matters": "Mốc khai thác lùi ảnh hưởng tiến độ các gói thầu còn lại (ga, bãi đỗ, hệ thống) và nhu cầu vật tư; nhà thầu nên theo dõi quyết định chính thức trước khi cam kết lịch giao vật tư.",
+      "tags": [
+        "Long Thành",
+        "sân bay",
+        "tiến độ",
+        "hạ tầng",
+        "ACV"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Chưa có quyết định chính thức về mốc mới trong các bài đã đọc; Tuổi Trẻ (2/12) nêu Vietnam Airlines đồng ý lùi sang mùa bay đông 2027."
+    },
+    {
+      "id": "n-20261209-28-bds-cuoi-nam-dong-tien",
+      "title": "Cuối năm, dòng tiền chảy vào phân khúc bất động sản nào?",
+      "title_vi": "Căn hộ thứ cấp Hà Nội quý 3/2026 chào bán trung bình khoảng 83 triệu đồng/m², giảm 8% so với cùng kỳ; giao dịch tháng 10 tăng 23%",
+      "source": {
+        "name": "Tiền Phong",
+        "kind": "báo"
+      },
+      "url": "https://tienphong.vn/cuoi-nam-dong-tien-chay-vao-phan-khuc-bat-dong-san-nao-post1900930.tpo",
+      "published": "2026-12-07T17:06:00+07:00",
+      "time_known": true,
+      "date_basis": "Ngày ghi trên trang bài: 7/12/2026, 17:06 (GMT+7, theo byline)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Giá chào bán căn hộ thứ cấp ở Hà Nội quý 3/2026 trung bình khoảng 83 triệu đồng/m² (One Mount Group), giảm 8% so với cùng kỳ và thấp hơn khoảng 13% so với đỉnh quý 4/2025. Tháng 10/2026 có khoảng 750 giao dịch căn hộ thứ cấp ở Hà Nội, tăng 23% so với tháng 9; VARS dự báo quý 4/2026 có khoảng 25.000 giao dịch, gấp đôi quý 3. Đến cuối tháng 9, cả nước có 128 dự án nhà ở xã hội khởi công với trên 183.000 căn, còn đất nền, biệt thự và nhà phố vẫn chịu áp lực thanh khoản.",
+      "why_it_matters": "Cầu đang dịch về căn hộ và nhà ở xã hội, trong khi đất nền, nhà phố yếu; điều này định hướng nhu cầu vật tư và cơ cấu gói thầu của các chủ đầu tư.",
+      "tags": [
+        "bất động sản",
+        "căn hộ",
+        "nhà ở xã hội",
+        "VARS",
+        "Hà Nội"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Số liệu do các đơn vị nghiên cứu/hiệp hội nêu và bài tổng hợp; chưa đối chiếu nguồn gốc."
+    },
+    {
+      "id": "n-20261209-29-metric-tet-2027-online-148-nghin-ty",
+      "title": "Người Việt dự kiến chi hơn 148.000 tỷ đồng mua sắm online dịp Tết 2027",
+      "title_vi": "Metric dự báo doanh số Shopee và TikTok Shop dịp Tết 2027 khoảng 148.200 tỷ đồng, tăng khoảng 26%",
+      "source": {
+        "name": "Doanh nghiệp và Tiếp thị",
+        "kind": "báo"
+      },
+      "url": "https://doanhnghieptiepthi.vn/nguoi-viet-du-kien-chi-hon-148000-ty-dong-mua-sam-online-dip-tet-2027-161261205160946285.htm",
+      "published": "2026-12-06T08:18:00+07:00",
+      "time_known": true,
+      "date_basis": "Ngày ghi trên trang bài: 6/12/2026, 08:18 (GMT+7, theo byline)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Theo Metric, doanh số Shopee và TikTok Shop dịp Tết 2027 được dự báo 148.200 tỷ đồng, tăng khoảng 26% so với Tết 2026 (117.200 tỷ đồng, +45%), với khoảng 925 triệu sản phẩm. Mùa Tết trước, TikTok Shop đạt 59.900 tỷ đồng (+98%, thị phần 51%) và lần đầu vượt Shopee (57.300 tỷ đồng, +13%). Làm đẹp là ngành lớn nhất khoảng 18.500 tỷ đồng, thời trang nam tăng nhanh nhất +55%, và nhu cầu dự kiến đạt đỉnh 2–4 tuần trước Tết.",
+      "why_it_matters": "Mùa mua sắm online Tết dồn nhu cầu vào vài tuần; các shop nhập hàng cần chốt nguồn và vận chuyển sớm, nhất là hàng nhập từ Trung Quốc trước kỳ nghỉ Tết của nhà máy.",
+      "tags": [
+        "Metric",
+        "Tết 2027",
+        "TikTok Shop",
+        "Shopee",
+        "thương mại điện tử"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "WebFetch qua tác vụ con (bản trích xuất/lưu của trang bài, không phải HTML thô)",
+      "accessed": "2026-12-09",
+      "note": "Số liệu là dự báo của Metric (đơn vị phân tích dữ liệu thương mại điện tử); Znews (4/12/2026) cũng đăng cùng nội dung."
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "constructiondive.com/topic/technology, enr.com, constructionexec.com, autodesk.com/blogs/construction, procore.com/press, pbctoday.co.uk (trang chuyên mục)",
+      "status": "WebFetch trả PROVENANCE_REQUIRED (yêu cầu cấp quyền không được duyệt kịp); chỉ mở được bài cụ thể từ kết quả tìm kiếm",
+      "impact": "Không quét được tin mới theo chuyên mục; có thể thiếu tin AI xây dựng từ ENR/Procore/Autodesk trong tuần."
+    },
+    {
+      "source": "techcrunch.com, theverge.com, cnbc.com, techmeme.com, theguardian.com, thenextweb.com, openai.com, blog.google (bài gốc tin AI toàn cầu)",
+      "status": "PROVENANCE_REQUIRED",
+      "impact": "Cả 7 tin ‘ai_toan_cau’ chỉ đọc qua trang tổng hợp AI Weekly (nhãn ‘đọc một phần’); bài gốc chưa kiểm."
+    },
+    {
+      "source": "supplychaindive.com, freightwaves.com/news (trang chủ), vnexpress.net/kinh-doanh, cafef.vn (trang chuyên mục), baodautu.vn một bài NOXH TP.HCM",
+      "status": "PROVENANCE_REQUIRED hoặc không mở được; bài cụ thể vẫn mở được qua đường dẫn từ tìm kiếm",
+      "impact": "Có thể thiếu tin từ Supply Chain Dive, VnExpress, CafeF."
+    },
+    {
+      "source": "Procurement agentic (Coupa, SAP Ariba, Jaggaer, Zip, Flexport) — tìm trong 2–9/12/2026",
+      "status": "Không tìm thấy bản phát hành mới trong khung ngày (chỉ có Precoro 3/12)",
+      "impact": "Mục tiêu ‘mua sắm tự động’ chỉ có 1 tin hãng."
+    },
+    {
+      "source": "Trimble Connect AI (Heavy Equipment Guide 4/12, Wisevoter 8/12)",
+      "status": "Đã mở nhưng là bài đăng lại thông báo Dimensions từ 10/11/2026",
+      "impact": "Không đưa vào mục tin để tránh trình bày tin cũ là tin mới."
+    },
+    {
+      "source": "Tin AI trong xây dựng Việt Nam trong khung ngày (ngoài bài BIM 4/12)",
+      "status": "Không tìm thấy bài mới; các bài tìm được (VTV 18/11, VJST 15/11) cũ hơn 7 ngày",
+      "impact": "Mảng ‘AI xây dựng VN’ mỏng hôm nay."
+    }
+  ]
+}
