@@ -1,0 +1,2785 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T09:30:00+07:00",
+  "headline": "TQ: xuất khẩu tháng 11 +30,2%, JD ra trợ lý mua hộ JoyAI, DJI tăng giá vì chi phí bộ nhớ; Hàn: xuất khẩu chip kỷ lục và giới trẻ bỏ nhậu cuối năm; Mỹ: cửa hàng đồng giá hút khách",
+  "summary": "Trung Quốc hôm nay có số liệu thương mại tháng 11 (xuất khẩu +30,2%, nhập khẩu +41,8%), trợ lý mua hộ JoyAI của JD và đợt tăng giá của DJI vì chi phí bộ nhớ; SANY đẩy máy công trình điện và tự hành. Hàn Quốc ghi xuất khẩu kỷ lục nhờ chip trong khi giới trẻ Hàn và doanh nghiệp Nhật bớt rượu dịp cuối năm. Ở Mỹ, Dollar General và Dollar Tree tăng lượng khách nhờ hàng đồng giá, còn Home Depot đẩy thị trường nhà thầu. Từ khóa hôm nay rút từ nội dung bài báo vì các bảng xếp hạng tìm kiếm không mở được.",
+  "trends": [
+    {
+      "id": "20261210-t1-xuat-khau-trung-quoc-thang-11",
+      "title": "Trung Quốc: xuất khẩu tháng 11 tăng 30,2%, nhập khẩu tăng 41,8%, thặng dư 11 tháng 1,16 nghìn tỷ USD",
+      "summary": "Số liệu hải quan tháng 11 cho thấy xuất khẩu của Trung Quốc vẫn tăng mạnh, nhập khẩu tăng nhanh nhất từ tháng 5/2021 và thặng dư 11 tháng đầu năm đạt 1,16 nghìn tỷ USD. Xuất khẩu bán dẫn tăng gấp đôi về giá trị nhưng gần như đi ngang về số lượng, trong khi xe bán trong nước giảm còn xe xuất khẩu tăng.",
+      "why_it_matters": "Khi tiêu dùng trong nước yếu mà hàng xuất đi tăng, nhà máy Trung Quốc có xu hướng tìm thị trường thứ ba; người mua ở Việt Nam có thể thấy chào giá thấp hơn ở một số nhóm hàng, nhưng đây là suy luận chưa có số liệu giá tại Việt Nam. Hưu chiến thương mại Mỹ–Trung hết hạn 10/1 là biến số có thể làm đổi hướng hàng.",
+      "tags": [
+        "Trung Quốc",
+        "thương mại",
+        "thặng dư",
+        "xuất khẩu",
+        "bán dẫn"
+      ],
+      "regions": [
+        "CN",
+        "US",
+        "GLOBAL"
+      ],
+      "key_facts": [
+        {
+          "text": "Xuất khẩu tháng 11 của Trung Quốc tăng 30,2% so với cùng kỳ (tính theo USD; kỳ vọng thăm dò Reuters là 30,5%, tháng 10 tăng 35,2%); nhập khẩu tăng 41,8%, nhanh nhất từ tháng 5/2021; thặng dư 11 tháng đầu năm 1,16 nghìn tỷ USD.",
+          "source_ids": [
+            "ms_trade",
+            "econ_trade"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Hai bài khớp số; Reuters là nguồn gốc, The Economy trích số liệu hải quan."
+        },
+        {
+          "text": "Thặng dư thương mại tháng 11 là 117,54 tỷ USD (tháng 10: 105,28 tỷ USD).",
+          "source_ids": [
+            "econ_trade"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Xuất khẩu bán dẫn 11 tháng đầu năm tăng 112,1% về giá trị nhưng chỉ tăng 3,1% về lượng; bán xe trong nước tháng 11 giảm 23,1% trong khi xuất khẩu xe tăng 46,7%.",
+          "source_ids": [
+            "ms_trade"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Hưu chiến thương mại Mỹ–Trung hết hạn ngày 10/1; theo Reuters, ông Tập và ông Trump dự kiến gặp ở Miami.",
+          "source_ids": [
+            "ms_trade"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ms_trade",
+          "name": "Reuters (đăng lại trên MarketScreener)",
+          "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+          "url": "https://www.marketscreener.com/news/china-s-november-exports-grow-30-2-y-y-trade-surplus-hits-1-16-trillion-ce7851d3de81f62d",
+          "published": "2026-12-07",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài đăng tối 7/12 giờ Mỹ (dateline Bắc Kinh 8/12). Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "econ_trade",
+          "name": "The Economy",
+          "title": "China's November Goods Surplus Rises to $117.54 Billion as Imports and Exports Jump",
+          "url": "https://economy.com.pk/china-november-2026-goods-trade-surplus-exports-imports-customs/",
+          "published": "2026-12-08",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Trích số liệu hải quan Trung Quốc. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261210-t2-jd-joyai-tro-ly-mua-ho",
+      "title": "JD ra JoyAI: trợ lý AI mua hộ, đặt xe và đặt khách sạn, nhưng bước quan trọng vẫn do người dùng xác nhận",
+      "summary": "JD.com mở bản thử JoyAI vào đầu tháng 12: trợ lý tìm sản phẩm, ghép mã giảm giá và hoàn tất mua hàng, kết nối với dịch vụ gọi xe, McDonald's, Luckin Coffee. Các nền tảng lớn khác của Trung Quốc cũng có trợ lý tương tự, nên cuộc đua chuyển từ ‘tìm kiếm’ sang ‘mua hộ’.",
+      "why_it_matters": "Nếu thói quen nhờ trợ lý mua hộ lan sang Việt Nam, shop nhỏ sẽ cần thông tin sản phẩm (tên, thông số, giá, đổi trả) rõ ràng để trợ lý đọc được; đây mới là giả thuyết, chưa có số liệu Việt Nam.",
+      "tags": [
+        "JD.com",
+        "JoyAI",
+        "AI agent",
+        "mua sắm",
+        "Trung Quốc"
+      ],
+      "regions": [
+        "CN",
+        "US"
+      ],
+      "key_facts": [
+        {
+          "text": "JoyAI của JD.com mở bản thử theo lời mời từ ngày 1/12 (36Kr) và được JD công bố ngày 7/12 (Unite.AI): trợ lý tìm sản phẩm, đặt đơn, lên lịch du lịch, đặt khách sạn; ‘cần người dùng xác nhận ở các bước quan trọng’.",
+          "source_ids": [
+            "k36_joy",
+            "unite_joy"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Hai nguồn lệch mốc ngày nên ghi chung là đầu tháng 12."
+        },
+        {
+          "text": "Doanh thu mảng dịch vụ của JD quý 3 là 76,4 tỷ NDT, chiếm 24,7% doanh thu (mức kỷ lục theo 36Kr); lỗ mảng giao đồ ăn thu hẹp từ 15,74 tỷ xuống 9,64 tỷ NDT.",
+          "source_ids": [
+            "k36_joy"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Theo 36Kr, đối thủ cùng loại gồm Qianwen Go! (Alibaba), Lingguang 2.0 (Ant), Xiaodou (ByteDance) và Xiaowei (WeChat); Doubao có 419 triệu người dùng hằng tháng (tháng 9).",
+          "source_ids": [
+            "k36_joy"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "k36_joy",
+          "name": "36Kr (bản châu Âu)",
+          "title": "Richard Liu never leaves the poker table",
+          "url": "https://eu.36kr.com/en/p/4094340089823750",
+          "published": "2026-12-02",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "unite_joy",
+          "name": "Unite.AI",
+          "title": "JD.com Launches JoyAI Beta to Handle Shopping, Travel and Daily Tasks",
+          "url": "https://unite.ai/jd-com-launches-joyai-beta-to-handle-shopping-travel-and-daily-tasks",
+          "published": "2026-12-07",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Hai nguồn lệch mốc: 36Kr nói thử mời từ 1/12, Unite.AI nói JD công bố ngày 7/12 — ghi chung là đầu tháng 12. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261210-t3-dji-tang-gia-chi-phi-bo-nho",
+      "title": "DJI tăng giá vì chi phí bán dẫn và bộ nhớ, tin đồn đợt tăng thứ hai giữa đến cuối tháng 12",
+      "summary": "DJI đã tăng giá dòng Osmo từ 18/11 với lý do chi phí bán dẫn và bộ nhớ tăng mạnh; TechNode đưa tin (chưa được DJI xác nhận) về đợt tăng thứ hai cho máy bay không người lái và camera hành động dự kiến giữa đến cuối tháng 12.",
+      "why_it_matters": "Chi phí bộ nhớ đang đi vào giá thiết bị tiêu dùng; người mua và bộ phận mua sắm thiết bị công trường (drone khảo sát, camera) nên hỏi báo giá sớm và ghi rõ thời hạn hiệu lực chào giá.",
+      "tags": [
+        "DJI",
+        "bộ nhớ",
+        "tăng giá",
+        "drone",
+        "linh kiện"
+      ],
+      "regions": [
+        "CN",
+        "KR",
+        "GLOBAL"
+      ],
+      "key_facts": [
+        {
+          "text": "DJI thông báo ngày 13/11 và áp dụng từ 18/11 mức giá mới cho dòng Osmo, với lý do chi phí bán dẫn, bộ nhớ và linh kiện tăng mạnh; giá đề xuất tại Trung Quốc của Osmo Pocket 4P bản Vlog kit đi từ 4.299 lên 4.859 NDT (+560).",
+          "source_ids": [
+            "dxl_dji",
+            "cn_dji"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "DroneXL ghi đại lý nói mức tăng ‘tới 13% hoặc 500 NDT’, lệch nhẹ so với 560 NDT của ChannelNews — nên đọc là ‘khoảng’."
+        },
+        {
+          "text": "Đợt tăng giá thứ hai cho máy bay không người lái và một số camera hành động dự kiến giữa đến cuối tháng 12; mức tăng chưa công bố, DJI chưa xác nhận.",
+          "source_ids": [
+            "tn_dji"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Tin đồn, chỉ một nguồn."
+        },
+        {
+          "text": "Theo MLQ.ai dẫn WSJ, cạnh tranh chip nhớ với trung tâm dữ liệu AI có thể làm chi phí mỗi xe mới năm 2027 tăng khoảng 300 USD (ước tính chi phí sản xuất).",
+          "source_ids": [
+            "mlq_mem"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Bài thứ cấp dẫn WSJ."
+        }
+      ],
+      "sources": [
+        {
+          "id": "dxl_dji",
+          "name": "DroneXL",
+          "title": "DJI Sets Nov. 18 Price Change for Osmo Pocket 4 / 4P / Nano as Memory Costs Climb",
+          "url": "https://dronexl.co/2026/11/16/dji-price-change-november-18-osmo-pocket-4-4p-nano-memory-costs/",
+          "published": "2026-11-16",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Tiêu đề rút gọn theo đường dẫn của bài. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "cn_dji",
+          "name": "ChannelNews (Úc)",
+          "title": "DJI Increases Osmo Camera Prices As Component Costs Continue To Rise",
+          "url": "https://www.channelnews.com.au/dji-increases-osmo-camera-prices-as-component-costs-continue-to-rise/",
+          "published": "2026-11",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Trang không ghi ngày đăng; giá có hiệu lực 18/11/2026. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "tn_dji",
+          "name": "TechNode",
+          "title": "DJI reportedly plans another price increase for drones and action cameras",
+          "url": "https://technode.com/2026/12/07/dji-reportedly-plans-another-price-increase-for-drones-and-action-cameras/",
+          "published": "2026-12-07",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài dẫn Sina Tech qua ITHome; DJI chưa xác nhận. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "mlq_mem",
+          "name": "MLQ.ai (tổng hợp, dẫn Wall Street Journal)",
+          "title": "AI memory demand to add about $300 to each new car's cost in 2027",
+          "url": "https://mlq.ai/news/ai-memory-demand-to-add-about-300-to-each-new-cars-cost-in-2027/",
+          "published": "2026-12-08",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài thứ cấp dẫn WSJ; chưa mở bài gốc WSJ. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261210-t4-ao-phao-399-va-dupe",
+      "title": "Áo phao 399 NDT bán hết ở Trung Quốc, Gen Z Hàn chuộng ‘dupe’: cùng logic ‘giống hàng hiệu mà rẻ’",
+      "summary": "36Kr ghi nhận áo phao giá 399,9 NDT bán hết trong tháng 11 và người mua chia thành hai nhóm giá; JoongAng Daily nói giới trẻ Hàn chuộng ‘dupe’ — sản phẩm gợi dáng hàng hiệu với giá rất thấp. Hai nước, hai nguồn, cùng một hướng chọn giá mềm mà vẫn ‘ra dáng’.",
+      "why_it_matters": "Giới trẻ Việt cũng có ngân sách chặt nhưng vẫn muốn ‘cảm giác cao cấp’; sản phẩm giá mềm có chú thích rõ chất liệu, không giả nhãn, có thể là một ngách. Cần phân biệt ‘dupe’ (gợi dáng) với hàng giả nhãn — ranh giới pháp lý ở Việt Nam cần xác minh.",
+      "tags": [
+        "áo phao",
+        "dupe",
+        "giá mềm",
+        "Gen Z",
+        "thời trang"
+      ],
+      "regions": [
+        "CN",
+        "KR"
+      ],
+      "key_facts": [
+        {
+          "text": "Theo iiMedia (qua 36Kr), dưới 10% người mua sẵn sàng chi trên 1.000 NDT cho áo phao; áo 399,9 NDT ở Sam's Club bán hết trong tháng 11; Double 11: áo dưới 1.000 NDT tăng khoảng 21%, nhóm 1.000–3.000 NDT giảm 6%.",
+          "source_ids": [
+            "k36_down"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Gen Z Hàn: đồng hồ Casio 43.000 won thay cho Cartier 5,8 triệu won; khảo sát Embrain 1.200 người cho thấy 48,8% nhìn ‘dupe’ tích cực, 9,5% tiêu cực.",
+          "source_ids": [
+            "kr_dupe"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Theo Bain (trích trong bài JoongAng), số người mua hàng xa xỉ cá nhân ở Hàn giảm từ khoảng 400 triệu (2022) xuống 315 triệu năm nay.",
+          "source_ids": [
+            "kr_dupe"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số của Bain do bài trích dẫn; chưa mở báo cáo gốc."
+        }
+      ],
+      "sources": [
+        {
+          "id": "k36_down",
+          "name": "36Kr (bản châu Âu, tiếng Đức)",
+          "title": "Wer kauft noch Daunenjacken, die mehr als 399 Yuan kosten?",
+          "url": "https://eu.36kr.com/de/p/4096541872817415",
+          "published": "2026-12-04",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài tiếng Đức, trích số liệu iiMedia. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "kr_dupe",
+          "name": "Korea JoongAng Daily",
+          "title": "Luxury looks without luxury prices: Korea's Gen Z embraces dupe culture",
+          "url": "https://www.koreajoongangdaily.com/business/luxury-looks-without-luxury-prices-koreas-gen-z-embraces-dupe-culture/13010846",
+          "published": "2026-12-09",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261210-t5-sany-may-dien-tu-hanh",
+      "title": "SANY và XCMG đẩy máy công trình điện, tự hành: xe tải mỏ 100 tấn không cabin, máy lu pin trên 1.000 kWh",
+      "summary": "Sau Bauma China, TechNode, Electrive và SCMP đều đưa tin SANY giới thiệu máy công trình chạy điện và tự hành: xe tải mỏ điện không cabin, máy lu dùng pin, máy xúc điện cỡ lớn, kèm hệ thống điều độ bằng AI. Số liệu hiệu suất do hãng công bố.",
+      "why_it_matters": "Máy điện và tự hành đổi cấu trúc chi phí thuê máy (nhiên liệu, người vận hành, sạc, bảo dưỡng); người làm mua sắm công trình nên chuẩn bị bảng so sánh chi phí theo ca và yêu cầu hạ tầng điện công trường khi chào thuê.",
+      "tags": [
+        "SANY",
+        "máy điện",
+        "tự hành",
+        "thi công",
+        "Bauma China"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "key_facts": [
+        {
+          "text": "SANY giới thiệu xe tải mỏ điện tự hành tải trọng 100 tấn (bỏ cabin, tăng tải khoảng 12%, kiến trúc 800 V, sạc DC dưới 35 phút) và máy lu dùng pin trên 1.000 kWh chạy trên 12 giờ; một người giám sát tới 15 máy; điều độ AI tăng hiệu suất trên 20% (số do hãng nêu).",
+          "source_ids": [
+            "el_sany"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số hiệu suất do hãng công bố; chưa có kiểm chứng độc lập."
+        },
+        {
+          "text": "Trên 60 dự án đường không người lái, trên 5.000 km (từ 2019); sai lệch tuyến tối đa 5 cm (Electrive) và độ chính xác đào ±3 cm (TechNode) là hai chỉ số khác nhau, không gộp.",
+          "source_ids": [
+            "el_sany",
+            "tn_sany"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Hai bài nêu chỉ số khác nhau; chỉ ghép phần ‘SANY có đội máy tự hành đang vận hành’."
+        },
+        {
+          "text": "SCMP: máy xúc điện khai thác mỏ 400 tấn ở gian SANY tại Bauma China 2026 (Thượng Hải, 24/11).",
+          "source_ids": [
+            "scmp_sany"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "el_sany",
+          "name": "Electrive",
+          "title": "Sany unveils autonomous electric construction machinery",
+          "url": "https://electrive.com/2026/11/28/sany-unveils-autonomous-electric-construction-machinery",
+          "published": "2026-11-28",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "tn_sany",
+          "name": "TechNode",
+          "title": "Are excavators and mining trucks becoming robots? SANY wants to give construction machinery an AI brain",
+          "url": "https://technode.com/2026/12/01/are-excavators-and-mining-trucks-becoming-robots-sany-wants-to-give-construction-machinery-an-ai-brain/",
+          "published": "2026-12-01",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "scmp_sany",
+          "name": "South China Morning Post",
+          "title": "Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push",
+          "url": "https://scmp.com/business/china-business/article/3376048/chinese-heavy-machinery-giants-xcmg-sany-deploy-driverless-electric-fleets-global-push",
+          "published": "2026-11-28",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài cập nhật 9/12/2026. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261210-t6-han-quoc-xuat-khau-ky-luc-chip",
+      "title": "Hàn Quốc: xuất khẩu tháng 11 kỷ lục 121,64 tỷ USD, bán dẫn chiếm 51,8%, xuất khẩu ngoài chip tăng 35%",
+      "summary": "Xuất khẩu Hàn Quốc tháng 11 hơn gấp đôi cùng kỳ, lần đầu 11 tháng vượt 1 nghìn tỷ USD; bán dẫn là động lực chính. Xuất khẩu sang ASEAN cũng hơn gấp đôi, trong khi ô tô giảm nhẹ.",
+      "why_it_matters": "Đây là cầu cho chip nhớ phục vụ AI, đồng thời là lý do giá linh kiện điện tử tăng (xem DJI). Với người mua ở Việt Nam, giá thiết bị có bộ nhớ có thể chịu áp lực; đây là suy luận, cần theo dõi giá thực tế trong nước.",
+      "tags": [
+        "Hàn Quốc",
+        "xuất khẩu",
+        "bán dẫn",
+        "chip nhớ",
+        "ASEAN"
+      ],
+      "regions": [
+        "KR",
+        "CN",
+        "SEA"
+      ],
+      "key_facts": [
+        {
+          "text": "Xuất khẩu tháng 11 của Hàn Quốc đạt kỷ lục 121,64 tỷ USD (cùng kỳ 61,04 tỷ); 11 tháng đầu năm 1,052 nghìn tỷ USD, lần đầu vượt 1 nghìn tỷ USD.",
+          "source_ids": [
+            "kh_exp",
+            "kt_exp"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Korea Times đăng bản tin Yonhap, Korea Herald là bài riêng; số khớp."
+        },
+        {
+          "text": "Bán dẫn đạt 62,98 tỷ USD, chiếm 51,8% xuất khẩu tháng 11; mức tăng khoảng 260% (Korea Herald ghi 264,9%, Korea Times ghi 259%); xuất khẩu không tính chip tăng 35%; ô tô giảm 2,8% còn 6,23 tỷ USD.",
+          "source_ids": [
+            "kh_exp",
+            "kt_exp"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Hai bài lệch nhẹ về mức tăng bán dẫn nên ghi ‘khoảng’."
+        },
+        {
+          "text": "Theo điểm đến: sang Trung Quốc tăng 154,3% lên 30,62 tỷ USD, sang Mỹ tăng 153,3% lên 26,22 tỷ USD, sang ASEAN tăng 114,3% lên 22,35 tỷ USD.",
+          "source_ids": [
+            "kt_exp"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "kh_exp",
+          "name": "Korea Herald",
+          "title": "Korea's exports top $1tr for 1st time as November shipments hit record",
+          "url": "https://www.koreaherald.com/article/print/10955282",
+          "published": "2026-12-01",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "kt_exp",
+          "name": "Korea Times (Yonhap)",
+          "title": "Korea's monthly exports hit $121.6 bil. in November on record chip sales",
+          "url": "https://koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales",
+          "published": "2026-12-01",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261210-t7-tat-nien-khong-con-han-nhat",
+      "title": "Hàn và Nhật bớt rượu dịp cuối năm: giới trẻ Hàn chuyển sang bánh, xông hơi, lớp vẽ; Nhật có tiệc cuối năm giảm 2 năm liền",
+      "summary": "JoongAng Daily mô tả giới trẻ Hàn đón cuối năm không cồn với chi phí thấp; ở Nhật, Reuters và Vinetur ghi nhận thị trường bia giảm 12% tháng 10, tỷ lệ doanh nghiệp tổ chức tiệc cuối năm giảm 2 năm liền và số quán izakaya phá sản kỷ lục.",
+      "why_it_matters": "Hai nước có lý do khác nhau (sức khỏe và chi phí ở Hàn; giá và thuế ở Nhật) nhưng cùng dịch chuyển sang hoạt động chi tiêu thấp, không cồn. Ở Việt Nam chưa có số liệu tương đương; cần khảo sát trước khi tin rằng xu hướng này lan sang.",
+      "tags": [
+        "không cồn",
+        "tiệc cuối năm",
+        "Gen Z",
+        "izakaya",
+        "chi tiêu"
+      ],
+      "regions": [
+        "KR",
+        "JP"
+      ],
+      "key_facts": [
+        {
+          "text": "Hàn Quốc: nam 20–29 uống ít nhất một lần mỗi tháng giảm từ 76,9% (2016) xuống 66,1% (2025); 93% Gen Z (khảo sát Alba Heaven, 601 người) nói giá tăng khiến gặp bạn bè thành gánh nặng tài chính.",
+          "source_ids": [
+            "kr_sober"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Nhật Bản: thị trường bia và đồ uống tương tự giảm 12% trong tháng 10; 56,5% doanh nghiệp dự định tổ chức tiệc cuối năm (giảm 0,7 điểm, thấp hơn 2019 hơn 20 điểm); quán izakaya phá sản kỷ lục 167 trong 9 tháng đầu năm.",
+          "source_ids": [
+            "nw_jp",
+            "vin_jp"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Hai bài cùng dẫn dữ liệu Tokyo Shoko Research cho phần tiệc/izakaya nên không tính là hai nguồn độc lập."
+        },
+        {
+          "text": "Nhật Bản: chi tiêu thực của hộ gia đình tháng 9 giảm 6,8% so với cùng kỳ, mạnh nhất từ tháng 9/2020 (theo Reuters).",
+          "source_ids": [
+            "nw_jp"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "kr_sober",
+          "name": "Korea JoongAng Daily",
+          "title": "Crush cakes, sound baths and all-night games: Young Koreans celebrate year's end sober",
+          "url": "https://www.koreajoongangdaily.com/korea/crush-cakes-sound-baths-and-allnight-games-young-koreans-celebrate-years-end-sober/13006323",
+          "published": "2026-12-08",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "nw_jp",
+          "name": "Newsweek Japan (bản tin Reuters)",
+          "title": "物価高で進む酒離れ、忘年会「実施」2年連続減 会社員の懐寒く",
+          "url": "https://www.newsweekjapan.jp/articles/-/341902",
+          "published": "2026-12-01",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài tiếng Nhật; phần tiệc cuối năm và izakaya dẫn Tokyo Shoko Research. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "vin_jp",
+          "name": "Vinetur",
+          "title": "Japan's Market for Beer and Similar Drinks Shrinks 12% in October",
+          "url": "https://www.vinetur.com/en/20261203112559/japans-market-for-beer-and-similar-drinks-shrinks-12-in-october.html",
+          "published": "2026-12-03",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Phần tiệc/izakaya cùng gốc dữ liệu Tokyo Shoko Research với bài Newsweek Japan. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261210-t8-home-depot-thi-truong-nha-thau",
+      "title": "Home Depot dưới CEO mới đẩy thị trường nhà thầu ‘700 tỷ USD’: mở thêm 40–50 chi nhánh phân phối SRS, đội giao hàng khoảng 16.000 phương tiện",
+      "summary": "Modern Retail cho biết Home Depot sẽ mở 40–50 chi nhánh SRS Distribution trong năm tới; khách nhà thầu chiếm khoảng một nửa doanh thu nhưng chỉ khoảng 10% số khách. Hãng coi mảng nhà thầu là cơ hội 700 tỷ USD, trong khi doanh số hiện còn dưới 100 tỷ USD.",
+      "why_it_matters": "Đây là mô hình phân phối vật liệu cho nhà thầu (giao tận nơi, đặt hàng theo hạng mục) mà một chủ đầu tư hay bộ phận mua sắm ở Việt Nam có thể tham chiếu khi làm việc với đại lý vật liệu; số liệu là của thị trường Mỹ.",
+      "tags": [
+        "Home Depot",
+        "SRS",
+        "nhà thầu",
+        "phân phối vật liệu",
+        "Mỹ"
+      ],
+      "regions": [
+        "US"
+      ],
+      "key_facts": [
+        {
+          "text": "Home Depot dự kiến mở 40–50 chi nhánh SRS Distribution trong năm tới (SRS có trên 1.300 địa điểm); khách nhà thầu chiếm khoảng một nửa doanh thu nhưng khoảng 10% số khách.",
+          "source_ids": [
+            "md_hd"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Hãng gọi mảng nhà thầu là cơ hội 700 tỷ USD, trong khi doanh số nhà thầu hiện dưới 100 tỷ USD; đội giao hàng khoảng 16.000 phương tiện; lượt khách vào cửa hàng giảm 0,1% so với cùng kỳ (Placer.ai).",
+          "source_ids": [
+            "md_hd"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "md_hd",
+          "name": "Modern Retail",
+          "title": "New Home Depot CEO Richard McPhail bets big on the $700 billion pro market",
+          "url": "https://modernretail.co/operations/home-depot",
+          "published": "2026-12-07",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261210-t9-cua-hang-dong-gia-my",
+      "title": "Mỹ: Dollar General và Dollar Tree tăng lượng khách quý 3 nhờ hàng đồng giá và giao hàng; DoorDash–Wing mở rộng giao bằng drone",
+      "summary": "Dollar General (cửa hàng cũ +3,1%, khách +1,4%) và Dollar Tree (cửa hàng cũ +4,6%, khách +3,8%) đều tăng lượng khách trong quý 3; Dollar General giao hàng ở khoảng 20.000 cửa hàng. DoorDash và Wing dự kiến mở giao bằng drone ở 50 khu vực tại 10 đô thị năm 2027.",
+      "why_it_matters": "Người tiêu dùng Mỹ tìm giá thấp có thể dự đoán và giao nhanh; ý tưởng ‘giỏ thiết yếu đồng giá, giao trong tòa nhà’ ở Việt Nam là giả thuyết, cạnh tranh với cửa hàng tiện lợi và ứng dụng giao hàng sẵn có.",
+      "tags": [
+        "Dollar General",
+        "Dollar Tree",
+        "đồng giá",
+        "giao hàng",
+        "drone"
+      ],
+      "regions": [
+        "US"
+      ],
+      "key_facts": [
+        {
+          "text": "Dollar General quý 3: doanh số cửa hàng cũ +3,1%, lượng khách +1,4% (quý thứ 6 liên tiếp tăng), khu ‘Value Valley’ tăng trên 12%; giao hàng tại khoảng 20.000 cửa hàng, khoảng 75% doanh số giao hàng là phát sinh thêm.",
+          "source_ids": [
+            "sr_dg"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Dollar Tree quý 3: doanh số cửa hàng cũ +4,6%, lượng khách +3,8%; khoảng 7.400 cửa hàng đa mức giá (khoảng 5.300 cuối năm tài chính 2025).",
+          "source_ids": [
+            "sr_dt"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "DoorDash và Wing: 50 khu vực tại 10 đô thị Mỹ năm 2027; hiện 3 đô thị với trên 600 nhà hàng/cửa hàng; thời gian giao trung bình dưới 4 phút.",
+          "source_ids": [
+            "qsr_dd"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Trang QSR không ghi ngày; Axios (7/12) đăng cùng chủ đề nhưng chưa đọc đủ."
+        }
+      ],
+      "sources": [
+        {
+          "id": "sr_dg",
+          "name": "The Shelby Report",
+          "title": "Dollar General Q3 Comps Up 3.1% As Delivery, $1 Items Draw Shoppers",
+          "url": "https://theshelbyreport.com/2026/12/04/dollar-general-q3-comps-up-3-1-as-delivery-1-items-draw-shoppers/",
+          "published": "2026-12-04",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "sr_dt",
+          "name": "The Shelby Report",
+          "title": "Dollar Tree Q3 Comps Rise 4.6 Percent As Shopper Traffic Accelerates",
+          "url": "https://theshelbyreport.com/2026/11/25/dollar-tree-q3-comps-rise-4-6-percent-as-shopper-traffic-accelerates/",
+          "published": "2026-11-25",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài cập nhật 1/12. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "qsr_dd",
+          "name": "QSR Magazine",
+          "title": "DoorDash and Wing to expand drone delivery to 50 communities in 2027",
+          "url": "https://www.qsrmagazine.com/news/doordash-and-wing-to-expand-drone-delivery-to-50-communities-in-2027/",
+          "published": "2026-12",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Trang không ghi ngày đăng; Axios đăng cùng chủ đề ngày 7/12/2026. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "id": "20261210-01-lich-mua-dien-tu-truoc-khi-len-gia",
+      "date": "2026-12-10",
+      "title": "“Lịch mua điện tử trước khi lên giá” — bản tin Zalo theo dõi giá máy ảnh hành động, drone, thẻ nhớ/SSD cho sinh viên và creator: nên mua sớm hay chờ, kèm cảnh báo hàng xách tay và bảo hành",
+      "pitch": "Mỗi tuần một bản tin ngắn gửi qua Zalo: các hãng thiết bị đã hoặc sắp tăng giá vì chi phí bộ nhớ và bán dẫn (ví dụ DJI), mốc ngày có thể mua trước, giá tham chiếu tại 2–3 nơi bán ở Việt Nam do chính bạn ghi lại, và danh sách điều cần kiểm tra khi mua (bảo hành chính hãng, hàng xách tay, hóa đơn). Kiếm tiền bằng hoa hồng liên kết hoặc gói theo dõi trả phí nhỏ.",
+      "type": "startup",
+      "category": [
+        "service",
+        "content",
+        "product"
+      ],
+      "tags": [
+        "giá linh kiện",
+        "DJI",
+        "bộ nhớ",
+        "sinh viên",
+        "creator",
+        "bản tin Zalo"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: DJI đã tăng giá từ 18/11 vì chi phí bộ nhớ/bán dẫn (2 nguồn), đợt hai chỉ là tin đồn một nguồn, và số liệu xuất khẩu chip của Hàn (2 nguồn). Chưa có dữ liệu giá bán lẻ ở Việt Nam, chưa biết giá tại Việt Nam có đi theo giá đề xuất ở Trung Quốc hay không, và chưa khảo sát đối thủ (các trang so sánh giá, nhóm Facebook mua bán, kênh review công nghệ có thể đã làm phần nào). Độ mới chấm trung bình.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/20261210-01-lich-mua-dien-tu-truoc-khi-len-gia.webp",
+      "image_alt": "Lịch để bàn có ngày được khoanh tròn, bên cạnh là thẻ giá có mũi tên đi lên, một camera hành động nhỏ và một con chip nhớ",
+      "regions": [
+        "CN",
+        "KR",
+        "GLOBAL"
+      ],
+      "signal_text": "Trung Quốc (ChannelNews và DroneXL; TechNode 7/12): DJI thông báo 13/11, tăng giá từ 18/11 vì chi phí bán dẫn và bộ nhớ; Osmo Pocket 4P bản Vlog kit đề xuất từ 4.299 lên 4.859 NDT; đợt hai dự kiến giữa đến cuối tháng 12 (tin đồn, DJI chưa xác nhận). Hàn Quốc (Korea Herald và Korea Times, 1/12): bán dẫn đạt 62,98 tỷ USD, chiếm 51,8% xuất khẩu tháng 11. Mỹ (MLQ.ai dẫn WSJ, 8/12): cạnh tranh chip nhớ với trung tâm dữ liệu AI có thể thêm khoảng 300 USD cho mỗi xe năm 2027.",
+      "vn_youth_fit": "Nhắm sinh viên và creator trẻ mua máy quay, thẻ nhớ, laptop. Dữ kiện đã xác minh dùng được: 89,1 triệu người dùng internet và Zalo 81,3 triệu MAU (ket-noi — 1 nguồn), thu nhập bình quân 9,1 triệu đồng/tháng (thu-nhap — 1 nguồn) cho thấy giá thiết bị là khoản lớn với người trẻ. Chưa có dữ kiện về hành vi ‘chờ giá’ của giới trẻ Việt; chấm trung bình.",
+      "vn_fit_refs": [
+        "ket-noi",
+        "thu-nhap"
+      ],
+      "key_facts": [
+        {
+          "text": "DJI thông báo ngày 13/11 và áp dụng từ 18/11 mức giá mới cho dòng Osmo với lý do chi phí bán dẫn, bộ nhớ tăng mạnh; Osmo Pocket 4P bản Vlog kit đề xuất tại Trung Quốc từ 4.299 lên 4.859 NDT (+560).",
+          "source_ids": [
+            "dxl_dji",
+            "cn_dji"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "DroneXL ghi đại lý nói ‘tới 13% hoặc 500 NDT’, lệch nhẹ so với 560 NDT — nên đọc là ‘khoảng’."
+        },
+        {
+          "text": "Đợt tăng giá thứ hai cho drone và một số camera hành động dự kiến giữa đến cuối tháng 12; mức tăng chưa công bố; DJI chưa xác nhận.",
+          "source_ids": [
+            "tn_dji"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Tin đồn một nguồn."
+        },
+        {
+          "text": "Xuất khẩu bán dẫn Hàn Quốc tháng 11 là 62,98 tỷ USD, chiếm 51,8% tổng xuất khẩu; mức tăng khoảng 260% so với cùng kỳ.",
+          "source_ids": [
+            "kh_exp",
+            "kt_exp"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Hai báo lệch nhẹ (264,9% và 259%)."
+        },
+        {
+          "text": "MLQ.ai dẫn WSJ: cạnh tranh chip nhớ với trung tâm dữ liệu AI có thể làm chi phí mỗi xe mới năm 2027 tăng khoảng 300 USD (ước tính chi phí sản xuất).",
+          "source_ids": [
+            "mlq_mem"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Bài thứ cấp, chưa mở bài gốc WSJ."
+        }
+      ],
+      "sources": [
+        {
+          "id": "dxl_dji",
+          "name": "DroneXL",
+          "title": "DJI Sets Nov. 18 Price Change for Osmo Pocket 4 / 4P / Nano as Memory Costs Climb",
+          "url": "https://dronexl.co/2026/11/16/dji-price-change-november-18-osmo-pocket-4-4p-nano-memory-costs/",
+          "published": "2026-11-16",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Tiêu đề rút gọn theo đường dẫn của bài. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "cn_dji",
+          "name": "ChannelNews (Úc)",
+          "title": "DJI Increases Osmo Camera Prices As Component Costs Continue To Rise",
+          "url": "https://www.channelnews.com.au/dji-increases-osmo-camera-prices-as-component-costs-continue-to-rise/",
+          "published": "2026-11",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Trang không ghi ngày đăng; giá có hiệu lực 18/11/2026. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "tn_dji",
+          "name": "TechNode",
+          "title": "DJI reportedly plans another price increase for drones and action cameras",
+          "url": "https://technode.com/2026/12/07/dji-reportedly-plans-another-price-increase-for-drones-and-action-cameras/",
+          "published": "2026-12-07",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài dẫn Sina Tech qua ITHome; DJI chưa xác nhận. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "kh_exp",
+          "name": "Korea Herald",
+          "title": "Korea's exports top $1tr for 1st time as November shipments hit record",
+          "url": "https://www.koreaherald.com/article/print/10955282",
+          "published": "2026-12-01",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "kt_exp",
+          "name": "Korea Times (Yonhap)",
+          "title": "Korea's monthly exports hit $121.6 bil. in November on record chip sales",
+          "url": "https://koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales",
+          "published": "2026-12-01",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "mlq_mem",
+          "name": "MLQ.ai (tổng hợp, dẫn Wall Street Journal)",
+          "title": "AI memory demand to add about $300 to each new car's cost in 2027",
+          "url": "https://mlq.ai/news/ai-memory-demand-to-add-about-300-to-each-new-cars-cost-in-2027/",
+          "published": "2026-12-08",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài thứ cấp dẫn WSJ; chưa mở bài gốc WSJ. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: sinh viên và creator ở Việt Nam hay hỏi ‘nên mua bây giờ hay chờ’ trước đợt tăng giá thiết bị, và chưa có kênh nào tổng hợp mốc tăng giá kèm cảnh báo mua hàng. Bản tin chỉ nêu thông tin có nguồn và giá do bạn tự ghi lại ở 2–3 nơi bán ngày cụ thể; không dự đoán giá. Chưa có bằng chứng về nhu cầu thật; cần hỏi trực tiếp người dùng.",
+      "first_steps": [
+        "Ngày 1: chọn 3 nhóm sản phẩm theo dõi (camera hành động/drone, thẻ nhớ/SSD, laptop phổ thông) và 2–3 nơi bán ở Việt Nam để ghi giá hằng tuần vào bảng.",
+        "Ngày 2: ghi giá hiện tại kèm ngày và đường dẫn; soạn bản tin số 0 (mốc tăng giá có nguồn, giá tham chiếu, 5 điều cần kiểm khi mua).",
+        "Ngày 3: lập Zalo Official Account hoặc nhóm Zalo thử; gửi bản tin số 0 cho 10 bạn sinh viên/creator quen.",
+        "Ngày 4: hỏi từng người: ‘bạn có định mua thiết bị nào trong 2 tháng tới không, hiện biết giá từ đâu’; ghi câu trả lời.",
+        "Ngày 5: sửa bản tin theo phản hồi; thêm phần ‘điều cần kiểm tra khi mua hàng xách tay’ (đánh dấu [cần xác minh] cho mọi điểm pháp lý).",
+        "Ngày 6: gửi bản tin số 1 cho nhóm rộng hơn; đo số người mở, số người trả lời.",
+        "Ngày 7: tổng kết số người đăng ký, số người hỏi mua, số người sẵn sàng trả phí; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 3,
+        "usd_min": 0,
+        "usd_max": 115,
+        "note": "Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 3 triệu đồng cho gói công cụ trả phí và thiết kế bản tin. Không tính tiền mua thiết bị để thử."
+      },
+      "risks": [
+        "Giá thiết bị thay đổi theo ngày; bản tin sai giá hoặc quá cũ làm mất uy tín nhanh — luôn ghi ngày và nơi ghi giá.",
+        "Tin đồn tăng giá (như đợt hai của DJI) có thể không xảy ra; phải ghi rõ mức xác minh.",
+        "Giá tại Việt Nam có thể không đi theo giá đề xuất ở Trung Quốc; không suy diễn khi chưa có số liệu trong nước.",
+        "Hoa hồng liên kết có thể làm lệch lời khuyên; cần nêu rõ khi có hoa hồng.",
+        "Đối thủ (trang so sánh giá, kênh review) có sẵn lượng người xem lớn hơn."
+      ],
+      "scores": {
+        "ease": 8,
+        "demand": 6,
+        "novelty": 5,
+        "lowcap": 9,
+        "signal": 6,
+        "vnfit": 6
+      },
+      "toolstack": {
+        "checked": "2026-12-10",
+        "confidence": "trung bình",
+        "wow": "Một bản tin trả lời ngay câu ‘mua bây giờ hay chờ’ bằng mốc ngày có nguồn thay vì tin đồn.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Tóm tắt nguồn tin tăng giá, soạn bản tin và danh sách điều cần kiểm khi mua.",
+            "why": "Xử lý tiếng Việt tốt; người soạn vẫn phải kiểm số liệu với trang gốc.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi bản tin hằng tuần và nhận câu hỏi của người đọc.",
+            "why": "Kênh người Việt dùng hằng ngày.",
+            "alt_ids": [],
+            "alt_note": "Cần kiểm tra điều kiện lập OA và gửi tin thực tế."
+          },
+          {
+            "tool_id": "github_pages",
+            "role": "Đăng trang bảng giá tĩnh để người đọc xem lịch sử giá.",
+            "why": "Miễn phí, không cần máy chủ.",
+            "alt_ids": [
+              "cloudflare_pages"
+            ],
+            "alt_note": "Không dùng để thu tiền trên trang."
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Nhắc lịch ghi giá mỗi tuần và gom đường dẫn nguồn vào một bảng.",
+            "why": "Tự động hóa nhẹ, không cần viết nhiều mã.",
+            "alt_ids": [
+              "zapier"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm hình bản tin một trang dễ đọc trên điện thoại.",
+            "why": "Mẫu có sẵn, thao tác nhanh.",
+            "alt_ids": [
+              "capcut"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa",
+            "github_pages"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa",
+            "github_pages",
+            "n8n",
+            "canva"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "from_keywords": [
+        "kw-cn-01",
+        "kw-kr-01",
+        "kw-gl-01"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Lịch mua điện tử trước khi lên giá” — bản tin Zalo theo dõi giá máy ảnh hành động, drone, thẻ nhớ/SSD cho sinh viên và creator: nên mua sớm hay chờ, kèm cảnh báo hàng xách tay và bảo hành\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Lịch mua điện tử trước khi lên giá” — bản tin Zalo theo dõi giá máy ảnh hành động, drone, thẻ nhớ/SSD cho sinh viên và creator: nên mua sớm hay chờ, kèm cảnh báo hàng xách tay và bảo hành\nMô tả: Mỗi tuần một bản tin ngắn gửi qua Zalo: các hãng thiết bị đã hoặc sắp tăng giá vì chi phí bộ nhớ và bán dẫn (ví dụ DJI), mốc ngày có thể mua trước, giá tham chiếu tại 2–3 nơi bán ở Việt Nam do chính bạn ghi lại, và danh sách điều cần kiểm tra khi mua (bảo hành chính hãng, hàng xách tay, hóa đơn). Kiếm tiền bằng hoa hồng liên kết hoặc gói theo dõi trả phí nhỏ.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nTrung Quốc (ChannelNews và DroneXL; TechNode 7/12): DJI thông báo 13/11, tăng giá từ 18/11 vì chi phí bán dẫn và bộ nhớ; Osmo Pocket 4P bản Vlog kit đề xuất từ 4.299 lên 4.859 NDT; đợt hai dự kiến giữa đến cuối tháng 12 (tin đồn, DJI chưa xác nhận). Hàn Quốc (Korea Herald và Korea Times, 1/12): bán dẫn đạt 62,98 tỷ USD, chiếm 51,8% xuất khẩu tháng 11. Mỹ (MLQ.ai dẫn WSJ, 8/12): cạnh tranh chip nhớ với trung tâm dữ liệu AI có thể thêm khoảng 300 USD cho mỗi xe năm 2027.\n\nCác dữ kiện đã ghi nguồn:\n- DJI thông báo ngày 13/11 và áp dụng từ 18/11 mức giá mới cho dòng Osmo với lý do chi phí bán dẫn, bộ nhớ tăng mạnh; Osmo Pocket 4P bản Vlog kit đề xuất tại Trung Quốc từ 4.299 lên 4.859 NDT (+560). [2+ nguồn độc lập]\n- Đợt tăng giá thứ hai cho drone và một số camera hành động dự kiến giữa đến cuối tháng 12; mức tăng chưa công bố; DJI chưa xác nhận. [1 nguồn gốc]\n- Xuất khẩu bán dẫn Hàn Quốc tháng 11 là 62,98 tỷ USD, chiếm 51,8% tổng xuất khẩu; mức tăng khoảng 260% so với cùng kỳ. [2+ nguồn độc lập]\n- MLQ.ai dẫn WSJ: cạnh tranh chip nhớ với trung tâm dữ liệu AI có thể làm chi phí mỗi xe mới năm 2027 tăng khoảng 300 USD (ước tính chi phí sản xuất). [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: DJI đã tăng giá từ 18/11 vì chi phí bộ nhớ/bán dẫn (2 nguồn), đợt hai chỉ là tin đồn một nguồn, và số liệu xuất khẩu chip của Hàn (2 nguồn). Chưa có dữ liệu giá bán lẻ ở Việt Nam, chưa biết giá tại Việt Nam có đi theo giá đề xuất ở Trung Quốc hay không, và chưa khảo sát đối thủ (các trang so sánh giá, nhóm Facebook mua bán, kênh review công nghệ có thể đã làm phần nào). Độ mới chấm trung bình.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nNhắm sinh viên và creator trẻ mua máy quay, thẻ nhớ, laptop. Dữ kiện đã xác minh dùng được: 89,1 triệu người dùng internet và Zalo 81,3 triệu MAU (ket-noi — 1 nguồn), thu nhập bình quân 9,1 triệu đồng/tháng (thu-nhap — 1 nguồn) cho thấy giá thiết bị là khoản lớn với người trẻ. Chưa có dữ kiện về hành vi ‘chờ giá’ của giới trẻ Việt; chấm trung bình.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: sinh viên và creator ở Việt Nam hay hỏi ‘nên mua bây giờ hay chờ’ trước đợt tăng giá thiết bị, và chưa có kênh nào tổng hợp mốc tăng giá kèm cảnh báo mua hàng. Bản tin chỉ nêu thông tin có nguồn và giá do bạn tự ghi lại ở 2–3 nơi bán ngày cụ thể; không dự đoán giá. Chưa có bằng chứng về nhu cầu thật; cần hỏi trực tiếp người dùng.\n\n## 4. Ràng buộc\n- Vốn: 0–3 triệu đồng (khoảng 0–115 USD). Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 3 triệu đồng cho gói công cụ trả phí và thiết kế bản tin. Không tính tiền mua thiết bị để thử.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Tóm tắt nguồn tin tăng giá, soạn bản tin và danh sách điều cần kiểm khi mua.\n  - Zalo Official Account (OA): Gửi bản tin hằng tuần và nhận câu hỏi của người đọc.\n  - GitHub Pages: Đăng trang bảng giá tĩnh để người đọc xem lịch sử giá.\n  - n8n: Nhắc lịch ghi giá mỗi tuần và gom đường dẫn nguồn vào một bảng.\n  - Canva: Làm hình bản tin một trang dễ đọc trên điện thoại.\n- Rủi ro đã biết:\n  - Giá thiết bị thay đổi theo ngày; bản tin sai giá hoặc quá cũ làm mất uy tín nhanh — luôn ghi ngày và nơi ghi giá.\n  - Tin đồn tăng giá (như đợt hai của DJI) có thể không xảy ra; phải ghi rõ mức xác minh.\n  - Giá tại Việt Nam có thể không đi theo giá đề xuất ở Trung Quốc; không suy diễn khi chưa có số liệu trong nước.\n  - Hoa hồng liên kết có thể làm lệch lời khuyên; cần nêu rõ khi có hoa hồng.\n  - Đối thủ (trang so sánh giá, kênh review) có sẵn lượng người xem lớn hơn.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: chọn 3 nhóm sản phẩm theo dõi (camera hành động/drone, thẻ nhớ/SSD, laptop phổ thông) và 2–3 nơi bán ở Việt Nam để ghi giá hằng tuần vào bảng.\n- Ngày 2: ghi giá hiện tại kèm ngày và đường dẫn; soạn bản tin số 0 (mốc tăng giá có nguồn, giá tham chiếu, 5 điều cần kiểm khi mua).\n- Ngày 3: lập Zalo Official Account hoặc nhóm Zalo thử; gửi bản tin số 0 cho 10 bạn sinh viên/creator quen.\n- Ngày 4: hỏi từng người: ‘bạn có định mua thiết bị nào trong 2 tháng tới không, hiện biết giá từ đâu’; ghi câu trả lời.\n- Ngày 5: sửa bản tin theo phản hồi; thêm phần ‘điều cần kiểm tra khi mua hàng xách tay’ (đánh dấu [cần xác minh] cho mọi điểm pháp lý).\n- Ngày 6: gửi bản tin số 1 cho nhóm rộng hơn; đo số người mở, số người trả lời.\n- Ngày 7: tổng kết số người đăng ký, số người hỏi mua, số người sẵn sàng trả phí; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nKhung bản tin tuần (tiêu đề, mốc tăng giá có nguồn và mức xác minh, bảng giá tham chiếu để người dùng tự điền, 5 điều cần kiểm khi mua, lời nhắn về hoa hồng); bảng ghi giá mẫu cho 3 nhóm sản phẩm; tin nhắn mời 10 người dùng thử và bộ câu hỏi 5 dòng; nội dung trang đăng bảng giá tĩnh; bảng quyết định đi tiếp/điều chỉnh/dừng. Không điền giá giả — chỗ nào chưa có thì ghi [cần điền].\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 6.72,
+      "rank": 1
+    },
+    {
+      "id": "20261210-03-dupe-co-chu-thich",
+      "date": "2026-12-10",
+      "title": "“Dupe có chú thích” — kênh và bảng so sánh sản phẩm giá mềm cùng kiểu dáng với hàng hiệu (áo ấm, đồng hồ, túi) nói rõ chất liệu, khác biệt và không giả nhãn, hưởng hoa hồng liên kết",
+      "pitch": "Mỗi tuần 3–5 bài ngắn (video hoặc bảng): sản phẩm giá mềm có dáng gợi hàng hiệu, so sánh chất liệu, kích thước, giá, ưu/nhược; ghi rõ ‘không phải hàng hiệu, không mang nhãn hiệu’. Đăng trên TikTok/Facebook và gửi bản tin Zalo; kiếm hoa hồng từ liên kết bán hàng và cho shop nhỏ thuê vị trí giới thiệu (ghi rõ quảng cáo).",
+      "type": "startup",
+      "category": [
+        "content",
+        "ecom",
+        "product"
+      ],
+      "tags": [
+        "dupe",
+        "giá mềm",
+        "thời trang",
+        "Gen Z",
+        "so sánh sản phẩm",
+        "affiliate"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Hàn (JoongAng, 9/12: Embrain 1.200 người, 48,8% tích cực với dupe) và Trung Quốc (36Kr, 4/12: áo phao 399,9 NDT bán hết) — mỗi chủ đề một nguồn. Chưa có số liệu Việt Nam về mức chấp nhận dupe. Ranh giới giữa ‘dupe’ (gợi dáng) và hàng nhái xâm phạm nhãn hiệu theo luật Việt Nam cần luật sư xác minh. Đã thấy bài tiếng Việt về văn hóa dupe (VnEconomy) nhưng chưa thấy kênh so sánh chuyên biệt — chỉ là kết quả tìm kiếm; độ mới chấm trung bình.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261210-03-dupe-co-chu-thich.webp",
+      "image_alt": "Hai chiếc áo khoác giống dáng nhau đặt cạnh dấu bằng, một cái treo thẻ giá thấp, bên cạnh có kính lúp soi chất liệu",
+      "regions": [
+        "KR",
+        "CN"
+      ],
+      "signal_text": "Hàn Quốc (Korea JoongAng Daily, 9/12): đồng hồ Casio 43.000 won thay Cartier 5,8 triệu won; Embrain (1.200 người): 48,8% nhìn dupe tích cực, 9,5% tiêu cực; Bain: người mua xa xỉ cá nhân giảm từ khoảng 400 triệu (2022) còn 315 triệu năm nay. Trung Quốc (36Kr, 4/12; dẫn iiMedia): dưới 10% người mua sẵn sàng chi trên 1.000 NDT cho áo phao; áo 399,9 NDT ở Sam's Club bán hết trong tháng 11; Double 11: áo dưới 1.000 NDT tăng khoảng 21%, nhóm 1.000–3.000 NDT giảm 6%.",
+      "vn_youth_fit": "Hợp người trẻ có ngân sách chặt nhưng muốn ‘cảm giác cao cấp’. Dữ kiện đã xác minh dùng được: hơn một nửa Gen Z sẵn sàng trả cho sản phẩm ‘cảm giác cao cấp’ nếu giá hợp lý (xa-xi-vua-tui — 1 nguồn) và Gen Z tuân thủ hạn mức chi nghiêm ngặt nhất (ngan-sach — 1 nguồn). Hai dữ kiện đều từ một nguồn nên chấm hợp ở mức khá, chưa cao.",
+      "vn_fit_refs": [
+        "xa-xi-vua-tui",
+        "ngan-sach"
+      ],
+      "key_facts": [
+        {
+          "text": "Gen Z Hàn: đồng hồ Casio 43.000 won thay Cartier 5,8 triệu won; khảo sát Embrain (1.200 người) cho thấy 48,8% nhìn dupe tích cực, 9,5% tiêu cực.",
+          "source_ids": [
+            "kr_dupe"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Theo Bain (trích trong bài JoongAng), số người mua hàng xa xỉ cá nhân giảm từ khoảng 400 triệu (2022) xuống 315 triệu năm nay.",
+          "source_ids": [
+            "kr_dupe"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số do bài trích dẫn; chưa mở báo cáo gốc."
+        },
+        {
+          "text": "Trung Quốc: theo iiMedia (qua 36Kr), dưới 10% người mua sẵn sàng chi trên 1.000 NDT cho áo phao; áo 399,9 NDT ở Sam's Club bán hết trong tháng 11; Double 11: áo dưới 1.000 NDT tăng khoảng 21%, nhóm 1.000–3.000 NDT giảm 6%.",
+          "source_ids": [
+            "k36_down"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Bài JoongAng nhấn mạnh dupe là ‘gợi cảm hứng’ chứ không phải giả nhãn; người soạn phải giữ ranh giới này khi làm nội dung ở Việt Nam.",
+          "source_ids": [
+            "kr_dupe"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Diễn giải của người soạn theo ghi chú trong bài; không phải ý kiến pháp lý."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kr_dupe",
+          "name": "Korea JoongAng Daily",
+          "title": "Luxury looks without luxury prices: Korea's Gen Z embraces dupe culture",
+          "url": "https://www.koreajoongangdaily.com/business/luxury-looks-without-luxury-prices-koreas-gen-z-embraces-dupe-culture/13010846",
+          "published": "2026-12-09",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "k36_down",
+          "name": "36Kr (bản châu Âu, tiếng Đức)",
+          "title": "Wer kauft noch Daunenjacken, die mehr als 399 Yuan kosten?",
+          "url": "https://eu.36kr.com/de/p/4096541872817415",
+          "published": "2026-12-04",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài tiếng Đức, trích số liệu iiMedia. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người trẻ Việt tìm ‘đồ đẹp giá mềm’ trên TikTok Shop/Shopee nhưng khó phân biệt chất lượng; một kênh so sánh trung thực (chất liệu, đường may, giá, đánh giá thật) có thể giữ được người xem và kiếm hoa hồng. Chưa có bằng chứng nhu cầu ở Việt Nam; cần thử với 10–15 bài và đo lượt xem, lượt bấm. Luật nhãn hiệu, quảng cáo và nghĩa vụ ghi rõ hoa hồng liên kết cần xác minh.",
+      "first_steps": [
+        "Ngày 1: chọn một ngách (áo ấm, đồng hồ hoặc túi) và 10 sản phẩm giá mềm có thật trên Shopee/TikTok Shop; mua thử 2–3 món nếu ngân sách cho phép.",
+        "Ngày 2: dựng mẫu bảng so sánh (chất liệu theo mô tả shop và theo cảm nhận thật, giá, đổi trả, điểm yếu) và quy tắc ‘không dùng tên/logo hàng hiệu như đang bán hàng đó’.",
+        "Ngày 3: quay hoặc chụp 3 bài thử; viết lời ghi rõ ‘hoa hồng liên kết’ nếu có.",
+        "Ngày 4: đăng 3 bài; ghi lượt xem, lượt lưu, lượt bấm liên kết sau 48 giờ.",
+        "Ngày 5: phỏng vấn 5 người xem: họ có sẵn sàng mua và cần thông tin gì thêm.",
+        "Ngày 6: chỉnh mẫu theo phản hồi; đăng thêm 2 bài ở ngách khác để so sánh.",
+        "Ngày 7: tổng kết lượt xem trung bình, tỉ lệ bấm, ý kiến tiêu cực; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 3,
+        "usd_min": 0,
+        "usd_max": 115,
+        "note": "Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 3 triệu đồng mua vài sản phẩm thử và phụ kiện quay."
+      },
+      "risks": [
+        "Rủi ro pháp lý nếu bị xem là quảng bá hàng nhái hoặc dùng nhãn hiệu của người khác; cần luật sư xác minh.",
+        "Chất lượng sản phẩm không như mô tả có thể làm hỏng uy tín kênh.",
+        "Thuật toán nền tảng đổi liên tục; lượt xem khó dự đoán.",
+        "Hoa hồng thấp, cần lượng lớn mới có thu nhập đáng kể.",
+        "Nhiều kênh review đã có sẵn khán giả."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 6,
+        "novelty": 5,
+        "lowcap": 8,
+        "signal": 6,
+        "vnfit": 7
+      },
+      "toolstack": {
+        "checked": "2026-12-10",
+        "confidence": "thấp–trung bình",
+        "wow": "Bảng so sánh nói thẳng ‘giống dáng nhưng khác ở đâu’ thay vì phóng đại như quảng cáo.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn kịch bản bài so sánh, bảng chất liệu và lời ghi rõ hoa hồng.",
+            "why": "Viết nhanh và nhất quán; người soạn kiểm mọi thông số với trang bán.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Dựng video ngắn có phụ đề tiếng Việt.",
+            "why": "Quen thuộc với người làm video ngắn.",
+            "alt_ids": [
+              "canva"
+            ],
+            "alt_note": "Kiểm tra gói miễn phí có cho dùng thương mại không."
+          },
+          {
+            "tool_id": "tiktok_shop",
+            "role": "Kênh đăng video và gắn liên kết sản phẩm.",
+            "why": "Kênh mua sắm kết hợp giải trí ở Việt Nam.",
+            "alt_ids": [
+              "shopee_seller"
+            ],
+            "alt_note": "Điều kiện làm đối tác liên kết cần kiểm tra."
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm bảng so sánh và ảnh bìa bài.",
+            "why": "Mẫu có sẵn.",
+            "alt_ids": [
+              "capcut"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi bản tin tuần cho người đã theo dõi.",
+            "why": "Kênh giữ khán giả ngoài nền tảng video.",
+            "alt_ids": [],
+            "alt_note": "Cần kiểm tra điều kiện lập OA."
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "capcut",
+            "tiktok_shop"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "capcut",
+            "tiktok_shop",
+            "canva",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "from_keywords": [
+        "kw-cn-02",
+        "kw-kr-02",
+        "kw-gl-02"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Dupe có chú thích” — kênh và bảng so sánh sản phẩm giá mềm cùng kiểu dáng với hàng hiệu (áo ấm, đồng hồ, túi) nói rõ chất liệu, khác biệt và không giả nhãn, hưởng hoa hồng liên kết\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Dupe có chú thích” — kênh và bảng so sánh sản phẩm giá mềm cùng kiểu dáng với hàng hiệu (áo ấm, đồng hồ, túi) nói rõ chất liệu, khác biệt và không giả nhãn, hưởng hoa hồng liên kết\nMô tả: Mỗi tuần 3–5 bài ngắn (video hoặc bảng): sản phẩm giá mềm có dáng gợi hàng hiệu, so sánh chất liệu, kích thước, giá, ưu/nhược; ghi rõ ‘không phải hàng hiệu, không mang nhãn hiệu’. Đăng trên TikTok/Facebook và gửi bản tin Zalo; kiếm hoa hồng từ liên kết bán hàng và cho shop nhỏ thuê vị trí giới thiệu (ghi rõ quảng cáo).\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nHàn Quốc (Korea JoongAng Daily, 9/12): đồng hồ Casio 43.000 won thay Cartier 5,8 triệu won; Embrain (1.200 người): 48,8% nhìn dupe tích cực, 9,5% tiêu cực; Bain: người mua xa xỉ cá nhân giảm từ khoảng 400 triệu (2022) còn 315 triệu năm nay. Trung Quốc (36Kr, 4/12; dẫn iiMedia): dưới 10% người mua sẵn sàng chi trên 1.000 NDT cho áo phao; áo 399,9 NDT ở Sam's Club bán hết trong tháng 11; Double 11: áo dưới 1.000 NDT tăng khoảng 21%, nhóm 1.000–3.000 NDT giảm 6%.\n\nCác dữ kiện đã ghi nguồn:\n- Gen Z Hàn: đồng hồ Casio 43.000 won thay Cartier 5,8 triệu won; khảo sát Embrain (1.200 người) cho thấy 48,8% nhìn dupe tích cực, 9,5% tiêu cực. [1 nguồn gốc]\n- Theo Bain (trích trong bài JoongAng), số người mua hàng xa xỉ cá nhân giảm từ khoảng 400 triệu (2022) xuống 315 triệu năm nay. [1 nguồn gốc]\n- Trung Quốc: theo iiMedia (qua 36Kr), dưới 10% người mua sẵn sàng chi trên 1.000 NDT cho áo phao; áo 399,9 NDT ở Sam's Club bán hết trong tháng 11; Double 11: áo dưới 1.000 NDT tăng khoảng 21%, nhóm 1.000–3.000 NDT giảm 6%. [1 nguồn gốc]\n- Bài JoongAng nhấn mạnh dupe là ‘gợi cảm hứng’ chứ không phải giả nhãn; người soạn phải giữ ranh giới này khi làm nội dung ở Việt Nam. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Hàn (JoongAng, 9/12: Embrain 1.200 người, 48,8% tích cực với dupe) và Trung Quốc (36Kr, 4/12: áo phao 399,9 NDT bán hết) — mỗi chủ đề một nguồn. Chưa có số liệu Việt Nam về mức chấp nhận dupe. Ranh giới giữa ‘dupe’ (gợi dáng) và hàng nhái xâm phạm nhãn hiệu theo luật Việt Nam cần luật sư xác minh. Đã thấy bài tiếng Việt về văn hóa dupe (VnEconomy) nhưng chưa thấy kênh so sánh chuyên biệt — chỉ là kết quả tìm kiếm; độ mới chấm trung bình.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nHợp người trẻ có ngân sách chặt nhưng muốn ‘cảm giác cao cấp’. Dữ kiện đã xác minh dùng được: hơn một nửa Gen Z sẵn sàng trả cho sản phẩm ‘cảm giác cao cấp’ nếu giá hợp lý (xa-xi-vua-tui — 1 nguồn) và Gen Z tuân thủ hạn mức chi nghiêm ngặt nhất (ngan-sach — 1 nguồn). Hai dữ kiện đều từ một nguồn nên chấm hợp ở mức khá, chưa cao.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người trẻ Việt tìm ‘đồ đẹp giá mềm’ trên TikTok Shop/Shopee nhưng khó phân biệt chất lượng; một kênh so sánh trung thực (chất liệu, đường may, giá, đánh giá thật) có thể giữ được người xem và kiếm hoa hồng. Chưa có bằng chứng nhu cầu ở Việt Nam; cần thử với 10–15 bài và đo lượt xem, lượt bấm. Luật nhãn hiệu, quảng cáo và nghĩa vụ ghi rõ hoa hồng liên kết cần xác minh.\n\n## 4. Ràng buộc\n- Vốn: 0–3 triệu đồng (khoảng 0–115 USD). Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 3 triệu đồng mua vài sản phẩm thử và phụ kiện quay.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Soạn kịch bản bài so sánh, bảng chất liệu và lời ghi rõ hoa hồng.\n  - CapCut: Dựng video ngắn có phụ đề tiếng Việt.\n  - TikTok Shop Việt Nam (Seller Center): Kênh đăng video và gắn liên kết sản phẩm.\n  - Canva: Làm bảng so sánh và ảnh bìa bài.\n  - Zalo Official Account (OA): Gửi bản tin tuần cho người đã theo dõi.\n- Rủi ro đã biết:\n  - Rủi ro pháp lý nếu bị xem là quảng bá hàng nhái hoặc dùng nhãn hiệu của người khác; cần luật sư xác minh.\n  - Chất lượng sản phẩm không như mô tả có thể làm hỏng uy tín kênh.\n  - Thuật toán nền tảng đổi liên tục; lượt xem khó dự đoán.\n  - Hoa hồng thấp, cần lượng lớn mới có thu nhập đáng kể.\n  - Nhiều kênh review đã có sẵn khán giả.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: chọn một ngách (áo ấm, đồng hồ hoặc túi) và 10 sản phẩm giá mềm có thật trên Shopee/TikTok Shop; mua thử 2–3 món nếu ngân sách cho phép.\n- Ngày 2: dựng mẫu bảng so sánh (chất liệu theo mô tả shop và theo cảm nhận thật, giá, đổi trả, điểm yếu) và quy tắc ‘không dùng tên/logo hàng hiệu như đang bán hàng đó’.\n- Ngày 3: quay hoặc chụp 3 bài thử; viết lời ghi rõ ‘hoa hồng liên kết’ nếu có.\n- Ngày 4: đăng 3 bài; ghi lượt xem, lượt lưu, lượt bấm liên kết sau 48 giờ.\n- Ngày 5: phỏng vấn 5 người xem: họ có sẵn sàng mua và cần thông tin gì thêm.\n- Ngày 6: chỉnh mẫu theo phản hồi; đăng thêm 2 bài ở ngách khác để so sánh.\n- Ngày 7: tổng kết lượt xem trung bình, tỉ lệ bấm, ý kiến tiêu cực; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nMẫu bảng so sánh sản phẩm (để người dùng tự điền số liệu thật), 3 kịch bản video ngắn, quy tắc nội dung ‘không giả nhãn’ và lời ghi rõ hoa hồng liên kết [cần luật sư xác minh], lịch đăng 7 ngày, bộ câu hỏi phỏng vấn người xem, bảng đo chỉ số và ngưỡng quyết định đi tiếp/điều chỉnh/dừng. Không bịa giá hay đánh giá.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 6.56,
+      "rank": 2
+    },
+    {
+      "id": "20261210-06-radar-hang-trung-quoc-giam-gia",
+      "date": "2026-12-10",
+      "title": "“Radar hàng Trung Quốc dư cung” — bản tin Zalo hằng tuần cho chủ shop và người làm mua sắm: nhóm hàng có thể giảm giá vì Trung Quốc xuất khẩu tăng mạnh, kèm cảnh báo chất lượng, chứng nhận và rủi ro thuế",
+      "pitch": "Mỗi tuần một bản tin ngắn: số liệu thương mại mới nhất của Trung Quốc (xuất khẩu, nhập khẩu, nhóm hàng đáng chú ý), nhóm hàng có thể có chào giá tốt hơn, và danh sách điều cần kiểm tra trước khi nhập (chứng nhận, bảo hành, thuế, nhà cung cấp). Kèm bảng ghi chào giá thật mà người đọc đóng góp. Kiếm tiền bằng gói theo dõi trả phí nhỏ hoặc tư vấn chọn nhà cung cấp.",
+      "type": "startup",
+      "category": [
+        "service",
+        "b2b",
+        "content"
+      ],
+      "tags": [
+        "Trung Quốc",
+        "xuất khẩu",
+        "nhập khẩu",
+        "chào giá",
+        "nhà cung cấp",
+        "bản tin Zalo"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: số liệu thương mại tháng 11 của Trung Quốc (Reuters và The Economy, 2 nguồn khớp). Phần ‘hàng sẽ giảm giá ở Việt Nam’ là suy luận của người soạn: chưa có số liệu giá tại Việt Nam, chưa biết nhóm hàng cụ thể nào bị ảnh hưởng. Chưa tìm thấy dịch vụ tương đương bằng tìm kiếm (chỉ báo kinh tế chung) nhưng chưa khảo sát kỹ. Thuế quan, quy chuẩn kỹ thuật và chứng nhận nhập khẩu cần xác minh với đơn vị chuyên trách.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261210-06-radar-hang-trung-quoc-giam-gia.webp",
+      "image_alt": "Tàu container chạy vào một bến cảng có thùng hàng xếp chồng, bên cạnh là bảng giá có mũi tên đi xuống màu cam và dấu kiểm",
+      "regions": [
+        "CN",
+        "US",
+        "GLOBAL"
+      ],
+      "signal_text": "Trung Quốc (Reuters qua MarketScreener, 7–8/12; The Economy, 8/12): xuất khẩu tháng 11 tăng 30,2%, nhập khẩu tăng 41,8%, nhanh nhất từ tháng 5/2021; thặng dư 11 tháng 1,16 nghìn tỷ USD, thặng dư tháng 11 117,54 tỷ USD; xuất khẩu xe tăng 46,7% trong khi bán xe trong nước giảm 23,1%; chủ xưởng Thâm Quyến nói mọi người đang ‘đua nhau giảm giá’; hưu chiến thương mại Mỹ–Trung hết hạn 10/1.",
+      "vn_youth_fit": "Nhắm chủ shop trẻ, người nhập hàng nhỏ và bộ phận mua sắm. Dữ kiện đã xác minh dùng được: Shopee và TikTok Shop chiếm gần hết GMV (san-tmdt — 2+ nguồn) và quy mô GMV 4 sàn 429,7 nghìn tỷ đồng (tmdt-quy-mo — 1 nguồn) cho thấy nhiều người bán trẻ phụ thuộc nguồn hàng nhập. Chưa có dữ kiện về tỉ lệ nhập hàng Trung Quốc; chấm trung bình.",
+      "vn_fit_refs": [
+        "san-tmdt",
+        "tmdt-quy-mo"
+      ],
+      "key_facts": [
+        {
+          "text": "Xuất khẩu tháng 11 của Trung Quốc tăng 30,2% (kỳ vọng thăm dò Reuters 30,5%), nhập khẩu tăng 41,8% — nhanh nhất từ tháng 5/2021; thặng dư 11 tháng 1,16 nghìn tỷ USD.",
+          "source_ids": [
+            "ms_trade",
+            "econ_trade"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Hai bài khớp số."
+        },
+        {
+          "text": "Thặng dư thương mại tháng 11 là 117,54 tỷ USD (tháng 10: 105,28 tỷ USD).",
+          "source_ids": [
+            "econ_trade"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Bán xe trong nước tháng 11 giảm 23,1%, xuất khẩu xe tăng 46,7%; xuất khẩu bán dẫn 11 tháng tăng 112,1% về giá trị nhưng 3,1% về lượng.",
+          "source_ids": [
+            "ms_trade"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Chủ xưởng Thâm Quyến (trích trong bài Reuters): ‘Everyone has been racing to the bottom on price these past two years’; hưu chiến thương mại Mỹ–Trung hết hạn 10/1.",
+          "source_ids": [
+            "ms_trade"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Ý kiến của một chủ xưởng, không đại diện cả ngành."
+        },
+        {
+          "text": "Supply Chain Dive (7/12): Tết 2027 bắt đầu 6/2, sớm hơn năm 2026 khoảng 11 ngày; nhà máy mở lại khoảng 20/2 đến 6/3, nên coi là gián đoạn 6–8 tuần.",
+          "source_ids": [
+            "sdive_tet"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Dùng cho phần cảnh báo mốc đặt hàng."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ms_trade",
+          "name": "Reuters (đăng lại trên MarketScreener)",
+          "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+          "url": "https://www.marketscreener.com/news/china-s-november-exports-grow-30-2-y-y-trade-surplus-hits-1-16-trillion-ce7851d3de81f62d",
+          "published": "2026-12-07",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài đăng tối 7/12 giờ Mỹ (dateline Bắc Kinh 8/12). Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "econ_trade",
+          "name": "The Economy",
+          "title": "China's November Goods Surplus Rises to $117.54 Billion as Imports and Exports Jump",
+          "url": "https://economy.com.pk/china-november-2026-goods-trade-surplus-exports-imports-customs/",
+          "published": "2026-12-08",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Trích số liệu hải quan Trung Quốc. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "sdive_tet",
+          "name": "Supply Chain Dive",
+          "title": "Earlier Lunar New Year could squeeze supply chains in Q1",
+          "url": "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/",
+          "published": "2026-12-07",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: khi Trung Quốc xuất khẩu mạnh và cạnh tranh giá gay gắt, một số nhóm hàng có thể có chào giá thấp hơn cho người mua ở Việt Nam, nhưng đi kèm rủi ro chất lượng, chứng nhận và thuế. Bản tin không dự đoán giá: chỉ nêu số liệu có nguồn, nhóm hàng cần chú ý và bảng chào giá do người đọc đóng góp. Chưa có bằng chứng nhu cầu; cần hỏi trực tiếp 10 chủ shop hoặc người làm mua sắm.",
+      "first_steps": [
+        "Ngày 1: chọn 3 nhóm hàng quen thuộc (điện tử/linh kiện, xe và phụ tùng, vật liệu) và liệt kê nguồn dữ liệu công khai theo dõi hằng tháng (và tra thử chào giá mẫu trên 1688.com để biết cần hỏi gì).",
+        "Ngày 2: soạn bản tin số 0 (số liệu tháng 11 có nguồn, 5 điều cần kiểm trước khi nhập, mốc đặt hàng trước Tết 2027).",
+        "Ngày 3: lập Zalo Official Account hoặc nhóm Zalo thử; gửi cho 10 chủ shop/người mua sắm quen biết.",
+        "Ngày 4: hỏi từng người: họ nhập nhóm hàng nào, hiện biết thông tin giá từ đâu, và sẵn sàng đóng góp chào giá thật không.",
+        "Ngày 5: chỉnh bản tin; làm bảng ghi chào giá (nhóm hàng, ngày, giá chào, điều kiện, nguồn) cho người đọc điền.",
+        "Ngày 6: gửi bản tin số 1; đo số người mở, trả lời và đóng góp.",
+        "Ngày 7: tổng kết số người đăng ký, số chào giá đóng góp, số người sẵn sàng trả phí; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 3,
+        "usd_min": 0,
+        "usd_max": 115,
+        "note": "Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 3 triệu đồng cho công cụ trả phí và thiết kế bản tin."
+      },
+      "risks": [
+        "Suy luận ‘hàng sẽ rẻ’ có thể sai; số liệu vĩ mô không cho biết giá từng mặt hàng ở Việt Nam.",
+        "Bản tin dễ bị hiểu như khuyến nghị nhập hàng; cần nêu rõ không phải lời khuyên mua bán.",
+        "Rủi ro hàng không đạt chuẩn/giả nhãn và thuế phát sinh; người soạn không phải chuyên gia hải quan.",
+        "Số liệu chính trị thương mại thay đổi nhanh (hưu chiến Mỹ–Trung hết hạn 10/1).",
+        "Đã có nhiều bản tin kinh tế chung; cần góc riêng cho người mua nhỏ."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 6,
+        "novelty": 5,
+        "lowcap": 9,
+        "signal": 7,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-10",
+        "confidence": "thấp–trung bình",
+        "wow": "Bản tin biến số liệu hải quan Trung Quốc thành câu hỏi cụ thể người mua nên hỏi nhà cung cấp tuần này.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Tóm tắt số liệu thương mại, soạn bản tin và danh sách điều cần kiểm.",
+            "why": "Xử lý tiếng Việt và tiếng Trung đơn giản; người soạn vẫn phải kiểm số liệu với trang gốc.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "a1688",
+            "role": "Tra nhanh chào giá và nhóm sản phẩm trên sàn sỉ Trung Quốc để minh họa (không đăng giá chưa kiểm).",
+            "why": "Sàn sỉ nội địa Trung Quốc, nguồn hàng nhập phổ biến.",
+            "alt_ids": [
+              "alibaba"
+            ],
+            "alt_note": "Cần kiểm tra điều kiện sử dụng và ngôn ngữ."
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi bản tin hằng tuần và nhận chào giá đóng góp.",
+            "why": "Kênh người bán Việt Nam dùng thường xuyên.",
+            "alt_ids": [],
+            "alt_note": "Cần kiểm tra điều kiện lập OA."
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Nhắc lịch kiểm số liệu hằng tháng và gom đường dẫn nguồn.",
+            "why": "Tự động hóa nhẹ.",
+            "alt_ids": [
+              "zapier"
+            ]
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Nhận phí gói theo dõi bằng QR ngân hàng.",
+            "why": "Phương thức thanh toán quen thuộc.",
+            "alt_ids": [
+              "payos"
+            ],
+            "alt_note": "Cần kiểm tra điều kiện đăng ký thực tế."
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "a1688",
+            "zalo_oa",
+            "n8n",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "from_keywords": [
+        "kw-cn-03"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Radar hàng Trung Quốc dư cung” — bản tin Zalo hằng tuần cho chủ shop và người làm mua sắm: nhóm hàng có thể giảm giá vì Trung Quốc xuất khẩu tăng mạnh, kèm cảnh báo chất lượng, chứng nhận và rủi ro thuế\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Radar hàng Trung Quốc dư cung” — bản tin Zalo hằng tuần cho chủ shop và người làm mua sắm: nhóm hàng có thể giảm giá vì Trung Quốc xuất khẩu tăng mạnh, kèm cảnh báo chất lượng, chứng nhận và rủi ro thuế\nMô tả: Mỗi tuần một bản tin ngắn: số liệu thương mại mới nhất của Trung Quốc (xuất khẩu, nhập khẩu, nhóm hàng đáng chú ý), nhóm hàng có thể có chào giá tốt hơn, và danh sách điều cần kiểm tra trước khi nhập (chứng nhận, bảo hành, thuế, nhà cung cấp). Kèm bảng ghi chào giá thật mà người đọc đóng góp. Kiếm tiền bằng gói theo dõi trả phí nhỏ hoặc tư vấn chọn nhà cung cấp.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nTrung Quốc (Reuters qua MarketScreener, 7–8/12; The Economy, 8/12): xuất khẩu tháng 11 tăng 30,2%, nhập khẩu tăng 41,8%, nhanh nhất từ tháng 5/2021; thặng dư 11 tháng 1,16 nghìn tỷ USD, thặng dư tháng 11 117,54 tỷ USD; xuất khẩu xe tăng 46,7% trong khi bán xe trong nước giảm 23,1%; chủ xưởng Thâm Quyến nói mọi người đang ‘đua nhau giảm giá’; hưu chiến thương mại Mỹ–Trung hết hạn 10/1.\n\nCác dữ kiện đã ghi nguồn:\n- Xuất khẩu tháng 11 của Trung Quốc tăng 30,2% (kỳ vọng thăm dò Reuters 30,5%), nhập khẩu tăng 41,8% — nhanh nhất từ tháng 5/2021; thặng dư 11 tháng 1,16 nghìn tỷ USD. [2+ nguồn độc lập]\n- Thặng dư thương mại tháng 11 là 117,54 tỷ USD (tháng 10: 105,28 tỷ USD). [1 nguồn gốc]\n- Bán xe trong nước tháng 11 giảm 23,1%, xuất khẩu xe tăng 46,7%; xuất khẩu bán dẫn 11 tháng tăng 112,1% về giá trị nhưng 3,1% về lượng. [1 nguồn gốc]\n- Chủ xưởng Thâm Quyến (trích trong bài Reuters): ‘Everyone has been racing to the bottom on price these past two years’; hưu chiến thương mại Mỹ–Trung hết hạn 10/1. [1 nguồn gốc]\n- Supply Chain Dive (7/12): Tết 2027 bắt đầu 6/2, sớm hơn năm 2026 khoảng 11 ngày; nhà máy mở lại khoảng 20/2 đến 6/3, nên coi là gián đoạn 6–8 tuần. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: số liệu thương mại tháng 11 của Trung Quốc (Reuters và The Economy, 2 nguồn khớp). Phần ‘hàng sẽ giảm giá ở Việt Nam’ là suy luận của người soạn: chưa có số liệu giá tại Việt Nam, chưa biết nhóm hàng cụ thể nào bị ảnh hưởng. Chưa tìm thấy dịch vụ tương đương bằng tìm kiếm (chỉ báo kinh tế chung) nhưng chưa khảo sát kỹ. Thuế quan, quy chuẩn kỹ thuật và chứng nhận nhập khẩu cần xác minh với đơn vị chuyên trách.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nNhắm chủ shop trẻ, người nhập hàng nhỏ và bộ phận mua sắm. Dữ kiện đã xác minh dùng được: Shopee và TikTok Shop chiếm gần hết GMV (san-tmdt — 2+ nguồn) và quy mô GMV 4 sàn 429,7 nghìn tỷ đồng (tmdt-quy-mo — 1 nguồn) cho thấy nhiều người bán trẻ phụ thuộc nguồn hàng nhập. Chưa có dữ kiện về tỉ lệ nhập hàng Trung Quốc; chấm trung bình.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: khi Trung Quốc xuất khẩu mạnh và cạnh tranh giá gay gắt, một số nhóm hàng có thể có chào giá thấp hơn cho người mua ở Việt Nam, nhưng đi kèm rủi ro chất lượng, chứng nhận và thuế. Bản tin không dự đoán giá: chỉ nêu số liệu có nguồn, nhóm hàng cần chú ý và bảng chào giá do người đọc đóng góp. Chưa có bằng chứng nhu cầu; cần hỏi trực tiếp 10 chủ shop hoặc người làm mua sắm.\n\n## 4. Ràng buộc\n- Vốn: 0–3 triệu đồng (khoảng 0–115 USD). Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 3 triệu đồng cho công cụ trả phí và thiết kế bản tin.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Tóm tắt số liệu thương mại, soạn bản tin và danh sách điều cần kiểm.\n  - 1688.com: Tra nhanh chào giá và nhóm sản phẩm trên sàn sỉ Trung Quốc để minh họa (không đăng giá chưa kiểm).\n  - Zalo Official Account (OA): Gửi bản tin hằng tuần và nhận chào giá đóng góp.\n  - n8n: Nhắc lịch kiểm số liệu hằng tháng và gom đường dẫn nguồn.\n  - VietQR Kit (Casso): Nhận phí gói theo dõi bằng QR ngân hàng.\n- Rủi ro đã biết:\n  - Suy luận ‘hàng sẽ rẻ’ có thể sai; số liệu vĩ mô không cho biết giá từng mặt hàng ở Việt Nam.\n  - Bản tin dễ bị hiểu như khuyến nghị nhập hàng; cần nêu rõ không phải lời khuyên mua bán.\n  - Rủi ro hàng không đạt chuẩn/giả nhãn và thuế phát sinh; người soạn không phải chuyên gia hải quan.\n  - Số liệu chính trị thương mại thay đổi nhanh (hưu chiến Mỹ–Trung hết hạn 10/1).\n  - Đã có nhiều bản tin kinh tế chung; cần góc riêng cho người mua nhỏ.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: chọn 3 nhóm hàng quen thuộc (điện tử/linh kiện, xe và phụ tùng, vật liệu) và liệt kê nguồn dữ liệu công khai theo dõi hằng tháng (và tra thử chào giá mẫu trên 1688.com để biết cần hỏi gì).\n- Ngày 2: soạn bản tin số 0 (số liệu tháng 11 có nguồn, 5 điều cần kiểm trước khi nhập, mốc đặt hàng trước Tết 2027).\n- Ngày 3: lập Zalo Official Account hoặc nhóm Zalo thử; gửi cho 10 chủ shop/người mua sắm quen biết.\n- Ngày 4: hỏi từng người: họ nhập nhóm hàng nào, hiện biết thông tin giá từ đâu, và sẵn sàng đóng góp chào giá thật không.\n- Ngày 5: chỉnh bản tin; làm bảng ghi chào giá (nhóm hàng, ngày, giá chào, điều kiện, nguồn) cho người đọc điền.\n- Ngày 6: gửi bản tin số 1; đo số người mở, trả lời và đóng góp.\n- Ngày 7: tổng kết số người đăng ký, số chào giá đóng góp, số người sẵn sàng trả phí; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nKhung bản tin tuần (số liệu có nguồn và mức xác minh, nhóm hàng cần chú ý, 5 điều cần kiểm trước khi nhập, mốc đặt hàng trước Tết 2027), bảng ghi chào giá do người đọc điền, tin nhắn mời 10 người dùng thử và bộ câu hỏi, lịch 7 ngày, bảng quyết định đi tiếp/điều chỉnh/dừng. Không điền giá giả — ghi [cần điền].\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 6.5,
+      "rank": 3
+    },
+    {
+      "id": "20261210-04-so-sanh-thue-may-dien-va-may-dau",
+      "date": "2026-12-10",
+      "title": "“So sánh thuê máy điện và máy dầu” — bảng tính cho thầu nhỏ và bộ phận mua sắm công trình: chi phí theo ca, thời gian sạc, điện công trường, nhân công vận hành và điều khoản chào thuê",
+      "pitch": "Một bảng tính và bảng kiểm bằng tiếng Việt giúp thầu nhỏ, chủ đầu tư nhỏ hoặc người làm mua sắm so sánh phương án thuê máy chạy điện/tự hành với máy dầu: nhập giá thuê, nhiên liệu/điện, nhân công, thời gian sạc, hạ tầng điện công trường; kèm danh sách câu hỏi cần hỏi nhà cung cấp và điều khoản nên thương lượng. Bán bản mẫu và buổi hướng dẫn, hoặc làm dịch vụ tư vấn từng dự án.",
+      "type": "startup",
+      "category": [
+        "b2b",
+        "service"
+      ],
+      "tags": [
+        "máy xây dựng điện",
+        "thuê máy",
+        "tự hành",
+        "SANY",
+        "mua sắm công trình",
+        "bảng tính"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: SANY/XCMG và máy điện, tự hành (TechNode 1/12, Electrive 28/11, SCMP 28/11), nhưng số hiệu suất do hãng nêu và đều là thị trường Trung Quốc/khai thác mỏ. Chưa có dữ liệu máy điện cho thuê hay giá thuê ở Việt Nam, chưa biết hạ tầng sạc công trường; chỉ thấy danh bạ cho thuê máy xây dựng (Trang Vàng), chưa thấy nền tảng so sánh máy điện — kết quả tìm kiếm chưa mở trang. Bảng tính không chứa số liệu giả: người dùng tự nhập giá.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261210-04-so-sanh-thue-may-dien-va-may-dau.webp",
+      "image_alt": "Máy xúc đào nhỏ có biểu tượng tia điện, bên cạnh là cây cân hai đĩa với bình nhiên liệu và pin, phông nền công trường",
+      "regions": [
+        "CN"
+      ],
+      "signal_text": "Trung Quốc: Electrive (28/11): SANY giới thiệu xe tải mỏ điện tự hành 100 tấn (bỏ cabin, tăng tải khoảng 12%, 800 V, sạc DC dưới 35 phút) và máy lu pin trên 1.000 kWh chạy trên 12 giờ; một người giám sát tới 15 máy; điều độ AI tăng hiệu suất trên 20% (số do hãng nêu). TechNode (1/12): 120 xe tải mỏ tự hành, độ chính xác đào ±3 cm, máy lu tự động ở 21 tỉnh. SCMP (28/11, cập nhật 9/12): máy xúc điện khai thác mỏ 400 tấn tại Bauma China 2026.",
+      "vn_youth_fit": "Không nhắm giới trẻ đại chúng mà nhắm kỹ sư, kế toán công trình và người làm mua sắm trẻ phải so báo giá thuê máy. Dữ kiện đã xác minh dùng được duy nhất là mức kết nối internet cao (ket-noi — 1 nguồn); chưa có dữ kiện giới trẻ về máy xây dựng. Hợp hành vi giới trẻ: chấm thấp.",
+      "vn_fit_refs": [
+        "ket-noi"
+      ],
+      "key_facts": [
+        {
+          "text": "SANY giới thiệu xe tải mỏ điện tự hành 100 tấn (bỏ cabin, tăng tải khoảng 12%, kiến trúc 800 V, sạc DC dưới 35 phút) và máy lu dùng pin trên 1.000 kWh chạy trên 12 giờ; một người giám sát tới 15 máy; điều độ AI tăng hiệu suất trên 20%.",
+          "source_ids": [
+            "el_sany"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số hiệu suất do hãng công bố, chưa kiểm chứng độc lập."
+        },
+        {
+          "text": "SANY có trên 60 dự án đường không người lái, trên 5.000 km từ năm 2019 (Electrive); 120 xe tải mỏ tự hành tải khoảng 100 tấn và máy lu tự động ở 21 tỉnh (TechNode).",
+          "source_ids": [
+            "el_sany",
+            "tn_sany"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Hai bài nêu số khác nhau, cùng xác nhận SANY có đội máy tự hành đang vận hành; không gộp số."
+        },
+        {
+          "text": "SCMP: gian SANY tại Bauma China 2026 (Thượng Hải, 24/11) có máy xúc điện khai thác mỏ 400 tấn; XCMG và SANY đẩy đội máy tự hành, chạy điện ra thị trường quốc tế.",
+          "source_ids": [
+            "scmp_sany"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Chỉ số 5 cm (sai lệch tuyến tối đa, Electrive) và ±3 cm (độ chính xác đào, TechNode) là hai chỉ số khác nhau, không dùng thay nhau.",
+          "source_ids": [
+            "el_sany",
+            "tn_sany"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Lưu ý khi so sánh chào giá: phải hỏi rõ định nghĩa chỉ số."
+        }
+      ],
+      "sources": [
+        {
+          "id": "el_sany",
+          "name": "Electrive",
+          "title": "Sany unveils autonomous electric construction machinery",
+          "url": "https://electrive.com/2026/11/28/sany-unveils-autonomous-electric-construction-machinery",
+          "published": "2026-11-28",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "tn_sany",
+          "name": "TechNode",
+          "title": "Are excavators and mining trucks becoming robots? SANY wants to give construction machinery an AI brain",
+          "url": "https://technode.com/2026/12/01/are-excavators-and-mining-trucks-becoming-robots-sany-wants-to-give-construction-machinery-an-ai-brain/",
+          "published": "2026-12-01",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "scmp_sany",
+          "name": "South China Morning Post",
+          "title": "Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push",
+          "url": "https://scmp.com/business/china-business/article/3376048/chinese-heavy-machinery-giants-xcmg-sany-deploy-driverless-electric-fleets-global-push",
+          "published": "2026-11-28",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài cập nhật 9/12/2026. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: khi máy điện/tự hành bắt đầu có mặt ở Việt Nam, người làm mua sắm cần công cụ so sánh chi phí theo ca và yêu cầu hạ tầng điện công trường; chưa biết máy loại nào đã có cho thuê trong nước. Bảng tính dùng số do người dùng nhập, không chứa giá thị trường; có thể làm trước dưới dạng bảng kiểm khi có chào giá đầu tiên. Cần xác minh nguồn cung, bảo hành, dịch vụ hậu mãi và an toàn điện tại Việt Nam.",
+      "first_steps": [
+        "Ngày 1: liệt kê các hạng mục chi phí thuê máy (giá thuê, nhiên liệu/điện, người vận hành, bảo dưỡng, vận chuyển máy, chờ sạc, điện công trường); hỏi 2 người làm mua sắm/giám sát quen biết xem họ đang so báo giá bằng cách nào.",
+        "Ngày 2: dựng bảng tính 1 trang: ô nhập, kết quả chi phí theo ca và theo tháng, hai kịch bản ‘máy dầu’ và ‘máy điện’.",
+        "Ngày 3: soạn 15 câu hỏi để hỏi nhà cung cấp (bảo hành, hỗ trợ tại chỗ, thời gian sạc thực tế, yêu cầu công suất điện, định nghĩa chỉ số độ chính xác).",
+        "Ngày 4: gửi bản nháp cho 5 thầu nhỏ/giám sát; ghi ô nào họ không hiểu và dữ liệu nào họ không có.",
+        "Ngày 5: chỉnh bảng theo phản hồi; thêm phần ‘điều khoản nên thương lượng’ (thời hạn hiệu lực chào giá, điều chỉnh khi giá điện/dầu đổi, trách nhiệm khi máy dừng).",
+        "Ngày 6: thử áp một báo giá thật (nếu có người cho phép) hoặc ví dụ giả định do người dùng nhập; kiểm tra bảng cho ra kết quả hợp lý.",
+        "Ngày 7: tổng kết số người dùng thử, số người xin bản chính thức, số người sẵn sàng trả; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 2,
+        "usd_min": 0,
+        "usd_max": 77,
+        "note": "Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 2 triệu đồng cho công cụ trả phí và in/thiết kế bản mẫu."
+      },
+      "risks": [
+        "Máy điện/tự hành có thể chưa có cho thuê ở Việt Nam, nhu cầu thật còn xa.",
+        "Số hiệu suất của hãng chưa kiểm chứng độc lập; không dùng để hứa hẹn tiết kiệm.",
+        "Bảng tính sai công thức có thể dẫn đến quyết định sai; phải kiểm kỹ và nêu rõ giới hạn.",
+        "Ít khách trả tiền cho một bảng tính; cần giá trị ở tư vấn.",
+        "Điều kiện điện công trường và an toàn điện thay đổi theo từng công trình."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 5,
+        "novelty": 7,
+        "lowcap": 9,
+        "signal": 7,
+        "vnfit": 4
+      },
+      "toolstack": {
+        "checked": "2026-12-10",
+        "confidence": "thấp–trung bình",
+        "wow": "Một trang giấy cho thấy ‘máy điện rẻ hơn máy dầu ở điều kiện nào’ thay vì tin vào số của hãng.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Dựng cấu trúc bảng tính, soạn câu hỏi cho nhà cung cấp và điều khoản mẫu.",
+            "why": "Xử lý tốt bảng và văn bản kỹ thuật bằng tiếng Việt; người soạn tự kiểm công thức.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Trình bày bảng kiểm một trang để in mang ra công trường.",
+            "why": "Mẫu A4 dễ dùng.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi bản mẫu và nhận câu hỏi từ người làm công trình.",
+            "why": "Kênh người làm công trình dùng hằng ngày.",
+            "alt_ids": [],
+            "alt_note": "Cần kiểm tra điều kiện lập OA."
+          },
+          {
+            "tool_id": "github_pages",
+            "role": "Đăng bản mẫu và hướng dẫn tĩnh để tải về.",
+            "why": "Miễn phí, không cần máy chủ.",
+            "alt_ids": [
+              "cloudflare_pages"
+            ],
+            "alt_note": "Không dùng để thu tiền trên trang."
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa",
+            "github_pages"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "from_keywords": [
+        "kw-cn-04"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “So sánh thuê máy điện và máy dầu” — bảng tính cho thầu nhỏ và bộ phận mua sắm công trình: chi phí theo ca, thời gian sạc, điện công trường, nhân công vận hành và điều khoản chào thuê\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “So sánh thuê máy điện và máy dầu” — bảng tính cho thầu nhỏ và bộ phận mua sắm công trình: chi phí theo ca, thời gian sạc, điện công trường, nhân công vận hành và điều khoản chào thuê\nMô tả: Một bảng tính và bảng kiểm bằng tiếng Việt giúp thầu nhỏ, chủ đầu tư nhỏ hoặc người làm mua sắm so sánh phương án thuê máy chạy điện/tự hành với máy dầu: nhập giá thuê, nhiên liệu/điện, nhân công, thời gian sạc, hạ tầng điện công trường; kèm danh sách câu hỏi cần hỏi nhà cung cấp và điều khoản nên thương lượng. Bán bản mẫu và buổi hướng dẫn, hoặc làm dịch vụ tư vấn từng dự án.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nTrung Quốc: Electrive (28/11): SANY giới thiệu xe tải mỏ điện tự hành 100 tấn (bỏ cabin, tăng tải khoảng 12%, 800 V, sạc DC dưới 35 phút) và máy lu pin trên 1.000 kWh chạy trên 12 giờ; một người giám sát tới 15 máy; điều độ AI tăng hiệu suất trên 20% (số do hãng nêu). TechNode (1/12): 120 xe tải mỏ tự hành, độ chính xác đào ±3 cm, máy lu tự động ở 21 tỉnh. SCMP (28/11, cập nhật 9/12): máy xúc điện khai thác mỏ 400 tấn tại Bauma China 2026.\n\nCác dữ kiện đã ghi nguồn:\n- SANY giới thiệu xe tải mỏ điện tự hành 100 tấn (bỏ cabin, tăng tải khoảng 12%, kiến trúc 800 V, sạc DC dưới 35 phút) và máy lu dùng pin trên 1.000 kWh chạy trên 12 giờ; một người giám sát tới 15 máy; điều độ AI tăng hiệu suất trên 20%. [1 nguồn gốc]\n- SANY có trên 60 dự án đường không người lái, trên 5.000 km từ năm 2019 (Electrive); 120 xe tải mỏ tự hành tải khoảng 100 tấn và máy lu tự động ở 21 tỉnh (TechNode). [2+ nguồn độc lập]\n- SCMP: gian SANY tại Bauma China 2026 (Thượng Hải, 24/11) có máy xúc điện khai thác mỏ 400 tấn; XCMG và SANY đẩy đội máy tự hành, chạy điện ra thị trường quốc tế. [1 nguồn gốc]\n- Chỉ số 5 cm (sai lệch tuyến tối đa, Electrive) và ±3 cm (độ chính xác đào, TechNode) là hai chỉ số khác nhau, không dùng thay nhau. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: SANY/XCMG và máy điện, tự hành (TechNode 1/12, Electrive 28/11, SCMP 28/11), nhưng số hiệu suất do hãng nêu và đều là thị trường Trung Quốc/khai thác mỏ. Chưa có dữ liệu máy điện cho thuê hay giá thuê ở Việt Nam, chưa biết hạ tầng sạc công trường; chỉ thấy danh bạ cho thuê máy xây dựng (Trang Vàng), chưa thấy nền tảng so sánh máy điện — kết quả tìm kiếm chưa mở trang. Bảng tính không chứa số liệu giả: người dùng tự nhập giá.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nKhông nhắm giới trẻ đại chúng mà nhắm kỹ sư, kế toán công trình và người làm mua sắm trẻ phải so báo giá thuê máy. Dữ kiện đã xác minh dùng được duy nhất là mức kết nối internet cao (ket-noi — 1 nguồn); chưa có dữ kiện giới trẻ về máy xây dựng. Hợp hành vi giới trẻ: chấm thấp.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: khi máy điện/tự hành bắt đầu có mặt ở Việt Nam, người làm mua sắm cần công cụ so sánh chi phí theo ca và yêu cầu hạ tầng điện công trường; chưa biết máy loại nào đã có cho thuê trong nước. Bảng tính dùng số do người dùng nhập, không chứa giá thị trường; có thể làm trước dưới dạng bảng kiểm khi có chào giá đầu tiên. Cần xác minh nguồn cung, bảo hành, dịch vụ hậu mãi và an toàn điện tại Việt Nam.\n\n## 4. Ràng buộc\n- Vốn: 0–2 triệu đồng (khoảng 0–77 USD). Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 2 triệu đồng cho công cụ trả phí và in/thiết kế bản mẫu.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Dựng cấu trúc bảng tính, soạn câu hỏi cho nhà cung cấp và điều khoản mẫu.\n  - Canva: Trình bày bảng kiểm một trang để in mang ra công trường.\n  - Zalo Official Account (OA): Gửi bản mẫu và nhận câu hỏi từ người làm công trình.\n  - GitHub Pages: Đăng bản mẫu và hướng dẫn tĩnh để tải về.\n- Rủi ro đã biết:\n  - Máy điện/tự hành có thể chưa có cho thuê ở Việt Nam, nhu cầu thật còn xa.\n  - Số hiệu suất của hãng chưa kiểm chứng độc lập; không dùng để hứa hẹn tiết kiệm.\n  - Bảng tính sai công thức có thể dẫn đến quyết định sai; phải kiểm kỹ và nêu rõ giới hạn.\n  - Ít khách trả tiền cho một bảng tính; cần giá trị ở tư vấn.\n  - Điều kiện điện công trường và an toàn điện thay đổi theo từng công trình.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: liệt kê các hạng mục chi phí thuê máy (giá thuê, nhiên liệu/điện, người vận hành, bảo dưỡng, vận chuyển máy, chờ sạc, điện công trường); hỏi 2 người làm mua sắm/giám sát quen biết xem họ đang so báo giá bằng cách nào.\n- Ngày 2: dựng bảng tính 1 trang: ô nhập, kết quả chi phí theo ca và theo tháng, hai kịch bản ‘máy dầu’ và ‘máy điện’.\n- Ngày 3: soạn 15 câu hỏi để hỏi nhà cung cấp (bảo hành, hỗ trợ tại chỗ, thời gian sạc thực tế, yêu cầu công suất điện, định nghĩa chỉ số độ chính xác).\n- Ngày 4: gửi bản nháp cho 5 thầu nhỏ/giám sát; ghi ô nào họ không hiểu và dữ liệu nào họ không có.\n- Ngày 5: chỉnh bảng theo phản hồi; thêm phần ‘điều khoản nên thương lượng’ (thời hạn hiệu lực chào giá, điều chỉnh khi giá điện/dầu đổi, trách nhiệm khi máy dừng).\n- Ngày 6: thử áp một báo giá thật (nếu có người cho phép) hoặc ví dụ giả định do người dùng nhập; kiểm tra bảng cho ra kết quả hợp lý.\n- Ngày 7: tổng kết số người dùng thử, số người xin bản chính thức, số người sẵn sàng trả; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nBảng tính so sánh (cấu trúc ô nhập và công thức, hướng dẫn điền, không có giá thị trường giả); bảng kiểm 15 câu hỏi cho nhà cung cấp; 3 điều khoản mẫu cho chào thuê máy (đánh dấu [cần xác minh]); tin nhắn gửi 5 thầu nhỏ và bộ câu hỏi phản hồi; bảng đo kết quả và ngưỡng quyết định đi tiếp/điều chỉnh/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 6.34,
+      "rank": 4
+    },
+    {
+      "id": "20261210-08-watchlist-chu-ky-bo-nho",
+      "date": "2026-12-10",
+      "title": "Watchlist “Chu kỳ chip nhớ” — bảng theo dõi tín hiệu xuất khẩu bán dẫn Hàn Quốc và Trung Quốc, giá thiết bị tiêu dùng (DJI) và chi phí linh kiện, cho người mua sắm và nhà đầu tư nhỏ; chỉ để theo dõi, không phải khuyến nghị đầu tư",
+      "pitch": "Một bảng theo dõi hằng tuần gồm: xuất khẩu bán dẫn Hàn Quốc (tháng), xuất khẩu bán dẫn Trung Quốc (giá trị so với lượng), thông báo tăng giá của hãng thiết bị, ước tính chi phí linh kiện từ báo cáo công khai; kèm mục ‘quan điểm trái chiều’ và ‘điều có thể làm tín hiệu đảo chiều’. Dùng để hiểu áp lực giá thiết bị, không để đoán giá cổ phiếu.",
+      "type": "invest",
+      "category": [
+        "invest",
+        "content"
+      ],
+      "tags": [
+        "chip nhớ",
+        "bán dẫn",
+        "xuất khẩu",
+        "giá linh kiện",
+        "watchlist",
+        "chu kỳ"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: xuất khẩu bán dẫn Hàn Quốc tháng 11 (Korea Herald và Korea Times, 2 nguồn), xuất khẩu bán dẫn Trung Quốc tăng 112,1% về giá trị nhưng 3,1% về lượng (Reuters, 1 nguồn), DJI tăng giá vì chi phí bộ nhớ (2 nguồn), ước tính 300 USD mỗi xe (MLQ.ai dẫn WSJ, 1 nguồn thứ cấp). Đây là watchlist theo dõi tín hiệu, không phải phân tích định giá hay khuyến nghị mua bán; chu kỳ bộ nhớ có thể đảo chiều và người soạn không biết khi nào. Chưa khảo sát dịch vụ theo dõi tương tự ở Việt Nam.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/20261210-08-watchlist-chu-ky-bo-nho.webp",
+      "image_alt": "Con chip nhớ nhiều chân nằm bên một đường biểu đồ lượn sóng có mũi tên lên rồi xuống, cạnh là kính lúp và bảng ghi chú",
+      "regions": [
+        "KR",
+        "CN",
+        "GLOBAL"
+      ],
+      "signal_text": "Hàn Quốc (Korea Herald và Korea Times, 1/12): xuất khẩu tháng 11 kỷ lục 121,64 tỷ USD, bán dẫn 62,98 tỷ USD chiếm 51,8%; xuất khẩu không tính chip tăng 35%; ô tô giảm 2,8%. Trung Quốc (Reuters qua MarketScreener, 7–8/12): xuất khẩu bán dẫn 11 tháng +112,1% về giá trị, +3,1% về lượng. Trung Quốc (TechNode 7/12; DroneXL 16/11): DJI tăng giá từ 18/11 vì chi phí bộ nhớ, đợt hai dự kiến giữa đến cuối tháng 12 (tin đồn). Mỹ (MLQ.ai dẫn WSJ, 8/12): chip nhớ cho AI có thể thêm khoảng 300 USD cho mỗi xe năm 2027.",
+      "vn_youth_fit": "Nhắm người trẻ làm văn phòng/kỹ thuật muốn hiểu áp lực giá thiết bị và theo dõi chu kỳ công nghệ. Dữ kiện đã xác minh dùng được: 89,1 triệu người dùng internet và 138 triệu kết nối di động (ket-noi — 1 nguồn). Chưa có dữ kiện giới trẻ về đầu tư công nghệ; hợp hành vi giới trẻ chấm trung bình.",
+      "vn_fit_refs": [
+        "ket-noi"
+      ],
+      "key_facts": [
+        {
+          "text": "Xuất khẩu tháng 11 của Hàn Quốc đạt 121,64 tỷ USD; bán dẫn 62,98 tỷ USD, chiếm 51,8%, mức tăng khoảng 260% so với cùng kỳ; xuất khẩu không tính chip tăng 35%.",
+          "source_ids": [
+            "kh_exp",
+            "kt_exp"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Hai báo lệch nhẹ về mức tăng bán dẫn (264,9% và 259%)."
+        },
+        {
+          "text": "Xuất khẩu bán dẫn của Trung Quốc 11 tháng đầu năm tăng 112,1% về giá trị nhưng chỉ 3,1% về lượng — phần lớn mức tăng là do giá.",
+          "source_ids": [
+            "ms_trade"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Câu ‘do giá’ là suy ra từ hai số, không phải lời bài báo."
+        },
+        {
+          "text": "DJI áp dụng giá mới từ 18/11 với lý do chi phí bán dẫn, bộ nhớ tăng mạnh; đợt hai dự kiến giữa đến cuối tháng 12 (tin đồn một nguồn, DJI chưa xác nhận).",
+          "source_ids": [
+            "dxl_dji",
+            "tn_dji"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đợt một có DroneXL/ChannelNews; đợt hai chỉ TechNode."
+        },
+        {
+          "text": "MLQ.ai dẫn WSJ: cạnh tranh chip nhớ với trung tâm dữ liệu AI có thể thêm khoảng 300 USD vào chi phí mỗi xe mới năm 2027; trung tâm dữ liệu có thể trả tới 10 lần giá thị trường cho chip nhớ.",
+          "source_ids": [
+            "mlq_mem"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Bài thứ cấp, ước tính chi phí chứ chưa rõ phần chuyển sang người mua."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kh_exp",
+          "name": "Korea Herald",
+          "title": "Korea's exports top $1tr for 1st time as November shipments hit record",
+          "url": "https://www.koreaherald.com/article/print/10955282",
+          "published": "2026-12-01",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "kt_exp",
+          "name": "Korea Times (Yonhap)",
+          "title": "Korea's monthly exports hit $121.6 bil. in November on record chip sales",
+          "url": "https://koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales",
+          "published": "2026-12-01",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "ms_trade",
+          "name": "Reuters (đăng lại trên MarketScreener)",
+          "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+          "url": "https://www.marketscreener.com/news/china-s-november-exports-grow-30-2-y-y-trade-surplus-hits-1-16-trillion-ce7851d3de81f62d",
+          "published": "2026-12-07",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài đăng tối 7/12 giờ Mỹ (dateline Bắc Kinh 8/12). Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "dxl_dji",
+          "name": "DroneXL",
+          "title": "DJI Sets Nov. 18 Price Change for Osmo Pocket 4 / 4P / Nano as Memory Costs Climb",
+          "url": "https://dronexl.co/2026/11/16/dji-price-change-november-18-osmo-pocket-4-4p-nano-memory-costs/",
+          "published": "2026-11-16",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Tiêu đề rút gọn theo đường dẫn của bài. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "tn_dji",
+          "name": "TechNode",
+          "title": "DJI reportedly plans another price increase for drones and action cameras",
+          "url": "https://technode.com/2026/12/07/dji-reportedly-plans-another-price-increase-for-drones-and-action-cameras/",
+          "published": "2026-12-07",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài dẫn Sina Tech qua ITHome; DJI chưa xác nhận. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "mlq_mem",
+          "name": "MLQ.ai (tổng hợp, dẫn Wall Street Journal)",
+          "title": "AI memory demand to add about $300 to each new car's cost in 2027",
+          "url": "https://mlq.ai/news/ai-memory-demand-to-add-about-300-to-each-new-cars-cost-in-2027/",
+          "published": "2026-12-08",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài thứ cấp dẫn WSJ; chưa mở bài gốc WSJ. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người làm mua sắm thiết bị và người trẻ theo dõi công nghệ cần một chỗ gom tín hiệu chu kỳ chip nhớ để biết khi nào báo giá thiết bị có thể lên hoặc xuống. Watchlist không đưa ra khuyến nghị đầu tư; chỉ ghi tín hiệu, nguồn, ngày, và điều có thể làm đảo chiều. Chưa có bằng chứng nhu cầu ở Việt Nam; cần hỏi 10 người làm mua sắm/kỹ thuật.",
+      "first_steps": [
+        "Ngày 1: liệt kê 6 chỉ báo công khai theo dõi hằng tháng (xuất khẩu bán dẫn Hàn, Trung; thông báo giá của vài hãng thiết bị; báo cáo chi phí linh kiện) và nơi công bố.",
+        "Ngày 2: dựng bảng theo dõi (chỉ báo, giá trị, ngày, nguồn, mức xác minh, ghi chú) và điền số liệu tháng 11 có nguồn.",
+        "Ngày 3: viết mục ‘quan điểm trái chiều’ và ‘điều có thể làm đảo chiều’ cho từng chỉ báo; ghi rõ [không phải khuyến nghị].",
+        "Ngày 4: gửi bản nháp cho 5 người làm mua sắm/kỹ thuật quen biết; hỏi chỉ báo nào họ muốn xem thêm.",
+        "Ngày 5: chỉnh bảng; thêm mục ‘nếu bạn đang mua thiết bị’ chỉ nêu câu hỏi nên hỏi nhà cung cấp, không dự đoán giá.",
+        "Ngày 6: cập nhật bảng khi có số liệu mới; ghi lại thay đổi so với lần trước.",
+        "Ngày 7: tổng kết số người xem, chỉ báo được quan tâm nhất, số người muốn nhận hằng tuần; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 1,
+        "usd_min": 0,
+        "usd_max": 38,
+        "note": "Ước tính của người soạn: gần như chỉ là thời gian; tối đa khoảng 1 triệu đồng cho công cụ trả phí. Không đề xuất mua bán tài sản nào."
+      },
+      "risks": [
+        "Chu kỳ bộ nhớ có thể đảo chiều bất ngờ; không dùng watchlist để dự đoán giá cổ phiếu hay giá thiết bị.",
+        "Bài về chi phí xe là thứ cấp dẫn WSJ; số 300 USD là ước tính của một hãng dữ liệu.",
+        "Tin đồn tăng giá đợt hai của DJI có thể không xảy ra.",
+        "Người đọc dễ hiểu nhầm là khuyến nghị đầu tư; cần nêu rõ giới hạn ở mọi bản tin.",
+        "Nguồn số liệu công khai có thể điều chỉnh hoặc chậm."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 5,
+        "novelty": 6,
+        "lowcap": 9,
+        "signal": 6,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-10",
+        "confidence": "trung bình",
+        "wow": "Một bảng cho thấy cùng lúc chip nhớ, giá thiết bị và chi phí linh kiện cùng nhìn một hướng hay đã tách nhau.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Tóm tắt nguồn, dựng bảng theo dõi và soạn mục ‘quan điểm trái chiều’.",
+            "why": "Xử lý tốt văn bản và bảng tiếng Việt; người soạn tự kiểm số.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "github_pages",
+            "role": "Đăng bảng theo dõi dưới dạng trang tĩnh có lịch sử cập nhật.",
+            "why": "Miễn phí, không cần máy chủ.",
+            "alt_ids": [
+              "cloudflare_pages"
+            ],
+            "alt_note": "Không dùng để thu tiền trên trang."
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Nhắc lịch cập nhật hằng tuần/tháng và gom đường dẫn nguồn.",
+            "why": "Tự động hóa nhẹ.",
+            "alt_ids": [
+              "zapier"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi bản cập nhật cho người đăng ký.",
+            "why": "Kênh người Việt dùng hằng ngày.",
+            "alt_ids": [],
+            "alt_note": "Cần kiểm tra điều kiện lập OA."
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "github_pages"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "github_pages",
+            "n8n",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "from_keywords": [
+        "kw-cn-01",
+        "kw-kr-01",
+        "kw-gl-01"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: Watchlist “Chu kỳ chip nhớ” — bảng theo dõi tín hiệu xuất khẩu bán dẫn Hàn Quốc và Trung Quốc, giá thiết bị tiêu dùng (DJI) và chi phí linh kiện, cho người mua sắm và nhà đầu tư nhỏ; chỉ để theo dõi, không phải khuyến nghị đầu tư\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: Watchlist “Chu kỳ chip nhớ” — bảng theo dõi tín hiệu xuất khẩu bán dẫn Hàn Quốc và Trung Quốc, giá thiết bị tiêu dùng (DJI) và chi phí linh kiện, cho người mua sắm và nhà đầu tư nhỏ; chỉ để theo dõi, không phải khuyến nghị đầu tư\nMô tả: Một bảng theo dõi hằng tuần gồm: xuất khẩu bán dẫn Hàn Quốc (tháng), xuất khẩu bán dẫn Trung Quốc (giá trị so với lượng), thông báo tăng giá của hãng thiết bị, ước tính chi phí linh kiện từ báo cáo công khai; kèm mục ‘quan điểm trái chiều’ và ‘điều có thể làm tín hiệu đảo chiều’. Dùng để hiểu áp lực giá thiết bị, không để đoán giá cổ phiếu.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nHàn Quốc (Korea Herald và Korea Times, 1/12): xuất khẩu tháng 11 kỷ lục 121,64 tỷ USD, bán dẫn 62,98 tỷ USD chiếm 51,8%; xuất khẩu không tính chip tăng 35%; ô tô giảm 2,8%. Trung Quốc (Reuters qua MarketScreener, 7–8/12): xuất khẩu bán dẫn 11 tháng +112,1% về giá trị, +3,1% về lượng. Trung Quốc (TechNode 7/12; DroneXL 16/11): DJI tăng giá từ 18/11 vì chi phí bộ nhớ, đợt hai dự kiến giữa đến cuối tháng 12 (tin đồn). Mỹ (MLQ.ai dẫn WSJ, 8/12): chip nhớ cho AI có thể thêm khoảng 300 USD cho mỗi xe năm 2027.\n\nCác dữ kiện đã ghi nguồn:\n- Xuất khẩu tháng 11 của Hàn Quốc đạt 121,64 tỷ USD; bán dẫn 62,98 tỷ USD, chiếm 51,8%, mức tăng khoảng 260% so với cùng kỳ; xuất khẩu không tính chip tăng 35%. [2+ nguồn độc lập]\n- Xuất khẩu bán dẫn của Trung Quốc 11 tháng đầu năm tăng 112,1% về giá trị nhưng chỉ 3,1% về lượng — phần lớn mức tăng là do giá. [1 nguồn gốc]\n- DJI áp dụng giá mới từ 18/11 với lý do chi phí bán dẫn, bộ nhớ tăng mạnh; đợt hai dự kiến giữa đến cuối tháng 12 (tin đồn một nguồn, DJI chưa xác nhận). [1 nguồn gốc]\n- MLQ.ai dẫn WSJ: cạnh tranh chip nhớ với trung tâm dữ liệu AI có thể thêm khoảng 300 USD vào chi phí mỗi xe mới năm 2027; trung tâm dữ liệu có thể trả tới 10 lần giá thị trường cho chip nhớ. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: xuất khẩu bán dẫn Hàn Quốc tháng 11 (Korea Herald và Korea Times, 2 nguồn), xuất khẩu bán dẫn Trung Quốc tăng 112,1% về giá trị nhưng 3,1% về lượng (Reuters, 1 nguồn), DJI tăng giá vì chi phí bộ nhớ (2 nguồn), ước tính 300 USD mỗi xe (MLQ.ai dẫn WSJ, 1 nguồn thứ cấp). Đây là watchlist theo dõi tín hiệu, không phải phân tích định giá hay khuyến nghị mua bán; chu kỳ bộ nhớ có thể đảo chiều và người soạn không biết khi nào. Chưa khảo sát dịch vụ theo dõi tương tự ở Việt Nam.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nNhắm người trẻ làm văn phòng/kỹ thuật muốn hiểu áp lực giá thiết bị và theo dõi chu kỳ công nghệ. Dữ kiện đã xác minh dùng được: 89,1 triệu người dùng internet và 138 triệu kết nối di động (ket-noi — 1 nguồn). Chưa có dữ kiện giới trẻ về đầu tư công nghệ; hợp hành vi giới trẻ chấm trung bình.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người làm mua sắm thiết bị và người trẻ theo dõi công nghệ cần một chỗ gom tín hiệu chu kỳ chip nhớ để biết khi nào báo giá thiết bị có thể lên hoặc xuống. Watchlist không đưa ra khuyến nghị đầu tư; chỉ ghi tín hiệu, nguồn, ngày, và điều có thể làm đảo chiều. Chưa có bằng chứng nhu cầu ở Việt Nam; cần hỏi 10 người làm mua sắm/kỹ thuật.\n\n## 4. Ràng buộc\n- Vốn: 0–1 triệu đồng (khoảng 0–38 USD). Ước tính của người soạn: gần như chỉ là thời gian; tối đa khoảng 1 triệu đồng cho công cụ trả phí. Không đề xuất mua bán tài sản nào.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Tóm tắt nguồn, dựng bảng theo dõi và soạn mục ‘quan điểm trái chiều’.\n  - GitHub Pages: Đăng bảng theo dõi dưới dạng trang tĩnh có lịch sử cập nhật.\n  - n8n: Nhắc lịch cập nhật hằng tuần/tháng và gom đường dẫn nguồn.\n  - Zalo Official Account (OA): Gửi bản cập nhật cho người đăng ký.\n- Rủi ro đã biết:\n  - Chu kỳ bộ nhớ có thể đảo chiều bất ngờ; không dùng watchlist để dự đoán giá cổ phiếu hay giá thiết bị.\n  - Bài về chi phí xe là thứ cấp dẫn WSJ; số 300 USD là ước tính của một hãng dữ liệu.\n  - Tin đồn tăng giá đợt hai của DJI có thể không xảy ra.\n  - Người đọc dễ hiểu nhầm là khuyến nghị đầu tư; cần nêu rõ giới hạn ở mọi bản tin.\n  - Nguồn số liệu công khai có thể điều chỉnh hoặc chậm.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: liệt kê 6 chỉ báo công khai theo dõi hằng tháng (xuất khẩu bán dẫn Hàn, Trung; thông báo giá của vài hãng thiết bị; báo cáo chi phí linh kiện) và nơi công bố.\n- Ngày 2: dựng bảng theo dõi (chỉ báo, giá trị, ngày, nguồn, mức xác minh, ghi chú) và điền số liệu tháng 11 có nguồn.\n- Ngày 3: viết mục ‘quan điểm trái chiều’ và ‘điều có thể làm đảo chiều’ cho từng chỉ báo; ghi rõ [không phải khuyến nghị].\n- Ngày 4: gửi bản nháp cho 5 người làm mua sắm/kỹ thuật quen biết; hỏi chỉ báo nào họ muốn xem thêm.\n- Ngày 5: chỉnh bảng; thêm mục ‘nếu bạn đang mua thiết bị’ chỉ nêu câu hỏi nên hỏi nhà cung cấp, không dự đoán giá.\n- Ngày 6: cập nhật bảng khi có số liệu mới; ghi lại thay đổi so với lần trước.\n- Ngày 7: tổng kết số người xem, chỉ báo được quan tâm nhất, số người muốn nhận hằng tuần; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nBảng theo dõi mẫu (chỉ báo, giá trị, ngày, nguồn, mức xác minh), mục ‘quan điểm trái chiều’ và ‘điều có thể làm đảo chiều’ cho từng chỉ báo, lời cảnh báo ‘không phải khuyến nghị đầu tư’ dùng ở mọi bản tin, tin nhắn mời 5 người dùng thử và bộ câu hỏi, lịch cập nhật, bảng quyết định đi tiếp/điều chỉnh/dừng. KHÔNG đưa ra khuyến nghị mua/bán hay giá mục tiêu.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 6.26,
+      "rank": 5
+    },
+    {
+      "id": "20261210-02-tat-nien-khong-con-tron-goi",
+      "date": "2026-12-10",
+      "title": "“Tất niên không cồn trọn gói” — gói tất niên nhỏ cho nhóm bạn và team ít người: workshop làm bánh/vẽ, board game, xông hơi hoặc yoga, đồ uống không cồn, giá theo đầu người, đặt trước",
+      "pitch": "Gom 3–4 hoạt động không cần rượu (làm bánh tự trang trí, lớp vẽ, board game, yoga/xông hơi) với đối tác địa điểm có sẵn, bán theo gói giá theo đầu người cho nhóm 6–12 bạn trẻ hoặc team công ty nhỏ muốn tất niên nhẹ nhàng, tiết kiệm. Bạn là người điều phối và nhận phần chênh lệch hoặc hoa hồng từ địa điểm.",
+      "type": "startup",
+      "category": [
+        "service",
+        "content"
+      ],
+      "tags": [
+        "tất niên",
+        "không cồn",
+        "tiệc cuối năm",
+        "gói trải nghiệm",
+        "nhóm nhỏ"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn ở Hàn (JoongAng, 8/12) và Nhật (Reuters/Newsweek Japan 1/12, Vinetur 3/12) nhưng đó là hai thị trường khác Việt Nam; mỗi nước chỉ một nguồn chính. Chưa có số liệu Việt Nam về việc bớt rượu hoặc nhu cầu tất niên không cồn. Đã thấy các đơn vị tổ chức tiệc/gala công ty (ví dụ Vinpearl, Vietnambooking) nhưng chưa thấy gói chuyên ‘không cồn’ — chỉ là kết quả tìm kiếm, chưa mở trang nên độ mới ghi trung bình.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261210-02-tat-nien-khong-con-tron-goi.webp",
+      "image_alt": "Một chiếc bàn tròn có bánh nhỏ, cốc nước trái cây, bộ board game và vài người đang cười, treo dây đèn nhỏ phía trên",
+      "regions": [
+        "KR",
+        "JP"
+      ],
+      "signal_text": "Hàn Quốc (Korea JoongAng Daily, 8/12): nam 20–29 uống ít nhất hàng tháng giảm từ 76,9% (2016) xuống 66,1% (2025); 93% Gen Z (Alba Heaven, 601 người) nói giá tăng khiến gặp bạn bè thành gánh nặng tài chính; lớp vẽ 50.000 won ở Daegu kín 4 nhóm trong 4 ngày. Nhật Bản (Reuters qua Newsweek Japan 1/12; Vinetur 3/12): bia và đồ uống tương tự −12% tháng 10; 56,5% doanh nghiệp dự định tổ chức tiệc cuối năm, giảm 0,7 điểm; izakaya phá sản kỷ lục 167 trong 9 tháng.",
+      "vn_youth_fit": "Nhắm nhóm bạn trẻ và team nhỏ muốn tất niên tiết kiệm. Dữ kiện đã xác minh dùng được: Gen Z tuân thủ hạn mức chi ăn uống ngoài nghiêm ngặt nhất (ngan-sach — 49% Gen Z, 1 nguồn) và Gen Z Việt đi du lịch/sự kiện theo ngân sách (du-lich — 2+ nguồn). Chưa có dữ kiện về việc người Việt trẻ bớt rượu; chấm trung bình.",
+      "vn_fit_refs": [
+        "ngan-sach",
+        "du-lich"
+      ],
+      "key_facts": [
+        {
+          "text": "Hàn Quốc: nam 20–29 uống ít nhất hàng tháng giảm từ 76,9% (2016) xuống 66,1% (2025); 93% Gen Z (Alba Heaven, 601 người) nói giá tăng khiến gặp bạn bè thành gánh nặng tài chính.",
+          "source_ids": [
+            "kr_sober"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Hàn Quốc: lớp vẽ 50.000 won ở Daegu kín 4 nhóm trong 4 ngày, gấp đôi năm trước; công ty nhỏ cho nhân viên nghỉ một ngày và 100.000 won/người để tự tổ chức tiệc.",
+          "source_ids": [
+            "kr_sober"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Nhật Bản: thị trường bia và đồ uống tương tự giảm 12% trong tháng 10; 56,5% doanh nghiệp dự định tổ chức tiệc cuối năm, giảm 0,7 điểm và thấp hơn 2019 hơn 20 điểm.",
+          "source_ids": [
+            "nw_jp",
+            "vin_jp"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Hai bài cùng dẫn Tokyo Shoko Research cho phần tiệc/izakaya, không phải hai nguồn độc lập."
+        },
+        {
+          "text": "Nhật Bản: quán izakaya phá sản kỷ lục 167 trong 9 tháng đầu năm; chi tiêu thực của hộ gia đình tháng 9 giảm 6,8%, mạnh nhất từ tháng 9/2020.",
+          "source_ids": [
+            "nw_jp"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "kr_sober",
+          "name": "Korea JoongAng Daily",
+          "title": "Crush cakes, sound baths and all-night games: Young Koreans celebrate year's end sober",
+          "url": "https://www.koreajoongangdaily.com/korea/crush-cakes-sound-baths-and-allnight-games-young-koreans-celebrate-years-end-sober/13006323",
+          "published": "2026-12-08",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "nw_jp",
+          "name": "Newsweek Japan (bản tin Reuters)",
+          "title": "物価高で進む酒離れ、忘年会「実施」2年連続減 会社員の懐寒く",
+          "url": "https://www.newsweekjapan.jp/articles/-/341902",
+          "published": "2026-12-01",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài tiếng Nhật; phần tiệc cuối năm và izakaya dẫn Tokyo Shoko Research. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "vin_jp",
+          "name": "Vinetur",
+          "title": "Japan's Market for Beer and Similar Drinks Shrinks 12% in October",
+          "url": "https://www.vinetur.com/en/20261203112559/japans-market-for-beer-and-similar-drinks-shrinks-12-in-october.html",
+          "published": "2026-12-03",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Phần tiệc/izakaya cùng gốc dữ liệu Tokyo Shoko Research với bài Newsweek Japan. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: nhóm bạn trẻ và team công ty nhỏ ở thành phố lớn có ngân sách hạn chế và một phần muốn tất niên không tập trung vào nhậu; một gói trọn (địa điểm, hoạt động, đồ uống, giá theo đầu người) giúp họ khỏi mất công tìm. Chưa có bằng chứng ở Việt Nam; cần hỏi trực tiếp 10–15 trưởng nhóm. Điều kiện kinh doanh, an toàn thực phẩm và bảo hiểm sự kiện cần xác minh.",
+      "first_steps": [
+        "Ngày 1: liệt kê 3 loại hoạt động (làm bánh/vẽ, board game, yoga/xông hơi) và 6–8 địa điểm trong thành phố bạn sống; gọi hỏi bảng giá nhóm nhỏ và ngày còn trống.",
+        "Ngày 2: dựng 2 gói mẫu theo đầu người (có bảng giá chi tiết, ghi rõ phần bạn thu); chưa đặt cọc với ai khi chưa có khách.",
+        "Ngày 3: làm một trang giới thiệu và tin nhắn Zalo mời nhóm bạn/team nhỏ; gửi cho 15 trưởng nhóm quen biết.",
+        "Ngày 4: phỏng vấn nhanh 5 người: kế hoạch tất niên, ngân sách đầu người, có muốn không cồn không.",
+        "Ngày 5: chỉnh gói theo phản hồi; nhờ địa điểm xác nhận bằng văn bản giá và số người tối thiểu.",
+        "Ngày 6: mở nhận đăng ký sớm cho 2 ngày cụ thể; thu cọc nhỏ qua QR chỉ khi địa điểm đã xác nhận.",
+        "Ngày 7: tổng kết số người hỏi, số nhóm đặt chỗ, ngân sách trung bình; quyết định tiếp tục, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 10,
+        "usd_min": 0,
+        "usd_max": 385,
+        "note": "Ước tính của người soạn: chủ yếu là thời gian và tiền điện thoại; tối đa khoảng 10 triệu đồng cho cọc nhỏ với địa điểm hoặc vật liệu thử. Không tính chi phí tổ chức sự kiện thật."
+      },
+      "risks": [
+        "Dữ kiện chỉ từ Hàn và Nhật; văn hóa tất niên ở Việt Nam có thể khác, nhu cầu thật chưa biết.",
+        "Cuối năm địa điểm kín chỗ sớm; thời gian chuẩn bị rất ngắn.",
+        "Trách nhiệm khi có sự cố trong sự kiện (an toàn, thực phẩm) — cần xác minh quy định và bảo hiểm.",
+        "Đối thủ là các đơn vị tổ chức tiệc có sẵn khách và quan hệ địa điểm.",
+        "Thu cọc trước khi chắc chắn địa điểm có thể gây tranh chấp."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 5,
+        "novelty": 6,
+        "lowcap": 7,
+        "signal": 5,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-10",
+        "confidence": "thấp–trung bình",
+        "wow": "Một gói tất niên có giá theo đầu người, không cần ai đứng ra gom tiền và lo chỗ.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn bảng gói, kịch bản chương trình, tin nhắn chào và bộ câu hỏi phỏng vấn.",
+            "why": "Nhanh với văn bản tiếng Việt; người soạn tự kiểm giá và địa điểm.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm tờ giới thiệu gói và hình đăng mạng xã hội.",
+            "why": "Mẫu sự kiện dựng nhanh.",
+            "alt_ids": [
+              "capcut"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận tin nhắn hỏi gói và gửi nhắc lịch.",
+            "why": "Kênh liên hệ quen thuộc.",
+            "alt_ids": [],
+            "alt_note": "Cần kiểm tra điều kiện lập OA."
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Tạo mã QR nhận cọc nhỏ theo từng nhóm.",
+            "why": "Phương thức thanh toán quen thuộc ở Việt Nam.",
+            "alt_ids": [
+              "payos"
+            ],
+            "alt_note": "Cần kiểm tra điều kiện đăng ký thực tế."
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "from_keywords": [
+        "kw-kr-03",
+        "kw-jp-01"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Tất niên không cồn trọn gói” — gói tất niên nhỏ cho nhóm bạn và team ít người: workshop làm bánh/vẽ, board game, xông hơi hoặc yoga, đồ uống không cồn, giá theo đầu người, đặt trước\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Tất niên không cồn trọn gói” — gói tất niên nhỏ cho nhóm bạn và team ít người: workshop làm bánh/vẽ, board game, xông hơi hoặc yoga, đồ uống không cồn, giá theo đầu người, đặt trước\nMô tả: Gom 3–4 hoạt động không cần rượu (làm bánh tự trang trí, lớp vẽ, board game, yoga/xông hơi) với đối tác địa điểm có sẵn, bán theo gói giá theo đầu người cho nhóm 6–12 bạn trẻ hoặc team công ty nhỏ muốn tất niên nhẹ nhàng, tiết kiệm. Bạn là người điều phối và nhận phần chênh lệch hoặc hoa hồng từ địa điểm.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nHàn Quốc (Korea JoongAng Daily, 8/12): nam 20–29 uống ít nhất hàng tháng giảm từ 76,9% (2016) xuống 66,1% (2025); 93% Gen Z (Alba Heaven, 601 người) nói giá tăng khiến gặp bạn bè thành gánh nặng tài chính; lớp vẽ 50.000 won ở Daegu kín 4 nhóm trong 4 ngày. Nhật Bản (Reuters qua Newsweek Japan 1/12; Vinetur 3/12): bia và đồ uống tương tự −12% tháng 10; 56,5% doanh nghiệp dự định tổ chức tiệc cuối năm, giảm 0,7 điểm; izakaya phá sản kỷ lục 167 trong 9 tháng.\n\nCác dữ kiện đã ghi nguồn:\n- Hàn Quốc: nam 20–29 uống ít nhất hàng tháng giảm từ 76,9% (2016) xuống 66,1% (2025); 93% Gen Z (Alba Heaven, 601 người) nói giá tăng khiến gặp bạn bè thành gánh nặng tài chính. [1 nguồn gốc]\n- Hàn Quốc: lớp vẽ 50.000 won ở Daegu kín 4 nhóm trong 4 ngày, gấp đôi năm trước; công ty nhỏ cho nhân viên nghỉ một ngày và 100.000 won/người để tự tổ chức tiệc. [1 nguồn gốc]\n- Nhật Bản: thị trường bia và đồ uống tương tự giảm 12% trong tháng 10; 56,5% doanh nghiệp dự định tổ chức tiệc cuối năm, giảm 0,7 điểm và thấp hơn 2019 hơn 20 điểm. [1 nguồn gốc]\n- Nhật Bản: quán izakaya phá sản kỷ lục 167 trong 9 tháng đầu năm; chi tiêu thực của hộ gia đình tháng 9 giảm 6,8%, mạnh nhất từ tháng 9/2020. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn ở Hàn (JoongAng, 8/12) và Nhật (Reuters/Newsweek Japan 1/12, Vinetur 3/12) nhưng đó là hai thị trường khác Việt Nam; mỗi nước chỉ một nguồn chính. Chưa có số liệu Việt Nam về việc bớt rượu hoặc nhu cầu tất niên không cồn. Đã thấy các đơn vị tổ chức tiệc/gala công ty (ví dụ Vinpearl, Vietnambooking) nhưng chưa thấy gói chuyên ‘không cồn’ — chỉ là kết quả tìm kiếm, chưa mở trang nên độ mới ghi trung bình.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nNhắm nhóm bạn trẻ và team nhỏ muốn tất niên tiết kiệm. Dữ kiện đã xác minh dùng được: Gen Z tuân thủ hạn mức chi ăn uống ngoài nghiêm ngặt nhất (ngan-sach — 49% Gen Z, 1 nguồn) và Gen Z Việt đi du lịch/sự kiện theo ngân sách (du-lich — 2+ nguồn). Chưa có dữ kiện về việc người Việt trẻ bớt rượu; chấm trung bình.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: nhóm bạn trẻ và team công ty nhỏ ở thành phố lớn có ngân sách hạn chế và một phần muốn tất niên không tập trung vào nhậu; một gói trọn (địa điểm, hoạt động, đồ uống, giá theo đầu người) giúp họ khỏi mất công tìm. Chưa có bằng chứng ở Việt Nam; cần hỏi trực tiếp 10–15 trưởng nhóm. Điều kiện kinh doanh, an toàn thực phẩm và bảo hiểm sự kiện cần xác minh.\n\n## 4. Ràng buộc\n- Vốn: 0–10 triệu đồng (khoảng 0–385 USD). Ước tính của người soạn: chủ yếu là thời gian và tiền điện thoại; tối đa khoảng 10 triệu đồng cho cọc nhỏ với địa điểm hoặc vật liệu thử. Không tính chi phí tổ chức sự kiện thật.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Soạn bảng gói, kịch bản chương trình, tin nhắn chào và bộ câu hỏi phỏng vấn.\n  - Canva: Làm tờ giới thiệu gói và hình đăng mạng xã hội.\n  - Zalo Official Account (OA): Nhận tin nhắn hỏi gói và gửi nhắc lịch.\n  - VietQR Kit (Casso): Tạo mã QR nhận cọc nhỏ theo từng nhóm.\n- Rủi ro đã biết:\n  - Dữ kiện chỉ từ Hàn và Nhật; văn hóa tất niên ở Việt Nam có thể khác, nhu cầu thật chưa biết.\n  - Cuối năm địa điểm kín chỗ sớm; thời gian chuẩn bị rất ngắn.\n  - Trách nhiệm khi có sự cố trong sự kiện (an toàn, thực phẩm) — cần xác minh quy định và bảo hiểm.\n  - Đối thủ là các đơn vị tổ chức tiệc có sẵn khách và quan hệ địa điểm.\n  - Thu cọc trước khi chắc chắn địa điểm có thể gây tranh chấp.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: liệt kê 3 loại hoạt động (làm bánh/vẽ, board game, yoga/xông hơi) và 6–8 địa điểm trong thành phố bạn sống; gọi hỏi bảng giá nhóm nhỏ và ngày còn trống.\n- Ngày 2: dựng 2 gói mẫu theo đầu người (có bảng giá chi tiết, ghi rõ phần bạn thu); chưa đặt cọc với ai khi chưa có khách.\n- Ngày 3: làm một trang giới thiệu và tin nhắn Zalo mời nhóm bạn/team nhỏ; gửi cho 15 trưởng nhóm quen biết.\n- Ngày 4: phỏng vấn nhanh 5 người: kế hoạch tất niên, ngân sách đầu người, có muốn không cồn không.\n- Ngày 5: chỉnh gói theo phản hồi; nhờ địa điểm xác nhận bằng văn bản giá và số người tối thiểu.\n- Ngày 6: mở nhận đăng ký sớm cho 2 ngày cụ thể; thu cọc nhỏ qua QR chỉ khi địa điểm đã xác nhận.\n- Ngày 7: tổng kết số người hỏi, số nhóm đặt chỗ, ngân sách trung bình; quyết định tiếp tục, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nBảng 2 gói tất niên mẫu (hoạt động, thời lượng, giá theo đầu người để người dùng tự điền, điều kiện hủy); kịch bản chương trình 2–3 giờ; danh sách câu hỏi gọi cho địa điểm; tin nhắn chào bán và trang giới thiệu một trang; bộ câu hỏi phỏng vấn 5 trưởng nhóm; bảng quyết định đi tiếp/điều chỉnh/dừng. Mọi con số giá để [cần điền], không bịa.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.62,
+      "rank": 6
+    },
+    {
+      "id": "20261210-07-gio-dong-gia-giao-trong-toa-nha",
+      "date": "2026-12-10",
+      "title": "“Giỏ đồng giá giao trong tòa nhà” — quầy hoặc dịch vụ giao hàng thiết yếu cỡ nhỏ đồng giá trong phạm vi một chung cư, ký túc xá hoặc khu nhà trọ, đặt qua Zalo, giao trong khoảng 15 phút",
+      "pitch": "Một nhóm 2–3 bạn đặt một ‘giỏ’ 10–15 món thiết yếu cỡ nhỏ (mì, nước, khăn giấy, đồ vệ sinh nhỏ, đồ ăn vặt) với mức giá cố định, nhận đơn qua Zalo và giao trong cùng tòa nhà bằng xe đẩy hoặc đi bộ. Bắt đầu với một tòa nhà quen biết, đo số đơn mỗi ngày trước khi mở rộng.",
+      "type": "startup",
+      "category": [
+        "service",
+        "product",
+        "fnb"
+      ],
+      "tags": [
+        "đồng giá",
+        "giao nhanh",
+        "chung cư",
+        "ký túc xá",
+        "hàng thiết yếu",
+        "Zalo"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Dollar General và Dollar Tree quý 3 tăng lượng khách nhờ hàng đồng giá và giao hàng (The Shelby Report; mỗi hãng một bài); DoorDash–Wing giao dưới 4 phút (QSR, một nguồn, không ghi ngày). Đây là thị trường Mỹ khác hẳn Việt Nam. Đã có sẵn cửa hàng tiện lợi, siêu thị mini, ứng dụng giao hàng và chuỗi đồng giá ở Việt Nam (chưa xác minh bằng tìm kiếm cho 2026) nên độ mới chấm thấp; ý tưởng cùng hướng với ‘Góc ăn liền đồng giá’ (7/12) và ‘Chuyến gom đơn theo khu’ (7/12).",
+      "confidence": "thấp",
+      "image": "assets/ideas/20261210-07-gio-dong-gia-giao-trong-toa-nha.webp",
+      "image_alt": "Tòa chung cư có vài ô cửa sáng đèn, một chiếc xe đẩy nhỏ chở giỏ hàng cam và đồng hồ chỉ mười lăm phút ở góc",
+      "regions": [
+        "US"
+      ],
+      "signal_text": "Mỹ (The Shelby Report, 4/12): Dollar General quý 3 doanh số cửa hàng cũ +3,1%, lượng khách +1,4% (quý thứ 6 liên tiếp), khu ‘Value Valley’ tăng trên 12%, giao hàng ở khoảng 20.000 cửa hàng, khoảng 75% doanh số giao hàng là phát sinh thêm. Mỹ (The Shelby Report, 25/11): Dollar Tree quý 3 doanh số cửa hàng cũ +4,6%, lượng khách +3,8%, khoảng 7.400 cửa hàng đa mức giá. Mỹ (QSR Magazine): DoorDash và Wing — 50 khu vực tại 10 đô thị năm 2027, giao trung bình dưới 4 phút.",
+      "vn_youth_fit": "Hợp người trẻ sống ở chung cư, ký túc xá, nhà trọ có ngân sách chặt. Dữ kiện đã xác minh dùng được: Gen Z tuân thủ hạn mức chi nghiêm ngặt nhất (ngan-sach — 49% Gen Z, 1 nguồn) và phân khúc dưới 100 nghìn đồng chiếm 22,6% và 100–200 nghìn chiếm 25,3% theo phân khúc giá trên các sàn (tmdt-quy-mo — 1 nguồn). Hai dữ kiện từ hai nguồn khác nhau, chấm hợp ở mức khá.",
+      "vn_fit_refs": [
+        "ngan-sach",
+        "tmdt-quy-mo"
+      ],
+      "key_facts": [
+        {
+          "text": "Dollar General quý 3: doanh số cửa hàng cũ +3,1%, lượng khách +1,4% (quý thứ 6 liên tiếp tăng), khu ‘Value Valley’ tăng trên 12%; giao hàng ở khoảng 20.000 cửa hàng, khoảng 75% doanh số giao hàng là phát sinh thêm, khoảng 85% đơn giao dưới 1 giờ.",
+          "source_ids": [
+            "sr_dg"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Dollar Tree quý 3: doanh số cửa hàng cũ +4,6%, lượng khách +3,8%, giá trị đơn +0,8%; khoảng 7.400 cửa hàng đa mức giá (khoảng 5.300 cuối năm tài chính 2025).",
+          "source_ids": [
+            "sr_dt"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "DoorDash và Wing: 50 khu vực tại 10 đô thị Mỹ năm 2027; hiện 3 đô thị với trên 600 nhà hàng/cửa hàng; giao trung bình dưới 4 phút; một số cửa hàng tăng đơn gần 40%.",
+          "source_ids": [
+            "qsr_dd"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Trang không ghi ngày; chưa đọc bài Axios."
+        }
+      ],
+      "sources": [
+        {
+          "id": "sr_dg",
+          "name": "The Shelby Report",
+          "title": "Dollar General Q3 Comps Up 3.1% As Delivery, $1 Items Draw Shoppers",
+          "url": "https://theshelbyreport.com/2026/12/04/dollar-general-q3-comps-up-3-1-as-delivery-1-items-draw-shoppers/",
+          "published": "2026-12-04",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "sr_dt",
+          "name": "The Shelby Report",
+          "title": "Dollar Tree Q3 Comps Rise 4.6 Percent As Shopper Traffic Accelerates",
+          "url": "https://theshelbyreport.com/2026/11/25/dollar-tree-q3-comps-rise-4-6-percent-as-shopper-traffic-accelerates/",
+          "published": "2026-11-25",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Bài cập nhật 1/12. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "qsr_dd",
+          "name": "QSR Magazine",
+          "title": "DoorDash and Wing to expand drone delivery to 50 communities in 2027",
+          "url": "https://www.qsrmagazine.com/news/doordash-and-wing-to-expand-drone-delivery-to-50-communities-in-2027/",
+          "published": "2026-12",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Trang không ghi ngày đăng; Axios đăng cùng chủ đề ngày 7/12/2026. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người sống trong một tòa nhà/ký túc xá hay thiếu đồ thiết yếu nhỏ vào buổi tối và ngại xuống hoặc ra ngoài; một giỏ đồng giá giao trong tòa có thể bán được nếu có đủ đơn mỗi ngày. Chưa biết số đơn tối thiểu để có lãi, quy định bán hàng/an toàn thực phẩm và quản lý tòa nhà có cho phép hay không. Thử bằng một tòa nhà quen biết trước.",
+      "first_steps": [
+        "Ngày 1: chọn một tòa nhà/ký túc xá bạn có quan hệ với ban quản lý hoặc người ở; xin phép bằng văn bản nếu cần.",
+        "Ngày 2: khảo sát nhanh 20 người ở: họ thường thiếu gì vào buổi tối, mức giá nào chấp nhận; lập giỏ 10–15 món thử.",
+        "Ngày 3: nhập hàng số lượng rất nhỏ ở chợ sỉ/siêu thị; tính giá vốn từng món và giá bán đồng giá thử.",
+        "Ngày 4: lập nhóm Zalo của tòa nhà hoặc Zalo OA để nhận đơn; tạo mã QR nhận tiền.",
+        "Ngày 5: chạy thử ba buổi tối: ghi số đơn, thời gian giao, món hết hàng.",
+        "Ngày 6: chỉnh giỏ theo dữ liệu bán; thử một mức giá khác; hỏi người đã mua vì sao mua hoặc không mua lại.",
+        "Ngày 7: tổng kết số đơn mỗi buổi, lãi gộp thực tế, thời gian công; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 5,
+        "vnd_max_m": 30,
+        "usd_min": 192,
+        "usd_max": 1154,
+        "note": "Ước tính của người soạn: vốn nhập hàng lần đầu và xe đẩy/giỏ, khoảng 5–30 triệu đồng; chưa gồm chi phí mặt bằng (không thuê mặt bằng ở giai đoạn thử)."
+      },
+      "risks": [
+        "Cửa hàng tiện lợi và ứng dụng giao hàng đã có sẵn; lợi thế chỉ là sự tiện trong tòa nhà.",
+        "Hàng tồn và hết hạn sử dụng làm lỗ nhanh với số đơn nhỏ.",
+        "Quy định bán hàng, an toàn thực phẩm và quản lý tòa nhà cần xác minh.",
+        "Số đơn có thể quá ít để có lãi; công sức giao hàng ăn vào lợi nhuận.",
+        "Dữ kiện nước ngoài chỉ gợi ý mô hình, không chứng minh nhu cầu ở Việt Nam."
+      ],
+      "scores": {
+        "ease": 5,
+        "demand": 6,
+        "novelty": 3,
+        "lowcap": 6,
+        "signal": 5,
+        "vnfit": 6
+      },
+      "toolstack": {
+        "checked": "2026-12-10",
+        "confidence": "thấp",
+        "wow": "Một giỏ hàng cố định giá, nhắn Zalo là có, không cần xuống sảnh hay đặt qua ứng dụng.",
+        "tools": [
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận đơn từ người ở trong tòa nhà và gửi thông báo giỏ hàng trong ngày.",
+            "why": "Kênh người ở dùng sẵn.",
+            "alt_ids": [],
+            "alt_note": "Cần kiểm tra điều kiện lập OA."
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Tạo mã QR nhận tiền theo từng đơn.",
+            "why": "Phương thức thanh toán quen thuộc.",
+            "alt_ids": [
+              "payos"
+            ],
+            "alt_note": "Cần kiểm tra điều kiện đăng ký thực tế."
+          },
+          {
+            "tool_id": "claude",
+            "role": "Soạn bảng giá vốn–giá bán, tin nhắn chào và phiếu khảo sát 20 người.",
+            "why": "Làm nhanh bảng và văn bản tiếng Việt; người soạn tự kiểm giá nhập.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm tờ rơi giỏ hàng dán thang máy/bảng tin.",
+            "why": "Mẫu có sẵn.",
+            "alt_ids": []
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "zalo_oa",
+            "vietqr",
+            "claude"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "zalo_oa",
+            "vietqr",
+            "claude",
+            "canva"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "from_keywords": [
+        "kw-us-01",
+        "kw-us-03"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Giỏ đồng giá giao trong tòa nhà” — quầy hoặc dịch vụ giao hàng thiết yếu cỡ nhỏ đồng giá trong phạm vi một chung cư, ký túc xá hoặc khu nhà trọ, đặt qua Zalo, giao trong khoảng 15 phút\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Giỏ đồng giá giao trong tòa nhà” — quầy hoặc dịch vụ giao hàng thiết yếu cỡ nhỏ đồng giá trong phạm vi một chung cư, ký túc xá hoặc khu nhà trọ, đặt qua Zalo, giao trong khoảng 15 phút\nMô tả: Một nhóm 2–3 bạn đặt một ‘giỏ’ 10–15 món thiết yếu cỡ nhỏ (mì, nước, khăn giấy, đồ vệ sinh nhỏ, đồ ăn vặt) với mức giá cố định, nhận đơn qua Zalo và giao trong cùng tòa nhà bằng xe đẩy hoặc đi bộ. Bắt đầu với một tòa nhà quen biết, đo số đơn mỗi ngày trước khi mở rộng.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nMỹ (The Shelby Report, 4/12): Dollar General quý 3 doanh số cửa hàng cũ +3,1%, lượng khách +1,4% (quý thứ 6 liên tiếp), khu ‘Value Valley’ tăng trên 12%, giao hàng ở khoảng 20.000 cửa hàng, khoảng 75% doanh số giao hàng là phát sinh thêm. Mỹ (The Shelby Report, 25/11): Dollar Tree quý 3 doanh số cửa hàng cũ +4,6%, lượng khách +3,8%, khoảng 7.400 cửa hàng đa mức giá. Mỹ (QSR Magazine): DoorDash và Wing — 50 khu vực tại 10 đô thị năm 2027, giao trung bình dưới 4 phút.\n\nCác dữ kiện đã ghi nguồn:\n- Dollar General quý 3: doanh số cửa hàng cũ +3,1%, lượng khách +1,4% (quý thứ 6 liên tiếp tăng), khu ‘Value Valley’ tăng trên 12%; giao hàng ở khoảng 20.000 cửa hàng, khoảng 75% doanh số giao hàng là phát sinh thêm, khoảng 85% đơn giao dưới 1 giờ. [1 nguồn gốc]\n- Dollar Tree quý 3: doanh số cửa hàng cũ +4,6%, lượng khách +3,8%, giá trị đơn +0,8%; khoảng 7.400 cửa hàng đa mức giá (khoảng 5.300 cuối năm tài chính 2025). [1 nguồn gốc]\n- DoorDash và Wing: 50 khu vực tại 10 đô thị Mỹ năm 2027; hiện 3 đô thị với trên 600 nhà hàng/cửa hàng; giao trung bình dưới 4 phút; một số cửa hàng tăng đơn gần 40%. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Dollar General và Dollar Tree quý 3 tăng lượng khách nhờ hàng đồng giá và giao hàng (The Shelby Report; mỗi hãng một bài); DoorDash–Wing giao dưới 4 phút (QSR, một nguồn, không ghi ngày). Đây là thị trường Mỹ khác hẳn Việt Nam. Đã có sẵn cửa hàng tiện lợi, siêu thị mini, ứng dụng giao hàng và chuỗi đồng giá ở Việt Nam (chưa xác minh bằng tìm kiếm cho 2026) nên độ mới chấm thấp; ý tưởng cùng hướng với ‘Góc ăn liền đồng giá’ (7/12) và ‘Chuyến gom đơn theo khu’ (7/12).\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nHợp người trẻ sống ở chung cư, ký túc xá, nhà trọ có ngân sách chặt. Dữ kiện đã xác minh dùng được: Gen Z tuân thủ hạn mức chi nghiêm ngặt nhất (ngan-sach — 49% Gen Z, 1 nguồn) và phân khúc dưới 100 nghìn đồng chiếm 22,6% và 100–200 nghìn chiếm 25,3% theo phân khúc giá trên các sàn (tmdt-quy-mo — 1 nguồn). Hai dữ kiện từ hai nguồn khác nhau, chấm hợp ở mức khá.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người sống trong một tòa nhà/ký túc xá hay thiếu đồ thiết yếu nhỏ vào buổi tối và ngại xuống hoặc ra ngoài; một giỏ đồng giá giao trong tòa có thể bán được nếu có đủ đơn mỗi ngày. Chưa biết số đơn tối thiểu để có lãi, quy định bán hàng/an toàn thực phẩm và quản lý tòa nhà có cho phép hay không. Thử bằng một tòa nhà quen biết trước.\n\n## 4. Ràng buộc\n- Vốn: 5–30 triệu đồng (khoảng 192–1154 USD). Ước tính của người soạn: vốn nhập hàng lần đầu và xe đẩy/giỏ, khoảng 5–30 triệu đồng; chưa gồm chi phí mặt bằng (không thuê mặt bằng ở giai đoạn thử).\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Zalo Official Account (OA): Nhận đơn từ người ở trong tòa nhà và gửi thông báo giỏ hàng trong ngày.\n  - VietQR Kit (Casso): Tạo mã QR nhận tiền theo từng đơn.\n  - Claude (Anthropic): Soạn bảng giá vốn–giá bán, tin nhắn chào và phiếu khảo sát 20 người.\n  - Canva: Làm tờ rơi giỏ hàng dán thang máy/bảng tin.\n- Rủi ro đã biết:\n  - Cửa hàng tiện lợi và ứng dụng giao hàng đã có sẵn; lợi thế chỉ là sự tiện trong tòa nhà.\n  - Hàng tồn và hết hạn sử dụng làm lỗ nhanh với số đơn nhỏ.\n  - Quy định bán hàng, an toàn thực phẩm và quản lý tòa nhà cần xác minh.\n  - Số đơn có thể quá ít để có lãi; công sức giao hàng ăn vào lợi nhuận.\n  - Dữ kiện nước ngoài chỉ gợi ý mô hình, không chứng minh nhu cầu ở Việt Nam.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: chọn một tòa nhà/ký túc xá bạn có quan hệ với ban quản lý hoặc người ở; xin phép bằng văn bản nếu cần.\n- Ngày 2: khảo sát nhanh 20 người ở: họ thường thiếu gì vào buổi tối, mức giá nào chấp nhận; lập giỏ 10–15 món thử.\n- Ngày 3: nhập hàng số lượng rất nhỏ ở chợ sỉ/siêu thị; tính giá vốn từng món và giá bán đồng giá thử.\n- Ngày 4: lập nhóm Zalo của tòa nhà hoặc Zalo OA để nhận đơn; tạo mã QR nhận tiền.\n- Ngày 5: chạy thử ba buổi tối: ghi số đơn, thời gian giao, món hết hàng.\n- Ngày 6: chỉnh giỏ theo dữ liệu bán; thử một mức giá khác; hỏi người đã mua vì sao mua hoặc không mua lại.\n- Ngày 7: tổng kết số đơn mỗi buổi, lãi gộp thực tế, thời gian công; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nBảng giá vốn–giá bán cho giỏ 10–15 món (người dùng tự điền giá nhập), tin nhắn chào cho nhóm Zalo tòa nhà, phiếu khảo sát 20 người, quy trình nhận–giao–thu tiền, bảng ghi số đơn mỗi buổi, bảng quyết định đi tiếp/điều chỉnh/dừng, danh sách điều cần xác minh về quy định bán hàng và quản lý tòa nhà.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.32,
+      "rank": 7
+    },
+    {
+      "id": "20261210-05-vat-lieu-giao-theo-hang-muc",
+      "date": "2026-12-10",
+      "title": "“Vật liệu giao theo hạng mục” — dịch vụ điều phối gom đơn gạch, cát đá, sắt thép, điện nước theo từng hạng mục nhà cho chủ nhà tự xây và thầu nhỏ, có bảng giá nguồn mở và lịch giao theo ngày",
+      "pitch": "Thay vì để chủ nhà hay thầu nhỏ gọi từng đại lý, bạn gom nhu cầu theo hạng mục (móng, thô, hoàn thiện), lấy báo giá từ 2–3 đại lý có sẵn, lập bảng so sánh minh bạch và lịch giao đúng ngày. Bạn không giữ hàng: thu phí điều phối hoặc nhận hoa hồng công khai từ đại lý; thanh toán trực tiếp giữa chủ nhà và đại lý.",
+      "type": "startup",
+      "category": [
+        "service",
+        "b2b"
+      ],
+      "tags": [
+        "vật liệu xây dựng",
+        "điều phối",
+        "thầu nhỏ",
+        "cát đá",
+        "báo giá",
+        "giao hàng"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Home Depot đẩy thị trường nhà thầu và phân phối giao tận nơi (Modern Retail, 7/12; số liệu Mỹ, một nguồn) và tin Việt Nam về giá cát, đá và nguồn cung (Tuổi Trẻ 6/12 dẫn Bộ Xây dựng; Báo Xây dựng và Báo Nhân Dân 9/12 về Gia Lai và Đà Nẵng — số liệu địa phương). Chưa biết chủ nhà và thầu nhỏ ở Việt Nam có sẵn trả phí điều phối hay không; chưa khảo sát đối thủ (các chuỗi vật liệu, nhóm Zalo/Facebook, ứng dụng mua vật liệu có thể đã làm phần nào) nên độ mới chấm trung bình thấp.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261210-05-vat-lieu-giao-theo-hang-muc.webp",
+      "image_alt": "Xe tải chở các kiện gạch, bao xi măng và ống nước, bên cạnh tấm bảng ghi việc có dấu tích và lịch có ngày giao khoanh tròn",
+      "regions": [
+        "US",
+        "VN"
+      ],
+      "signal_text": "Mỹ (Modern Retail, 7/12): Home Depot dự kiến mở 40–50 chi nhánh SRS Distribution; khách nhà thầu chiếm khoảng một nửa doanh thu nhưng khoảng 10% số khách; hãng coi thị trường nhà thầu là cơ hội 700 tỷ USD, doanh số hiện dưới 100 tỷ USD; đội giao hàng khoảng 16.000 phương tiện. Việt Nam (Tuổi Trẻ, 6/12, dẫn Bộ Xây dựng): cát, đá có thể tăng 3–8%, xi măng 1–3%, nhựa đường 3–7%. Gia Lai (Báo Xây dựng, 9/12): nhu cầu đá năm 2027 khoảng 7 triệu m³, nguồn cung dự kiến 6,3 triệu m³. Đà Nẵng (Báo Nhân Dân, 9/12): mỏ cát được cấp phép chỉ đáp ứng 14,8% nhu cầu cát năm 2026.",
+      "vn_youth_fit": "Nhắm chủ nhà trẻ tự xây/sửa nhà và thầu nhỏ, những người đã quen đặt hàng qua Zalo. Dữ kiện đã xác minh dùng được: Zalo 81,3 triệu MAU (ket-noi — 1 nguồn) và giao dịch không tiền mặt tăng nhanh, 36,2 triệu ví đang hoạt động (vi-dien-tu — 1 nguồn). Chưa có dữ kiện giới trẻ về mua vật liệu xây dựng; chấm thấp–trung bình.",
+      "vn_fit_refs": [
+        "ket-noi",
+        "vi-dien-tu"
+      ],
+      "key_facts": [
+        {
+          "text": "Home Depot dự kiến mở 40–50 chi nhánh SRS Distribution trong năm tới (SRS có trên 1.300 địa điểm); khách nhà thầu chiếm khoảng một nửa doanh thu nhưng khoảng 10% số khách; mảng nhà thầu là cơ hội 700 tỷ USD, doanh số hiện dưới 100 tỷ USD.",
+          "source_ids": [
+            "md_hd"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Đội giao hàng của Home Depot khoảng 16.000 phương tiện (xe sàn, cần cẩu) theo Modern Retail; lượt khách vào cửa hàng giảm 0,1% so với cùng kỳ (Placer.ai).",
+          "source_ids": [
+            "md_hd"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Theo dự báo của Bộ Xây dựng (qua Tuổi Trẻ, 6/12), cát và đá xây dựng có thể tăng 3–8% những tháng cuối năm 2026, xi măng 1–3%, nhựa đường 3–7%; nguyên nhân gồm chi phí năng lượng, cước vận tải, nguồn cát thu hẹp do siết khai thác lòng sông.",
+          "source_ids": [
+            "tt_vl"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Gia Lai (Sở Công Thương, qua Báo Xây dựng 9/12): nhu cầu đá xây dựng năm 2026 khoảng 5,2 triệu m³, sản lượng khoảng 3,5 triệu m³; năm 2027 nhu cầu khoảng 7 triệu m³, nguồn cung dự kiến khoảng 6,3 triệu m³.",
+          "source_ids": [
+            "bx_gl"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số liệu một tỉnh, không đại diện cả nước."
+        },
+        {
+          "text": "Đà Nẵng (Báo Nhân Dân 9/12): nhu cầu đầu tư công 2026–2030 vượt 41 triệu m³ vật liệu; 13 mỏ cát được cấp phép chỉ đáp ứng 14,8% nhu cầu cát năm 2026 và 2,4% năm 2027; đất đắp đáp ứng khoảng 21,5% nhu cầu năm 2026.",
+          "source_ids": [
+            "nd_dn"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số liệu một địa phương, về đầu tư công."
+        }
+      ],
+      "sources": [
+        {
+          "id": "md_hd",
+          "name": "Modern Retail",
+          "title": "New Home Depot CEO Richard McPhail bets big on the $700 billion pro market",
+          "url": "https://modernretail.co/operations/home-depot",
+          "published": "2026-12-07",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "tt_vl",
+          "name": "Tuổi Trẻ",
+          "title": "Giá cả đầu ngày: Thịt cá thát lát lên 280.000 đồng/kg; cát đá xây dựng có thể tăng 8%",
+          "url": "https://tuoitre.vn/gia-ca-dau-ngay-thit-ca-that-lat-len-280000-dong-kg-cat-da-xay-dung-co-the-tang-8-100261206112134935.htm",
+          "published": "2026-12-06",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Dự báo của Bộ Xây dựng do bài dẫn lại. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "bx_gl",
+          "name": "Báo Xây dựng",
+          "title": "Gia Lai: Đồng bộ các giải pháp đảm bảo nguồn cung vật liệu xây dựng",
+          "url": "https://baoxaydung.vn/gia-lai-dong-bo-cac-giai-phap-dam-bao-nguon-cung-vat-lieu-xay-dung-192261209204952866.htm",
+          "published": "2026-12-09",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Số liệu của Sở Công Thương Gia Lai theo bài; chỉ phản ánh một tỉnh. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "nd_dn",
+          "name": "Báo Nhân Dân",
+          "title": "Bảo đảm nguồn cung vật liệu xây dựng cho đầu tư công",
+          "url": "https://nhandan.vn/bao-dam-nguon-cung-vat-lieu-xay-dung-cho-dau-tu-cong-post1008687.html",
+          "published": "2026-12-09",
+          "accessed": "2026-12-10",
+          "how_read": "mở trang",
+          "note": "Số liệu về Đà Nẵng theo bài; chỉ phản ánh một địa phương. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: chủ nhà tự xây và thầu nhỏ mất thời gian gọi nhiều đại lý, khó so giá và hay bị trễ giao; một người điều phối có bảng giá minh bạch và lịch giao theo ngày có thể được trả một khoản phí nhỏ. Chưa biết biên lợi nhuận, mức sẵn sàng trả phí và rủi ro tranh chấp chất lượng; cần thử với 3–5 công trình nhỏ quen biết. Quy định thuế, hóa đơn và trách nhiệm chất lượng khi làm trung gian cần xác minh.",
+      "first_steps": [
+        "Ngày 1: chọn một khu vực nhỏ và 3 hạng mục phổ biến (xây thô, điện nước, hoàn thiện); lập danh sách 6–8 đại lý có thể gọi.",
+        "Ngày 2: gọi hỏi báo giá cho một danh mục mẫu (số lượng giả định do bạn đặt) và ghi ngày giờ, điều kiện giao, hiệu lực chào giá.",
+        "Ngày 3: dựng bảng so sánh một trang và lịch giao mẫu; ghi rõ giá chỉ có giá trị đến ngày nào.",
+        "Ngày 4: gặp hoặc gọi 5 chủ nhà/thầu nhỏ quen biết, hỏi họ đang mua vật liệu thế nào và sẵn sàng trả bao nhiêu cho việc được lo phần này.",
+        "Ngày 5: thử điều phối một đơn nhỏ thật (không giữ hàng, không giữ tiền): chủ nhà trả trực tiếp cho đại lý; ghi lại mọi trục trặc.",
+        "Ngày 6: chỉnh quy trình theo trục trặc; soạn mẫu thỏa thuận một trang về phí điều phối [cần xác minh pháp lý].",
+        "Ngày 7: tổng kết số đơn, mức tiết kiệm/hao phí thực tế, mức phí khách chấp nhận; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 10,
+        "usd_min": 0,
+        "usd_max": 385,
+        "note": "Ước tính của người soạn: chủ yếu là thời gian và tiền điện thoại, đi lại; tối đa khoảng 10 triệu đồng cho khảo sát và in bảng giá. Không giữ hàng hay giữ tiền nên không tính vốn lưu động."
+      },
+      "risks": [
+        "Tranh chấp chất lượng/giao trễ giữa chủ nhà và đại lý có thể bị quy trách nhiệm cho người điều phối.",
+        "Giá vật liệu đổi nhanh; bảng giá cũ gây thiệt hại — luôn ghi hạn hiệu lực.",
+        "Đại lý có thể cạnh tranh trực tiếp hoặc không muốn minh bạch giá.",
+        "Số liệu thiếu cát/đá chỉ ở vài địa phương; không suy ra cho mọi nơi.",
+        "Phí điều phối khó thu nếu khách tự gọi đại lý quen."
+      ],
+      "scores": {
+        "ease": 5,
+        "demand": 6,
+        "novelty": 4,
+        "lowcap": 6,
+        "signal": 5,
+        "vnfit": 4
+      },
+      "toolstack": {
+        "checked": "2026-12-10",
+        "confidence": "thấp–trung bình",
+        "wow": "Một bảng so sánh ba báo giá cùng lịch giao theo ngày cho từng hạng mục thay vì cả chục cuộc gọi.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn bảng so sánh báo giá, mẫu tin nhắn hỏi giá và mẫu thỏa thuận một trang.",
+            "why": "Xử lý bảng và văn bản tiếng Việt; người soạn kiểm số với báo giá thật.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận yêu cầu và gửi lịch giao cho khách.",
+            "why": "Kênh liên hệ quen thuộc với chủ nhà và thầu nhỏ.",
+            "alt_ids": [],
+            "alt_note": "Cần kiểm tra điều kiện lập OA."
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Tạo mã QR để khách trả thẳng cho đại lý hoặc trả phí điều phối.",
+            "why": "Phương thức thanh toán quen thuộc.",
+            "alt_ids": [
+              "payos"
+            ],
+            "alt_note": "Cần kiểm tra điều kiện đăng ký thực tế."
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Nhắc lịch giao và gom báo giá về một bảng.",
+            "why": "Tự động hóa nhẹ.",
+            "alt_ids": [
+              "zapier"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm bảng giá một trang để gửi khách.",
+            "why": "Mẫu có sẵn, in được.",
+            "alt_ids": []
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa",
+            "vietqr",
+            "n8n",
+            "canva"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "from_keywords": [
+        "kw-us-02",
+        "kw-vn-01"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Vật liệu giao theo hạng mục” — dịch vụ điều phối gom đơn gạch, cát đá, sắt thép, điện nước theo từng hạng mục nhà cho chủ nhà tự xây và thầu nhỏ, có bảng giá nguồn mở và lịch giao theo ngày\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Vật liệu giao theo hạng mục” — dịch vụ điều phối gom đơn gạch, cát đá, sắt thép, điện nước theo từng hạng mục nhà cho chủ nhà tự xây và thầu nhỏ, có bảng giá nguồn mở và lịch giao theo ngày\nMô tả: Thay vì để chủ nhà hay thầu nhỏ gọi từng đại lý, bạn gom nhu cầu theo hạng mục (móng, thô, hoàn thiện), lấy báo giá từ 2–3 đại lý có sẵn, lập bảng so sánh minh bạch và lịch giao đúng ngày. Bạn không giữ hàng: thu phí điều phối hoặc nhận hoa hồng công khai từ đại lý; thanh toán trực tiếp giữa chủ nhà và đại lý.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nMỹ (Modern Retail, 7/12): Home Depot dự kiến mở 40–50 chi nhánh SRS Distribution; khách nhà thầu chiếm khoảng một nửa doanh thu nhưng khoảng 10% số khách; hãng coi thị trường nhà thầu là cơ hội 700 tỷ USD, doanh số hiện dưới 100 tỷ USD; đội giao hàng khoảng 16.000 phương tiện. Việt Nam (Tuổi Trẻ, 6/12, dẫn Bộ Xây dựng): cát, đá có thể tăng 3–8%, xi măng 1–3%, nhựa đường 3–7%. Gia Lai (Báo Xây dựng, 9/12): nhu cầu đá năm 2027 khoảng 7 triệu m³, nguồn cung dự kiến 6,3 triệu m³. Đà Nẵng (Báo Nhân Dân, 9/12): mỏ cát được cấp phép chỉ đáp ứng 14,8% nhu cầu cát năm 2026.\n\nCác dữ kiện đã ghi nguồn:\n- Home Depot dự kiến mở 40–50 chi nhánh SRS Distribution trong năm tới (SRS có trên 1.300 địa điểm); khách nhà thầu chiếm khoảng một nửa doanh thu nhưng khoảng 10% số khách; mảng nhà thầu là cơ hội 700 tỷ USD, doanh số hiện dưới 100 tỷ USD. [1 nguồn gốc]\n- Đội giao hàng của Home Depot khoảng 16.000 phương tiện (xe sàn, cần cẩu) theo Modern Retail; lượt khách vào cửa hàng giảm 0,1% so với cùng kỳ (Placer.ai). [1 nguồn gốc]\n- Theo dự báo của Bộ Xây dựng (qua Tuổi Trẻ, 6/12), cát và đá xây dựng có thể tăng 3–8% những tháng cuối năm 2026, xi măng 1–3%, nhựa đường 3–7%; nguyên nhân gồm chi phí năng lượng, cước vận tải, nguồn cát thu hẹp do siết khai thác lòng sông. [1 nguồn gốc]\n- Gia Lai (Sở Công Thương, qua Báo Xây dựng 9/12): nhu cầu đá xây dựng năm 2026 khoảng 5,2 triệu m³, sản lượng khoảng 3,5 triệu m³; năm 2027 nhu cầu khoảng 7 triệu m³, nguồn cung dự kiến khoảng 6,3 triệu m³. [1 nguồn gốc]\n- Đà Nẵng (Báo Nhân Dân 9/12): nhu cầu đầu tư công 2026–2030 vượt 41 triệu m³ vật liệu; 13 mỏ cát được cấp phép chỉ đáp ứng 14,8% nhu cầu cát năm 2026 và 2,4% năm 2027; đất đắp đáp ứng khoảng 21,5% nhu cầu năm 2026. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Home Depot đẩy thị trường nhà thầu và phân phối giao tận nơi (Modern Retail, 7/12; số liệu Mỹ, một nguồn) và tin Việt Nam về giá cát, đá và nguồn cung (Tuổi Trẻ 6/12 dẫn Bộ Xây dựng; Báo Xây dựng và Báo Nhân Dân 9/12 về Gia Lai và Đà Nẵng — số liệu địa phương). Chưa biết chủ nhà và thầu nhỏ ở Việt Nam có sẵn trả phí điều phối hay không; chưa khảo sát đối thủ (các chuỗi vật liệu, nhóm Zalo/Facebook, ứng dụng mua vật liệu có thể đã làm phần nào) nên độ mới chấm trung bình thấp.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nNhắm chủ nhà trẻ tự xây/sửa nhà và thầu nhỏ, những người đã quen đặt hàng qua Zalo. Dữ kiện đã xác minh dùng được: Zalo 81,3 triệu MAU (ket-noi — 1 nguồn) và giao dịch không tiền mặt tăng nhanh, 36,2 triệu ví đang hoạt động (vi-dien-tu — 1 nguồn). Chưa có dữ kiện giới trẻ về mua vật liệu xây dựng; chấm thấp–trung bình.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: chủ nhà tự xây và thầu nhỏ mất thời gian gọi nhiều đại lý, khó so giá và hay bị trễ giao; một người điều phối có bảng giá minh bạch và lịch giao theo ngày có thể được trả một khoản phí nhỏ. Chưa biết biên lợi nhuận, mức sẵn sàng trả phí và rủi ro tranh chấp chất lượng; cần thử với 3–5 công trình nhỏ quen biết. Quy định thuế, hóa đơn và trách nhiệm chất lượng khi làm trung gian cần xác minh.\n\n## 4. Ràng buộc\n- Vốn: 0–10 triệu đồng (khoảng 0–385 USD). Ước tính của người soạn: chủ yếu là thời gian và tiền điện thoại, đi lại; tối đa khoảng 10 triệu đồng cho khảo sát và in bảng giá. Không giữ hàng hay giữ tiền nên không tính vốn lưu động.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Soạn bảng so sánh báo giá, mẫu tin nhắn hỏi giá và mẫu thỏa thuận một trang.\n  - Zalo Official Account (OA): Nhận yêu cầu và gửi lịch giao cho khách.\n  - VietQR Kit (Casso): Tạo mã QR để khách trả thẳng cho đại lý hoặc trả phí điều phối.\n  - n8n: Nhắc lịch giao và gom báo giá về một bảng.\n  - Canva: Làm bảng giá một trang để gửi khách.\n- Rủi ro đã biết:\n  - Tranh chấp chất lượng/giao trễ giữa chủ nhà và đại lý có thể bị quy trách nhiệm cho người điều phối.\n  - Giá vật liệu đổi nhanh; bảng giá cũ gây thiệt hại — luôn ghi hạn hiệu lực.\n  - Đại lý có thể cạnh tranh trực tiếp hoặc không muốn minh bạch giá.\n  - Số liệu thiếu cát/đá chỉ ở vài địa phương; không suy ra cho mọi nơi.\n  - Phí điều phối khó thu nếu khách tự gọi đại lý quen.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: chọn một khu vực nhỏ và 3 hạng mục phổ biến (xây thô, điện nước, hoàn thiện); lập danh sách 6–8 đại lý có thể gọi.\n- Ngày 2: gọi hỏi báo giá cho một danh mục mẫu (số lượng giả định do bạn đặt) và ghi ngày giờ, điều kiện giao, hiệu lực chào giá.\n- Ngày 3: dựng bảng so sánh một trang và lịch giao mẫu; ghi rõ giá chỉ có giá trị đến ngày nào.\n- Ngày 4: gặp hoặc gọi 5 chủ nhà/thầu nhỏ quen biết, hỏi họ đang mua vật liệu thế nào và sẵn sàng trả bao nhiêu cho việc được lo phần này.\n- Ngày 5: thử điều phối một đơn nhỏ thật (không giữ hàng, không giữ tiền): chủ nhà trả trực tiếp cho đại lý; ghi lại mọi trục trặc.\n- Ngày 6: chỉnh quy trình theo trục trặc; soạn mẫu thỏa thuận một trang về phí điều phối [cần xác minh pháp lý].\n- Ngày 7: tổng kết số đơn, mức tiết kiệm/hao phí thực tế, mức phí khách chấp nhận; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nBảng so sánh báo giá mẫu (để người dùng tự điền), mẫu tin nhắn hỏi giá đại lý, lịch giao theo hạng mục, mẫu thỏa thuận phí điều phối một trang [cần xác minh pháp lý], bộ câu hỏi phỏng vấn 5 chủ nhà/thầu nhỏ, bảng ghi trục trặc, bảng quyết định đi tiếp/điều chỉnh/dừng. Không bịa giá vật liệu.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.08,
+      "rank": 8
+    }
+  ],
+  "keywords": [
+    {
+      "id": "kw-cn-01",
+      "region": "CN",
+      "rank": null,
+      "keyword": "DJI 涨价 (đợt 2)",
+      "gloss": "DJI dự kiến tăng giá đợt hai cho drone và camera hành động vì chi phí bộ nhớ",
+      "theme": "tech",
+      "source_id": "ks-cn-1",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Đợt 1 hiệu lực 18/11; đợt 2 dự kiến giữa đến cuối tháng 12, mức tăng chưa công bố",
+      "note": "Tin đồn một nguồn (TechNode), DJI chưa xác nhận. Không có hạng.",
+      "idea_ids": [
+        "20261210-01-lich-mua-dien-tu-truoc-khi-len-gia",
+        "20261210-08-watchlist-chu-ky-bo-nho"
+      ]
+    },
+    {
+      "id": "kw-cn-02",
+      "region": "CN",
+      "rank": null,
+      "keyword": "399元羽绒服",
+      "gloss": "Áo phao 399 NDT: giá mềm bán hết, thị trường phân hóa theo giá",
+      "theme": "fashion",
+      "source_id": "ks-cn-2",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Áo 399,9 NDT ở Sam's Club bán hết trong tháng 11",
+      "note": "Một nguồn (36Kr dẫn iiMedia). Không có hạng.",
+      "idea_ids": [
+        "20261210-03-dupe-co-chu-thich"
+      ]
+    },
+    {
+      "id": "kw-cn-03",
+      "region": "CN",
+      "rank": null,
+      "keyword": "出口增长30.2%",
+      "gloss": "Xuất khẩu tháng 11 tăng 30,2%, thặng dư 11 tháng 1,16 nghìn tỷ USD",
+      "theme": "money",
+      "source_id": "ks-cn-3",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Xuất khẩu +30,2%, nhập khẩu +41,8% (tháng 11)",
+      "note": "Số khớp giữa Reuters và The Economy. Không có hạng.",
+      "idea_ids": [
+        "20261210-06-radar-hang-trung-quoc-giam-gia"
+      ]
+    },
+    {
+      "id": "kw-cn-04",
+      "region": "CN",
+      "rank": null,
+      "keyword": "三一 无人驾驶 电动 (SANY)",
+      "gloss": "SANY: máy công trình điện và tự hành (xe tải mỏ 100 tấn, máy lu pin)",
+      "theme": "work",
+      "source_id": "ks-cn-4",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Trên 60 dự án đường không người lái, trên 5.000 km",
+      "note": "Số do hãng nêu theo Electrive. Không có hạng.",
+      "idea_ids": [
+        "20261210-04-so-sanh-thue-may-dien-va-may-dau"
+      ]
+    },
+    {
+      "id": "kw-cn-05",
+      "region": "CN",
+      "rank": null,
+      "keyword": "JoyAI (京东)",
+      "gloss": "Trợ lý AI mua hộ của JD.com, mở thử từ đầu tháng 12",
+      "theme": "tech",
+      "source_id": "ks-cn-5",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Dịch vụ chiếm 24,7% doanh thu JD quý 3",
+      "note": "Hai nguồn lệch mốc ngày mở. Không có hạng.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-01",
+      "region": "KR",
+      "rank": null,
+      "keyword": "반도체 수출 (xuất khẩu bán dẫn)",
+      "gloss": "Xuất khẩu bán dẫn Hàn Quốc tháng 11 kỷ lục",
+      "theme": "money",
+      "source_id": "ks-kr-1",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "62,98 tỷ USD, 51,8% xuất khẩu tháng 11",
+      "note": "Hai báo lệch nhẹ về mức tăng (264,9% so với 259%). Không có hạng.",
+      "idea_ids": [
+        "20261210-08-watchlist-chu-ky-bo-nho",
+        "20261210-01-lich-mua-dien-tu-truoc-khi-len-gia"
+      ]
+    },
+    {
+      "id": "kw-kr-02",
+      "region": "KR",
+      "rank": null,
+      "keyword": "듀프 (dupe)",
+      "gloss": "Hàng giống dáng hàng hiệu giá rất thấp, Gen Z Hàn chuộng",
+      "theme": "fashion",
+      "source_id": "ks-kr-2",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "48,8% nhìn tích cực, 9,5% tiêu cực (Embrain, 1.200 người)",
+      "note": "Một nguồn (JoongAng). Không có hạng.",
+      "idea_ids": [
+        "20261210-03-dupe-co-chu-thich"
+      ]
+    },
+    {
+      "id": "kw-kr-03",
+      "region": "KR",
+      "rank": null,
+      "keyword": "맨정신 연말 (tất niên không cồn)",
+      "gloss": "Giới trẻ Hàn đón cuối năm không rượu: bánh tự trang trí, xông hơi, lớp vẽ",
+      "theme": "food",
+      "source_id": "ks-kr-3",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Nam 20–29 uống ít nhất hàng tháng: 76,9% (2016) → 66,1% (2025)",
+      "note": "Một nguồn (JoongAng). Cụm từ do người soạn đặt theo nội dung bài, không phải bảng tìm kiếm.",
+      "idea_ids": [
+        "20261210-02-tat-nien-khong-con-tron-goi"
+      ]
+    },
+    {
+      "id": "kw-jp-01",
+      "region": "JP",
+      "rank": null,
+      "keyword": "酒離れ (rời rượu)",
+      "gloss": "Người Nhật bớt uống rượu, tiệc cuối năm giảm",
+      "theme": "food",
+      "source_id": "ks-jp-1",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Bia và tương tự −12% (tháng 10); tiệc cuối năm 56,5%",
+      "note": "Phần tiệc/izakaya dẫn Tokyo Shoko Research. Không có hạng.",
+      "idea_ids": [
+        "20261210-02-tat-nien-khong-con-tron-goi"
+      ]
+    },
+    {
+      "id": "kw-jp-02",
+      "region": "JP",
+      "rank": null,
+      "keyword": "ナフサ (naphtha)",
+      "gloss": "Thiếu naphtha, đổi bao bì: khay thực phẩm, mực in",
+      "theme": "money",
+      "source_id": "ks-jp-2",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Top 10 từ khóa 2026 theo HK01",
+      "note": "Chỉ HK01 liệt kê đầy đủ; chưa xác minh với ban bình chọn. Không có hạng trong bảng.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-03",
+      "region": "JP",
+      "rank": null,
+      "keyword": "消費税1%",
+      "gloss": "Thuế tiêu dùng thực phẩm xuống 1% trong hai năm",
+      "theme": "money",
+      "source_id": "ks-jp-2",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Top 10 từ khóa 2026 theo HK01",
+      "note": "Chỉ HK01; chưa xác minh với ban bình chọn. Không có hạng.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-us-01",
+      "region": "US",
+      "rank": null,
+      "keyword": "Dollar General ‘Value Valley’",
+      "gloss": "Khu hàng đồng 1 USD luân phiên của Dollar General, tăng trên 12%",
+      "theme": "money",
+      "source_id": "ks-us-1",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Cửa hàng cũ +3,1%, khách +1,4% (quý 3)",
+      "note": "Số do hãng công bố theo The Shelby Report. Không có hạng.",
+      "idea_ids": [
+        "20261210-07-gio-dong-gia-giao-trong-toa-nha"
+      ]
+    },
+    {
+      "id": "kw-us-02",
+      "region": "US",
+      "rank": null,
+      "keyword": "Home Depot pro market $700B",
+      "gloss": "Thị trường nhà thầu 700 tỷ USD của Home Depot",
+      "theme": "home",
+      "source_id": "ks-us-2",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "40–50 chi nhánh SRS mới; nhà thầu ~50% doanh thu, ~10% số khách",
+      "note": "Một nguồn đọc đủ (Modern Retail). Không có hạng.",
+      "idea_ids": [
+        "20261210-05-vat-lieu-giao-theo-hang-muc"
+      ]
+    },
+    {
+      "id": "kw-us-03",
+      "region": "US",
+      "rank": null,
+      "keyword": "DoorDash + Wing drone",
+      "gloss": "Giao hàng bằng drone: 50 khu vực, 10 đô thị năm 2027",
+      "theme": "tech",
+      "source_id": "ks-us-3",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Dưới 4 phút/đơn; trên 600 cửa hàng",
+      "note": "Trang không ghi ngày; một nguồn đọc đủ. Không có hạng.",
+      "idea_ids": [
+        "20261210-07-gio-dong-gia-giao-trong-toa-nha"
+      ]
+    },
+    {
+      "id": "kw-vn-01",
+      "region": "VN",
+      "rank": null,
+      "keyword": "giá cát đá xây dựng tăng",
+      "gloss": "Bộ Xây dựng dự báo cát, đá tăng 3–8%, xi măng 1–3%, nhựa đường 3–7%",
+      "theme": "money",
+      "source_id": "ks-vn-1",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Cát, đá +3–8% (cuối 2026)",
+      "note": "Dự báo do Tuổi Trẻ dẫn lại; ngày 6/12. Không có hạng.",
+      "idea_ids": [
+        "20261210-05-vat-lieu-giao-theo-hang-muc"
+      ]
+    },
+    {
+      "id": "kw-gl-01",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "Chu kỳ chip nhớ đẩy giá thiết bị",
+      "gloss": "Cầu bộ nhớ cho AI và xuất khẩu chip kỷ lục đi cùng việc hãng thiết bị tăng giá",
+      "theme": "tech",
+      "derived_from": [
+        "kw-kr-01",
+        "kw-cn-01"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Hàn: chip 51,8% xuất khẩu tháng 11; DJI: tăng giá từ 18/11",
+      "note": "Suy ra từ hai từ khóa ở hai vùng, không phải số đo trực tiếp.",
+      "idea_ids": [
+        "20261210-01-lich-mua-dien-tu-truoc-khi-len-gia",
+        "20261210-08-watchlist-chu-ky-bo-nho"
+      ]
+    },
+    {
+      "id": "kw-gl-02",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "Giá mềm nhưng ‘ra dáng’ (dupe)",
+      "gloss": "Người trẻ chọn sản phẩm giá thấp giống dáng hàng hiệu",
+      "theme": "fashion",
+      "derived_from": [
+        "kw-kr-02",
+        "kw-cn-02"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Hàn: 48,8% tích cực với dupe; TQ: áo 399,9 NDT bán hết",
+      "note": "Suy ra từ hai từ khóa ở hai vùng, không phải số đo trực tiếp.",
+      "idea_ids": [
+        "20261210-03-dupe-co-chu-thich"
+      ]
+    }
+  ],
+  "keyword_sources": [
+    {
+      "id": "ks-cn-1",
+      "name": "TechNode",
+      "title": "DJI reportedly plans another price increase for drones and action cameras",
+      "url": "https://technode.com/2026/12/07/dji-reportedly-plans-another-price-increase-for-drones-and-action-cameras/",
+      "published": "2026-12-07",
+      "accessed": "2026-12-10",
+      "captured_at": "2026-12-10T09:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "CN",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Bài dẫn Sina Tech qua ITHome; DJI chưa xác nhận. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-cn-2",
+      "name": "36Kr (bản châu Âu, tiếng Đức)",
+      "title": "Wer kauft noch Daunenjacken, die mehr als 399 Yuan kosten?",
+      "url": "https://eu.36kr.com/de/p/4096541872817415",
+      "published": "2026-12-04",
+      "accessed": "2026-12-10",
+      "captured_at": "2026-12-10T09:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "CN",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Bài tiếng Đức, trích số liệu iiMedia. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-cn-3",
+      "name": "Reuters (đăng lại trên MarketScreener)",
+      "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+      "url": "https://www.marketscreener.com/news/china-s-november-exports-grow-30-2-y-y-trade-surplus-hits-1-16-trillion-ce7851d3de81f62d",
+      "published": "2026-12-07",
+      "accessed": "2026-12-10",
+      "captured_at": "2026-12-10T09:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "CN",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Bài đăng tối 7/12 giờ Mỹ (dateline Bắc Kinh 8/12). Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-cn-4",
+      "name": "Electrive",
+      "title": "Sany unveils autonomous electric construction machinery",
+      "url": "https://electrive.com/2026/11/28/sany-unveils-autonomous-electric-construction-machinery",
+      "published": "2026-11-28",
+      "accessed": "2026-12-10",
+      "captured_at": "2026-12-10T09:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "CN",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-cn-5",
+      "name": "36Kr (bản châu Âu)",
+      "title": "Richard Liu never leaves the poker table",
+      "url": "https://eu.36kr.com/en/p/4094340089823750",
+      "published": "2026-12-02",
+      "accessed": "2026-12-10",
+      "captured_at": "2026-12-10T09:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "CN",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-kr-1",
+      "name": "Korea Herald",
+      "title": "Korea's exports top $1tr for 1st time as November shipments hit record",
+      "url": "https://www.koreaherald.com/article/print/10955282",
+      "published": "2026-12-01",
+      "accessed": "2026-12-10",
+      "captured_at": "2026-12-10T09:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "KR",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-kr-2",
+      "name": "Korea JoongAng Daily",
+      "title": "Luxury looks without luxury prices: Korea's Gen Z embraces dupe culture",
+      "url": "https://www.koreajoongangdaily.com/business/luxury-looks-without-luxury-prices-koreas-gen-z-embraces-dupe-culture/13010846",
+      "published": "2026-12-09",
+      "accessed": "2026-12-10",
+      "captured_at": "2026-12-10T09:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "KR",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-kr-3",
+      "name": "Korea JoongAng Daily",
+      "title": "Crush cakes, sound baths and all-night games: Young Koreans celebrate year's end sober",
+      "url": "https://www.koreajoongangdaily.com/korea/crush-cakes-sound-baths-and-allnight-games-young-koreans-celebrate-years-end-sober/13006323",
+      "published": "2026-12-08",
+      "accessed": "2026-12-10",
+      "captured_at": "2026-12-10T09:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "KR",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-jp-1",
+      "name": "Newsweek Japan (bản tin Reuters)",
+      "title": "物価高で進む酒離れ、忘年会「実施」2年連続減 会社員の懐寒く",
+      "url": "https://www.newsweekjapan.jp/articles/-/341902",
+      "published": "2026-12-01",
+      "accessed": "2026-12-10",
+      "captured_at": "2026-12-10T09:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "JP",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Bài tiếng Nhật; phần tiệc cuối năm và izakaya dẫn Tokyo Shoko Research. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-jp-2",
+      "name": "HK01",
+      "title": "日本2026年流行語大賞出爐",
+      "url": "https://www.hk01.com/開罐/60417270/日本2026年流行語大賞出爐-花滑cp-璃來龍-chiikawa現象上榜",
+      "published": "2026-12-02",
+      "accessed": "2026-12-10",
+      "captured_at": "2026-12-10T09:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "JP",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Chỉ HK01 liệt kê đầy đủ Top 10; NHK/AQUA chỉ xác nhận phần đề cử. Chưa mở bản gốc của ban bình chọn. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-us-1",
+      "name": "The Shelby Report",
+      "title": "Dollar General Q3 Comps Up 3.1% As Delivery, $1 Items Draw Shoppers",
+      "url": "https://theshelbyreport.com/2026/12/04/dollar-general-q3-comps-up-3-1-as-delivery-1-items-draw-shoppers/",
+      "published": "2026-12-04",
+      "accessed": "2026-12-10",
+      "captured_at": "2026-12-10T09:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "US",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-us-2",
+      "name": "Modern Retail",
+      "title": "New Home Depot CEO Richard McPhail bets big on the $700 billion pro market",
+      "url": "https://modernretail.co/operations/home-depot",
+      "published": "2026-12-07",
+      "accessed": "2026-12-10",
+      "captured_at": "2026-12-10T09:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "US",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-us-3",
+      "name": "QSR Magazine",
+      "title": "DoorDash and Wing to expand drone delivery to 50 communities in 2027",
+      "url": "https://www.qsrmagazine.com/news/doordash-and-wing-to-expand-drone-delivery-to-50-communities-in-2027/",
+      "published": "2026-12",
+      "accessed": "2026-12-10",
+      "captured_at": "2026-12-10T09:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "US",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Trang không ghi ngày đăng; Axios đăng cùng chủ đề ngày 7/12/2026. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-vn-1",
+      "name": "Tuổi Trẻ",
+      "title": "Giá cả đầu ngày: Thịt cá thát lát lên 280.000 đồng/kg; cát đá xây dựng có thể tăng 8%",
+      "url": "https://tuoitre.vn/gia-ca-dau-ngay-thit-ca-that-lat-len-280000-dong-kg-cat-da-xay-dung-co-the-tang-8-100261206112134935.htm",
+      "published": "2026-12-06",
+      "accessed": "2026-12-10",
+      "captured_at": "2026-12-10T09:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "VN",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Dự báo của Bộ Xây dựng do bài dẫn lại. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    }
+  ],
+  "keyword_unreachable": [
+    {
+      "region": "VN",
+      "source": "Google Trends RSS (https://trends.google.com/trending/rss?geo=VN)",
+      "reason": "Thử 10/12/2026 qua WebFetch (tác vụ con, hai lần): PROVENANCE_REQUIRED — yêu cầu quyền mở URL không được duyệt kịp; không đọc được, không ghi hạng. Không thử lại theo chỉ dẫn của công cụ."
+    },
+    {
+      "region": "KR",
+      "source": "Google Trends RSS (geo=KR)",
+      "reason": "Thử 10/12/2026: PROVENANCE_REQUIRED như trên; không ghi hạng."
+    },
+    {
+      "region": "JP",
+      "source": "Google Trends RSS (geo=JP); Yahoo! JAPAN リアルタイム検索 (https://search.yahoo.co.jp/realtime/search/matome)",
+      "reason": "Thử 10/12/2026: PROVENANCE_REQUIRED như trên; không ghi hạng."
+    },
+    {
+      "region": "US",
+      "source": "Google Trends RSS (geo=US); Z Media TikTok Shop Index tháng 12/2026",
+      "reason": "Google Trends: PROVENANCE_REQUIRED (10/12/2026). Z Media: tìm kiếm không ra trang chỉ số của Z Media (chỉ có bài của eMarketer, ppc.land… không phải chỉ số này), nên không lấy."
+    },
+    {
+      "region": "CN",
+      "source": "Baidu 热搜 (https://top.baidu.com/board?tab=realtime)",
+      "reason": "Thử 10/12/2026: PROVENANCE_REQUIRED; không ghi hạng. Từ khóa CN hôm nay rút từ nội dung bài báo (không có hạng)."
+    },
+    {
+      "region": "KR",
+      "source": "issueitnow ‘Trending in Korea’, Sportschosun, Nate",
+      "reason": "Tìm kiếm 10/12/2026 không xác nhận được bài trong khoảng 4–10/12; chưa mở đọc nên không dùng."
+    },
+    {
+      "region": "VN",
+      "source": "VietnamPlus/Vietnamnet/VnEconomy (xu hướng tiêu dùng Tết)",
+      "reason": "Tìm kiếm 10/12/2026 trả tiêu đề không có ngày xác nhận trong khoảng; nhiều bài có vẻ từ năm 2025; chưa mở đọc nên không dùng."
+    },
+    {
+      "region": "CN",
+      "source": "Weibo 热搜, Douyin, Xiaohongshu",
+      "reason": "Cần đăng nhập/JS; không thử lại hôm nay vì WebFetch bị chặn quyền (trạng thái từ các ngày trước giữ nguyên)."
+    },
+    {
+      "region": "SEA",
+      "source": "Shopee/Lazada/TikTok Shop VN trending, Amazon Movers & Shakers, TikTok Creative Center",
+      "reason": "JS shell/cần đăng nhập (trạng thái ghi ở các ngày trước); không thử lại hôm nay."
+    }
+  ]
+}
