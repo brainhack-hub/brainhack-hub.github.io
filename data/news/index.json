@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10",
-  "latest": "2026-12-10",
+  "updated": "2026-12-11",
+  "latest": "2026-12-11",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2026-12-11",
+      "file": "2026-12-11.json",
+      "headline": "Tổng quan 56 nghiên cứu về bóc khối lượng AI và Cintoo nối trợ lý AI vào dữ liệu quét 3D; thuế quan, cước tàu và thép; Broadcom, Nvidia và DeepSeek; gói thầu Cà Mau siết nguồn cát",
+      "item_count": 30,
+      "topics": {
+        "ai_xd": 8,
+        "chuoi_cung_ung": 7,
+        "cong_nghe": 2,
+        "ai_toan_cau": 8,
+        "vn": 5
+      }
+    },
     {
       "date": "2026-12-10",
       "file": "2026-12-10.json",
