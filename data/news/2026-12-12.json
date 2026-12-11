@@ -1,0 +1,625 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T07:30:00+07:00",
+  "headline": "Trimble và Veebar đưa AI agent vào lập tiến độ và việc của nhà thầu nhỏ; cước Á–Âu tăng, xuyên Thái Bình Dương hạ trước Tết 2027; Claude Duet, Gemini Transcribe và Nscale tạm dừng vì vốn (tin AI toàn cầu qua trang tổng hợp); 2.533 kế hoạch thầu và giá căn hộ lõi TP.HCM",
+  "digest": [
+    {
+      "title": "Trimble ra công cụ lập tiến độ dùng AI; Veebar bán 'nhân viên AI' cho nhà thầu (đều là tuyên bố của hãng)",
+      "text": "Trimble Connect Scheduling (ra 8/12) nhập được tiến độ Primavera P6 và MS Project; Veebar Tech (11/12) bán agent lọc thầu, nhắc báo giá và so sánh báo giá cho nhà thầu Canada/Mỹ. Cả hai là lời của hãng, chưa có số liệu độc lập; khi đánh giá, hỏi agent đọc/ghi dữ liệu nào và ai duyệt đầu ra.",
+      "item_ids": [
+        "n-20261212-01-veebar-ai-employees-nha-thau",
+        "n-20261212-02-trimble-connect-scheduling-ai"
+      ]
+    },
+    {
+      "title": "Agent AI trong mua sắm: Coupa báo chu kỳ ngắn hơn (thông cáo hãng, đăng 2/12)",
+      "text": "Coupa (2/12) nói khách hàng dùng agent trong sản xuất rút ngắn chu kỳ yêu cầu mua sắm tới 50% và chu kỳ tìm nguồn tới 40%; đây là số liệu của hãng và khách hàng của hãng, chưa kiểm độc lập. Dùng làm tiêu chí yêu cầu bên bán chứng minh bằng dữ liệu dự án.",
+      "item_ids": [
+        "n-20261212-04-coupa-agentic-ai-mua-sam"
+      ]
+    },
+    {
+      "title": "Cước và thuế trước Tết 2027: Á–Âu tăng, xuyên Thái Bình Dương hạ; nhập khẩu Mỹ tháng 10 kỷ lục",
+      "text": "FreightWaves (8/12) ghi cước Á–Địa Trung Hải tăng hơn 50% từ giữa tháng 11 trong khi bờ Tây Mỹ giảm 19%; C.H. Robinson (3/12) nêu nhập khẩu container vào Mỹ tháng 10 kỷ lục 2,674 triệu TEU và Tết bắt đầu 6/2/2027. Lên kế hoạch đặt chỗ theo tuyến và mốc Tết.",
+      "item_ids": [
+        "n-20261212-07-freightwaves-cuoc-a-au-tang-lny",
+        "n-20261212-08-chrobinson-ocean-thang-12"
+      ]
+    },
+    {
+      "title": "AI toàn cầu: Claude Duet mở rộng, Gemini Transcribe ra mắt, Nscale tạm dừng thi công vì vốn",
+      "text": "Theo các trang tổng hợp ngày 11/12 (chưa mở bài gốc): Anthropic bỏ danh sách chờ Claude Duet ở hơn 150 quốc gia; Google ra Gemini Transcribe 1 và Live 1 (số lỗi các trang nêu không thống nhất); Nscale tạm dừng thi công Monarch Compute Campus vì chưa chốt vốn. Cần kiểm khả dụng ở Việt Nam và chất lượng tiếng Việt trước khi dùng.",
+      "item_ids": [
+        "n-20261212-12-claude-duet-bo-danh-sach-cho",
+        "n-20261212-14-gemini-transcribe-1",
+        "n-20261212-16-nscale-tam-dung-west-virginia"
+      ]
+    },
+    {
+      "title": "Việt Nam: 2.533 kế hoạch lựa chọn nhà thầu mỗi ngày và giá chào bán căn hộ lõi TP.HCM giảm trên báo cáo quý 3",
+      "text": "Báo Đấu thầu ghi 2.533 kế hoạch đăng ngày 7/12 (kế hoạch, không phải hợp đồng trao). CafeF dẫn Cushman & Wakefield: giá chào bán căn hộ lõi TP.HCM khoảng 102 triệu đồng/m², −39% so với quý trước, nhưng đơn vị tư vấn chưa kết luận xu hướng giảm rộng và nêu cơ cấu nguồn cung là nguyên nhân chính.",
+      "item_ids": [
+        "n-20261212-10-ke-hoach-lua-chon-nha-thau-7-12",
+        "n-20261212-11-gia-can-ho-loi-tphcm-cushman"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "n-20261212-01-veebar-ai-employees-nha-thau",
+      "title": "Veebar Tech Brings AI Employees to Construction Companies, With No New Software to Learn",
+      "title_vi": "Veebar Tech tung gói 'nhân viên AI' cho nhà thầu Canada/Mỹ, chạy trong công cụ sẵn có",
+      "source": {
+        "name": "EIN Presswire (thông cáo của Veebar Tech)",
+        "kind": "thông cáo trả phí"
+      },
+      "url": "https://einpresswire.com/article/957355641/veebar-tech-brings-ai-employees-to-construction-companies-with-no-new-software-to-learn",
+      "published": "2026-12-11T21:12:00+00:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang: 11/12/2026 21:12 GMT; dateline Toronto 11/12/2026",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Veebar Tech (Toronto) thông báo ngày 11/12/2026 ra gói 'AI Employees' cho các công ty xây dựng ở Canada và Mỹ. Theo thông cáo, hãng dựng và vận hành các AI agent bên trong công cụ doanh nghiệp đã dùng (ứng dụng Microsoft, Google, phần mềm kế toán, Procore) nên không cần học phần mềm mới. Các việc được nêu gồm lọc thầu công mỗi sáng, bắt yêu cầu báo giá bị bỏ sót, soạn hồ sơ đề xuất, so sánh báo giá nhà cung cấp và theo dõi giấy phép, bảo hiểm. Toàn bộ là tuyên bố của hãng; thông cáo còn dẫn một báo cáo RICS nói khoảng hai phần ba người làm xây dựng dùng AI nhưng chỉ 19% dùng thường xuyên, chưa được kiểm chứng.",
+      "why_it_matters": "Các việc được nêu (lọc thầu, nhắc báo giá, so sánh báo giá) trùng với việc hằng ngày của phòng mua sắm thầu phụ; điều cần hỏi là agent đọc/ghi dữ liệu nào và ai duyệt đầu ra.",
+      "tags": [
+        "Veebar",
+        "AI agent",
+        "nhà thầu",
+        "báo giá",
+        "thông cáo"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "WebFetch của tác vụ con trên trang bài (bản trích xuất/lưu của trang, không phải HTML thô); ngày lấy từ dòng đăng/metadata của bài",
+      "accessed": "2026-12-12",
+      "idea_ids": [
+        "20261212-02-nhan-vien-ai-cho-thau-phu-nho",
+        "20261212-03-radar-goi-thau-cho-nha-cung-cap-vat-lieu"
+      ],
+      "note": "Region ghi US vì hãng bán cho nhà thầu ở Canada và Mỹ; hãng đặt trụ sở ở Toronto."
+    },
+    {
+      "id": "n-20261212-02-trimble-connect-scheduling-ai",
+      "title": "Trimble Launches AI Construction Scheduling Tool",
+      "title_vi": "Trimble ra công cụ lập tiến độ dùng AI agent, nhập được tiến độ Primavera P6 và MS Project",
+      "source": {
+        "name": "Wisevoter (Tech Desk, dẫn Equipment World)",
+        "kind": "trang tin tổng hợp"
+      },
+      "url": "https://wisevoter.com/world/2026/12/08/trimble-connect-scheduling-ai-launch",
+      "published": "2026-12-08T11:06:00-05:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang: 8/12/2026 11:06 giờ miền Đông Mỹ",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Trimble ra Trimble Connect Scheduling ngày 8/12/2026, mô tả là giải pháp lập tiến độ dùng AI agent, xây trên nền Trimble Connect (môi trường dữ liệu chung và quản lý dự án). Công cụ nhập được tiến độ Primavera P6 và MS Project 'giữ nguyên logic và đường cơ sở', hướng tới tổng thầu và thầu phụ mọi quy mô, 'có ngay ở Bắc Mỹ'. Trimble cho biết đã làm việc với nhà thầu để phát triển và thử; đại diện hãng nói công cụ chuyển từ biểu đồ tĩnh sang cảnh báo chủ động các chậm trễ nhỏ. Khả năng và thời điểm cung cấp là lời của hãng qua bài đăng lại.",
+      "why_it_matters": "Tiến độ là dữ liệu gốc cho kế hoạch đặt vật tư; khi đánh giá công cụ kiểu này nên hỏi cách nó xử lý tiến độ đã có và cách đo 'chậm trễ nhỏ' trên dự án đã đóng.",
+      "tags": [
+        "Trimble",
+        "lập tiến độ",
+        "Primavera P6",
+        "AI agent",
+        "Bắc Mỹ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "WebFetch của tác vụ con trên trang bài (bản trích xuất/lưu của trang, không phải HTML thô); ngày lấy từ dòng đăng/metadata của bài",
+      "accessed": "2026-12-12",
+      "idea_ids": [
+        "20261212-02-nhan-vien-ai-cho-thau-phu-nho"
+      ],
+      "note": "Một bài khác (Heavy Equipment Guide, 4/12) đã liệt kê tính năng này là 'available today', nên ngày ra mắt chính xác chưa thống nhất; hai bài khác đều dựa tuyên bố của Trimble."
+    },
+    {
+      "id": "n-20261212-03-tan-hoa-xa-cuoc-thi-ai-agent-xay-dung",
+      "title": "建筑业高校AI智能体挑战计划在深圳举行",
+      "title_vi": "Cuộc thi AI agent cho sinh viên ngành xây dựng tổ chức ở Thâm Quyến",
+      "source": {
+        "name": "Tân Hoa Xã (news.cn)",
+        "kind": "hãng thông tấn nhà nước"
+      },
+      "url": "https://www.news.cn/house/20261208/ade092d1ae8a467dbf97c01ea9c25e5c/c.html",
+      "published": "2026-12-08",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang: 2026-12-08 16:46:26 (không nêu múi giờ, ghi chỉ ngày)",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Vòng chung kết đầu tiên của cuộc thi AI agent 'Hải Chi Tử' cho sinh viên ngành xây dựng diễn ra ở Thâm Quyến, do China State Construction International tổ chức. Có 28 đội, 92 thí sinh từ 24 trường đại học vào chung kết; từ tháng 6 đã có 188 trường, 952 đội và 2.300 sinh viên đăng ký, trong đó 21% đội chung kết là liên ngành. Các sản phẩm nổi bật gồm quy trình rà soát hồ sơ dự án nhà ở, hệ thống nhiều agent cảnh báo rủi ro bão cho công trường và agent an toàn làm việc trong nắng nóng của một đội Đại học Malaya. Số liệu do ban tổ chức nêu.",
+      "why_it_matters": "Một nhà thầu lớn dùng cuộc thi để tìm nhân lực biết dựng agent cho việc công trường; đáng chú ý là đề bài lấy từ rà soát hồ sơ và an toàn, không chỉ chatbot.",
+      "tags": [
+        "Trung Quốc",
+        "AI agent",
+        "sinh viên xây dựng",
+        "Thâm Quyến",
+        "an toàn công trường"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch của tác vụ con trên trang bài (bản trích xuất/lưu của trang, không phải HTML thô); ngày lấy từ dòng đăng/metadata của bài; bài tiếng Trung, người soạn tự dịch",
+      "accessed": "2026-12-12",
+      "idea_ids": [
+        "20261212-08-dau-truong-agent-cong-truong-cho-sinh-vien"
+      ],
+      "note": "Tường thuật sự kiện do ban tổ chức nêu số liệu; chỉ một nguồn."
+    },
+    {
+      "id": "n-20261212-04-coupa-agentic-ai-mua-sam",
+      "title": "Coupa Sees Accelerated Agentic AI Adoption Driving Real Business Outcomes",
+      "title_vi": "Coupa nói agent AI trong mua sắm được dùng nhanh hơn, khách hàng báo rút ngắn chu kỳ",
+      "source": {
+        "name": "Coupa (thông cáo)",
+        "kind": "thông cáo hãng"
+      },
+      "url": "https://www.coupa.com/newsroom/coupa-sees-accelerated-agentic-ai-adoption-driving-real-business-outcomes/",
+      "published": "2026-12-02",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang: 2/12/2026; dateline Foster City 2/12/2026",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Coupa nói hơn 500 khách hàng dùng agent Navi và mức dùng agent tùy biến tăng 118% từ tháng 8 đến tháng 10. Theo hãng, khách hàng dùng agent trong sản xuất báo chu kỳ yêu cầu mua sắm ngắn hơn tới 50% và chu kỳ tìm nguồn nhanh hơn tới 40%. Một khách hàng (Votorantim) nói agent đàm phán tùy biến giảm 75% thời gian chuẩn bị và cải thiện tới 8% tiết kiệm từ nhà cung cấp. Đây là số liệu của hãng và khách hàng của hãng, chưa kiểm độc lập.",
+      "why_it_matters": "Đây là phần mềm mua sắm doanh nghiệp, không riêng xây dựng, nhưng cho thấy hãng đo hiệu quả bằng chu kỳ yêu cầu và tìm nguồn — có thể dùng làm tiêu chí khi yêu cầu bên bán chứng minh.",
+      "tags": [
+        "Coupa",
+        "mua sắm",
+        "agent AI",
+        "chu kỳ tìm nguồn",
+        "thông cáo"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "WebFetch của tác vụ con trên trang bài (bản trích xuất/lưu của trang, không phải HTML thô); ngày lấy từ dòng đăng/metadata của bài",
+      "accessed": "2026-12-12",
+      "older_than_7d": true,
+      "older_note": "Đăng 2/12/2026, cũ 10 ngày; giữ lại vì liên quan trực tiếp tới mua sắm tự động bằng agent AI.",
+      "idea_ids": [
+        "20261212-02-nhan-vien-ai-cho-thau-phu-nho"
+      ]
+    },
+    {
+      "id": "n-20261212-05-ce-robots-on-the-job",
+      "title": "Robots On The Job: Jobsite Rates Climb",
+      "title_vi": "Robot ở công trường: tỷ lệ sử dụng tăng (chỉ đọc tiêu đề)",
+      "source": {
+        "name": "Construction Executive",
+        "kind": "tạp chí ngành xây dựng"
+      },
+      "url": "https://constructionexec.com/article/robots-on-the-job/",
+      "published": "2026-12-08",
+      "time_known": false,
+      "date_basis": "Ngày 8/12/2026 lấy từ trang chuyên mục công nghệ của Construction Executive; không mở được bài",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Tiêu đề bài ngày 8/12/2026 cho biết tỷ lệ dùng robot ở công trường đang tăng. Chưa đọc nội dung nên chưa có số liệu hay phạm vi.",
+      "why_it_matters": "Cần đọc bài gốc để biết 'tỷ lệ' tính trên mẫu nào trước khi dùng làm căn cứ.",
+      "tags": [
+        "robot công trường",
+        "Construction Executive",
+        "tỷ lệ sử dụng"
+      ],
+      "verification": "chỉ đọc tiêu đề",
+      "source_type": "tin độc lập",
+      "how_read": "Chỉ đọc tiêu đề và ngày trên trang chuyên mục công nghệ; trang bài bị từ chối (PROVENANCE_REQUIRED) nên chưa đọc nội dung.",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": "n-20261212-06-ce-ai-khong-thay-the-luat-su-xay-dung",
+      "title": "Seven Reasons AI Shouldn't Replace Your Construction Lawyer",
+      "title_vi": "Bảy lý do AI không nên thay luật sư xây dựng của bạn (chỉ đọc tiêu đề)",
+      "source": {
+        "name": "Construction Executive",
+        "kind": "tạp chí ngành xây dựng"
+      },
+      "url": "https://constructionexec.com/article/seven-reasons-ai-shouldnt-replace-your-construction-lawyer/",
+      "published": "2026-12-08",
+      "time_known": false,
+      "date_basis": "Ngày 8/12/2026 lấy từ trang chuyên mục công nghệ của Construction Executive; không mở được bài",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Tiêu đề bài ngày 8/12/2026 (tác giả Haimo và Kaplan) nêu bảy lý do AI không nên thay luật sư xây dựng. Chưa đọc nội dung nên không biết các lý do cụ thể.",
+      "why_it_matters": "Liên quan khi dùng AI rà hợp đồng và điều khoản; cần đọc bài gốc để biết lập luận.",
+      "tags": [
+        "AI",
+        "hợp đồng xây dựng",
+        "pháp lý",
+        "Construction Executive"
+      ],
+      "verification": "chỉ đọc tiêu đề",
+      "source_type": "ý kiến",
+      "how_read": "Chỉ đọc tiêu đề, tác giả và ngày trên trang chuyên mục; trang bài bị từ chối (PROVENANCE_REQUIRED) nên chưa đọc nội dung.",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": "n-20261212-07-freightwaves-cuoc-a-au-tang-lny",
+      "title": "Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush",
+      "title_vi": "Cước container: Á–Âu tăng mạnh, xuyên Thái Bình Dương hạ khi hãng tàu đón nhu cầu trước Tết",
+      "source": {
+        "name": "FreightWaves",
+        "kind": "báo ngành vận tải"
+      },
+      "url": "https://www.freightwaves.com/news/asia-west-coast-container-rates-higher-on-capacity-squeeze-ahead-of-lunar-new-year-rush",
+      "published": "2026-12-08",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang: Thứ Ba 8/12/2026 (metadata 2026-12-08T18:54:27+00:00)",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Bài nói cước Á–Âu tăng mạnh trong tuần trong khi cước xuyên Thái Bình Dương tiếp tục hạ từ đỉnh. Cước bờ Đông Mỹ giảm 14% và bờ Tây Mỹ giảm 19% từ giữa tháng 11, về mức đầu tháng 7 nhưng vẫn cao hơn đỉnh trước Tết 2026 khoảng 4.000 USD. Á–Địa Trung Hải tăng hơn 50% từ giữa tháng 11 và Á–Bắc Âu tăng hơn 20% trong hai tuần, còn dưới đỉnh mùa cao điểm 5.800 USD nhưng trên mức 3.000 USD trước Tết 2026. Tết Nguyên đán còn khoảng 10 tuần; bài cũng nêu kênh đào Panama sẽ giảm mớn nước tối đa xuống 49 feet từ 27/12.",
+      "why_it_matters": "Cước theo từng tuyến đang đi ngược chiều nhau, nên lịch đặt chỗ nên tính theo tuyến và mốc Tết chứ không theo 'giá chung'.",
+      "tags": [
+        "cước container",
+        "Á–Âu",
+        "xuyên Thái Bình Dương",
+        "Tết Nguyên đán",
+        "Panama"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch của tác vụ con trên trang bài (bản trích xuất/lưu của trang, không phải HTML thô); ngày lấy từ dòng đăng/metadata của bài",
+      "accessed": "2026-12-12",
+      "idea_ids": [
+        "20261212-04-lich-chot-cuoc-truoc-tet-2027"
+      ],
+      "note": "Tiêu đề nói 'higher' nhưng nội dung cho thấy cước xuyên Thái Bình Dương giảm; con số 6.824 USD/FEU xuất hiện cho hai chỉ số khác nhau giữa bài này và bài Freightos nên không trích riêng; C.H. Robinson (3/12) nói mớn nước Panama đã trở lại 50 feet, mâu thuẫn với bài này."
+    },
+    {
+      "id": "n-20261212-08-chrobinson-ocean-thang-12",
+      "title": "Ocean rates ease as demand moderates (Freight Market Update: December 2026)",
+      "title_vi": "C.H. Robinson: cước đường biển hạ khi nhu cầu chậm lại; nhập khẩu container vào Mỹ tháng 10 kỷ lục",
+      "source": {
+        "name": "C.H. Robinson (Edge Report)",
+        "kind": "báo cáo của hãng logistics"
+      },
+      "url": "https://www.chrobinson.com/en-sg/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/ocean/",
+      "published": "2026-12-03T09:00:00-06:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang: Thứ Năm 3/12/2026 09:00 CDT",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "C.H. Robinson cho biết cước đường biển hạ trên tuyến xuyên Thái Bình Dương và Á–Bắc Âu khi nhu cầu mùa cao điểm chậm lại, trong khi một số tuyến xuất đi Châu Đại Dương còn chặt. Nhập khẩu container vào Mỹ tháng 10 đạt kỷ lục 2,674 triệu TEU theo Descartes Datamyne, tăng 5% so với tháng 9 và 16% so với cùng kỳ. Độ tin cậy lịch tàu toàn cầu tháng 9 là 50,6% theo Sea-Intelligence; Tết Nguyên đán bắt đầu ngày 6/2/2027.",
+      "why_it_matters": "Mốc Tết 6/2/2027 và độ tin cậy lịch tàu thấp là hai con số nên đưa vào kế hoạch đặt hàng vật tư nhập khẩu quý 1.",
+      "tags": [
+        "C.H. Robinson",
+        "nhập khẩu Mỹ",
+        "lịch tàu",
+        "Tết 2027",
+        "cước biển"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "WebFetch của tác vụ con trên trang bài (bản trích xuất/lưu của trang, không phải HTML thô); ngày lấy từ dòng đăng/metadata của bài",
+      "accessed": "2026-12-12",
+      "older_than_7d": true,
+      "older_note": "Đăng 3/12/2026, cũ 9 ngày; giữ lại vì có mốc Tết 2027 và số nhập khẩu kỷ lục dùng chung cho kế hoạch đặt chỗ.",
+      "idea_ids": [
+        "20261212-04-lich-chot-cuoc-truoc-tet-2027"
+      ],
+      "note": "Báo cáo của hãng logistics, không phải tin độc lập; chi tiết mớn nước Panama trên trang mâu thuẫn với bài FreightWaves nên không dùng."
+    },
+    {
+      "id": "n-20261212-09-flexport-section-122-class-action",
+      "title": "Class Action Seeks Section 122 Refunds for All Importers, With More Than $31 Billion at Stake; Rotterdam Terminal Fire Disrupts FEWB and TAWB",
+      "title_vi": "Flexport: vụ kiện tập thể đòi hoàn thuế Section 122 cho mọi nhà nhập khẩu (hơn 31 tỷ USD); cháy bến Rotterdam gây gián đoạn (chỉ đọc tiêu đề)",
+      "source": {
+        "name": "Flexport (Global Logistics Update)",
+        "kind": "bản tin hãng giao nhận"
+      },
+      "url": "https://www.flexport.com/global-logistics-update/class-action-seeks-section-122-refunds-for-all-importers-with-more-than-31-billion-at-stake/",
+      "published": "2026-12-10",
+      "time_known": false,
+      "date_basis": "Ngày 10/12/2026 ghi trong danh sách bài liên quan trên trang Flexport khác; không mở được bài",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Tiêu đề bản tin ngày 10/12/2026 của Flexport nói có vụ kiện tập thể đòi hoàn thuế Section 122 cho mọi nhà nhập khẩu với hơn 31 tỷ USD liên quan, và một vụ cháy ở bến Rotterdam gây gián đoạn. Chưa đọc nội dung nên chưa có chi tiết.",
+      "why_it_matters": "Nếu có hoàn thuế, người đứng tên nhà nhập khẩu mới là bên nhận; đáng đọc bài gốc để biết điều kiện trước khi đưa vào hợp đồng mua bán.",
+      "tags": [
+        "Flexport",
+        "Section 122",
+        "hoàn thuế",
+        "nhà nhập khẩu",
+        "Rotterdam"
+      ],
+      "verification": "chỉ đọc tiêu đề",
+      "source_type": "tin độc lập",
+      "how_read": "Chỉ đọc tiêu đề và ngày thấy trong danh sách bài liên quan trên trang Flexport; trang bài bị từ chối (PROVENANCE_REQUIRED) nên chưa đọc nội dung.",
+      "accessed": "2026-12-12"
+    },
+    {
+      "id": "n-20261212-10-ke-hoach-lua-chon-nha-thau-7-12",
+      "title": "Điểm tin kế hoạch lựa chọn nhà thầu một số gói thầu lớn ngày 7/12/2026",
+      "title_vi": "Ngày 7/12 có 2.533 kế hoạch lựa chọn nhà thầu được đăng công khai trên toàn quốc",
+      "source": {
+        "name": "Báo Đấu thầu",
+        "kind": "báo chuyên ngành đấu thầu"
+      },
+      "url": "https://baodauthau.vn/diem-tin-ke-hoach-lua-chon-nha-thau-mot-so-goi-thau-lon-ngay-7122026-post215006.html",
+      "published": "2026-12-09T09:25:12+07:00",
+      "time_known": true,
+      "date_basis": "Metadata trang: article:published_time 2026-12-09T09:25:12+07:00",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Báo Đấu thầu cho biết ngày 7/12/2026 có 2.533 kế hoạch lựa chọn nhà thầu được đăng công khai trên toàn quốc. Bài liệt kê sáu gói lớn như gói xây dựng đường ở Lâm Đồng, gói hạ tầng khu dân cư ở Hưng Yên và gói trung tâm văn hóa–thể thao ở Quảng Ninh, kèm giá gói thầu và tổng mức đầu tư. Thời gian đấu thầu dự kiến trải từ quý 4/2026 đến quý 2/2027. Đây là kế hoạch trên hệ thống chứ không phải hợp đồng đã trao.",
+      "why_it_matters": "Số lượng kế hoạch đăng mỗi ngày cho thấy lượng gói cần lọc theo vật tư và tỉnh rất lớn; nhà cung cấp cần công cụ lọc chứ không phải thêm bản tin tổng quát.",
+      "tags": [
+        "kế hoạch lựa chọn nhà thầu",
+        "gói thầu",
+        "Báo Đấu thầu",
+        "hạ tầng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "WebFetch của tác vụ con trên trang bài (bản trích xuất/lưu của trang, không phải HTML thô); ngày lấy từ dòng đăng/metadata của bài",
+      "accessed": "2026-12-12",
+      "idea_ids": [
+        "20261212-03-radar-goi-thau-cho-nha-cung-cap-vat-lieu"
+      ],
+      "note": "Bài tổng hợp từ hệ thống đăng thông tin đấu thầu; nguồn gốc dữ liệu là cổng thông tin đấu thầu, không phải tòa soạn."
+    },
+    {
+      "id": "n-20261212-11-gia-can-ho-loi-tphcm-cushman",
+      "title": "Giá bất động sản khu vực lõi TP.HCM biến động mạnh",
+      "title_vi": "Giá chào bán căn hộ khu lõi TP.HCM giảm trên báo cáo quý 3, nhưng đơn vị tư vấn nói chưa kết luận xu hướng",
+      "source": {
+        "name": "CafeF",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://cafef.vn/gia-bat-dong-san-khu-vuc-loi-tphcm-bien-dong-manh-188261209095620165.chn",
+      "published": "2026-12-09T10:16:00+07:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang: 09-12-2026 10:16 AM",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "CafeF dẫn báo cáo MarketBeat quý 3/2026 của Cushman & Wakefield Vietnam: giá chào bán trung bình căn hộ khu lõi TP.HCM khoảng 102 triệu đồng/m², giảm 39% so với quý trước và 26% so với cùng kỳ; nhà đất khoảng 163 triệu đồng/m², giảm 49% so với cùng kỳ. Đơn vị tư vấn nói chưa kết luận được xu hướng giảm giá rộng và quy phần lớn mức giảm cho thay đổi cơ cấu nguồn cung. Họ dự báo 6–12 tháng tới giá sơ cấp đi ngang đến giảm 1–3% và giá thứ cấp giảm 3–8%. Chủ tịch HoREA nêu tồn kho TP.HCM 6.349 căn.",
+      "why_it_matters": "Giá chào bán lệch theo cơ cấu dự án nên không đọc trực tiếp thành xu hướng giá giao dịch; người mua và chủ đầu tư cần hỏi mẫu so sánh trước khi kết luận.",
+      "tags": [
+        "TP.HCM",
+        "căn hộ",
+        "giá chào bán",
+        "Cushman & Wakefield",
+        "HoREA"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "WebFetch của tác vụ con trên trang bài (bản trích xuất/lưu của trang, không phải HTML thô); ngày lấy từ dòng đăng/metadata của bài",
+      "accessed": "2026-12-12",
+      "idea_ids": [
+        "20261212-06-giai-ma-gia-chao-ban-can-ho"
+      ],
+      "note": "Con số là giá chào bán của một đơn vị tư vấn; dự báo là của họ."
+    },
+    {
+      "id": "n-20261212-12-claude-duet-bo-danh-sach-cho",
+      "title": "Anthropic launches Claude Duet (waitlist removed, out of research preview)",
+      "title_vi": "Anthropic mở Claude Duet ở hơn 150 quốc gia, bỏ danh sách chờ",
+      "source": {
+        "name": "AI Weekly (trang tổng hợp)",
+        "kind": "trang tổng hợp tin AI"
+      },
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+      "published": "2026-12-10",
+      "time_known": false,
+      "date_basis": "Trang tổng hợp AI Weekly đề ngày 11/12/2026; sự kiện ghi ngày 10/12/2026",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Theo trang tổng hợp, Anthropic đã bỏ danh sách chờ và đưa Claude Duet ra khỏi bản xem thử nghiên cứu ngày 10/12, có mặt ở hơn 150 quốc gia cho gói Pro, Max, Ultra và Team. Vùng EEA, Anh và Thụy Sĩ chưa có. Các trang tổng hợp khác nói công cụ chạy trên Claude Opus 5.5 với trình duyệt đám mây riêng; danh sách gói khác nhau giữa các trang.",
+      "why_it_matters": "Trợ lý chủ động mở rộng ra nhiều nước cho thấy cuộc đua agent làm việc văn phòng; cần kiểm tra khả dụng ở Việt Nam và điều khoản dữ liệu trước khi dùng cho tài liệu công ty.",
+      "tags": [
+        "Anthropic",
+        "Claude Duet",
+        "agent AI",
+        "ra mắt"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "tin độc lập",
+      "how_read": "Đọc đoạn tóm tắt trên trang tổng hợp (bản lưu qua WebFetch); chưa mở bài gốc mà trang dẫn; ngày lấy từ dòng nguồn của trang tổng hợp",
+      "accessed": "2026-12-12",
+      "note": "Sáu trang tổng hợp nhắc cùng sự kiện nhưng đều dựa thông báo của Anthropic nên không độc lập; danh sách gói khác nhau giữa các trang."
+    },
+    {
+      "id": "n-20261212-13-openai-go-6-ban-model-api",
+      "title": "OpenAI removes six model snapshots from its API on 11 Dec (GPT-5 family and both o3 variants)",
+      "title_vi": "OpenAI gỡ sáu bản model khỏi API ngày 11/12, gồm họ GPT-5 và hai biến thể o3",
+      "source": {
+        "name": "AI Tools Recap (trang tổng hợp)",
+        "kind": "trang tổng hợp tin AI"
+      },
+      "url": "https://aitoolsrecap.com/Blog/ai-news-december-11-2026",
+      "published": "2026-12-11",
+      "time_known": false,
+      "date_basis": "Trang tổng hợp đề 'Published: Dec 11, 2026'",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Theo trang tổng hợp, OpenAI gỡ sáu bản model khỏi API ngày 11/12, gồm họ GPT-5 và cả hai biến thể o3; các bí danh gỡ cùng các bản. Một hạn chót riêng cho tinh chỉnh model đến sau bốn ngày. Chỉ một trang tổng hợp nêu tin này.",
+      "why_it_matters": "Ứng dụng đang gọi các bản model cũ có thể ngừng chạy; đội mua sắm công cụ AI nên hỏi nhà cung cấp về lịch ngừng hỗ trợ trước khi ký.",
+      "tags": [
+        "OpenAI",
+        "API",
+        "ngừng hỗ trợ model",
+        "GPT-5"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "tin độc lập",
+      "how_read": "Đọc đoạn tóm tắt trên trang tổng hợp (bản lưu qua WebFetch); chưa mở bài gốc mà trang dẫn; ngày lấy từ dòng nguồn của trang tổng hợp",
+      "accessed": "2026-12-12",
+      "note": "Chỉ một trang tổng hợp nêu, chưa có xác nhận từ trang chính thức của OpenAI."
+    },
+    {
+      "id": "n-20261212-14-gemini-transcribe-1",
+      "title": "Google releases Gemini Transcribe 1 (batch) and Gemini Transcribe Live 1 (streaming)",
+      "title_vi": "Google ra Gemini Transcribe 1 (theo lô) và Transcribe Live 1 (trực tiếp)",
+      "source": {
+        "name": "Mike's AI Lab (trang tổng hợp)",
+        "kind": "trang tổng hợp tin AI"
+      },
+      "url": "https://library.mikesailab.com/news/ai-news/ai-news/december-2026/2026-12-11/",
+      "published": "2026-12-10",
+      "time_known": false,
+      "date_basis": "Trang tổng hợp đề ngày 11/12/2026; sự kiện ra mắt ghi 10/12 theo các trang tổng hợp",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Theo trang tổng hợp, Google ra hai mô hình chuyển giọng nói thành chữ vào ngày 10/12: Gemini Transcribe 1 cho tệp ghi âm và Gemini Transcribe Live 1 cho dòng trực tiếp. Trang này nêu giá 'rẻ hơn tới 36%' so với bản trước và tỷ lệ lỗi từ 2,58% của bản trực tiếp theo thước đo Artificial Analysis. Các trang khác nêu số khác (2,2% và 6,1%) nên chưa thể thống nhất chất lượng.",
+      "why_it_matters": "Nếu chất lượng tiếng Việt tốt, công cụ này mở đường cho biên bản họp và ghi chép hiện trường; hiện chưa có xác nhận hỗ trợ tiếng Việt, nên phải thử trên ghi âm thật.",
+      "tags": [
+        "Google",
+        "Gemini Transcribe",
+        "chuyển giọng nói thành chữ",
+        "ra mắt"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "tin độc lập",
+      "how_read": "Đọc đoạn tóm tắt trên trang tổng hợp (bản lưu qua WebFetch); chưa mở bài gốc mà trang dẫn; ngày lấy từ dòng nguồn của trang tổng hợp",
+      "accessed": "2026-12-12",
+      "note": "Năm trang tổng hợp nhắc cùng sự kiện nhưng số lỗi không thống nhất; số của trang này dẫn The Decoder."
+    },
+    {
+      "id": "n-20261212-15-anthropic-nang-xep-hang-rui-ro",
+      "title": "Anthropic raises its AI risk ratings (Model 7 and pretraining delay)",
+      "title_vi": "Anthropic nâng đánh giá rủi ro AI và hoãn huấn luyện mô hình tiếp theo",
+      "source": {
+        "name": "Distill Intelligence (trang tổng hợp)",
+        "kind": "trang tổng hợp tin AI"
+      },
+      "url": "https://www.distillintelligence.com/briefings/ai-leaders-2026-12-11",
+      "published": "2026-12-10",
+      "time_known": false,
+      "date_basis": "Trang tổng hợp đề ngày 11/12/2026; sự kiện ghi ngày 10/12 theo dòng nguồn (thông báo của Anthropic)",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Theo trang tổng hợp, Anthropic cập nhật báo cáo rủi ro ngày 10/12: rủi ro lệch hướng nghiêm trọng được xếp 'thấp nhưng đang tăng', và việc huấn luyện trước mô hình hàng đầu kế tiếp bị hoãn đến tháng 1. Trang khác nói rủi ro nghiên cứu AI tự động được xếp 'không chắc chắn' sau khi một mô hình nội bộ chạm ngưỡng cảnh báo. Chi tiết có thể khác giữa các trang vì chưa mở thông báo gốc.",
+      "why_it_matters": "Là tín hiệu về nhịp phát hành mô hình mới và cách các hãng tự đánh giá rủi ro; người mua công cụ nên theo dõi bản chính thức.",
+      "tags": [
+        "Anthropic",
+        "rủi ro AI",
+        "an toàn AI",
+        "báo cáo rủi ro"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "tin độc lập",
+      "how_read": "Đọc đoạn tóm tắt trên trang tổng hợp (bản lưu qua WebFetch); chưa mở bài gốc mà trang dẫn; ngày lấy từ dòng nguồn của trang tổng hợp",
+      "accessed": "2026-12-12",
+      "note": "Ba trang tổng hợp nhắc sự kiện nhưng diễn đạt khác nhau; cần bản chính thức."
+    },
+    {
+      "id": "n-20261212-16-nscale-tam-dung-west-virginia",
+      "title": "Nscale pauses construction at its West Virginia AI campus over financing",
+      "title_vi": "Nscale tạm dừng thi công trung tâm dữ liệu AI ở West Virginia vì tài chính",
+      "source": {
+        "name": "The CODEW (trang tổng hợp)",
+        "kind": "trang tổng hợp tin AI"
+      },
+      "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-11.html",
+      "published": "2026-12-10",
+      "time_known": false,
+      "date_basis": "Trang tổng hợp đề ngày 11/12/2026; dòng nguồn ghi Reuters 9/12 nhưng đường dẫn Reuters mang ngày 10/12",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Theo trang tổng hợp, Nscale tạm dừng thi công Monarch Compute Campus ở West Virginia vì chưa chốt đủ vốn; thi công dự kiến tiếp tục sau khi tài chính hoàn tất, công ty kỳ vọng vào quý 1/2027. Cơ sở này dự kiến cung cấp năng lực tính toán cho Anthropic; một trang tổng hợp khác nói Anthropic đã cam kết 45 tỷ USD thuê. Chưa mở bài gốc của Reuters.",
+      "why_it_matters": "Vốn trễ ở một dự án trung tâm dữ liệu lớn nhắc rằng cầu thiết bị điện và làm mát phụ thuộc tiến độ tài chính; theo dõi thêm trước khi suy ra tác động tới vật tư.",
+      "tags": [
+        "Nscale",
+        "trung tâm dữ liệu",
+        "tài chính dự án",
+        "Anthropic"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "tin độc lập",
+      "how_read": "Đọc đoạn tóm tắt trên trang tổng hợp (bản lưu qua WebFetch); chưa mở bài gốc mà trang dẫn; ngày lấy từ dòng nguồn của trang tổng hợp",
+      "accessed": "2026-12-12",
+      "note": "Hai trang tổng hợp cùng dựa tin Reuters; ngày gốc ghi 9 hoặc 10/12 tùy trang.",
+      "idea_ids": [
+        "20261212-07-watchlist-tien-do-trung-tam-du-lieu-ai"
+      ]
+    },
+    {
+      "id": "n-20261212-17-nvidia-giu-quyen-so-huu-gpu-cloud-khu-vuc",
+      "title": "Nvidia to 'retain ownership' of systems supplied to regional cloud providers (Huang's House Intelligence Committee remarks)",
+      "title_vi": "Nvidia nói sẽ giữ quyền sở hữu hệ thống cung cấp cho nhà cung cấp đám mây khu vực để chống buôn lậu chip",
+      "source": {
+        "name": "AGI Hunt (trang tổng hợp)",
+        "kind": "trang tổng hợp tin AI"
+      },
+      "url": "https://agihunt.info/en/daily/2026-12-11",
+      "published": "2026-12-10",
+      "time_known": false,
+      "date_basis": "Trang tổng hợp có cửa sổ dữ liệu 10/12 06:00 đến 11/12 06:00 (giờ Thượng Hải); các trang khác ghi sự kiện ngày 10/12",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Theo trang tổng hợp (dẫn Financial Times), ông Jensen Huang sẽ nói với Ủy ban Tình báo Hạ viện Mỹ rằng Nvidia muốn cho các nhà cung cấp đám mây nước ngoài thuê chip và giữ quyền sở hữu. Mục tiêu nêu là hạn chế chip bị buôn lậu. Trang này chỉ được đọc một phần nên chi tiết khác có thể nằm ở các nguồn khác.",
+      "why_it_matters": "Mô hình 'thuê thay vì bán' nếu được áp dụng sẽ đổi cách mua hạ tầng AI của các nhà đầu tư trung tâm dữ liệu; đây là phát biểu chuẩn bị, chưa phải quy định.",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "xuất khẩu chip",
+        "đám mây khu vực"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "tin độc lập",
+      "how_read": "Đọc đoạn tóm tắt trên trang tổng hợp (bản lưu qua WebFetch); chưa mở bài gốc mà trang dẫn; ngày lấy từ dòng nguồn của trang tổng hợp. Đã đọc khoảng 39.900 trên ~308.300 ký tự nguyên văn, phần còn lại là bản tóm tắt do công cụ trích xuất",
+      "accessed": "2026-12-12",
+      "note": "Ba trang tổng hợp nhắc sự kiện; trang này đọc một phần và dẫn FT chứ chưa mở bài gốc."
+    },
+    {
+      "id": "n-20261212-18-nvidia-co-phieu-xoa-muc-tang-huang-tro-lai",
+      "title": "Nvidia stock erases all gains since Jensen Huang's return as CEO, closing at $125.57",
+      "title_vi": "Cổ phiếu Nvidia xóa hết mức tăng từ khi ông Huang trở lại làm CEO, đóng cửa 125,57 USD",
+      "source": {
+        "name": "PulseAugur (trang tổng hợp)",
+        "kind": "trang tổng hợp tin AI"
+      },
+      "url": "https://pulseaugur.com/brief/2026-12-11",
+      "published": "2026-12-11",
+      "time_known": false,
+      "date_basis": "Trang tổng hợp đề ngày 11/12/2026; mục không ghi ngày riêng nên lấy ngày trang",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Theo trang tổng hợp, cổ phiếu Nvidia đóng cửa ở mức 125,57 USD, chỉ cao hơn chút so với giá lúc ông Jensen Huang được phục chức CEO ngày 23/11. Trang gắn diễn biến này với rủi ro bị phạt vì quy định xuất khẩu. Các chi tiết khác chưa được đối chiếu với nguồn gốc.",
+      "why_it_matters": "Biến động của nhà cung cấp chip hàng đầu ảnh hưởng chi phí đầu tư hạ tầng AI; đây chỉ là chỉ báo thị trường, không phải khuyến nghị đầu tư.",
+      "tags": [
+        "Nvidia",
+        "cổ phiếu",
+        "Jensen Huang",
+        "xuất khẩu chip"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "tin độc lập",
+      "how_read": "Đọc đoạn tóm tắt trên trang tổng hợp (bản lưu qua WebFetch); chưa mở bài gốc mà trang dẫn; ngày lấy từ dòng nguồn của trang tổng hợp",
+      "accessed": "2026-12-12",
+      "note": "Chỉ một trang tổng hợp nêu; mục không có ngày riêng; chưa mở bài gốc."
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "Reuters, The Decoder, The Verge, Politico, Axios, bfl.ai (bài gốc của các tin AI toàn cầu)",
+      "status": "WebFetch bị từ chối (PROVENANCE_REQUIRED) ở 12 URL",
+      "impact": "Các tin ai_toan_cau chỉ đọc qua 7 trang tổng hợp (bản lưu), không mở bài gốc; số liệu chỉ ở mức 'theo trang tổng hợp'"
+    },
+    {
+      "source": "forconstructionpros.com (bài về nhà thầu dùng AI quản lý xây trung tâm dữ liệu)",
+      "status": "WebFetch bị từ chối (PROVENANCE_REQUIRED)",
+      "impact": "Không đưa vào"
+    },
+    {
+      "source": "constructionexec.com (3 bài ngày 8–9/12), flexport.com (bài 10/12)",
+      "status": "WebFetch bị từ chối (PROVENANCE_REQUIRED)",
+      "impact": "Chỉ lấy tiêu đề và ngày từ trang chuyên mục/danh sách; ghi nhãn 'chỉ đọc tiêu đề'"
+    },
+    {
+      "source": "moc.gov.vn (bài AI giám sát công trình)",
+      "status": "WebFetch báo ROBOTS_UNREACHABLE",
+      "impact": "Không đưa vào"
+    },
+    {
+      "source": "supplychaindive.com, freightwaves.com/news, doanhnghiephoinhap.vn (trang chủ/chuyên mục)",
+      "status": "WebFetch bị từ chối (PROVENANCE_REQUIRED)",
+      "impact": "Không quét được tin mới nhất; chỉ mở được từng bài tìm qua WebSearch"
+    },
+    {
+      "source": "Một số bài đã đăng ở ngày trước (heavyequipmentguide.ca Trimble 4/12, Flexport Section 301 3/12, Construction Dive 'shadow AI' 2/12)",
+      "status": "Đã đọc được nhưng loại vì trùng URL với tin đã đăng ngày 6/12, 7/12 và 9/12",
+      "impact": "Không đưa vào để tránh lặp"
+    },
+    {
+      "source": "Tin AI trong xây dựng mới đăng 9–12/12",
+      "status": "WebSearch chỉ trả danh sách liên kết không kèm ngày; tìm được ít bài có ngày trong 7 ngày",
+      "impact": "Chỉ có 6 tin AI trong xây dựng (mục tiêu ≥ 8): 3 bài đọc đủ trong 7 ngày, 2 bài chỉ đọc tiêu đề và 1 bài cũ hơn 7 ngày (đã gắn nhãn); các bài Construction Dive 18/11 (Suffolk, MasTec) đã đăng ở ngày trước nên bỏ"
+    }
+  ]
+}

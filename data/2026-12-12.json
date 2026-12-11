@@ -1,0 +1,2086 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T07:00:00+07:00",
+  "headline": "AI vào công trường và mua sắm (Trimble, Veebar, cuộc thi agent ở Thâm Quyến); cước Á–Âu tăng, xuyên Thái Bình Dương hạ trước Tết 2027; Mỹ dự thảo thuế Section 301 trần 35% cho Việt Nam; trung tâm dữ liệu AI trễ vốn",
+  "summary": "Hôm nay trọng tâm là AI agent vào việc hằng ngày của nhà thầu và phòng mua sắm, cùng cước và thuế trước Tết 2027. Trung Quốc: cuộc thi AI agent cho sinh viên xây dựng ở Thâm Quyến (28 đội chung kết, 188 trường đăng ký theo ban tổ chức). Mỹ: Trimble ra công cụ lập tiến độ dùng AI, Freightos ghi cước Á–Bắc Âu +16% và Á–bờ Tây Mỹ −9% trong tuần đến 8/12, USTR dự thảo thuế Section 301 với trần 35% cho Việt Nam (chưa có hiệu lực). Các bảng từ khóa (Google Trends, Baidu, Yahoo JP) không mở được nên từ khóa hôm nay rút từ nội dung bài, không có hạng; một số tin AI toàn cầu mới đọc qua trang tổng hợp, chưa mở bài gốc.",
+  "trends": [
+    {
+      "id": "20261212-t1-ai-agent-cong-truong-thau-phu",
+      "title": "AI agent vào công trường và thầu phụ: Trung Quốc tổ chức thi agent cho sinh viên xây dựng, Trimble ra công cụ lập tiến độ, Veebar bán 'nhân viên AI' cho nhà thầu nhỏ",
+      "summary": "Ba tín hiệu cùng ngày cho thấy AI agent đi từ thử nghiệm sang công việc hằng ngày của nhà thầu: một cuộc thi agent cho sinh viên ngành xây dựng ở Thâm Quyến (Trung Quốc), công cụ lập tiến độ Trimble Connect Scheduling (Mỹ) và gói 'AI Employees' cho nhà thầu nhỏ (Canada/Mỹ). Hai trong ba tín hiệu là thông cáo của hãng nên lợi ích do hãng tự nêu.",
+      "why_it_matters": "Với người làm mua sắm và thầu phụ nhỏ, các việc bị nhắm tới (lọc thầu, theo dõi yêu cầu báo giá, so sánh báo giá, theo dõi tiến độ) trùng với việc hằng ngày của phòng mua sắm; câu hỏi thực tế là dữ liệu nằm ở đâu và ai duyệt đầu ra.",
+      "tags": [
+        "AI agent",
+        "xây dựng",
+        "đấu thầu",
+        "tiến độ",
+        "sinh viên"
+      ],
+      "regions": [
+        "CN",
+        "US",
+        "SEA"
+      ],
+      "key_facts": [
+        {
+          "text": "Vòng chung kết đầu tiên của cuộc thi AI agent 'Hải Chi Tử' cho sinh viên ngành xây dựng tổ chức tại Thâm Quyến: 28 đội, 92 thí sinh từ 24 trường; từ tháng 6 có 188 trường, 952 đội, 2.300 sinh viên đăng ký; 21% đội vào chung kết là liên ngành, trải 33 chuyên ngành. Có đội Đại học Malaya (Malaysia) làm agent an toàn làm việc trong nắng nóng.",
+          "source_ids": [
+            "xh"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số liệu do ban tổ chức (China State Construction International) nêu, Tân Hoa Xã đăng lại; chỉ có một nguồn."
+        },
+        {
+          "text": "Trimble ra Trimble Connect Scheduling ngày 8/12/2026, nói là công cụ lập tiến độ dùng AI agent, nhập được tiến độ Primavera P6 và MS Project 'giữ nguyên logic và đường cơ sở', 'có ngay ở Bắc Mỹ'.",
+          "source_ids": [
+            "wv"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Là tuyên bố của Trimble qua bài đăng lại; một bài khác (4/12) đã liệt kê tính năng này là 'available today' nên ngày ra mắt chưa thống nhất."
+        },
+        {
+          "text": "Veebar Tech (Toronto) ngày 11/12 giới thiệu 'AI Employees' cho nhà thầu ở Canada và Mỹ: agent chạy trong công cụ sẵn có (Microsoft, Google, kế toán, Procore) để lọc thầu công mỗi sáng, bắt yêu cầu báo giá bị bỏ sót, soạn hồ sơ đề xuất và so sánh báo giá nhà cung cấp.",
+          "source_ids": [
+            "vb"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Thông cáo trả phí của chính hãng; thông cáo còn dẫn một báo cáo RICS cho rằng khoảng hai phần ba người làm xây dựng dùng AI nhưng chỉ 19% dùng thường xuyên — con số này chưa kiểm chứng."
+        }
+      ],
+      "sources": [
+        {
+          "id": "xh",
+          "name": "Tân Hoa Xã (news.cn)",
+          "title": "建筑业高校AI智能体挑战计划在深圳举行",
+          "url": "https://www.news.cn/house/20261208/ade092d1ae8a467dbf97c01ea9c25e5c/c.html",
+          "published": "2026-12-08",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Tiếng Trung; người soạn tự dịch. Tường thuật sự kiện do ban tổ chức (China State Construction International) nêu số liệu. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "wv",
+          "name": "Wisevoter (Tech Desk, dẫn Equipment World)",
+          "title": "Trimble Launches AI Construction Scheduling Tool",
+          "url": "https://wisevoter.com/world/2026/12/08/trimble-connect-scheduling-ai-launch",
+          "published": "2026-12-08",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Khả năng và thời điểm cung cấp là lời của Trimble qua bài đăng lại. Một bài khác (Heavy Equipment Guide, 4/12) đã liệt kê tính năng này là 'available today', nên ngày ra mắt chính xác chưa thống nhất. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "vb",
+          "name": "EIN Presswire (thông cáo của Veebar Tech)",
+          "title": "Veebar Tech Brings AI Employees to Construction Companies, With No New Software to Learn",
+          "url": "https://einpresswire.com/article/957355641/veebar-tech-brings-ai-employees-to-construction-companies-with-no-new-software-to-learn",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Thông cáo trả phí do doanh nghiệp tự chịu trách nhiệm; mọi tuyên bố là của Veebar. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261212-t2-cuoc-tau-a-au-tang-xuyen-thai-binh-duong-ha",
+      "title": "Cước container trước Tết 2027: Á–Âu tăng mạnh, xuyên Thái Bình Dương tiếp tục hạ; Tết Nguyên đán rơi vào 6/2/2027",
+      "summary": "Các chỉ số Freightos tuần đến 8/12 cho thấy cước Á–Bắc Âu +16% và Á–Địa Trung Hải +20% trong tuần, trong khi Á–bờ Tây Mỹ −9% và Á–bờ Đông Mỹ −6%. C.H. Robinson và Flexport cùng ghi nhận cước xuyên Thái Bình Dương đang hạ, độ tin cậy lịch tàu thấp và nhu cầu trước Tết đến sớm.",
+      "why_it_matters": "Người nhập vật tư/thiết bị và xuất hàng đi Mỹ, Âu cần đặt chỗ theo hướng tàu chứ không theo 'giá chung': đi Mỹ đang rẻ hơn đỉnh mùa cao điểm, đi Âu đang đắt lên. Đây là suy luận từ số liệu, chưa có báo giá tuyến Việt Nam.",
+      "tags": [
+        "cước container",
+        "Tết Nguyên đán",
+        "Freightos",
+        "Á–Âu",
+        "xuyên Thái Bình Dương"
+      ],
+      "regions": [
+        "CN",
+        "US",
+        "EU"
+      ],
+      "key_facts": [
+        {
+          "text": "Tuần kết thúc 8/12/2026 (Freightos Baltic Index): Á–bờ Tây Mỹ −9% còn 6.824 USD/FEU; Á–bờ Đông Mỹ −6% còn 8.509 USD/FEU; Á–Bắc Âu +16% lên 4.071 USD/FEU; Á–Địa Trung Hải +20% lên 6.663 USD/FEU. Tết Nguyên đán còn khoảng 10 tuần.",
+          "source_ids": [
+            "fb"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "FreightWaves (8/12) dùng cùng nguồn Freightos nên không tính là nguồn thứ hai; bài FreightWaves ghi Á–Địa Trung Hải tăng hơn 50% từ giữa tháng 11 và Á–Bắc Âu tăng hơn 20% trong hai tuần."
+        },
+        {
+          "text": "Cước xuyên Thái Bình Dương hạ: Flexport ghi giá giao ngay Thượng Hải–Los Angeles −8% và Thượng Hải–New York −7% trong tuần, tuần giảm thứ tám liên tiếp (đăng 3/12); C.H. Robinson (3/12) ghi cước đi Mỹ và Á–Bắc Âu đã hạ khi nhu cầu mùa cao điểm chậm lại.",
+          "source_ids": [
+            "fx",
+            "chr"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Hai tổ chức khác nhau, số liệu giá không phải cùng một chỉ số; cả hai là tài liệu của hãng logistics."
+        },
+        {
+          "text": "Nhập khẩu container vào Mỹ tháng 10/2026 đạt kỷ lục 2,674 triệu TEU (+5% so với tháng 9, +16% so với cùng kỳ) theo Descartes Datamyne; độ tin cậy lịch tàu toàn cầu tháng 9 là 50,6%; Tết Nguyên đán bắt đầu 6/2/2027.",
+          "source_ids": [
+            "chr"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số tháng 10 là kỷ lục theo một hãng dữ liệu; số độ tin cậy lịch tàu tháng 10 là 46,6% theo bài Flexport, không phải 50,6% — hai bài nêu hai tháng khác nhau."
+        }
+      ],
+      "sources": [
+        {
+          "id": "fb",
+          "name": "AJOT (bản đăng Freightos Weekly Update)",
+          "title": "Freightos Weekly Update - Asia | Europe ocean rates climbing, while transpac cools",
+          "url": "https://www.ajot.com/news/freightos-weekly-update-asia-europe-ocean-rates-climbing-while-transpac-cools",
+          "published": "2026-12-08",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Cùng gốc số liệu Freightos Baltic Index với bài FreightWaves nên không tính là nguồn độc lập với nhau. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "fw",
+          "name": "FreightWaves",
+          "title": "Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush",
+          "url": "https://www.freightwaves.com/news/asia-west-coast-container-rates-higher-on-capacity-squeeze-ahead-of-lunar-new-year-rush",
+          "published": "2026-12-08",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Tiêu đề nói 'higher' nhưng nội dung cho thấy giá xuyên Thái Bình Dương giảm, giá Á–Âu tăng. Con số 6.824 USD/FEU xuất hiện cho cả bờ Tây Mỹ (Freightos) lẫn trung bình Á–Địa Trung Hải (FreightWaves) nên không dùng riêng số này. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "chr",
+          "name": "C.H. Robinson (Edge Report)",
+          "title": "Ocean rates ease as demand moderates (Freight Market Update: December 2026)",
+          "url": "https://www.chrobinson.com/en-sg/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/ocean/",
+          "published": "2026-12-03",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Báo cáo của hãng vận tải/logistics. Trang nói tối đa mớn nước Panama 'đã trở lại 50 feet', trong khi Freightos/FreightWaves nói giảm xuống 49 feet từ 27/12 — hai nguồn mâu thuẫn, không dùng chi tiết này. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "fx",
+          "name": "Flexport (Global Logistics Update)",
+          "title": "USTR Proposes Section 301 Excess Capacity Tariffs on 14 Economies With Comments Due January 5; TPEB Spot Rates Fall for 8 Straight Weeks",
+          "url": "https://www.flexport.com/global-logistics-update/ustr-proposes-section-301-excess-capacity-tariffs-on-14-economies-with-comments-due-january-5/",
+          "published": "2026-12-03",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Bản tin của hãng giao nhận; mức thuế là dự thảo, chưa có hiệu lực. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261212-t3-thue-section-301-du-thao-viet-nam-35",
+      "title": "Mỹ: dự thảo thuế Section 301 'công suất dư' với 14 nền kinh tế, mức trần dự thảo 35% cho Việt Nam; hạn góp ý 5/1/2027, điều trần từ 25/1/2027",
+      "summary": "USTR kết luận ngày 25/11 rằng cách 14 nền kinh tế xử lý công suất sản xuất cần hành động theo Section 301 và đưa kèm mức thuế dự thảo; chưa có mức nào có hiệu lực. Flexport và AJOT cùng nhắc dải 15–35%.",
+      "why_it_matters": "Đơn hàng đi Mỹ ký trước tháng 1 chưa biết mức thuế cuối cùng; điều khoản ai chịu thuế phát sinh trở thành điểm cần thương lượng. Đây là dự thảo, kết quả cuối chưa biết.",
+      "tags": [
+        "Section 301",
+        "thuế quan",
+        "xuất khẩu Mỹ",
+        "Việt Nam",
+        "dự thảo"
+      ],
+      "regions": [
+        "US",
+        "VN",
+        "CN",
+        "EU",
+        "KR",
+        "JP",
+        "IN"
+      ],
+      "key_facts": [
+        {
+          "text": "USTR kết luận ngày 25/11/2026 rằng cách xử lý công suất sản xuất của 14 nền kinh tế cần hành động Section 301; hạn góp ý bằng văn bản và đề nghị điều trần là 5/1/2027, điều trần bắt đầu 25/1/2027. Mức trần dự thảo: Việt Nam 35%, Ấn Độ 25%, Trung Quốc và Singapore 20%, Bangladesh/Campuchia/Indonesia/Malaysia/Thái Lan 18%, EU/Nhật/Hàn Quốc/Thụy Sĩ/Đài Loan 15%. Chưa có mức nào có hiệu lực.",
+          "source_ids": [
+            "fx"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số liệu theo bài Flexport; AJOT (2/12) chỉ nêu dải 15%–35% cho 14 nền kinh tế, không liệt kê từng nước."
+        },
+        {
+          "text": "Bài AJOT (TFX Update, 2/12/2026) cũng nêu đề xuất thuế Section 301 'công suất dư' ở mức 15%–35% trên 14 nền kinh tế và khả năng hãng tàu hủy chuyến tháng 1 khi nhu cầu giảm sau Tết.",
+          "source_ids": [
+            "tfx"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fx",
+          "name": "Flexport (Global Logistics Update)",
+          "title": "USTR Proposes Section 301 Excess Capacity Tariffs on 14 Economies With Comments Due January 5; TPEB Spot Rates Fall for 8 Straight Weeks",
+          "url": "https://www.flexport.com/global-logistics-update/ustr-proposes-section-301-excess-capacity-tariffs-on-14-economies-with-comments-due-january-5/",
+          "published": "2026-12-03",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Bản tin của hãng giao nhận; mức thuế là dự thảo, chưa có hiệu lực. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "tfx",
+          "name": "AJOT (TFX Update)",
+          "title": "China to US ocean rates ease as carriers eye late-December increases – TFX Update week November 30, 2026",
+          "url": "https://www.ajot.com/news/china-to-us-ocean-rates-ease-as-carriers-eye-late-december-increases-tfx-update-week-november-30-2026",
+          "published": "2026-12-02",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Dự báo GRI từ khoảng tuần thứ ba của tháng 12 là nhận định của Freight Right, không phải số liệu đã xảy ra. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261212-t4-trung-tam-du-lieu-ai-von-va-thi-cong",
+      "title": "Trung tâm dữ liệu AI: Nscale tạm dừng thi công ở West Virginia vì chậm tài chính, Sea Limited cam kết S$1,2 tỷ cho trung tâm 40 MW ở Singapore, Samsung mua hãng làm mát Modexus 14,5 tỷ USD",
+      "summary": "Các bản tin tổng hợp ngày 10–11/12 ghi ba dữ kiện về hạ tầng AI: một dự án lớn ở Mỹ tạm dừng thi công vì tài chính chưa xong, một dự án ở Singapore công bố cam kết vốn dài hạn, và một thương vụ mua nhà cung cấp làm mát. Tất cả đọc qua trang tổng hợp, chưa mở bài gốc.",
+      "why_it_matters": "Với người làm mua sắm công trình, trung tâm dữ liệu là nhóm dự án kéo cầu về điện, làm mát và thiết bị; tiến độ vốn trễ có thể kéo lùi đơn hàng vật tư. Đây là suy luận, chưa có số liệu về Việt Nam.",
+      "tags": [
+        "trung tâm dữ liệu",
+        "tài chính dự án",
+        "làm mát",
+        "Nscale",
+        "Singapore"
+      ],
+      "regions": [
+        "US",
+        "SEA",
+        "KR"
+      ],
+      "key_facts": [
+        {
+          "text": "Nscale tạm dừng thi công Monarch Compute Campus ở West Virginia vì chưa chốt đủ vốn; dự kiến thi công lại sau khi tài chính chốt, công ty kỳ vọng vào Q1/2027. Một trang tổng hợp khác nói Anthropic đã cam kết 45 tỷ USD thuê năng lực tính toán từ cơ sở này.",
+          "source_ids": [
+            "cdw",
+            "dis"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Hai trang tổng hợp cùng dựa tin Reuters (ngày 9 hoặc 10/12 tùy trang) nên không độc lập; chưa mở bài gốc."
+        },
+        {
+          "text": "Sea Limited cam kết S$1,2 tỷ (khoảng 929 triệu USD) trong một thập kỷ cho trung tâm dữ liệu 40 MW ở Singapore; khởi công đầu 2027, vận hành 2029.",
+          "source_ids": [
+            "cdw"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Theo The CODEW dẫn Reuters 10/12; chưa mở bài gốc."
+        },
+        {
+          "text": "Samsung sẽ mua hãng làm mát trung tâm dữ liệu Modexus Solutions với giá 14,5 tỷ USD, thương vụ nước ngoài lớn nhất của một công ty Hàn Quốc, dự kiến hoàn tất giữa 2027.",
+          "source_ids": [
+            "cdw"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Theo The CODEW dẫn AP 9/12; chưa mở bài gốc."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdw",
+          "name": "The CODEW (trang tổng hợp)",
+          "title": "Daily Tech Briefing: December 11, 2026",
+          "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-11.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "đọc trang tổng hợp (bản lưu)",
+          "note": "Trang tổng hợp (bản lưu) đọc qua WebFetch của tác vụ con; chưa mở bài gốc mà trang này dẫn, nên số liệu chỉ ở mức 'theo trang tổng hợp'. Trang dẫn Reuters, AP, Axios làm nguồn gốc."
+        },
+        {
+          "id": "dis",
+          "name": "Distill Intelligence (trang tổng hợp)",
+          "title": "AI Leaders Weekly Briefing – December 11, 2026",
+          "url": "https://www.distillintelligence.com/briefings/ai-leaders-2026-12-11",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "đọc trang tổng hợp (bản lưu)",
+          "note": "Trang tổng hợp (bản lưu) đọc qua WebFetch của tác vụ con; chưa mở bài gốc mà trang này dẫn, nên số liệu chỉ ở mức 'theo trang tổng hợp'."
+        }
+      ]
+    },
+    {
+      "id": "20261212-t5-ai-nen-tang-claude-duet-gemini-transcribe-openai-go-bo-model",
+      "title": "AI nền tảng 10–11/12: Anthropic mở rộng Claude Duet, Google ra Gemini Transcribe, OpenAI gỡ sáu bản model khỏi API; DeepSeek cân nhắc IPO định giá khoảng 250 tỷ USD",
+      "summary": "Các trang tổng hợp ngày 11/12 nhắc nhiều sự kiện cùng lúc: Claude Duet bỏ danh sách chờ ở hơn 150 quốc gia; Google ra mô hình chuyển giọng nói thành chữ bản theo lô và bản trực tiếp; OpenAI gỡ sáu bản model khỏi API ngày 11/12; Reuters (qua trang tổng hợp) nói DeepSeek cân nhắc IPO.",
+      "why_it_matters": "Công cụ AI đổi nhanh và có ngày ngừng hỗ trợ: đội mua sắm chọn phần mềm cần hỏi vòng đời model và ngày gỡ bản trước khi gắn vào quy trình. Đây là phân tích của tôi.",
+      "tags": [
+        "Claude Duet",
+        "Gemini Transcribe",
+        "OpenAI",
+        "DeepSeek",
+        "vòng đời model"
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "EU"
+      ],
+      "key_facts": [
+        {
+          "text": "Anthropic bỏ danh sách chờ của Claude Duet (10/12), ra ở hơn 150 quốc gia cho gói Pro, Max, Ultra và Team theo AI Weekly; EEA, Anh và Thụy Sĩ chưa có. Các trang khác liệt kê gói hơi khác nhau.",
+          "source_ids": [
+            "aiw",
+            "agi"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Nhiều trang tổng hợp dẫn cùng thông báo của Anthropic nên không độc lập; danh sách gói khác nhau giữa các trang."
+        },
+        {
+          "text": "Google ra Gemini Transcribe 1 (theo lô) và Gemini Transcribe Live 1 (trực tiếp) ngày 10/12; AI Weekly nêu 93 ngôn ngữ, ghi âm tới 8 giờ, tối đa 8 người nói với đoạn dưới 15 phút, 1.000 thuật ngữ tùy chỉnh.",
+          "source_ids": [
+            "aiw",
+            "mks"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Tỷ lệ lỗi từ các trang nêu khác nhau (2,2%, 2,58%, 6,1%) và chưa thấy danh sách ngôn ngữ cụ thể (chưa rõ tiếng Việt có trong 93 ngôn ngữ không) nên các số này để 'chưa xác minh'."
+        },
+        {
+          "text": "OpenAI gỡ sáu bản model khỏi API ngày 11/12 gồm họ GPT-5 và hai biến thể o3; các bí danh bị gỡ cùng; hạn chót tinh chỉnh model theo sau bốn ngày.",
+          "source_ids": [
+            "atr"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Chỉ một trang tổng hợp nêu; chưa mở bài gốc."
+        },
+        {
+          "text": "Reuters (qua Distill, 10/12) nói DeepSeek cân nhắc IPO với định giá khoảng 250 tỷ USD và nộp hồ sơ vào đầu tháng 2; một trang khác nói niêm yết ở Thượng Hải năm sau.",
+          "source_ids": [
+            "dis"
+          ],
+          "verification": "chưa xác minh",
+          "note": "Tin dựa trên 'những người nắm thông tin' theo Reuters qua trang tổng hợp; chưa có xác nhận từ công ty."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aiw",
+          "name": "AI Weekly (trang tổng hợp)",
+          "title": "AI news for Friday, December 11, 2026",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "đọc trang tổng hợp (bản lưu)",
+          "note": "Trang tổng hợp (bản lưu) đọc qua WebFetch của tác vụ con; chưa mở bài gốc mà trang này dẫn, nên số liệu chỉ ở mức 'theo trang tổng hợp'."
+        },
+        {
+          "id": "mks",
+          "name": "Mike's AI Lab (trang tổng hợp)",
+          "title": "General AI News - December 11, 2026",
+          "url": "https://library.mikesailab.com/news/ai-news/ai-news/december-2026/2026-12-11/",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "đọc trang tổng hợp (bản lưu)",
+          "note": "Trang tổng hợp (bản lưu) đọc qua WebFetch của tác vụ con; chưa mở bài gốc mà trang này dẫn, nên số liệu chỉ ở mức 'theo trang tổng hợp'. Trang dẫn The Decoder/The Verge làm nguồn gốc."
+        },
+        {
+          "id": "atr",
+          "name": "AI Tools Recap (trang tổng hợp)",
+          "title": "AI News, 11 December 2026: Agents, Shutdowns, Speech",
+          "url": "https://aitoolsrecap.com/Blog/ai-news-december-11-2026",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "đọc trang tổng hợp (bản lưu)",
+          "note": "Trang tổng hợp (bản lưu) đọc qua WebFetch của tác vụ con; chưa mở bài gốc mà trang này dẫn, nên số liệu chỉ ở mức 'theo trang tổng hợp'."
+        },
+        {
+          "id": "dis",
+          "name": "Distill Intelligence (trang tổng hợp)",
+          "title": "AI Leaders Weekly Briefing – December 11, 2026",
+          "url": "https://www.distillintelligence.com/briefings/ai-leaders-2026-12-11",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "đọc trang tổng hợp (bản lưu)",
+          "note": "Trang tổng hợp (bản lưu) đọc qua WebFetch của tác vụ con; chưa mở bài gốc mà trang này dẫn, nên số liệu chỉ ở mức 'theo trang tổng hợp'."
+        },
+        {
+          "id": "agi",
+          "name": "AGI Hunt (trang tổng hợp)",
+          "title": "AGI HUNT · AI News Daily 2026-12-11",
+          "url": "https://agihunt.info/en/daily/2026-12-11",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "đọc một phần trang tổng hợp (bản lưu)",
+          "note": "Trang tổng hợp (bản lưu) đọc qua WebFetch của tác vụ con; chưa mở bài gốc mà trang này dẫn, nên số liệu chỉ ở mức 'theo trang tổng hợp'. Chỉ đọc khoảng 39.900 trên ~308.300 ký tự nguyên văn, phần còn lại là bản tóm tắt do công cụ trích xuất."
+        }
+      ]
+    },
+    {
+      "id": "20261212-t6-vn-gia-chao-ban-can-ho-loi-tphcm-va-ke-hoach-thau",
+      "title": "Việt Nam: giá chào bán căn hộ lõi TP.HCM giảm trên báo cáo nhưng đơn vị tư vấn nói chưa kết luận xu hướng; 2.533 kế hoạch lựa chọn nhà thầu đăng ngày 7/12",
+      "summary": "Cushman & Wakefield Vietnam (qua CafeF 9/12) nêu giá chào bán căn hộ lõi TP.HCM quý 3/2026 khoảng 102 triệu đồng/m², giảm 39% so với quý trước và 26% so với cùng kỳ, nhưng cho rằng phần lớn do cơ cấu nguồn cung thay đổi. Báo Đấu thầu ghi 2.533 kế hoạch lựa chọn nhà thầu được đăng công khai ngày 7/12.",
+      "why_it_matters": "Con số giá chào bán và con số kế hoạch thầu đều là chỉ báo đầu vào chứ không phải giao dịch hay hợp đồng đã trao; đọc kèm điều kiện đo lường để tránh kết luận sớm. Đây là phân tích của tôi.",
+      "tags": [
+        "bất động sản",
+        "TP.HCM",
+        "giá chào bán",
+        "kế hoạch lựa chọn nhà thầu",
+        "Báo Đấu thầu"
+      ],
+      "regions": [
+        "VN"
+      ],
+      "key_facts": [
+        {
+          "text": "Theo Cushman & Wakefield Vietnam (MarketBeat Q3/2026, qua CafeF 9/12/2026): giá chào bán trung bình căn hộ khu lõi TP.HCM khoảng 102 triệu đồng/m², giảm 39% so với quý trước và 26% so với cùng kỳ; nhà đất khoảng 163 triệu đồng/m², giảm 49% so với cùng kỳ. Đơn vị tư vấn cho rằng chưa kết luận được xu hướng giảm giá rộng và nêu cơ cấu nguồn cung là nguyên nhân chính; dự báo 6–12 tháng tới giá sơ cấp đi ngang đến giảm 1–3%, thứ cấp giảm 3–8%.",
+          "source_ids": [
+            "cf"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Dự báo là của đơn vị tư vấn, không phải số liệu đã xảy ra."
+        },
+        {
+          "text": "Báo Đấu thầu (đăng 9/12/2026): ngày 7/12/2026 có 2.533 kế hoạch lựa chọn nhà thầu được đăng công khai trên toàn quốc; bài nêu sáu gói lớn với thời gian đấu thầu dự kiến từ Q4/2026 đến Q2/2027.",
+          "source_ids": [
+            "bdt"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Là kế hoạch lựa chọn nhà thầu trên hệ thống, không phải kết quả trúng thầu."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cf",
+          "name": "CafeF (theo Mạnh Đại)",
+          "title": "Giá bất động sản khu vực lõi TP.HCM biến động mạnh",
+          "url": "https://cafef.vn/gia-bat-dong-san-khu-vuc-loi-tphcm-bien-dong-manh-188261209095620165.chn",
+          "published": "2026-12-09",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Dẫn báo cáo MarketBeat Q3/2026 của Cushman & Wakefield Vietnam và phát biểu của HoREA; số liệu giá chào bán, không phải giá giao dịch. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "bdt",
+          "name": "Báo Đấu thầu",
+          "title": "Điểm tin kế hoạch lựa chọn nhà thầu một số gói thầu lớn ngày 7/12/2026",
+          "url": "https://baodauthau.vn/diem-tin-ke-hoach-lua-chon-nha-thau-mot-so-goi-thau-lon-ngay-7122026-post215006.html",
+          "published": "2026-12-09",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Số liệu là kế hoạch lựa chọn nhà thầu đăng trên hệ thống, không phải hợp đồng đã trao. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "id": "20261212-01-bien-ban-hop-cong-truong-giong-noi",
+      "date": "2026-12-12",
+      "title": "“Biên bản họp công trường bằng giọng nói”",
+      "pitch": "Dịch vụ biến file ghi âm cuộc họp giao ban công trường thành biên bản có đầu việc, người phụ trách và hạn xong, để chỉ huy trưởng và nhân viên mua sắm không phải ngồi gõ lại. Người dùng đưa ghi âm, người làm dịch vụ chạy công cụ chuyển giọng nói thành chữ rồi dùng AI tóm tắt và tự rà lại bằng tai; chỉ nhận ghi âm khi mọi người trong cuộc họp đồng ý.",
+      "type": "startup",
+      "category": [
+        "service",
+        "ai",
+        "b2b"
+      ],
+      "tags": [
+        "biên bản họp",
+        "công trường",
+        "chuyển giọng nói thành chữ",
+        "đầu việc",
+        "mua sắm"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Google ra Gemini Transcribe 1 và Gemini Transcribe Live 1 ngày 10/12/2026 (các trang tổng hợp dẫn The Decoder). Chưa có: bằng chứng công cụ nhận tiếng Việt tốt (chưa thấy danh sách ngôn ngữ), tỷ lệ lỗi do các trang nêu khác nhau, chưa khảo sát đối thủ làm biên bản họp ở Việt Nam, chưa có người trả tiền. Phần áp dụng cho công trường Việt Nam là giả thuyết.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261212-01-bien-ban-hop-cong-truong-giong-noi.webp",
+      "image_alt": "Micro bên trái, sóng âm ở giữa và tờ biên bản có các dòng đầu việc bên phải, kèm mũ bảo hộ cam",
+      "regions": [
+        "US",
+        "VN"
+      ],
+      "signal_text": "Mỹ: Google ra Gemini Transcribe 1 (theo lô) và Gemini Transcribe Live 1 (trực tiếp) ngày 10/12/2026; theo AI Weekly: 93 ngôn ngữ, ghi âm tới 8 giờ, tối đa 8 người nói với đoạn dưới 15 phút, 1.000 thuật ngữ tùy chỉnh (trang tổng hợp, chưa mở bài gốc). Chưa có tín hiệu Trung Quốc/Hàn/Nhật cho ý tưởng này nên chấm tín hiệu ở mức trung bình.",
+      "vn_youth_fit": "Giới trẻ làm công trường dùng điện thoại thành thạo và quen AI: 89,1 triệu người dùng internet (87,1% dân số) cuối 2026 (ket-noi) và 81% người dùng Việt tương tác với công cụ AI hằng ngày theo e-Conomy SEA 2025 (ai). Chưa có dữ kiện riêng về ghi âm họp công trường nên không chấm cao.",
+      "vn_fit_refs": [
+        "ket-noi",
+        "ai"
+      ],
+      "key_facts": [
+        {
+          "text": "Google ra Gemini Transcribe 1 và Gemini Transcribe Live 1 ngày 10/12/2026; AI Weekly nêu 93 ngôn ngữ, ghi âm tới 8 giờ, tối đa 8 người nói cho đoạn dưới 15 phút và 1.000 thuật ngữ tùy chỉnh.",
+          "source_ids": [
+            "aiw",
+            "mks"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Các trang tổng hợp dẫn cùng một thông báo gốc, không độc lập; chưa mở bài gốc."
+        },
+        {
+          "text": "Tỷ lệ lỗi từ do các trang nêu không thống nhất (2,2% theo một trang, 2,58% theo trang khác cho bản trực tiếp, 6,1% theo trang thứ ba) và chưa thấy trang nào xác nhận tiếng Việt nằm trong danh sách 93 ngôn ngữ.",
+          "source_ids": [
+            "aiw",
+            "mks",
+            "agi"
+          ],
+          "verification": "chưa xác minh",
+          "note": "Mâu thuẫn giữa các trang tổng hợp; để 'chưa xác minh' và cần thử trực tiếp bằng ghi âm tiếng Việt."
+        }
+      ],
+      "sources": [
+        {
+          "id": "aiw",
+          "name": "AI Weekly (trang tổng hợp)",
+          "title": "AI news for Friday, December 11, 2026",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "đọc trang tổng hợp (bản lưu)",
+          "note": "Trang tổng hợp (bản lưu) đọc qua WebFetch của tác vụ con; chưa mở bài gốc mà trang này dẫn, nên số liệu chỉ ở mức 'theo trang tổng hợp'."
+        },
+        {
+          "id": "mks",
+          "name": "Mike's AI Lab (trang tổng hợp)",
+          "title": "General AI News - December 11, 2026",
+          "url": "https://library.mikesailab.com/news/ai-news/ai-news/december-2026/2026-12-11/",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "đọc trang tổng hợp (bản lưu)",
+          "note": "Trang tổng hợp (bản lưu) đọc qua WebFetch của tác vụ con; chưa mở bài gốc mà trang này dẫn, nên số liệu chỉ ở mức 'theo trang tổng hợp'. Trang dẫn The Decoder/The Verge làm nguồn gốc."
+        },
+        {
+          "id": "agi",
+          "name": "AGI Hunt (trang tổng hợp)",
+          "title": "AGI HUNT · AI News Daily 2026-12-11",
+          "url": "https://agihunt.info/en/daily/2026-12-11",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "đọc một phần trang tổng hợp (bản lưu)",
+          "note": "Trang tổng hợp (bản lưu) đọc qua WebFetch của tác vụ con; chưa mở bài gốc mà trang này dẫn, nên số liệu chỉ ở mức 'theo trang tổng hợp'. Chỉ đọc khoảng 39.900 trên ~308.300 ký tự nguyên văn, phần còn lại là bản tóm tắt do công cụ trích xuất."
+        }
+      ],
+      "localize_vn": "Giả thuyết: một số nhóm thầu phụ và ban chỉ huy công trường vẫn ghi biên bản họp bằng tay hoặc nhắn Zalo rời rạc; dịch vụ nhận ghi âm, trả biên bản có đầu việc. Cần thử công cụ chuyển giọng nói với ghi âm tiếng Việt ồn ở công trường trước khi hứa chất lượng, và xin sự đồng ý ghi âm của người tham dự (quy định về dữ liệu cá nhân cần xác minh).",
+      "first_steps": [
+        "Ngày 1: xin 3 chỉ huy trưởng hoặc nhân viên mua sắm cho nghe một đoạn ghi âm giao ban của họ (có sự đồng ý) và hỏi hiện họ ghi biên bản thế nào.",
+        "Ngày 2: thử chuyển giọng nói thành chữ bằng Gemini trên 3 đoạn ghi âm tiếng Việt khác nhau (phòng yên tĩnh, công trường ồn, nhiều người nói); ghi số lỗi tự đếm.",
+        "Ngày 3: viết khung biên bản (đầu việc, người phụ trách, hạn, vật tư cần mua) và để Claude điền thử từ bản chữ.",
+        "Ngày 4: gửi 3 biên bản thử cho người cung cấp ghi âm, hỏi chỗ nào sai hoặc thiếu.",
+        "Ngày 5: chỉnh khung, thêm danh sách thuật ngữ công trường (tên vật tư, hạng mục).",
+        "Ngày 6: chạy thử với 2 buổi họp thật khác nhau và đo thời gian biên bản được duyệt xong.",
+        "Ngày 7: tổng kết số người muốn dùng tiếp, số người sẵn sàng trả, quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 2,
+        "usd_min": 0,
+        "usd_max": 77,
+        "note": "Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 2 triệu đồng cho gói công cụ và in mẫu biên bản; chưa gồm chi phí tư vấn pháp lý về dữ liệu ghi âm."
+      },
+      "risks": [
+        "Chất lượng nhận dạng tiếng Việt ồn ở công trường chưa được kiểm chứng; biên bản sai có thể gây tranh chấp.",
+        "Ghi âm người khác cần sự đồng ý; quy định về dữ liệu cá nhân cần xác minh.",
+        "Công ty lớn có thể đã có quy trình hoặc phần mềm riêng, ít người trả tiền cho dịch vụ nhỏ.",
+        "Công cụ của Google có hạn chế khả dụng ở Việt Nam trong tools.json; cần kiểm lại trước khi dùng.",
+        "Tỷ lệ lỗi các trang tổng hợp nêu khác nhau, chưa có số đo của riêng mình."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 6,
+        "novelty": 5,
+        "lowcap": 9,
+        "signal": 5,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "thấp–trung bình",
+        "wow": "Một buổi họp giao ban thành biên bản có đầu việc trong cùng ngày, và một bảng đo xem công cụ nghe tiếng Việt ồn tốt đến đâu trước khi bán.",
+        "tools": [
+          {
+            "tool_id": "gemini",
+            "role": "Chuyển file ghi âm giao ban thành bản chữ có phân biệt người nói.",
+            "why": "Gemini Transcribe là công cụ vừa ra mà ý tưởng dựa vào; cần thử với tiếng Việt.",
+            "alt_ids": [
+              "claude",
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "claude",
+            "role": "Viết biên bản có đầu việc, người phụ trách, hạn và danh mục vật tư cần mua từ bản chữ.",
+            "why": "Làm tốt văn bản có cấu trúc; mọi dòng phải được người rà.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Trình bày mẫu biên bản một trang để in hoặc gửi.",
+            "why": "Mẫu A4 dễ chỉnh theo logo từng công ty.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận ghi âm và gửi lại biên bản cho nhóm công trường.",
+            "why": "Kênh người làm công trường dùng hằng ngày (mxh-top).",
+            "alt_ids": []
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "gemini"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "gemini",
+            "canva",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Biên bản họp công trường bằng giọng nói” — Dịch vụ biến file ghi âm cuộc họp giao ban công trường thành biên bản có đầu việc, người phụ trách và hạn xong, để chỉ huy trưởng và nhân viên mua sắm không phải ngồi gõ lại\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Biên bản họp công trường bằng giọng nói”\nMô tả: Dịch vụ biến file ghi âm cuộc họp giao ban công trường thành biên bản có đầu việc, người phụ trách và hạn xong, để chỉ huy trưởng và nhân viên mua sắm không phải ngồi gõ lại. Người dùng đưa ghi âm, người làm dịch vụ chạy công cụ chuyển giọng nói thành chữ rồi dùng AI tóm tắt và tự rà lại bằng tai; chỉ nhận ghi âm khi mọi người trong cuộc họp đồng ý.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nMỹ: Google ra Gemini Transcribe 1 (theo lô) và Gemini Transcribe Live 1 (trực tiếp) ngày 10/12/2026; theo AI Weekly: 93 ngôn ngữ, ghi âm tới 8 giờ, tối đa 8 người nói với đoạn dưới 15 phút, 1.000 thuật ngữ tùy chỉnh (trang tổng hợp, chưa mở bài gốc). Chưa có tín hiệu Trung Quốc/Hàn/Nhật cho ý tưởng này nên chấm tín hiệu ở mức trung bình.\n\nCác dữ kiện đã ghi nguồn:\n- Google ra Gemini Transcribe 1 và Gemini Transcribe Live 1 ngày 10/12/2026; AI Weekly nêu 93 ngôn ngữ, ghi âm tới 8 giờ, tối đa 8 người nói cho đoạn dưới 15 phút và 1.000 thuật ngữ tùy chỉnh. [1 nguồn gốc]\n- Tỷ lệ lỗi từ do các trang nêu không thống nhất (2,2% theo một trang, 2,58% theo trang khác cho bản trực tiếp, 6,1% theo trang thứ ba) và chưa thấy trang nào xác nhận tiếng Việt nằm trong danh sách 93 ngôn ngữ. [chưa xác minh]\n\nLưu ý trung thực: Có nguồn: Google ra Gemini Transcribe 1 và Gemini Transcribe Live 1 ngày 10/12/2026 (các trang tổng hợp dẫn The Decoder). Chưa có: bằng chứng công cụ nhận tiếng Việt tốt (chưa thấy danh sách ngôn ngữ), tỷ lệ lỗi do các trang nêu khác nhau, chưa khảo sát đối thủ làm biên bản họp ở Việt Nam, chưa có người trả tiền. Phần áp dụng cho công trường Việt Nam là giả thuyết.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nGiới trẻ làm công trường dùng điện thoại thành thạo và quen AI: 89,1 triệu người dùng internet (87,1% dân số) cuối 2026 (ket-noi) và 81% người dùng Việt tương tác với công cụ AI hằng ngày theo e-Conomy SEA 2025 (ai). Chưa có dữ kiện riêng về ghi âm họp công trường nên không chấm cao.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: một số nhóm thầu phụ và ban chỉ huy công trường vẫn ghi biên bản họp bằng tay hoặc nhắn Zalo rời rạc; dịch vụ nhận ghi âm, trả biên bản có đầu việc. Cần thử công cụ chuyển giọng nói với ghi âm tiếng Việt ồn ở công trường trước khi hứa chất lượng, và xin sự đồng ý ghi âm của người tham dự (quy định về dữ liệu cá nhân cần xác minh).\n\n## 4. Ràng buộc\n- Vốn: 0–2 triệu đồng (khoảng 0–77 USD). Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 2 triệu đồng cho gói công cụ và in mẫu biên bản; chưa gồm chi phí tư vấn pháp lý về dữ liệu ghi âm.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Gemini (Google): Chuyển file ghi âm giao ban thành bản chữ có phân biệt người nói.\n  - Claude (Anthropic): Viết biên bản có đầu việc, người phụ trách, hạn và danh mục vật tư cần mua từ bản chữ.\n  - Canva: Trình bày mẫu biên bản một trang để in hoặc gửi.\n  - Zalo Official Account (OA): Nhận ghi âm và gửi lại biên bản cho nhóm công trường.\n- Rủi ro đã biết:\n  - Chất lượng nhận dạng tiếng Việt ồn ở công trường chưa được kiểm chứng; biên bản sai có thể gây tranh chấp.\n  - Ghi âm người khác cần sự đồng ý; quy định về dữ liệu cá nhân cần xác minh.\n  - Công ty lớn có thể đã có quy trình hoặc phần mềm riêng, ít người trả tiền cho dịch vụ nhỏ.\n  - Công cụ của Google có hạn chế khả dụng ở Việt Nam trong tools.json; cần kiểm lại trước khi dùng.\n  - Tỷ lệ lỗi các trang tổng hợp nêu khác nhau, chưa có số đo của riêng mình.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: xin 3 chỉ huy trưởng hoặc nhân viên mua sắm cho nghe một đoạn ghi âm giao ban của họ (có sự đồng ý) và hỏi hiện họ ghi biên bản thế nào.\n- Ngày 2: thử chuyển giọng nói thành chữ bằng Gemini trên 3 đoạn ghi âm tiếng Việt khác nhau (phòng yên tĩnh, công trường ồn, nhiều người nói); ghi số lỗi tự đếm.\n- Ngày 3: viết khung biên bản (đầu việc, người phụ trách, hạn, vật tư cần mua) và để Claude điền thử từ bản chữ.\n- Ngày 4: gửi 3 biên bản thử cho người cung cấp ghi âm, hỏi chỗ nào sai hoặc thiếu.\n- Ngày 5: chỉnh khung, thêm danh sách thuật ngữ công trường (tên vật tư, hạng mục).\n- Ngày 6: chạy thử với 2 buổi họp thật khác nhau và đo thời gian biên bản được duyệt xong.\n- Ngày 7: tổng kết số người muốn dùng tiếp, số người sẵn sàng trả, quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nBa biên bản mẫu có đầu việc, người phụ trách, hạn và vật tư cần mua (đánh dấu [cần xác minh] chỗ nghe không rõ); bảng đo lỗi nhận dạng cho ba loại ghi âm; mẫu xin sự đồng ý ghi âm; tin nhắn gửi 3 người thử; bảng đo kết quả và ngưỡng đi tiếp/điều chỉnh/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.\n",
+      "total_score": 6.22,
+      "rank": 1
+    },
+    {
+      "id": "20261212-06-giai-ma-gia-chao-ban-can-ho",
+      "date": "2026-12-12",
+      "title": "“Giải mã giá chào bán căn hộ”",
+      "pitch": "Bản tin ngắn và video 60 giây giúp người mua nhà lần đầu đọc đúng các con số giá chào bán trên báo cáo thị trường: giá chào bán khác giá giao dịch, nguồn cung đổi cơ cấu làm giá trung bình lệch, và câu hỏi nên hỏi chủ đầu tư trước khi đặt cọc. Chỉ giải thích số liệu đã công bố, không khuyên mua hay bán.",
+      "type": "startup",
+      "category": [
+        "content",
+        "service"
+      ],
+      "tags": [
+        "giá chào bán",
+        "căn hộ",
+        "TP.HCM",
+        "báo cáo thị trường",
+        "người mua nhà lần đầu"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: CafeF (9/12/2026) dẫn Cushman & Wakefield Vietnam: giá chào bán căn hộ lõi TP.HCM khoảng 102 triệu đồng/m², giảm 39% so với quý trước và 26% so với cùng kỳ, nhưng đơn vị tư vấn nói chưa kết luận được xu hướng giảm giá rộng. Chưa có: tín hiệu quốc tế (ý tưởng chỉ dựa nhu cầu Việt Nam), khảo sát kênh giải thích giá nhà đã có, bằng chứng người xem trả tiền. Không phải tư vấn đầu tư.",
+      "confidence": "thấp",
+      "image": "assets/ideas/20261212-06-giai-ma-gia-chao-ban-can-ho.webp",
+      "image_alt": "Dãy tòa nhà căn hộ với mũi tên cam đi xuống và kính lúp soi đồ thị ở góc phải",
+      "regions": [
+        "VN"
+      ],
+      "signal_text": "Việt Nam: Cushman & Wakefield Vietnam (qua CafeF 9/12/2026): giá chào bán trung bình căn hộ khu lõi TP.HCM khoảng 102 triệu đồng/m², −39% so với quý trước và −26% so với cùng kỳ; nhà đất khoảng 163 triệu đồng/m², −49% so với cùng kỳ; đơn vị tư vấn nêu cơ cấu nguồn cung là nguyên nhân chính và dự báo 6–12 tháng tới giá sơ cấp đi ngang đến giảm 1–3%, thứ cấp giảm 3–8%. HoREA nêu tồn kho 6.349 căn tại TP.HCM. Ý tưởng chỉ dựa nhu cầu trong nước nên chấm tín hiệu quốc tế thấp.",
+      "vn_youth_fit": "Giới trẻ xem nội dung trên mạng xã hội: 99,7 triệu 'danh tính' mạng xã hội, Facebook/Zalo/YouTube là ba nền tảng phổ biến nhất (ket-noi, mxh-top) nên kênh phân phối rõ. Thu nhập bình quân lao động 9 tháng 2026 là 9,1 triệu đồng/tháng (thu-nhap) cho thấy nhiều người trẻ chỉ quan tâm nhà khi giá và lãi vay hợp lý, nhưng chưa có dữ kiện về ý định mua nhà của giới trẻ nên không chấm cao.",
+      "vn_fit_refs": [
+        "ket-noi",
+        "mxh-top",
+        "thu-nhap"
+      ],
+      "key_facts": [
+        {
+          "text": "Cushman & Wakefield Vietnam (MarketBeat Q3/2026, qua CafeF 9/12/2026): giá chào bán trung bình căn hộ khu lõi TP.HCM khoảng 102 triệu đồng/m², giảm 39% so với quý trước và 26% so với cùng kỳ; nhà đất khoảng 163 triệu đồng/m², giảm 49% so với cùng kỳ. Đơn vị tư vấn nói chưa kết luận được xu hướng giảm giá rộng và nêu cơ cấu nguồn cung là nguyên nhân chính.",
+          "source_ids": [
+            "cf"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Là giá chào bán, không phải giá giao dịch; một nguồn."
+        },
+        {
+          "text": "Dự báo của đơn vị tư vấn: 6–12 tháng tới giá sơ cấp đi ngang đến giảm 1–3%, giá thứ cấp giảm 3–8%; chủ tịch HoREA nêu tồn kho TP.HCM 6.349 căn.",
+          "source_ids": [
+            "cf"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Dự báo, không phải số đã xảy ra."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cf",
+          "name": "CafeF (theo Mạnh Đại)",
+          "title": "Giá bất động sản khu vực lõi TP.HCM biến động mạnh",
+          "url": "https://cafef.vn/gia-bat-dong-san-khu-vuc-loi-tphcm-bien-dong-manh-188261209095620165.chn",
+          "published": "2026-12-09",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Dẫn báo cáo MarketBeat Q3/2026 của Cushman & Wakefield Vietnam và phát biểu của HoREA; số liệu giá chào bán, không phải giá giao dịch. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người mua nhà lần đầu thiếu một bản giải thích ngắn, có ví dụ, về cách đọc số liệu giá chào bán; cần khảo sát các kênh tài chính–bất động sản đã làm việc này và tránh bất kỳ lời khuyên mua bán nào. Các quy định về quảng cáo bất động sản cần xác minh.",
+      "first_steps": [
+        "Ngày 1: hỏi 5 người trẻ đang tìm mua căn hộ họ hiểu 'giá chào bán' thế nào và đọc báo cáo ở đâu.",
+        "Ngày 2: lấy một báo cáo đã công bố và liệt kê 5 con số hay bị hiểu nhầm.",
+        "Ngày 3: viết bản giải thích 1 trang bằng Claude, có ví dụ số rõ ràng và ghi nguồn.",
+        "Ngày 4: quay thử một video 60 giây bằng CapCut từ bản giải thích.",
+        "Ngày 5: đăng bản tin lên Zalo OA và video lên một kênh, ghi số lượt xem và số người hỏi thêm.",
+        "Ngày 6: trả lời câu hỏi của người xem, ghi câu hỏi lặp lại.",
+        "Ngày 7: tổng kết số người muốn bản tin tiếp theo và số người sẵn sàng trả cho bản tư vấn; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 3,
+        "usd_min": 0,
+        "usd_max": 115,
+        "note": "Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 3 triệu đồng cho dựng video và kênh gửi trong tuần thử."
+      },
+      "risks": [
+        "Nội dung có thể bị hiểu là tư vấn đầu tư; phải nói rõ chỉ giải thích số liệu.",
+        "Số liệu giá chào bán không phải giá giao dịch.",
+        "Nhiều kênh đã giải thích thị trường bất động sản; khó khác biệt.",
+        "Doanh thu khó thu trực tiếp từ nội dung miễn phí.",
+        "Quy định quảng cáo bất động sản cần xác minh."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 7,
+        "novelty": 4,
+        "lowcap": 9,
+        "signal": 3,
+        "vnfit": 6
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "thấp",
+        "wow": "Một bản giải thích 1 trang và một video 60 giây giúp người mua nhà lần đầu đọc đúng con số — mà không khuyên họ mua hay bán.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Viết bản giải thích số liệu và kịch bản video ngắn từ báo cáo đã công bố.",
+            "why": "Làm tốt giải thích có ví dụ; không thêm số ngoài nguồn.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Dựng video 60 giây từ kịch bản.",
+            "why": "Quen thuộc với người làm nội dung ngắn.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm hình minh họa và bản tin 1 trang.",
+            "why": "Mẫu dễ chỉnh.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi bản tin và nhận câu hỏi.",
+            "why": "Kênh người trẻ Việt dùng hằng ngày.",
+            "alt_ids": []
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "capcut",
+            "canva",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Giải mã giá chào bán căn hộ” — Bản tin ngắn và video 60 giây giúp người mua nhà lần đầu đọc đúng các con số giá chào bán trên báo cáo thị trường: giá chào bán khác giá giao dịch, nguồn cung đổi cơ cấu làm giá trung bình lệch, và câu hỏi nên hỏi chủ đầu tư trước khi đặt cọc\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Giải mã giá chào bán căn hộ”\nMô tả: Bản tin ngắn và video 60 giây giúp người mua nhà lần đầu đọc đúng các con số giá chào bán trên báo cáo thị trường: giá chào bán khác giá giao dịch, nguồn cung đổi cơ cấu làm giá trung bình lệch, và câu hỏi nên hỏi chủ đầu tư trước khi đặt cọc. Chỉ giải thích số liệu đã công bố, không khuyên mua hay bán.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nViệt Nam: Cushman & Wakefield Vietnam (qua CafeF 9/12/2026): giá chào bán trung bình căn hộ khu lõi TP.HCM khoảng 102 triệu đồng/m², −39% so với quý trước và −26% so với cùng kỳ; nhà đất khoảng 163 triệu đồng/m², −49% so với cùng kỳ; đơn vị tư vấn nêu cơ cấu nguồn cung là nguyên nhân chính và dự báo 6–12 tháng tới giá sơ cấp đi ngang đến giảm 1–3%, thứ cấp giảm 3–8%. HoREA nêu tồn kho 6.349 căn tại TP.HCM. Ý tưởng chỉ dựa nhu cầu trong nước nên chấm tín hiệu quốc tế thấp.\n\nCác dữ kiện đã ghi nguồn:\n- Cushman & Wakefield Vietnam (MarketBeat Q3/2026, qua CafeF 9/12/2026): giá chào bán trung bình căn hộ khu lõi TP.HCM khoảng 102 triệu đồng/m², giảm 39% so với quý trước và 26% so với cùng kỳ; nhà đất khoảng 163 triệu đồng/m², giảm 49% so với cùng kỳ. Đơn vị tư vấn nói chưa kết luận được xu hướng giảm giá rộng và nêu cơ cấu nguồn cung là nguyên nhân chính. [1 nguồn gốc]\n- Dự báo của đơn vị tư vấn: 6–12 tháng tới giá sơ cấp đi ngang đến giảm 1–3%, giá thứ cấp giảm 3–8%; chủ tịch HoREA nêu tồn kho TP.HCM 6.349 căn. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: CafeF (9/12/2026) dẫn Cushman & Wakefield Vietnam: giá chào bán căn hộ lõi TP.HCM khoảng 102 triệu đồng/m², giảm 39% so với quý trước và 26% so với cùng kỳ, nhưng đơn vị tư vấn nói chưa kết luận được xu hướng giảm giá rộng. Chưa có: tín hiệu quốc tế (ý tưởng chỉ dựa nhu cầu Việt Nam), khảo sát kênh giải thích giá nhà đã có, bằng chứng người xem trả tiền. Không phải tư vấn đầu tư.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nGiới trẻ xem nội dung trên mạng xã hội: 99,7 triệu 'danh tính' mạng xã hội, Facebook/Zalo/YouTube là ba nền tảng phổ biến nhất (ket-noi, mxh-top) nên kênh phân phối rõ. Thu nhập bình quân lao động 9 tháng 2026 là 9,1 triệu đồng/tháng (thu-nhap) cho thấy nhiều người trẻ chỉ quan tâm nhà khi giá và lãi vay hợp lý, nhưng chưa có dữ kiện về ý định mua nhà của giới trẻ nên không chấm cao.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người mua nhà lần đầu thiếu một bản giải thích ngắn, có ví dụ, về cách đọc số liệu giá chào bán; cần khảo sát các kênh tài chính–bất động sản đã làm việc này và tránh bất kỳ lời khuyên mua bán nào. Các quy định về quảng cáo bất động sản cần xác minh.\n\n## 4. Ràng buộc\n- Vốn: 0–3 triệu đồng (khoảng 0–115 USD). Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 3 triệu đồng cho dựng video và kênh gửi trong tuần thử.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Viết bản giải thích số liệu và kịch bản video ngắn từ báo cáo đã công bố.\n  - CapCut: Dựng video 60 giây từ kịch bản.\n  - Canva: Làm hình minh họa và bản tin 1 trang.\n  - Zalo Official Account (OA): Gửi bản tin và nhận câu hỏi.\n- Rủi ro đã biết:\n  - Nội dung có thể bị hiểu là tư vấn đầu tư; phải nói rõ chỉ giải thích số liệu.\n  - Số liệu giá chào bán không phải giá giao dịch.\n  - Nhiều kênh đã giải thích thị trường bất động sản; khó khác biệt.\n  - Doanh thu khó thu trực tiếp từ nội dung miễn phí.\n  - Quy định quảng cáo bất động sản cần xác minh.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: hỏi 5 người trẻ đang tìm mua căn hộ họ hiểu 'giá chào bán' thế nào và đọc báo cáo ở đâu.\n- Ngày 2: lấy một báo cáo đã công bố và liệt kê 5 con số hay bị hiểu nhầm.\n- Ngày 3: viết bản giải thích 1 trang bằng Claude, có ví dụ số rõ ràng và ghi nguồn.\n- Ngày 4: quay thử một video 60 giây bằng CapCut từ bản giải thích.\n- Ngày 5: đăng bản tin lên Zalo OA và video lên một kênh, ghi số lượt xem và số người hỏi thêm.\n- Ngày 6: trả lời câu hỏi của người xem, ghi câu hỏi lặp lại.\n- Ngày 7: tổng kết số người muốn bản tin tiếp theo và số người sẵn sàng trả cho bản tư vấn; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nBản giải thích 1 trang về 5 con số hay bị hiểu nhầm (chỉ dùng số liệu đã ghi nguồn); kịch bản video 60 giây; bản tin mẫu cho Zalo OA; bảng đo lượt xem, câu hỏi lặp lại, số người sẵn sàng trả; ngưỡng đi tiếp/điều chỉnh/dừng; câu nhắc 'không phải tư vấn đầu tư'.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.\n",
+      "from_keywords": [
+        "kw-vn-02"
+      ],
+      "total_score": 6.22,
+      "rank": 2
+    },
+    {
+      "id": "20261212-04-lich-chot-cuoc-truoc-tet-2027",
+      "date": "2026-12-12",
+      "title": "“Lịch chốt cước trước Tết 2027”",
+      "pitch": "Bản tin và bảng lịch hằng tuần cho người nhập vật tư, thiết bị hoặc xuất hàng đi Mỹ, Âu: tóm tắt xu hướng cước theo từng tuyến (đi Mỹ đang hạ, đi Âu đang tăng), mốc Tết Nguyên đán 6/2/2027 và việc cần hỏi forwarder trước khi chốt chỗ. Chỉ đọc số liệu công bố, không dự báo cước.",
+      "type": "startup",
+      "category": [
+        "content",
+        "service",
+        "b2b"
+      ],
+      "tags": [
+        "cước container",
+        "Tết 2027",
+        "đặt chỗ",
+        "forwarder",
+        "nhập khẩu vật tư"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Freightos Baltic Index tuần đến 8/12 (AJOT, FreightWaves), C.H. Robinson 3/12 và Flexport 3/12 về cước xuyên Thái Bình Dương giảm; Tết Nguyên đán bắt đầu 6/2/2027 (C.H. Robinson). Chưa có: báo giá tuyến Việt Nam, bằng chứng người nhập nhỏ trả tiền cho bản tin, khảo sát bản tin cước đã có (nhiều hãng giao nhận đã làm miễn phí). Áp dụng Việt Nam là giả thuyết.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261212-04-lich-chot-cuoc-truoc-tet-2027.webp",
+      "image_alt": "Tàu chở container xếp các thùng nhiều màu, bên phải là tờ lịch có một ô cam đánh dấu mốc",
+      "regions": [
+        "CN",
+        "US",
+        "EU",
+        "VN"
+      ],
+      "signal_text": "Freightos Baltic Index tuần đến 8/12/2026 (AJOT): Á–bờ Tây Mỹ −9% còn 6.824 USD/FEU; Á–bờ Đông Mỹ −6% còn 8.509 USD/FEU; Á–Bắc Âu +16% lên 4.071 USD/FEU; Á–Địa Trung Hải +20% lên 6.663 USD/FEU; Tết còn khoảng 10 tuần (FreightWaves cũng nói Á–Địa Trung Hải tăng hơn 50% từ giữa tháng 11). C.H. Robinson (3/12): nhập khẩu container vào Mỹ tháng 10 kỷ lục 2,674 triệu TEU; Tết bắt đầu 6/2/2027. Flexport (3/12): giá Thượng Hải–Los Angeles −8% trong tuần, tuần giảm thứ tám liên tiếp.",
+      "vn_youth_fit": "Người làm mua sắm trẻ quen xem bảng trên điện thoại và nhắn Zalo (89%, mxh-top; 89,1 triệu người dùng internet, ket-noi); bản tin ngắn trên Zalo OA phù hợp thói quen. Chưa có dữ kiện riêng về giới trẻ làm xuất nhập khẩu.",
+      "vn_fit_refs": [
+        "mxh-top",
+        "ket-noi"
+      ],
+      "key_facts": [
+        {
+          "text": "Tuần đến 8/12/2026 (Freightos Baltic Index): Á–bờ Tây Mỹ −9% còn 6.824 USD/FEU; Á–bờ Đông Mỹ −6% còn 8.509 USD/FEU; Á–Bắc Âu +16% lên 4.071 USD/FEU; Á–Địa Trung Hải +20% lên 6.663 USD/FEU. Tết Nguyên đán còn khoảng 10 tuần.",
+          "source_ids": [
+            "fb"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "FreightWaves dùng cùng chỉ số Freightos nên không tính độc lập."
+        },
+        {
+          "text": "Cước xuyên Thái Bình Dương đang hạ: Thượng Hải–Los Angeles −8% và Thượng Hải–New York −7% trong tuần, tuần giảm thứ tám liên tiếp (Flexport 3/12); cước đi Mỹ và Á–Bắc Âu giảm khi nhu cầu mùa cao điểm chậm lại (C.H. Robinson 3/12).",
+          "source_ids": [
+            "fx",
+            "chr"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Hai tổ chức khác nhau; số liệu không cùng một chỉ số."
+        },
+        {
+          "text": "Tết Nguyên đán bắt đầu 6/2/2027; nhập khẩu container vào Mỹ tháng 10/2026 đạt kỷ lục 2,674 triệu TEU (+16% so với cùng kỳ).",
+          "source_ids": [
+            "chr"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Freight Right (AJOT 2/12) dự kiến khoảng trống chỗ và phụ phí GRI từ khoảng tuần thứ ba của tháng 12, có thể đẩy giá giao ngay quay lại mức cao tháng 11.",
+          "source_ids": [
+            "tfx"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đây là dự báo của một đơn vị, chưa xảy ra."
+        }
+      ],
+      "sources": [
+        {
+          "id": "fb",
+          "name": "AJOT (bản đăng Freightos Weekly Update)",
+          "title": "Freightos Weekly Update - Asia | Europe ocean rates climbing, while transpac cools",
+          "url": "https://www.ajot.com/news/freightos-weekly-update-asia-europe-ocean-rates-climbing-while-transpac-cools",
+          "published": "2026-12-08",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Cùng gốc số liệu Freightos Baltic Index với bài FreightWaves nên không tính là nguồn độc lập với nhau. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "fw",
+          "name": "FreightWaves",
+          "title": "Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush",
+          "url": "https://www.freightwaves.com/news/asia-west-coast-container-rates-higher-on-capacity-squeeze-ahead-of-lunar-new-year-rush",
+          "published": "2026-12-08",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Tiêu đề nói 'higher' nhưng nội dung cho thấy giá xuyên Thái Bình Dương giảm, giá Á–Âu tăng. Con số 6.824 USD/FEU xuất hiện cho cả bờ Tây Mỹ (Freightos) lẫn trung bình Á–Địa Trung Hải (FreightWaves) nên không dùng riêng số này. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "fx",
+          "name": "Flexport (Global Logistics Update)",
+          "title": "USTR Proposes Section 301 Excess Capacity Tariffs on 14 Economies With Comments Due January 5; TPEB Spot Rates Fall for 8 Straight Weeks",
+          "url": "https://www.flexport.com/global-logistics-update/ustr-proposes-section-301-excess-capacity-tariffs-on-14-economies-with-comments-due-january-5/",
+          "published": "2026-12-03",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Bản tin của hãng giao nhận; mức thuế là dự thảo, chưa có hiệu lực. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "chr",
+          "name": "C.H. Robinson (Edge Report)",
+          "title": "Ocean rates ease as demand moderates (Freight Market Update: December 2026)",
+          "url": "https://www.chrobinson.com/en-sg/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/ocean/",
+          "published": "2026-12-03",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Báo cáo của hãng vận tải/logistics. Trang nói tối đa mớn nước Panama 'đã trở lại 50 feet', trong khi Freightos/FreightWaves nói giảm xuống 49 feet từ 27/12 — hai nguồn mâu thuẫn, không dùng chi tiết này. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "tfx",
+          "name": "AJOT (TFX Update)",
+          "title": "China to US ocean rates ease as carriers eye late-December increases – TFX Update week November 30, 2026",
+          "url": "https://www.ajot.com/news/china-to-us-ocean-rates-ease-as-carriers-eye-late-december-increases-tfx-update-week-november-30-2026",
+          "published": "2026-12-02",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Dự báo GRI từ khoảng tuần thứ ba của tháng 12 là nhận định của Freight Right, không phải số liệu đã xảy ra. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người nhập vật tư và xuất hàng nhỏ ở Việt Nam thiếu một bản đọc nhanh, tiếng Việt, theo từng tuyến và mốc Tết; bản tin chỉ chép số liệu có nguồn và nhắc câu hỏi cho forwarder. Cần khảo sát bản tin cước của các hãng giao nhận đã có và xác minh tuyến đi từ Việt Nam vì các chỉ số trên tính từ châu Á nói chung.",
+      "first_steps": [
+        "Ngày 1: hỏi 3 người làm xuất nhập khẩu hoặc mua sắm xem họ theo dõi cước thế nào và cần quyết định gì trước Tết.",
+        "Ngày 2: gom số liệu từ các nguồn đã có, ghi rõ ngày và đơn vị từng con số.",
+        "Ngày 3: viết bản tin số 1 (một trang) và bảng lịch mốc quan trọng bằng Claude, đánh dấu [cần xác minh] chỗ chưa có nguồn.",
+        "Ngày 4: dựng bảng 'câu hỏi cho forwarder trước khi chốt chỗ'.",
+        "Ngày 5: gửi cho 5 người qua Zalo OA, hỏi họ sẽ làm gì khác sau khi đọc.",
+        "Ngày 6: chỉnh theo phản hồi, thêm tuyến họ hay dùng.",
+        "Ngày 7: hỏi có trả tiền không; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 3,
+        "usd_min": 0,
+        "usd_max": 115,
+        "note": "Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 3 triệu đồng cho thiết kế mẫu và kênh gửi trong tuần thử."
+      },
+      "risks": [
+        "Số liệu cước tính từ châu Á nói chung, chưa phải tuyến Việt Nam.",
+        "Cước đổi nhanh; bản tin có thể lỗi thời trong vài ngày.",
+        "Hãng giao nhận đã có bản tin miễn phí; khó thu phí.",
+        "Người đọc có thể hiểu nhầm là dự báo giá.",
+        "Số liệu hai nguồn có chỗ mâu thuẫn (ví dụ Panama), cần ghi rõ."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 6,
+        "novelty": 4,
+        "lowcap": 9,
+        "signal": 7,
+        "vnfit": 4
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "thấp–trung bình",
+        "wow": "Một trang mỗi tuần nói 'tuyến nào đang hạ, tuyến nào đang tăng, mốc nào gần nhất' — và bạn biết ngay có ai thấy nó đáng trả tiền không.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Viết bản tin một trang và bảng câu hỏi cho forwarder từ số liệu có nguồn.",
+            "why": "Tóm tắt và trình bày tốt; không thêm số liệu ngoài nguồn.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Trình bày bản tin và lịch mốc quan trọng một trang.",
+            "why": "Mẫu A4 dễ chỉnh.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi bản tin hằng tuần và nhận câu hỏi.",
+            "why": "Kênh người làm xuất nhập khẩu dùng hằng ngày.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "github_pages",
+            "role": "Đăng bản lưu trữ các số trước.",
+            "why": "Miễn phí, không cần máy chủ.",
+            "alt_ids": [
+              "cloudflare_pages"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa",
+            "github_pages"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Lịch chốt cước trước Tết 2027” — Bản tin và bảng lịch hằng tuần cho người nhập vật tư, thiết bị hoặc xuất hàng đi Mỹ, Âu: tóm tắt xu hướng cước theo từng tuyến (đi Mỹ đang hạ, đi Âu đang tăng), mốc Tết Nguyên đán 6/2/2027 và việc cần hỏi forwarder trước khi chốt chỗ\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Lịch chốt cước trước Tết 2027”\nMô tả: Bản tin và bảng lịch hằng tuần cho người nhập vật tư, thiết bị hoặc xuất hàng đi Mỹ, Âu: tóm tắt xu hướng cước theo từng tuyến (đi Mỹ đang hạ, đi Âu đang tăng), mốc Tết Nguyên đán 6/2/2027 và việc cần hỏi forwarder trước khi chốt chỗ. Chỉ đọc số liệu công bố, không dự báo cước.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nFreightos Baltic Index tuần đến 8/12/2026 (AJOT): Á–bờ Tây Mỹ −9% còn 6.824 USD/FEU; Á–bờ Đông Mỹ −6% còn 8.509 USD/FEU; Á–Bắc Âu +16% lên 4.071 USD/FEU; Á–Địa Trung Hải +20% lên 6.663 USD/FEU; Tết còn khoảng 10 tuần (FreightWaves cũng nói Á–Địa Trung Hải tăng hơn 50% từ giữa tháng 11). C.H. Robinson (3/12): nhập khẩu container vào Mỹ tháng 10 kỷ lục 2,674 triệu TEU; Tết bắt đầu 6/2/2027. Flexport (3/12): giá Thượng Hải–Los Angeles −8% trong tuần, tuần giảm thứ tám liên tiếp.\n\nCác dữ kiện đã ghi nguồn:\n- Tuần đến 8/12/2026 (Freightos Baltic Index): Á–bờ Tây Mỹ −9% còn 6.824 USD/FEU; Á–bờ Đông Mỹ −6% còn 8.509 USD/FEU; Á–Bắc Âu +16% lên 4.071 USD/FEU; Á–Địa Trung Hải +20% lên 6.663 USD/FEU. Tết Nguyên đán còn khoảng 10 tuần. [1 nguồn gốc]\n- Cước xuyên Thái Bình Dương đang hạ: Thượng Hải–Los Angeles −8% và Thượng Hải–New York −7% trong tuần, tuần giảm thứ tám liên tiếp (Flexport 3/12); cước đi Mỹ và Á–Bắc Âu giảm khi nhu cầu mùa cao điểm chậm lại (C.H. Robinson 3/12). [2+ nguồn độc lập]\n- Tết Nguyên đán bắt đầu 6/2/2027; nhập khẩu container vào Mỹ tháng 10/2026 đạt kỷ lục 2,674 triệu TEU (+16% so với cùng kỳ). [1 nguồn gốc]\n- Freight Right (AJOT 2/12) dự kiến khoảng trống chỗ và phụ phí GRI từ khoảng tuần thứ ba của tháng 12, có thể đẩy giá giao ngay quay lại mức cao tháng 11. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Freightos Baltic Index tuần đến 8/12 (AJOT, FreightWaves), C.H. Robinson 3/12 và Flexport 3/12 về cước xuyên Thái Bình Dương giảm; Tết Nguyên đán bắt đầu 6/2/2027 (C.H. Robinson). Chưa có: báo giá tuyến Việt Nam, bằng chứng người nhập nhỏ trả tiền cho bản tin, khảo sát bản tin cước đã có (nhiều hãng giao nhận đã làm miễn phí). Áp dụng Việt Nam là giả thuyết.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nNgười làm mua sắm trẻ quen xem bảng trên điện thoại và nhắn Zalo (89%, mxh-top; 89,1 triệu người dùng internet, ket-noi); bản tin ngắn trên Zalo OA phù hợp thói quen. Chưa có dữ kiện riêng về giới trẻ làm xuất nhập khẩu.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người nhập vật tư và xuất hàng nhỏ ở Việt Nam thiếu một bản đọc nhanh, tiếng Việt, theo từng tuyến và mốc Tết; bản tin chỉ chép số liệu có nguồn và nhắc câu hỏi cho forwarder. Cần khảo sát bản tin cước của các hãng giao nhận đã có và xác minh tuyến đi từ Việt Nam vì các chỉ số trên tính từ châu Á nói chung.\n\n## 4. Ràng buộc\n- Vốn: 0–3 triệu đồng (khoảng 0–115 USD). Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 3 triệu đồng cho thiết kế mẫu và kênh gửi trong tuần thử.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Viết bản tin một trang và bảng câu hỏi cho forwarder từ số liệu có nguồn.\n  - Canva: Trình bày bản tin và lịch mốc quan trọng một trang.\n  - Zalo Official Account (OA): Gửi bản tin hằng tuần và nhận câu hỏi.\n  - GitHub Pages: Đăng bản lưu trữ các số trước.\n- Rủi ro đã biết:\n  - Số liệu cước tính từ châu Á nói chung, chưa phải tuyến Việt Nam.\n  - Cước đổi nhanh; bản tin có thể lỗi thời trong vài ngày.\n  - Hãng giao nhận đã có bản tin miễn phí; khó thu phí.\n  - Người đọc có thể hiểu nhầm là dự báo giá.\n  - Số liệu hai nguồn có chỗ mâu thuẫn (ví dụ Panama), cần ghi rõ.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: hỏi 3 người làm xuất nhập khẩu hoặc mua sắm xem họ theo dõi cước thế nào và cần quyết định gì trước Tết.\n- Ngày 2: gom số liệu từ các nguồn đã có, ghi rõ ngày và đơn vị từng con số.\n- Ngày 3: viết bản tin số 1 (một trang) và bảng lịch mốc quan trọng bằng Claude, đánh dấu [cần xác minh] chỗ chưa có nguồn.\n- Ngày 4: dựng bảng 'câu hỏi cho forwarder trước khi chốt chỗ'.\n- Ngày 5: gửi cho 5 người qua Zalo OA, hỏi họ sẽ làm gì khác sau khi đọc.\n- Ngày 6: chỉnh theo phản hồi, thêm tuyến họ hay dùng.\n- Ngày 7: hỏi có trả tiền không; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nBản tin số 1 (một trang) chỉ dùng số liệu đã ghi nguồn và ngày; bảng mốc quan trọng trước Tết; bảng 'câu hỏi cho forwarder'; tin nhắn gửi 5 người thử; bảng đo nhu cầu và ngưỡng đi tiếp/điều chỉnh/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.\n",
+      "from_keywords": [
+        "kw-us-03"
+      ],
+      "total_score": 6.2,
+      "rank": 3
+    },
+    {
+      "id": "20261212-05-dieu-khoan-thue-moi-cho-don-xuat-my",
+      "date": "2026-12-12",
+      "title": "“Điều khoản thuế mới cho đơn xuất Mỹ”",
+      "pitch": "Bộ mẫu điều khoản hợp đồng và bảng kiểm cho xưởng và shop Việt xuất sang Mỹ trong thời gian thuế Section 301 còn là dự thảo: ai chịu thuế phát sinh, mốc áp dụng, quyền điều chỉnh giá hoặc hủy đơn, và những câu cần hỏi khách và môi giới hải quan. Chỉ là bản mẫu để luật sư rà soát, không phải tư vấn pháp lý.",
+      "type": "startup",
+      "category": [
+        "service",
+        "b2b",
+        "content"
+      ],
+      "tags": [
+        "Section 301",
+        "hợp đồng xuất khẩu",
+        "điều khoản thuế",
+        "đơn hàng Mỹ",
+        "bảng kiểm"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Flexport (3/12/2026) nêu USTR kết luận ngày 25/11 và mức trần dự thảo 35% cho Việt Nam, hạn góp ý 5/1/2027, điều trần từ 25/1/2027, chưa có mức nào có hiệu lực; AJOT (2/12) nêu dải 15–35%. Chưa có: bằng chứng xưởng nhỏ trả tiền cho mẫu điều khoản; chưa khảo sát đối thủ; luật sư chưa rà. Tin ngày 11/12 đã có ý tưởng về tuân thủ DDP/CTPAT nên ý tưởng này chỉ tập trung vào điều khoản thuế. Không phải tư vấn pháp lý.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261212-05-dieu-khoan-thue-moi-cho-don-xuat-my.webp",
+      "image_alt": "Tờ hợp đồng bên trái, tấm khiên có dấu tick bên phải và các thùng hàng nhỏ phía dưới",
+      "regions": [
+        "US",
+        "VN",
+        "CN"
+      ],
+      "signal_text": "Mỹ: USTR kết luận ngày 25/11/2026 rằng cách xử lý công suất sản xuất của 14 nền kinh tế cần hành động Section 301; mức trần dự thảo: Việt Nam 35%, Ấn Độ 25%, Trung Quốc và Singapore 20%, Bangladesh/Campuchia/Indonesia/Malaysia/Thái Lan 18%, EU/Nhật/Hàn Quốc/Thụy Sĩ/Đài Loan 15%; hạn góp ý 5/1/2027, điều trần bắt đầu 25/1/2027; chưa có mức nào có hiệu lực (Flexport 3/12/2026; AJOT 2/12 nêu dải 15–35%).",
+      "vn_youth_fit": "Không nhắm giới trẻ đại chúng mà nhắm người trẻ làm xuất khẩu; dữ kiện giới trẻ dùng được chỉ là mức kết nối internet cao (89,1 triệu người dùng, ket-noi) và quen Zalo (mxh-top); chưa có dữ kiện giới trẻ về hợp đồng xuất khẩu nên chấm hợp hành vi thấp.",
+      "vn_fit_refs": [
+        "ket-noi",
+        "mxh-top"
+      ],
+      "key_facts": [
+        {
+          "text": "USTR kết luận ngày 25/11/2026 rằng cách xử lý công suất sản xuất của 14 nền kinh tế cần hành động Section 301; hạn góp ý văn bản và đề nghị điều trần là 5/1/2027, điều trần bắt đầu 25/1/2027; mức trần dự thảo Việt Nam 35%, Ấn Độ 25%, Trung Quốc và Singapore 20%, Bangladesh/Campuchia/Indonesia/Malaysia/Thái Lan 18%, EU/Nhật/Hàn Quốc/Thụy Sĩ/Đài Loan 15%; chưa có mức nào có hiệu lực.",
+          "source_ids": [
+            "fx"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số theo bài Flexport; AJOT nêu dải 15%–35% chứ không liệt kê từng nước."
+        },
+        {
+          "text": "AJOT (TFX Update 2/12/2026) nêu đề xuất thuế Section 301 'công suất dư' ở mức 15%–35% trên 14 nền kinh tế và khả năng một số chuyến tháng 1 bị hủy.",
+          "source_ids": [
+            "tfx"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "fx",
+          "name": "Flexport (Global Logistics Update)",
+          "title": "USTR Proposes Section 301 Excess Capacity Tariffs on 14 Economies With Comments Due January 5; TPEB Spot Rates Fall for 8 Straight Weeks",
+          "url": "https://www.flexport.com/global-logistics-update/ustr-proposes-section-301-excess-capacity-tariffs-on-14-economies-with-comments-due-january-5/",
+          "published": "2026-12-03",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Bản tin của hãng giao nhận; mức thuế là dự thảo, chưa có hiệu lực. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "tfx",
+          "name": "AJOT (TFX Update)",
+          "title": "China to US ocean rates ease as carriers eye late-December increases – TFX Update week November 30, 2026",
+          "url": "https://www.ajot.com/news/china-to-us-ocean-rates-ease-as-carriers-eye-late-december-increases-tfx-update-week-november-30-2026",
+          "published": "2026-12-02",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Dự báo GRI từ khoảng tuần thứ ba của tháng 12 là nhận định của Freight Right, không phải số liệu đã xảy ra. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: xưởng nhỏ ở Việt Nam ký đơn đi Mỹ kéo dài sang quý 1/2027 thiếu điều khoản rõ ràng về thuế phát sinh; bộ mẫu chỉ là điểm xuất phát để luật sư hoặc môi giới hải quan chỉnh theo từng đơn. Cần xác minh khung pháp lý hiện hành, hiệu lực thực tế của đề xuất và nhờ luật sư rà mẫu trước khi bán.",
+      "first_steps": [
+        "Ngày 1: hỏi 3 người làm xuất khẩu hoặc quản lý đơn hàng đi Mỹ hợp đồng hiện tại của họ ghi gì về thuế phát sinh.",
+        "Ngày 2: viết 3 phiên bản điều khoản mẫu (ai chịu thuế phát sinh, mốc áp dụng, quyền điều chỉnh giá) và đánh dấu [cần xác minh pháp lý].",
+        "Ngày 3: dựng bảng kiểm 'câu hỏi cho khách và môi giới hải quan' một trang.",
+        "Ngày 4: viết bản tóm tắt số liệu dự thảo (chỉ từ nguồn đã ghi, nói rõ chưa có hiệu lực).",
+        "Ngày 5: gửi bộ mẫu cho 5 người, ghi điều khoản họ muốn thêm.",
+        "Ngày 6: nhờ một người có kiến thức pháp lý thương mại rà thử và ghi các chỗ sai.",
+        "Ngày 7: tổng kết số người xin bản chính thức và số người sẵn sàng trả; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 2,
+        "usd_min": 0,
+        "usd_max": 77,
+        "note": "Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 2 triệu đồng cho thiết kế mẫu; chưa gồm phí rà soát pháp lý."
+      },
+      "risks": [
+        "Điều khoản sai hoặc không phù hợp có thể gây hậu quả pháp lý; bắt buộc có người chuyên môn rà.",
+        "Mức thuế chỉ là dự thảo; kết quả cuối có thể khác hoặc không có.",
+        "Khách Mỹ thường dùng mẫu riêng, xưởng nhỏ ít có quyền thương lượng.",
+        "Đã có nhiều tư vấn miễn phí của môi giới hải quan.",
+        "Người dùng có thể hiểu nhầm bản mẫu là tư vấn pháp lý."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 6,
+        "novelty": 5,
+        "lowcap": 9,
+        "signal": 7,
+        "vnfit": 4
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "thấp–trung bình",
+        "wow": "Một bộ mẫu một trang để mang đi hỏi luật sư thay vì bắt đầu từ trang trắng khi khách Mỹ hỏi 'ai chịu thuế'.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn điều khoản mẫu, bảng kiểm và bản tóm tắt dự thảo thuế từ nguồn có sẵn.",
+            "why": "Làm tốt văn bản; mọi điều khoản phải có luật sư rà.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Trình bày bộ mẫu một–hai trang.",
+            "why": "Mẫu A4 dễ chỉnh.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi bộ mẫu và nhận câu hỏi.",
+            "why": "Kênh quen thuộc với xưởng và shop nhỏ.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "github_pages",
+            "role": "Đăng tệp mẫu tải về và bản cập nhật khi có tin mới.",
+            "why": "Miễn phí, không cần máy chủ.",
+            "alt_ids": [
+              "cloudflare_pages"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa",
+            "github_pages"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Điều khoản thuế mới cho đơn xuất Mỹ” — Bộ mẫu điều khoản hợp đồng và bảng kiểm cho xưởng và shop Việt xuất sang Mỹ trong thời gian thuế Section 301 còn là dự thảo: ai chịu thuế phát sinh, mốc áp dụng, quyền điều chỉnh giá hoặc hủy đơn, và những câu cần hỏi khách và môi giới hải quan\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Điều khoản thuế mới cho đơn xuất Mỹ”\nMô tả: Bộ mẫu điều khoản hợp đồng và bảng kiểm cho xưởng và shop Việt xuất sang Mỹ trong thời gian thuế Section 301 còn là dự thảo: ai chịu thuế phát sinh, mốc áp dụng, quyền điều chỉnh giá hoặc hủy đơn, và những câu cần hỏi khách và môi giới hải quan. Chỉ là bản mẫu để luật sư rà soát, không phải tư vấn pháp lý.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nMỹ: USTR kết luận ngày 25/11/2026 rằng cách xử lý công suất sản xuất của 14 nền kinh tế cần hành động Section 301; mức trần dự thảo: Việt Nam 35%, Ấn Độ 25%, Trung Quốc và Singapore 20%, Bangladesh/Campuchia/Indonesia/Malaysia/Thái Lan 18%, EU/Nhật/Hàn Quốc/Thụy Sĩ/Đài Loan 15%; hạn góp ý 5/1/2027, điều trần bắt đầu 25/1/2027; chưa có mức nào có hiệu lực (Flexport 3/12/2026; AJOT 2/12 nêu dải 15–35%).\n\nCác dữ kiện đã ghi nguồn:\n- USTR kết luận ngày 25/11/2026 rằng cách xử lý công suất sản xuất của 14 nền kinh tế cần hành động Section 301; hạn góp ý văn bản và đề nghị điều trần là 5/1/2027, điều trần bắt đầu 25/1/2027; mức trần dự thảo Việt Nam 35%, Ấn Độ 25%, Trung Quốc và Singapore 20%, Bangladesh/Campuchia/Indonesia/Malaysia/Thái Lan 18%, EU/Nhật/Hàn Quốc/Thụy Sĩ/Đài Loan 15%; chưa có mức nào có hiệu lực. [1 nguồn gốc]\n- AJOT (TFX Update 2/12/2026) nêu đề xuất thuế Section 301 'công suất dư' ở mức 15%–35% trên 14 nền kinh tế và khả năng một số chuyến tháng 1 bị hủy. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Flexport (3/12/2026) nêu USTR kết luận ngày 25/11 và mức trần dự thảo 35% cho Việt Nam, hạn góp ý 5/1/2027, điều trần từ 25/1/2027, chưa có mức nào có hiệu lực; AJOT (2/12) nêu dải 15–35%. Chưa có: bằng chứng xưởng nhỏ trả tiền cho mẫu điều khoản; chưa khảo sát đối thủ; luật sư chưa rà. Tin ngày 11/12 đã có ý tưởng về tuân thủ DDP/CTPAT nên ý tưởng này chỉ tập trung vào điều khoản thuế. Không phải tư vấn pháp lý.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nKhông nhắm giới trẻ đại chúng mà nhắm người trẻ làm xuất khẩu; dữ kiện giới trẻ dùng được chỉ là mức kết nối internet cao (89,1 triệu người dùng, ket-noi) và quen Zalo (mxh-top); chưa có dữ kiện giới trẻ về hợp đồng xuất khẩu nên chấm hợp hành vi thấp.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: xưởng nhỏ ở Việt Nam ký đơn đi Mỹ kéo dài sang quý 1/2027 thiếu điều khoản rõ ràng về thuế phát sinh; bộ mẫu chỉ là điểm xuất phát để luật sư hoặc môi giới hải quan chỉnh theo từng đơn. Cần xác minh khung pháp lý hiện hành, hiệu lực thực tế của đề xuất và nhờ luật sư rà mẫu trước khi bán.\n\n## 4. Ràng buộc\n- Vốn: 0–2 triệu đồng (khoảng 0–77 USD). Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 2 triệu đồng cho thiết kế mẫu; chưa gồm phí rà soát pháp lý.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Soạn điều khoản mẫu, bảng kiểm và bản tóm tắt dự thảo thuế từ nguồn có sẵn.\n  - Canva: Trình bày bộ mẫu một–hai trang.\n  - Zalo Official Account (OA): Gửi bộ mẫu và nhận câu hỏi.\n  - GitHub Pages: Đăng tệp mẫu tải về và bản cập nhật khi có tin mới.\n- Rủi ro đã biết:\n  - Điều khoản sai hoặc không phù hợp có thể gây hậu quả pháp lý; bắt buộc có người chuyên môn rà.\n  - Mức thuế chỉ là dự thảo; kết quả cuối có thể khác hoặc không có.\n  - Khách Mỹ thường dùng mẫu riêng, xưởng nhỏ ít có quyền thương lượng.\n  - Đã có nhiều tư vấn miễn phí của môi giới hải quan.\n  - Người dùng có thể hiểu nhầm bản mẫu là tư vấn pháp lý.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: hỏi 3 người làm xuất khẩu hoặc quản lý đơn hàng đi Mỹ hợp đồng hiện tại của họ ghi gì về thuế phát sinh.\n- Ngày 2: viết 3 phiên bản điều khoản mẫu (ai chịu thuế phát sinh, mốc áp dụng, quyền điều chỉnh giá) và đánh dấu [cần xác minh pháp lý].\n- Ngày 3: dựng bảng kiểm 'câu hỏi cho khách và môi giới hải quan' một trang.\n- Ngày 4: viết bản tóm tắt số liệu dự thảo (chỉ từ nguồn đã ghi, nói rõ chưa có hiệu lực).\n- Ngày 5: gửi bộ mẫu cho 5 người, ghi điều khoản họ muốn thêm.\n- Ngày 6: nhờ một người có kiến thức pháp lý thương mại rà thử và ghi các chỗ sai.\n- Ngày 7: tổng kết số người xin bản chính thức và số người sẵn sàng trả; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nBa phiên bản điều khoản mẫu (đánh dấu [cần xác minh pháp lý]); bảng kiểm câu hỏi cho khách và môi giới hải quan; bản tóm tắt dự thảo chỉ dùng số liệu đã ghi nguồn và nói rõ chưa có hiệu lực; tin nhắn gửi 5 người thử; bảng đo kết quả và ngưỡng đi tiếp/điều chỉnh/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.\n",
+      "from_keywords": [
+        "kw-us-01"
+      ],
+      "total_score": 6.14,
+      "rank": 4
+    },
+    {
+      "id": "20261212-07-watchlist-tien-do-trung-tam-du-lieu-ai",
+      "date": "2026-12-12",
+      "title": "Watchlist “Tiến độ trung tâm dữ liệu AI”",
+      "pitch": "Bảng theo dõi một vài dự án trung tâm dữ liệu AI trên thế giới (nguồn vốn, tiến độ, nhà cung cấp làm mát và điện) dành cho người làm mua sắm công trình và nhà đầu tư nhỏ muốn biết khi nào cầu vật tư điện–làm mát có thể tăng hoặc chậm lại. Chỉ để theo dõi, không phải khuyến nghị đầu tư.",
+      "type": "invest",
+      "category": [
+        "invest",
+        "content"
+      ],
+      "tags": [
+        "trung tâm dữ liệu",
+        "tài chính dự án",
+        "làm mát",
+        "thiết bị điện",
+        "watchlist"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn (qua trang tổng hợp, chưa mở bài gốc Reuters/AP): Nscale tạm dừng thi công Monarch Compute Campus vì chưa chốt vốn; Sea Limited cam kết S$1,2 tỷ cho trung tâm 40 MW ở Singapore; Samsung mua Modexus 14,5 tỷ USD. Chưa có: số liệu dự án ở Việt Nam, mối liên hệ định lượng với giá vật tư, ý kiến trái chiều ngoài các trang tổng hợp. Đây là bảng theo dõi, không phải khuyến nghị đầu tư.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261212-07-watchlist-tien-do-trung-tam-du-lieu-ai.webp",
+      "image_alt": "Tòa trung tâm dữ liệu với các giá máy, cần cẩu cam bên trái và biểu tượng tạm dừng màu cam",
+      "regions": [
+        "US",
+        "SEA",
+        "KR"
+      ],
+      "signal_text": "Mỹ: Nscale tạm dừng thi công cơ sở West Virginia vì chưa chốt vốn, dự kiến chốt Q1/2027 (The CODEW dẫn Reuters 9–10/12/2026); một trang tổng hợp khác nói Anthropic đã cam kết 45 tỷ USD thuê năng lực tính toán từ cơ sở này (Distill). Singapore: Sea Limited cam kết S$1,2 tỷ trong một thập kỷ cho trung tâm 40 MW, khởi công đầu 2027, vận hành 2029. Hàn Quốc: Samsung mua Modexus Solutions 14,5 tỷ USD, dự kiến hoàn tất giữa 2027 (AP 9/12 qua The CODEW).",
+      "vn_youth_fit": "Không nhắm giới trẻ đại chúng; chỉ một phần người trẻ làm mua sắm hoặc đầu tư đọc tin ngành. Dữ kiện dùng được: 89,1 triệu người dùng internet (ket-noi); chưa có dữ kiện giới trẻ về đầu tư hạ tầng AI nên chấm hợp hành vi thấp.",
+      "vn_fit_refs": [
+        "ket-noi"
+      ],
+      "key_facts": [
+        {
+          "text": "Nscale tạm dừng thi công Monarch Compute Campus ở West Virginia vì chưa chốt đủ vốn; dự kiến thi công lại sau khi chốt tài chính, công ty kỳ vọng vào Q1/2027; một trang tổng hợp nói Anthropic đã cam kết 45 tỷ USD thuê năng lực tính toán từ cơ sở này.",
+          "source_ids": [
+            "cdw",
+            "dis"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Hai trang tổng hợp cùng dựa tin Reuters nên không độc lập; ngày gốc ghi 9 hoặc 10/12 tùy trang."
+        },
+        {
+          "text": "Sea Limited cam kết S$1,2 tỷ (khoảng 929 triệu USD) trong một thập kỷ cho trung tâm dữ liệu 40 MW ở Singapore; khởi công đầu 2027, vận hành 2029.",
+          "source_ids": [
+            "cdw"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Theo The CODEW dẫn Reuters 10/12."
+        },
+        {
+          "text": "Samsung sẽ mua Modexus Solutions (làm mát trung tâm dữ liệu) với giá 14,5 tỷ USD, dự kiến hoàn tất giữa 2027.",
+          "source_ids": [
+            "cdw"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Theo The CODEW dẫn AP 9/12."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cdw",
+          "name": "The CODEW (trang tổng hợp)",
+          "title": "Daily Tech Briefing: December 11, 2026",
+          "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-11.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "đọc trang tổng hợp (bản lưu)",
+          "note": "Trang tổng hợp (bản lưu) đọc qua WebFetch của tác vụ con; chưa mở bài gốc mà trang này dẫn, nên số liệu chỉ ở mức 'theo trang tổng hợp'. Trang dẫn Reuters, AP, Axios làm nguồn gốc."
+        },
+        {
+          "id": "dis",
+          "name": "Distill Intelligence (trang tổng hợp)",
+          "title": "AI Leaders Weekly Briefing – December 11, 2026",
+          "url": "https://www.distillintelligence.com/briefings/ai-leaders-2026-12-11",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "đọc trang tổng hợp (bản lưu)",
+          "note": "Trang tổng hợp (bản lưu) đọc qua WebFetch của tác vụ con; chưa mở bài gốc mà trang này dẫn, nên số liệu chỉ ở mức 'theo trang tổng hợp'."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người làm mua sắm công trình ở Việt Nam có thể dùng bảng theo dõi như một chỉ báo xa về cầu thiết bị điện và làm mát, nhưng chưa có số liệu liên hệ trực tiếp với thị trường trong nước; cần tìm nguồn về dự án trung tâm dữ liệu trong nước và đối chiếu. Không khuyến nghị đầu tư.",
+      "first_steps": [
+        "Ngày 1: chọn 5 dự án trung tâm dữ liệu để theo dõi và ghi nguồn chính thức cho từng dự án.",
+        "Ngày 2: lập bảng gồm cột nguồn vốn, tiến độ, nhà cung cấp điện–làm mát (nếu có nguồn) và ngày cập nhật.",
+        "Ngày 3: viết bản tóm tắt tuần bằng Claude, mỗi dòng có đường dẫn nguồn.",
+        "Ngày 4: tìm ít nhất 2 dự án trong nước để so sánh và ghi nguồn.",
+        "Ngày 5: gửi bảng cho 3 người làm mua sắm hoặc đầu tư, hỏi cột nào hữu ích.",
+        "Ngày 6: bỏ cột không ai dùng, thêm ý kiến trái chiều có nguồn.",
+        "Ngày 7: tổng kết cách người đọc dùng bảng; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 1,
+        "usd_min": 0,
+        "usd_max": 38,
+        "note": "Ước tính của người soạn: gần như chỉ là thời gian; tối đa khoảng 1 triệu đồng cho công cụ và hosting trong tuần thử."
+      },
+      "risks": [
+        "Số liệu dựa trên trang tổng hợp, chưa mở bài gốc; cần đối chiếu bài gốc.",
+        "Không phải khuyến nghị đầu tư; người đọc có thể hiểu nhầm.",
+        "Mối liên hệ với vật tư trong nước chưa có số liệu.",
+        "Dự án có thể thay đổi nhanh khi tài chính chốt hoặc đổ vỡ.",
+        "Ý kiến trái chiều cần được nêu đầy đủ."
+      ],
+      "scores": {
+        "ease": 8,
+        "demand": 5,
+        "novelty": 5,
+        "lowcap": 10,
+        "signal": 6,
+        "vnfit": 3
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "thấp–trung bình",
+        "wow": "Một bảng 1 trang nói dự án nào đang trễ vốn và vì sao điều đó có thể kéo theo đơn hàng thiết bị điện–làm mát — nhưng không khuyên bạn mua gì.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Tóm tắt tin dự án và dựng bảng theo dõi từ nguồn đã ghi.",
+            "why": "Tốt cho bảng và văn bản; yêu cầu mỗi dòng có nguồn.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Nhắc cập nhật bảng hằng tuần và gom tin mới.",
+            "why": "Có thể tự lưu trữ; chỉ cần làm khi bảng đã có người đọc.",
+            "alt_ids": [
+              "zapier"
+            ]
+          },
+          {
+            "tool_id": "github_pages",
+            "role": "Đăng bảng theo dõi tĩnh.",
+            "why": "Miễn phí, không cần máy chủ.",
+            "alt_ids": [
+              "cloudflare_pages"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Trình bày bảng 1 trang để gửi.",
+            "why": "Mẫu dễ chỉnh.",
+            "alt_ids": []
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "github_pages"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "n8n",
+            "github_pages",
+            "canva"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "claude_prompt": "# Dự án thử trong 1 tuần: Watchlist “Tiến độ trung tâm dữ liệu AI” — Bảng theo dõi một vài dự án trung tâm dữ liệu AI trên thế giới (nguồn vốn, tiến độ, nhà cung cấp làm mát và điện) dành cho người làm mua sắm công trình và nhà đầu tư nhỏ muốn biết khi nào cầu vật tư điện–làm mát có thể tăng hoặc chậm lại\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: Watchlist “Tiến độ trung tâm dữ liệu AI”\nMô tả: Bảng theo dõi một vài dự án trung tâm dữ liệu AI trên thế giới (nguồn vốn, tiến độ, nhà cung cấp làm mát và điện) dành cho người làm mua sắm công trình và nhà đầu tư nhỏ muốn biết khi nào cầu vật tư điện–làm mát có thể tăng hoặc chậm lại. Chỉ để theo dõi, không phải khuyến nghị đầu tư.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nMỹ: Nscale tạm dừng thi công cơ sở West Virginia vì chưa chốt vốn, dự kiến chốt Q1/2027 (The CODEW dẫn Reuters 9–10/12/2026); một trang tổng hợp khác nói Anthropic đã cam kết 45 tỷ USD thuê năng lực tính toán từ cơ sở này (Distill). Singapore: Sea Limited cam kết S$1,2 tỷ trong một thập kỷ cho trung tâm 40 MW, khởi công đầu 2027, vận hành 2029. Hàn Quốc: Samsung mua Modexus Solutions 14,5 tỷ USD, dự kiến hoàn tất giữa 2027 (AP 9/12 qua The CODEW).\n\nCác dữ kiện đã ghi nguồn:\n- Nscale tạm dừng thi công Monarch Compute Campus ở West Virginia vì chưa chốt đủ vốn; dự kiến thi công lại sau khi chốt tài chính, công ty kỳ vọng vào Q1/2027; một trang tổng hợp nói Anthropic đã cam kết 45 tỷ USD thuê năng lực tính toán từ cơ sở này. [1 nguồn gốc]\n- Sea Limited cam kết S$1,2 tỷ (khoảng 929 triệu USD) trong một thập kỷ cho trung tâm dữ liệu 40 MW ở Singapore; khởi công đầu 2027, vận hành 2029. [1 nguồn gốc]\n- Samsung sẽ mua Modexus Solutions (làm mát trung tâm dữ liệu) với giá 14,5 tỷ USD, dự kiến hoàn tất giữa 2027. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn (qua trang tổng hợp, chưa mở bài gốc Reuters/AP): Nscale tạm dừng thi công Monarch Compute Campus vì chưa chốt vốn; Sea Limited cam kết S$1,2 tỷ cho trung tâm 40 MW ở Singapore; Samsung mua Modexus 14,5 tỷ USD. Chưa có: số liệu dự án ở Việt Nam, mối liên hệ định lượng với giá vật tư, ý kiến trái chiều ngoài các trang tổng hợp. Đây là bảng theo dõi, không phải khuyến nghị đầu tư.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nKhông nhắm giới trẻ đại chúng; chỉ một phần người trẻ làm mua sắm hoặc đầu tư đọc tin ngành. Dữ kiện dùng được: 89,1 triệu người dùng internet (ket-noi); chưa có dữ kiện giới trẻ về đầu tư hạ tầng AI nên chấm hợp hành vi thấp.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người làm mua sắm công trình ở Việt Nam có thể dùng bảng theo dõi như một chỉ báo xa về cầu thiết bị điện và làm mát, nhưng chưa có số liệu liên hệ trực tiếp với thị trường trong nước; cần tìm nguồn về dự án trung tâm dữ liệu trong nước và đối chiếu. Không khuyến nghị đầu tư.\n\n## 4. Ràng buộc\n- Vốn: 0–1 triệu đồng (khoảng 0–38 USD). Ước tính của người soạn: gần như chỉ là thời gian; tối đa khoảng 1 triệu đồng cho công cụ và hosting trong tuần thử.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Tóm tắt tin dự án và dựng bảng theo dõi từ nguồn đã ghi.\n  - n8n: Nhắc cập nhật bảng hằng tuần và gom tin mới.\n  - GitHub Pages: Đăng bảng theo dõi tĩnh.\n  - Canva: Trình bày bảng 1 trang để gửi.\n- Rủi ro đã biết:\n  - Số liệu dựa trên trang tổng hợp, chưa mở bài gốc; cần đối chiếu bài gốc.\n  - Không phải khuyến nghị đầu tư; người đọc có thể hiểu nhầm.\n  - Mối liên hệ với vật tư trong nước chưa có số liệu.\n  - Dự án có thể thay đổi nhanh khi tài chính chốt hoặc đổ vỡ.\n  - Ý kiến trái chiều cần được nêu đầy đủ.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: chọn 5 dự án trung tâm dữ liệu để theo dõi và ghi nguồn chính thức cho từng dự án.\n- Ngày 2: lập bảng gồm cột nguồn vốn, tiến độ, nhà cung cấp điện–làm mát (nếu có nguồn) và ngày cập nhật.\n- Ngày 3: viết bản tóm tắt tuần bằng Claude, mỗi dòng có đường dẫn nguồn.\n- Ngày 4: tìm ít nhất 2 dự án trong nước để so sánh và ghi nguồn.\n- Ngày 5: gửi bảng cho 3 người làm mua sắm hoặc đầu tư, hỏi cột nào hữu ích.\n- Ngày 6: bỏ cột không ai dùng, thêm ý kiến trái chiều có nguồn.\n- Ngày 7: tổng kết cách người đọc dùng bảng; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nKhung watchlist (cột, nguồn, ngày cập nhật); bản tóm tắt tuần số 1 chỉ dùng dữ kiện đã ghi nguồn; danh sách ý kiến trái chiều cần tìm; câu nhắc 'không phải khuyến nghị đầu tư'; bảng đo cách người đọc dùng và ngưỡng đi tiếp/điều chỉnh/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.\n",
+      "total_score": 6.12,
+      "rank": 5
+    },
+    {
+      "id": "20261212-02-nhan-vien-ai-cho-thau-phu-nho",
+      "date": "2026-12-12",
+      "title": "“Nhân viên AI cho thầu phụ nhỏ”",
+      "pitch": "Gói dịch vụ lắp ba việc lặp lại bằng AI cho thầu phụ nhỏ: mỗi sáng lọc kế hoạch thầu theo ngành, nhắc các yêu cầu báo giá chưa trả lời, và gửi bản tóm tắt tuần cho chủ doanh nghiệp. Người làm dịch vụ thiết lập trên công cụ sẵn có (bảng tính, Zalo, email), người dùng duyệt đầu ra; thử một tuần với một thầu phụ.",
+      "type": "startup",
+      "category": [
+        "ai",
+        "service",
+        "b2b"
+      ],
+      "tags": [
+        "nhân viên AI",
+        "thầu phụ",
+        "lọc thầu",
+        "yêu cầu báo giá",
+        "tự động hóa"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Veebar Tech (thông cáo 11/12/2026) bán 'AI Employees' cho nhà thầu Canada/Mỹ với các việc tương tự; Coupa (thông cáo 2/12) nêu agent mua sắm giúp rút ngắn chu kỳ — đều là lời hãng. Chưa có: bằng chứng thầu phụ Việt Nam sẵn sàng trả tiền, chưa khảo sát đối thủ trong nước, dữ liệu số liệu của hãng chưa được kiểm độc lập. Áp dụng Việt Nam là giả thuyết.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261212-02-nhan-vien-ai-cho-thau-phu-nho.webp",
+      "image_alt": "Robot màu xanh teal ở giữa, bên trái là tờ hồ sơ, bên phải là phong bì thư, có mũ bảo hộ cam",
+      "regions": [
+        "US",
+        "SEA"
+      ],
+      "signal_text": "Mỹ/Canada: Veebar Tech (Toronto) ngày 11/12/2026 ra 'AI Employees' cho nhà thầu: lọc thầu công mỗi sáng, bắt yêu cầu báo giá bị bỏ sót, soạn hồ sơ, so sánh báo giá nhà cung cấp (thông cáo của hãng). Coupa (2/12/2026) nói hơn 500 khách hàng dùng agent Navi và khách hàng báo chu kỳ yêu cầu mua sắm ngắn hơn tới 50%, chu kỳ tìm nguồn nhanh hơn tới 40% (lời của hãng). Không có tín hiệu Trung Quốc/Hàn/Nhật trong ngày nên chấm tín hiệu vừa phải.",
+      "vn_youth_fit": "Giới trẻ quen AI và quen nhắn Zalo: 81% người dùng Việt tương tác với công cụ AI hằng ngày (ai, e-Conomy SEA 2025), Zalo dùng bởi 89% (mxh-top). Tuy nhiên người quyết định mua dịch vụ cho thầu phụ thường là chủ doanh nghiệp lớn tuổi hơn, nên không chấm cao.",
+      "vn_fit_refs": [
+        "ai",
+        "mxh-top"
+      ],
+      "key_facts": [
+        {
+          "text": "Veebar Tech (Toronto) ngày 11/12/2026 nói đã ra 'AI Employees' cho nhà thầu ở Canada và Mỹ, chạy trong công cụ sẵn có (Microsoft, Google, kế toán, Procore): lọc thầu công mỗi sáng, bắt yêu cầu báo giá bị bỏ sót, soạn hồ sơ đề xuất, so sánh báo giá nhà cung cấp, theo dõi giấy phép và bảo hiểm.",
+          "source_ids": [
+            "vb"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Thông cáo trả phí; lời của hãng."
+        },
+        {
+          "text": "Coupa (2/12/2026) nói hơn 500 khách hàng dùng agent Navi; khách hàng dùng agent trong sản xuất báo chu kỳ yêu cầu mua sắm ngắn hơn tới 50% và chu kỳ tìm nguồn nhanh hơn tới 40%; một khách hàng báo agent đàm phán tùy biến giảm 75% thời gian chuẩn bị.",
+          "source_ids": [
+            "cp"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Thông cáo của hãng, số liệu do hãng và khách hàng của hãng nêu; chưa kiểm độc lập."
+        }
+      ],
+      "sources": [
+        {
+          "id": "vb",
+          "name": "EIN Presswire (thông cáo của Veebar Tech)",
+          "title": "Veebar Tech Brings AI Employees to Construction Companies, With No New Software to Learn",
+          "url": "https://einpresswire.com/article/957355641/veebar-tech-brings-ai-employees-to-construction-companies-with-no-new-software-to-learn",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Thông cáo trả phí do doanh nghiệp tự chịu trách nhiệm; mọi tuyên bố là của Veebar. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "cp",
+          "name": "Coupa (thông cáo)",
+          "title": "Coupa Sees Accelerated Agentic AI Adoption Driving Real Business Outcomes",
+          "url": "https://www.coupa.com/newsroom/coupa-sees-accelerated-agentic-ai-adoption-driving-real-business-outcomes/",
+          "published": "2026-12-02",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Thông cáo của chính hãng; mọi số liệu là do Coupa/khách hàng của Coupa nêu. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: một số thầu phụ nhỏ ở Việt Nam bỏ lỡ cơ hội vì không có người lọc kế hoạch thầu và nhắc báo giá đều đặn; dịch vụ làm nháp, người dùng duyệt. Cần khảo sát đối thủ trong nước (cả phần mềm lẫn dịch vụ thuê ngoài) và xác minh phần mềm nào thầu phụ đang dùng trước khi thiết kế tích hợp.",
+      "first_steps": [
+        "Ngày 1: hỏi 3 thầu phụ nhỏ hoặc nhân viên mua sắm việc nào trong buổi sáng họ làm đi làm lại nhất và việc nào hay bị quên.",
+        "Ngày 2: chọn 1 việc (ví dụ nhắc yêu cầu báo giá chưa trả lời) và vẽ luồng làm tay hiện tại bằng bảng tính.",
+        "Ngày 3: dựng bản nháp bằng Claude và n8n (hoặc Zapier) chỉ ở chế độ 'tạo bản nháp', không tự gửi.",
+        "Ngày 4: chạy thử trên dữ liệu thật của 1 người dùng với sự đồng ý; người dùng duyệt từng bản nháp.",
+        "Ngày 5: đo số bản nháp dùng được so với phải sửa, ghi lý do sửa.",
+        "Ngày 6: chỉnh luồng, thêm bản tóm tắt tuần gửi qua Zalo OA.",
+        "Ngày 7: hỏi người dùng có trả tiền không và mức nào hợp lý; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 2,
+        "vnd_max_m": 10,
+        "usd_min": 77,
+        "usd_max": 385,
+        "note": "Ước tính của người soạn: chủ yếu là thời gian thiết lập; khoảng 2–10 triệu đồng cho công cụ tự động hóa và kênh nhắn tin trong tuần thử, chưa gồm giá công cụ chưa xác minh."
+      },
+      "risks": [
+        "Agent làm nháp sai hoặc gửi nhầm cho nhà cung cấp; luôn bật chế độ người duyệt.",
+        "Dữ liệu báo giá và hợp đồng nhạy cảm; cần thỏa thuận bảo mật với người dùng.",
+        "Số liệu hiệu quả của Veebar và Coupa là lời của hãng, chưa kiểm độc lập.",
+        "Nhà thầu nhỏ có thể không có thói quen số hóa email/báo giá nên khó tự động.",
+        "Đối thủ trong nước chưa khảo sát."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 6,
+        "novelty": 5,
+        "lowcap": 8,
+        "signal": 6,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "thấp–trung bình",
+        "wow": "Một thầu phụ nhỏ có người 'nhắc việc' bằng AI trong một tuần, và bạn biết việc nào thật sự tiết kiệm được thời gian.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Viết bản nháp nhắc báo giá, tóm tắt tuần và tin nhắn cho nhà cung cấp.",
+            "why": "Làm tốt văn bản; đầu ra luôn qua người duyệt.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Nối lịch sáng, bảng tính báo giá và bản nháp thành luồng tự động.",
+            "why": "Luồng có thể tự lưu trữ; cần người có kỹ năng dựng.",
+            "alt_ids": [
+              "zapier"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi bản tóm tắt tuần và nhận câu hỏi.",
+            "why": "Kênh người làm công trình dùng hằng ngày.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Tạo mã QR thu phí gói thử.",
+            "why": "Thanh toán quen thuộc ở Việt Nam, không cần cổng thanh toán lớn.",
+            "alt_ids": [
+              "payos"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "n8n",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Nhân viên AI cho thầu phụ nhỏ” — Gói dịch vụ lắp ba việc lặp lại bằng AI cho thầu phụ nhỏ: mỗi sáng lọc kế hoạch thầu theo ngành, nhắc các yêu cầu báo giá chưa trả lời, và gửi bản tóm tắt tuần cho chủ doanh nghiệp\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Nhân viên AI cho thầu phụ nhỏ”\nMô tả: Gói dịch vụ lắp ba việc lặp lại bằng AI cho thầu phụ nhỏ: mỗi sáng lọc kế hoạch thầu theo ngành, nhắc các yêu cầu báo giá chưa trả lời, và gửi bản tóm tắt tuần cho chủ doanh nghiệp. Người làm dịch vụ thiết lập trên công cụ sẵn có (bảng tính, Zalo, email), người dùng duyệt đầu ra; thử một tuần với một thầu phụ.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nMỹ/Canada: Veebar Tech (Toronto) ngày 11/12/2026 ra 'AI Employees' cho nhà thầu: lọc thầu công mỗi sáng, bắt yêu cầu báo giá bị bỏ sót, soạn hồ sơ, so sánh báo giá nhà cung cấp (thông cáo của hãng). Coupa (2/12/2026) nói hơn 500 khách hàng dùng agent Navi và khách hàng báo chu kỳ yêu cầu mua sắm ngắn hơn tới 50%, chu kỳ tìm nguồn nhanh hơn tới 40% (lời của hãng). Không có tín hiệu Trung Quốc/Hàn/Nhật trong ngày nên chấm tín hiệu vừa phải.\n\nCác dữ kiện đã ghi nguồn:\n- Veebar Tech (Toronto) ngày 11/12/2026 nói đã ra 'AI Employees' cho nhà thầu ở Canada và Mỹ, chạy trong công cụ sẵn có (Microsoft, Google, kế toán, Procore): lọc thầu công mỗi sáng, bắt yêu cầu báo giá bị bỏ sót, soạn hồ sơ đề xuất, so sánh báo giá nhà cung cấp, theo dõi giấy phép và bảo hiểm. [1 nguồn gốc]\n- Coupa (2/12/2026) nói hơn 500 khách hàng dùng agent Navi; khách hàng dùng agent trong sản xuất báo chu kỳ yêu cầu mua sắm ngắn hơn tới 50% và chu kỳ tìm nguồn nhanh hơn tới 40%; một khách hàng báo agent đàm phán tùy biến giảm 75% thời gian chuẩn bị. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Veebar Tech (thông cáo 11/12/2026) bán 'AI Employees' cho nhà thầu Canada/Mỹ với các việc tương tự; Coupa (thông cáo 2/12) nêu agent mua sắm giúp rút ngắn chu kỳ — đều là lời hãng. Chưa có: bằng chứng thầu phụ Việt Nam sẵn sàng trả tiền, chưa khảo sát đối thủ trong nước, dữ liệu số liệu của hãng chưa được kiểm độc lập. Áp dụng Việt Nam là giả thuyết.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nGiới trẻ quen AI và quen nhắn Zalo: 81% người dùng Việt tương tác với công cụ AI hằng ngày (ai, e-Conomy SEA 2025), Zalo dùng bởi 89% (mxh-top). Tuy nhiên người quyết định mua dịch vụ cho thầu phụ thường là chủ doanh nghiệp lớn tuổi hơn, nên không chấm cao.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: một số thầu phụ nhỏ ở Việt Nam bỏ lỡ cơ hội vì không có người lọc kế hoạch thầu và nhắc báo giá đều đặn; dịch vụ làm nháp, người dùng duyệt. Cần khảo sát đối thủ trong nước (cả phần mềm lẫn dịch vụ thuê ngoài) và xác minh phần mềm nào thầu phụ đang dùng trước khi thiết kế tích hợp.\n\n## 4. Ràng buộc\n- Vốn: 2–10 triệu đồng (khoảng 77–385 USD). Ước tính của người soạn: chủ yếu là thời gian thiết lập; khoảng 2–10 triệu đồng cho công cụ tự động hóa và kênh nhắn tin trong tuần thử, chưa gồm giá công cụ chưa xác minh.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Viết bản nháp nhắc báo giá, tóm tắt tuần và tin nhắn cho nhà cung cấp.\n  - n8n: Nối lịch sáng, bảng tính báo giá và bản nháp thành luồng tự động.\n  - Zalo Official Account (OA): Gửi bản tóm tắt tuần và nhận câu hỏi.\n  - VietQR Kit (Casso): Tạo mã QR thu phí gói thử.\n- Rủi ro đã biết:\n  - Agent làm nháp sai hoặc gửi nhầm cho nhà cung cấp; luôn bật chế độ người duyệt.\n  - Dữ liệu báo giá và hợp đồng nhạy cảm; cần thỏa thuận bảo mật với người dùng.\n  - Số liệu hiệu quả của Veebar và Coupa là lời của hãng, chưa kiểm độc lập.\n  - Nhà thầu nhỏ có thể không có thói quen số hóa email/báo giá nên khó tự động.\n  - Đối thủ trong nước chưa khảo sát.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: hỏi 3 thầu phụ nhỏ hoặc nhân viên mua sắm việc nào trong buổi sáng họ làm đi làm lại nhất và việc nào hay bị quên.\n- Ngày 2: chọn 1 việc (ví dụ nhắc yêu cầu báo giá chưa trả lời) và vẽ luồng làm tay hiện tại bằng bảng tính.\n- Ngày 3: dựng bản nháp bằng Claude và n8n (hoặc Zapier) chỉ ở chế độ 'tạo bản nháp', không tự gửi.\n- Ngày 4: chạy thử trên dữ liệu thật của 1 người dùng với sự đồng ý; người dùng duyệt từng bản nháp.\n- Ngày 5: đo số bản nháp dùng được so với phải sửa, ghi lý do sửa.\n- Ngày 6: chỉnh luồng, thêm bản tóm tắt tuần gửi qua Zalo OA.\n- Ngày 7: hỏi người dùng có trả tiền không và mức nào hợp lý; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nBa luồng việc mẫu (lọc kế hoạch thầu, nhắc yêu cầu báo giá, tóm tắt tuần) viết rõ bước và điểm người duyệt; bản nháp tin nhắn nhắc nhà cung cấp; bảng đo số bản nháp dùng được so với sửa; kịch bản hỏi 3 người thử; ngưỡng quyết định đi tiếp/điều chỉnh/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.\n",
+      "from_keywords": [
+        "kw-us-02",
+        "kw-global-01"
+      ],
+      "total_score": 6.02,
+      "rank": 6
+    },
+    {
+      "id": "20261212-08-dau-truong-agent-cong-truong-cho-sinh-vien",
+      "date": "2026-12-12",
+      "title": "“Đấu trường agent công trường cho sinh viên”",
+      "pitch": "Cuộc thi nhỏ cho sinh viên xây dựng, kiến trúc và công nghệ thông tin ở Việt Nam: mỗi đội dựng một AI agent giải một việc công trường thật (rà hồ sơ, cảnh báo an toàn nắng nóng, so sánh báo giá), nộp video demo và bản mô tả cách kiểm chứng. Doanh thu có thể từ tài trợ của nhà thầu và nhà cung cấp; thử quy mô nhỏ trong một trường.",
+      "type": "startup",
+      "category": [
+        "content",
+        "ai",
+        "service"
+      ],
+      "tags": [
+        "cuộc thi",
+        "AI agent",
+        "sinh viên xây dựng",
+        "công trường",
+        "tài trợ"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Tân Hoa Xã (8/12/2026) tường thuật vòng chung kết cuộc thi AI agent 'Hải Chi Tử' ở Thâm Quyến (28 đội, 92 thí sinh, 24 trường; 188 trường, 952 đội, 2.300 sinh viên đăng ký, do ban tổ chức nêu). Chưa có: bằng chứng sinh viên và nhà tài trợ Việt Nam quan tâm, chi phí tổ chức thực tế, khảo sát các cuộc thi tương tự trong nước. Áp dụng Việt Nam là giả thuyết.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261212-08-dau-truong-agent-cong-truong-cho-sinh-vien.webp",
+      "image_alt": "Ba nhân vật trừu tượng đại diện đội thi, cúp màu cam bên phải và sơ đồ nút agent phía trên",
+      "regions": [
+        "CN",
+        "SEA",
+        "VN"
+      ],
+      "signal_text": "Trung Quốc: vòng chung kết đầu tiên cuộc thi AI agent 'Hải Chi Tử' cho sinh viên xây dựng tổ chức ở Thâm Quyến ngày 8/12/2026 với 28 đội, 92 thí sinh từ 24 trường; từ tháng 6 có 188 trường, 952 đội, 2.300 sinh viên đăng ký; 21% đội vào chung kết là liên ngành, trải 33 chuyên ngành; có đội Đại học Malaya (Malaysia) làm agent an toàn nắng nóng (Tân Hoa Xã, số liệu do ban tổ chức nêu).",
+      "vn_youth_fit": "Sinh viên và người trẻ quen AI (81% người dùng Việt tương tác với công cụ AI hằng ngày, ai) và đang chịu áp lực việc làm: thất nghiệp thanh niên 15–24 tuổi quý III/2026 là 9,07% (viec-lam-tre), nên dự án có thể đưa vào hồ sơ là động lực; chưa có dữ kiện về mức quan tâm cuộc thi chuyên ngành xây dựng.",
+      "vn_fit_refs": [
+        "ai",
+        "viec-lam-tre"
+      ],
+      "key_facts": [
+        {
+          "text": "Tân Hoa Xã (8/12/2026): vòng chung kết đầu tiên của cuộc thi AI agent 'Hải Chi Tử' cho sinh viên ngành xây dựng ở Thâm Quyến có 28 đội, 92 thí sinh từ 24 trường; từ tháng 6 có 188 trường, 952 đội, 2.300 sinh viên đăng ký; 21% đội vào chung kết là liên ngành, trải 33 chuyên ngành.",
+          "source_ids": [
+            "xh"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số liệu do ban tổ chức (China State Construction International) nêu."
+        },
+        {
+          "text": "Trong chung kết có đội Đại học Malaya (Malaysia) làm agent an toàn khi làm việc trong nắng nóng và đội Đại học Khoa học và Công nghệ Macao làm hệ thống agent rủi ro bão cho công trường.",
+          "source_ids": [
+            "xh"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Người soạn tự dịch từ bài tiếng Trung."
+        }
+      ],
+      "sources": [
+        {
+          "id": "xh",
+          "name": "Tân Hoa Xã (news.cn)",
+          "title": "建筑业高校AI智能体挑战计划在深圳举行",
+          "url": "https://www.news.cn/house/20261208/ade092d1ae8a467dbf97c01ea9c25e5c/c.html",
+          "published": "2026-12-08",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Tiếng Trung; người soạn tự dịch. Tường thuật sự kiện do ban tổ chức (China State Construction International) nêu số liệu. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: một cuộc thi nhỏ trong một hoặc hai trường ở Việt Nam có thể thu hút sinh viên và nhà tài trợ; cần khảo sát các cuộc thi và câu lạc bộ AI/xây dựng đã có, hỏi trường và nhà tài trợ trước khi hứa giải thưởng.",
+      "first_steps": [
+        "Ngày 1: hỏi 5 sinh viên năm cuối và 2 giảng viên xem họ muốn dựng agent cho việc nào trên công trường.",
+        "Ngày 2: chọn 3 đề bài (rà hồ sơ, cảnh báo an toàn nắng nóng, so sánh báo giá) và viết mô tả 1 trang cho mỗi đề.",
+        "Ngày 3: viết thể lệ ngắn, tiêu chí chấm (kiểm chứng bằng dữ liệu thật hay giả lập) và quy tắc về dữ liệu.",
+        "Ngày 4: soạn thư gửi 3 nhà thầu hoặc nhà cung cấp hỏi về tài trợ nhỏ.",
+        "Ngày 5: mở form đăng ký trong một nhóm Zalo sinh viên và ghi số đội đăng ký.",
+        "Ngày 6: tổ chức buổi giới thiệu 30 phút và ghi câu hỏi lặp lại.",
+        "Ngày 7: tổng kết số đội đăng ký, số nhà tài trợ quan tâm; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 5,
+        "vnd_max_m": 30,
+        "usd_min": 192,
+        "usd_max": 1154,
+        "note": "Ước tính của người soạn: 5–30 triệu đồng cho giải thưởng nhỏ, in ấn và công cụ; chưa gồm chi phí địa điểm nếu tổ chức trực tiếp."
+      },
+      "risks": [
+        "Số đội và chất lượng sản phẩm của sinh viên khó dự đoán.",
+        "Dữ liệu công trường thật nhạy cảm; đề bài phải dùng dữ liệu giả lập hoặc đã ẩn danh.",
+        "Nhà tài trợ có thể không thấy lợi ích rõ ràng.",
+        "Số liệu cuộc thi Trung Quốc do ban tổ chức nêu, chưa kiểm độc lập.",
+        "Chi phí và thời gian tổ chức có thể vượt dự tính."
+      ],
+      "scores": {
+        "ease": 5,
+        "demand": 5,
+        "novelty": 7,
+        "lowcap": 7,
+        "signal": 6,
+        "vnfit": 6
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "thấp–trung bình",
+        "wow": "Một cuộc thi nhỏ biến việc 'dựng agent cho công trường' thành hồ sơ xin việc cho sinh viên — và cho nhà tài trợ thấy ai là người có thể tuyển.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Viết đề bài, thể lệ, tiêu chí chấm và thư gửi nhà tài trợ.",
+            "why": "Làm tốt văn bản; cần người duyệt trước khi gửi.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Nối form đăng ký với bảng theo dõi đội.",
+            "why": "Tự lưu trữ được; chỉ cần khi số đội lớn.",
+            "alt_ids": [
+              "zapier"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm poster và thể lệ một trang.",
+            "why": "Mẫu dễ chỉnh.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Thông báo và nhận câu hỏi từ sinh viên.",
+            "why": "Kênh người trẻ Việt dùng hằng ngày.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "github_pages",
+            "role": "Đăng trang thể lệ và danh sách đội.",
+            "why": "Miễn phí, không cần máy chủ.",
+            "alt_ids": [
+              "cloudflare_pages"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "n8n",
+            "canva",
+            "zalo_oa",
+            "github_pages"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Đấu trường agent công trường cho sinh viên” — Cuộc thi nhỏ cho sinh viên xây dựng, kiến trúc và công nghệ thông tin ở Việt Nam: mỗi đội dựng một AI agent giải một việc công trường thật (rà hồ sơ, cảnh báo an toàn nắng nóng, so sánh báo giá), nộp video demo và bản mô tả cách kiểm chứng\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Đấu trường agent công trường cho sinh viên”\nMô tả: Cuộc thi nhỏ cho sinh viên xây dựng, kiến trúc và công nghệ thông tin ở Việt Nam: mỗi đội dựng một AI agent giải một việc công trường thật (rà hồ sơ, cảnh báo an toàn nắng nóng, so sánh báo giá), nộp video demo và bản mô tả cách kiểm chứng. Doanh thu có thể từ tài trợ của nhà thầu và nhà cung cấp; thử quy mô nhỏ trong một trường.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nTrung Quốc: vòng chung kết đầu tiên cuộc thi AI agent 'Hải Chi Tử' cho sinh viên xây dựng tổ chức ở Thâm Quyến ngày 8/12/2026 với 28 đội, 92 thí sinh từ 24 trường; từ tháng 6 có 188 trường, 952 đội, 2.300 sinh viên đăng ký; 21% đội vào chung kết là liên ngành, trải 33 chuyên ngành; có đội Đại học Malaya (Malaysia) làm agent an toàn nắng nóng (Tân Hoa Xã, số liệu do ban tổ chức nêu).\n\nCác dữ kiện đã ghi nguồn:\n- Tân Hoa Xã (8/12/2026): vòng chung kết đầu tiên của cuộc thi AI agent 'Hải Chi Tử' cho sinh viên ngành xây dựng ở Thâm Quyến có 28 đội, 92 thí sinh từ 24 trường; từ tháng 6 có 188 trường, 952 đội, 2.300 sinh viên đăng ký; 21% đội vào chung kết là liên ngành, trải 33 chuyên ngành. [1 nguồn gốc]\n- Trong chung kết có đội Đại học Malaya (Malaysia) làm agent an toàn khi làm việc trong nắng nóng và đội Đại học Khoa học và Công nghệ Macao làm hệ thống agent rủi ro bão cho công trường. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Tân Hoa Xã (8/12/2026) tường thuật vòng chung kết cuộc thi AI agent 'Hải Chi Tử' ở Thâm Quyến (28 đội, 92 thí sinh, 24 trường; 188 trường, 952 đội, 2.300 sinh viên đăng ký, do ban tổ chức nêu). Chưa có: bằng chứng sinh viên và nhà tài trợ Việt Nam quan tâm, chi phí tổ chức thực tế, khảo sát các cuộc thi tương tự trong nước. Áp dụng Việt Nam là giả thuyết.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nSinh viên và người trẻ quen AI (81% người dùng Việt tương tác với công cụ AI hằng ngày, ai) và đang chịu áp lực việc làm: thất nghiệp thanh niên 15–24 tuổi quý III/2026 là 9,07% (viec-lam-tre), nên dự án có thể đưa vào hồ sơ là động lực; chưa có dữ kiện về mức quan tâm cuộc thi chuyên ngành xây dựng.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: một cuộc thi nhỏ trong một hoặc hai trường ở Việt Nam có thể thu hút sinh viên và nhà tài trợ; cần khảo sát các cuộc thi và câu lạc bộ AI/xây dựng đã có, hỏi trường và nhà tài trợ trước khi hứa giải thưởng.\n\n## 4. Ràng buộc\n- Vốn: 5–30 triệu đồng (khoảng 192–1154 USD). Ước tính của người soạn: 5–30 triệu đồng cho giải thưởng nhỏ, in ấn và công cụ; chưa gồm chi phí địa điểm nếu tổ chức trực tiếp.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Viết đề bài, thể lệ, tiêu chí chấm và thư gửi nhà tài trợ.\n  - n8n: Nối form đăng ký với bảng theo dõi đội.\n  - Canva: Làm poster và thể lệ một trang.\n  - Zalo Official Account (OA): Thông báo và nhận câu hỏi từ sinh viên.\n  - GitHub Pages: Đăng trang thể lệ và danh sách đội.\n- Rủi ro đã biết:\n  - Số đội và chất lượng sản phẩm của sinh viên khó dự đoán.\n  - Dữ liệu công trường thật nhạy cảm; đề bài phải dùng dữ liệu giả lập hoặc đã ẩn danh.\n  - Nhà tài trợ có thể không thấy lợi ích rõ ràng.\n  - Số liệu cuộc thi Trung Quốc do ban tổ chức nêu, chưa kiểm độc lập.\n  - Chi phí và thời gian tổ chức có thể vượt dự tính.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: hỏi 5 sinh viên năm cuối và 2 giảng viên xem họ muốn dựng agent cho việc nào trên công trường.\n- Ngày 2: chọn 3 đề bài (rà hồ sơ, cảnh báo an toàn nắng nóng, so sánh báo giá) và viết mô tả 1 trang cho mỗi đề.\n- Ngày 3: viết thể lệ ngắn, tiêu chí chấm (kiểm chứng bằng dữ liệu thật hay giả lập) và quy tắc về dữ liệu.\n- Ngày 4: soạn thư gửi 3 nhà thầu hoặc nhà cung cấp hỏi về tài trợ nhỏ.\n- Ngày 5: mở form đăng ký trong một nhóm Zalo sinh viên và ghi số đội đăng ký.\n- Ngày 6: tổ chức buổi giới thiệu 30 phút và ghi câu hỏi lặp lại.\n- Ngày 7: tổng kết số đội đăng ký, số nhà tài trợ quan tâm; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nBa đề bài 1 trang, thể lệ và tiêu chí chấm; thư mẫu gửi nhà tài trợ; poster và nội dung đăng nhóm Zalo; bảng đo số đội đăng ký, số nhà tài trợ quan tâm; ngưỡng đi tiếp/điều chỉnh/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.\n",
+      "from_keywords": [
+        "kw-cn-01"
+      ],
+      "total_score": 5.88,
+      "rank": 7
+    },
+    {
+      "id": "20261212-03-radar-goi-thau-cho-nha-cung-cap-vat-lieu",
+      "date": "2026-12-12",
+      "title": "“Radar gói thầu cho nhà cung cấp vật liệu”",
+      "pitch": "Bản tin hằng ngày lọc các kế hoạch lựa chọn nhà thầu đăng trên hệ thống theo nhóm vật tư (thép, cát đá, xi măng, điện nước) và theo tỉnh, để nhà cung cấp vật liệu nhỏ biết gói nào sắp mời thầu và cần chuẩn bị hồ sơ gì. Chỉ lọc và trích dẫn từ nguồn công khai, không dự đoán trúng thầu.",
+      "type": "startup",
+      "category": [
+        "content",
+        "service",
+        "b2b"
+      ],
+      "tags": [
+        "kế hoạch lựa chọn nhà thầu",
+        "gói thầu",
+        "vật liệu xây dựng",
+        "bản tin",
+        "nhà cung cấp"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Báo Đấu thầu (đăng 9/12/2026) ghi 2.533 kế hoạch lựa chọn nhà thầu đăng ngày 7/12 và liệt kê sáu gói lớn; Veebar (thông cáo 11/12) coi 'lọc thầu công mỗi sáng' là một dịch vụ bán được ở Canada/Mỹ. Chưa có: khảo sát đối thủ trong nước (đã có nhiều trang và cổng theo dõi thầu), bằng chứng nhà cung cấp vật liệu nhỏ trả tiền, điều kiện sử dụng dữ liệu đăng công khai. Độ mới lạ thấp.",
+      "confidence": "thấp",
+      "image": "assets/ideas/20261212-03-radar-goi-thau-cho-nha-cung-cap-vat-lieu.webp",
+      "image_alt": "Radar nhiều vòng tròn ở bên trái quét tới ba tờ hồ sơ thầu bên phải bằng các đường nét đứt màu cam",
+      "regions": [
+        "VN",
+        "US"
+      ],
+      "signal_text": "Việt Nam: Báo Đấu thầu (đăng 9/12/2026) ghi 2.533 kế hoạch lựa chọn nhà thầu được đăng công khai ngày 7/12/2026, các gói lớn có thời gian đấu thầu dự kiến từ Q4/2026 đến Q2/2027. Mỹ/Canada: Veebar bán dịch vụ lọc thầu công mỗi sáng (thông cáo 11/12/2026). Không có tín hiệu Trung Quốc/Hàn/Nhật nên chấm tín hiệu thấp.",
+      "vn_youth_fit": "Người bán vật liệu trẻ quen nhắn Zalo (89%, mxh-top) và dùng ví điện tử (36,2 triệu ví đang hoạt động, vi-dien-tu) nên thu phí gói nhỏ bằng QR là khả thi; chưa có dữ kiện riêng về hành vi tìm thầu của giới trẻ.",
+      "vn_fit_refs": [
+        "mxh-top",
+        "vi-dien-tu"
+      ],
+      "key_facts": [
+        {
+          "text": "Báo Đấu thầu (đăng 9/12/2026): ngày 7/12/2026 có 2.533 kế hoạch lựa chọn nhà thầu được đăng công khai toàn quốc; bài nêu sáu gói lớn, thời gian đấu thầu dự kiến từ Q4/2026 đến Q2/2027.",
+          "source_ids": [
+            "bdt"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Là kế hoạch trên hệ thống, không phải hợp đồng đã trao."
+        },
+        {
+          "text": "Veebar Tech (thông cáo 11/12/2026) liệt kê 'lọc thầu công mỗi sáng' trong các việc dịch vụ của hãng cho nhà thầu Canada/Mỹ.",
+          "source_ids": [
+            "vb"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Lời của hãng."
+        }
+      ],
+      "sources": [
+        {
+          "id": "bdt",
+          "name": "Báo Đấu thầu",
+          "title": "Điểm tin kế hoạch lựa chọn nhà thầu một số gói thầu lớn ngày 7/12/2026",
+          "url": "https://baodauthau.vn/diem-tin-ke-hoach-lua-chon-nha-thau-mot-so-goi-thau-lon-ngay-7122026-post215006.html",
+          "published": "2026-12-09",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Số liệu là kế hoạch lựa chọn nhà thầu đăng trên hệ thống, không phải hợp đồng đã trao. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        },
+        {
+          "id": "vb",
+          "name": "EIN Presswire (thông cáo của Veebar Tech)",
+          "title": "Veebar Tech Brings AI Employees to Construction Companies, With No New Software to Learn",
+          "url": "https://einpresswire.com/article/957355641/veebar-tech-brings-ai-employees-to-construction-companies-with-no-new-software-to-learn",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang",
+          "note": "Thông cáo trả phí do doanh nghiệp tự chịu trách nhiệm; mọi tuyên bố là của Veebar. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: nhà cung cấp vật liệu nhỏ muốn biết sớm gói nào cần vật tư của họ; cần khảo sát các dịch vụ theo dõi thầu đã có (miễn phí và trả phí), kiểm điều khoản sử dụng dữ liệu công khai và quy định về việc dùng lại nội dung báo chí trước khi bán.",
+      "first_steps": [
+        "Ngày 1: hỏi 3 nhà cung cấp vật liệu nhỏ họ biết gói thầu mới bằng cách nào và mất bao lâu mỗi ngày.",
+        "Ngày 2: liệt kê các dịch vụ theo dõi thầu đang có và ghi điểm họ chưa làm (lọc theo vật tư, theo tỉnh).",
+        "Ngày 3: lấy một ngày kế hoạch thầu công khai, lọc tay theo một nhóm vật tư và một tỉnh.",
+        "Ngày 4: để Claude làm nháp bản tin 1 trang từ danh sách đã lọc, có đường dẫn nguồn.",
+        "Ngày 5: gửi bản tin cho 5 người qua Zalo OA, hỏi gói nào hữu ích.",
+        "Ngày 6: chỉnh bộ lọc theo phản hồi, thử với một nhóm vật tư khác.",
+        "Ngày 7: hỏi có trả tiền không; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 3,
+        "usd_min": 0,
+        "usd_max": 115,
+        "note": "Ước tính của người soạn: chủ yếu là thời gian lọc thủ công; tối đa khoảng 3 triệu đồng cho công cụ và kênh gửi trong tuần thử."
+      },
+      "risks": [
+        "Đã có nhiều trang theo dõi thầu; khó khác biệt.",
+        "Dùng lại dữ liệu hoặc nội dung đăng công khai có thể vướng điều khoản sử dụng; cần xác minh.",
+        "Lọc sai nhóm vật tư gây mất niềm tin.",
+        "Nhà cung cấp nhỏ ít khi trả tiền cho thông tin.",
+        "Kế hoạch thầu không bảo đảm gói sẽ mở thầu đúng hạn."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 6,
+        "novelty": 3,
+        "lowcap": 8,
+        "signal": 4,
+        "vnfit": 4
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "thấp",
+        "wow": "Một bản tin 1 trang mỗi sáng chỉ nói gói nào cần vật tư của bạn — và bạn biết ngay có ai trả tiền cho nó không.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Lọc, phân nhóm và viết bản tin 1 trang từ danh sách kế hoạch thầu đã chọn.",
+            "why": "Tốt cho phân loại và văn bản ngắn; phải kèm đường dẫn nguồn.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Lấy danh sách theo lịch và đẩy sang bước lọc.",
+            "why": "Tự lưu trữ được; cần xác minh điều khoản nguồn dữ liệu.",
+            "alt_ids": [
+              "zapier"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi bản tin hằng ngày và nhận câu hỏi.",
+            "why": "Kênh người bán vật liệu dùng hằng ngày.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "github_pages",
+            "role": "Đăng bản tin lưu trữ tĩnh để tra cứu lại.",
+            "why": "Miễn phí, không cần máy chủ.",
+            "alt_ids": [
+              "cloudflare_pages"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Làm thủ công nhiều hơn, ít tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "n8n",
+            "zalo_oa",
+            "github_pages"
+          ],
+          "monthly_cost_note": "Claude có gói Free $0 theo trang giá trong data/tools.json (1 nguồn gốc); giá các công cụ còn lại không được cộng vào đây vì chưa xác minh hoặc không niêm yết — xem trang Công cụ trước khi mua.",
+          "tradeoff": "Tự động hóa và trình bày tốt hơn nhưng cần thiết lập và có thể phát sinh chi phí."
+        }
+      },
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Radar gói thầu cho nhà cung cấp vật liệu” — Bản tin hằng ngày lọc các kế hoạch lựa chọn nhà thầu đăng trên hệ thống theo nhóm vật tư (thép, cát đá, xi măng, điện nước) và theo tỉnh, để nhà cung cấp vật liệu nhỏ biết gói nào sắp mời thầu và cần chuẩn bị hồ sơ gì\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Radar gói thầu cho nhà cung cấp vật liệu”\nMô tả: Bản tin hằng ngày lọc các kế hoạch lựa chọn nhà thầu đăng trên hệ thống theo nhóm vật tư (thép, cát đá, xi măng, điện nước) và theo tỉnh, để nhà cung cấp vật liệu nhỏ biết gói nào sắp mời thầu và cần chuẩn bị hồ sơ gì. Chỉ lọc và trích dẫn từ nguồn công khai, không dự đoán trúng thầu.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nViệt Nam: Báo Đấu thầu (đăng 9/12/2026) ghi 2.533 kế hoạch lựa chọn nhà thầu được đăng công khai ngày 7/12/2026, các gói lớn có thời gian đấu thầu dự kiến từ Q4/2026 đến Q2/2027. Mỹ/Canada: Veebar bán dịch vụ lọc thầu công mỗi sáng (thông cáo 11/12/2026). Không có tín hiệu Trung Quốc/Hàn/Nhật nên chấm tín hiệu thấp.\n\nCác dữ kiện đã ghi nguồn:\n- Báo Đấu thầu (đăng 9/12/2026): ngày 7/12/2026 có 2.533 kế hoạch lựa chọn nhà thầu được đăng công khai toàn quốc; bài nêu sáu gói lớn, thời gian đấu thầu dự kiến từ Q4/2026 đến Q2/2027. [1 nguồn gốc]\n- Veebar Tech (thông cáo 11/12/2026) liệt kê 'lọc thầu công mỗi sáng' trong các việc dịch vụ của hãng cho nhà thầu Canada/Mỹ. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Báo Đấu thầu (đăng 9/12/2026) ghi 2.533 kế hoạch lựa chọn nhà thầu đăng ngày 7/12 và liệt kê sáu gói lớn; Veebar (thông cáo 11/12) coi 'lọc thầu công mỗi sáng' là một dịch vụ bán được ở Canada/Mỹ. Chưa có: khảo sát đối thủ trong nước (đã có nhiều trang và cổng theo dõi thầu), bằng chứng nhà cung cấp vật liệu nhỏ trả tiền, điều kiện sử dụng dữ liệu đăng công khai. Độ mới lạ thấp.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nNgười bán vật liệu trẻ quen nhắn Zalo (89%, mxh-top) và dùng ví điện tử (36,2 triệu ví đang hoạt động, vi-dien-tu) nên thu phí gói nhỏ bằng QR là khả thi; chưa có dữ kiện riêng về hành vi tìm thầu của giới trẻ.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: nhà cung cấp vật liệu nhỏ muốn biết sớm gói nào cần vật tư của họ; cần khảo sát các dịch vụ theo dõi thầu đã có (miễn phí và trả phí), kiểm điều khoản sử dụng dữ liệu công khai và quy định về việc dùng lại nội dung báo chí trước khi bán.\n\n## 4. Ràng buộc\n- Vốn: 0–3 triệu đồng (khoảng 0–115 USD). Ước tính của người soạn: chủ yếu là thời gian lọc thủ công; tối đa khoảng 3 triệu đồng cho công cụ và kênh gửi trong tuần thử.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Lọc, phân nhóm và viết bản tin 1 trang từ danh sách kế hoạch thầu đã chọn.\n  - n8n: Lấy danh sách theo lịch và đẩy sang bước lọc.\n  - Zalo Official Account (OA): Gửi bản tin hằng ngày và nhận câu hỏi.\n  - GitHub Pages: Đăng bản tin lưu trữ tĩnh để tra cứu lại.\n- Rủi ro đã biết:\n  - Đã có nhiều trang theo dõi thầu; khó khác biệt.\n  - Dùng lại dữ liệu hoặc nội dung đăng công khai có thể vướng điều khoản sử dụng; cần xác minh.\n  - Lọc sai nhóm vật tư gây mất niềm tin.\n  - Nhà cung cấp nhỏ ít khi trả tiền cho thông tin.\n  - Kế hoạch thầu không bảo đảm gói sẽ mở thầu đúng hạn.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: hỏi 3 nhà cung cấp vật liệu nhỏ họ biết gói thầu mới bằng cách nào và mất bao lâu mỗi ngày.\n- Ngày 2: liệt kê các dịch vụ theo dõi thầu đang có và ghi điểm họ chưa làm (lọc theo vật tư, theo tỉnh).\n- Ngày 3: lấy một ngày kế hoạch thầu công khai, lọc tay theo một nhóm vật tư và một tỉnh.\n- Ngày 4: để Claude làm nháp bản tin 1 trang từ danh sách đã lọc, có đường dẫn nguồn.\n- Ngày 5: gửi bản tin cho 5 người qua Zalo OA, hỏi gói nào hữu ích.\n- Ngày 6: chỉnh bộ lọc theo phản hồi, thử với một nhóm vật tư khác.\n- Ngày 7: hỏi có trả tiền không; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nMột bản tin mẫu từ một ngày kế hoạch thầu công khai (có đường dẫn nguồn và ghi rõ đây là kế hoạch chứ không phải kết quả thầu); danh sách việc kiểm điều khoản sử dụng dữ liệu; tin nhắn gửi 5 người thử; bảng đo nhu cầu và ngưỡng đi tiếp/điều chỉnh/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.\n",
+      "from_keywords": [
+        "kw-vn-01"
+      ],
+      "total_score": 5.32,
+      "rank": 8
+    }
+  ],
+  "keywords": [
+    {
+      "id": "kw-cn-01",
+      "region": "CN",
+      "rank": null,
+      "keyword": "建筑业高校AI智能体挑战计划",
+      "gloss": "Cuộc thi AI agent cho sinh viên ngành xây dựng (chung kết ở Thâm Quyến, 8/12)",
+      "theme": "work",
+      "source_id": "ks-cn-1",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "28 đội, 92 thí sinh, 24 trường; 188 trường, 952 đội đăng ký",
+      "note": "Một nguồn (Tân Hoa Xã, 8/12); không có hạng.",
+      "idea_ids": [
+        "20261212-08-dau-truong-agent-cong-truong-cho-sinh-vien"
+      ]
+    },
+    {
+      "id": "kw-us-01",
+      "region": "US",
+      "rank": null,
+      "keyword": "Section 301 excess capacity tariffs",
+      "gloss": "Thuế Section 301 'công suất dư' dự thảo với 14 nền kinh tế (Việt Nam trần dự thảo 35%)",
+      "theme": "money",
+      "source_id": "ks-us-1",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Hạn góp ý 5/1/2027; điều trần từ 25/1/2027",
+      "note": "Một nguồn (Flexport, 3/12); không có hạng.",
+      "idea_ids": [
+        "20261212-05-dieu-khoan-thue-moi-cho-don-xuat-my"
+      ]
+    },
+    {
+      "id": "kw-us-02",
+      "region": "US",
+      "rank": null,
+      "keyword": "Trimble Connect Scheduling",
+      "gloss": "Công cụ lập tiến độ dùng AI agent của Trimble, ra ngày 8/12",
+      "theme": "tech",
+      "source_id": "ks-us-2",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Nhập được tiến độ Primavera P6 và MS Project",
+      "note": "Một nguồn đăng lại tuyên bố của hãng (Wisevoter, 8/12); không có hạng.",
+      "idea_ids": [
+        "20261212-02-nhan-vien-ai-cho-thau-phu-nho"
+      ]
+    },
+    {
+      "id": "kw-us-03",
+      "region": "US",
+      "rank": null,
+      "keyword": "Lunar New Year freight squeeze",
+      "gloss": "Cước và chỗ trống trước Tết Nguyên đán 2027",
+      "theme": "money",
+      "source_id": "ks-us-3",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Tết còn khoảng 10 tuần; Á–Địa Trung Hải +50% từ giữa tháng 11",
+      "note": "Một nguồn (FreightWaves, 8/12); không có hạng.",
+      "idea_ids": [
+        "20261212-04-lich-chot-cuoc-truoc-tet-2027"
+      ]
+    },
+    {
+      "id": "kw-vn-01",
+      "region": "VN",
+      "rank": null,
+      "keyword": "kế hoạch lựa chọn nhà thầu",
+      "gloss": "Kế hoạch lựa chọn nhà thầu đăng công khai (2.533 kế hoạch ngày 7/12)",
+      "theme": "work",
+      "source_id": "ks-vn-1",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "2.533 kế hoạch trong một ngày",
+      "note": "Một nguồn (Báo Đấu thầu, 9/12); không có hạng.",
+      "idea_ids": [
+        "20261212-03-radar-goi-thau-cho-nha-cung-cap-vat-lieu"
+      ]
+    },
+    {
+      "id": "kw-vn-02",
+      "region": "VN",
+      "rank": null,
+      "keyword": "giá chào bán căn hộ lõi TP.HCM",
+      "gloss": "Giá chào bán căn hộ khu lõi TP.HCM theo báo cáo quý 3/2026",
+      "theme": "money",
+      "source_id": "ks-vn-2",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Khoảng 102 triệu đồng/m², −39% so với quý trước",
+      "note": "Một nguồn (CafeF, 9/12); không có hạng.",
+      "idea_ids": [
+        "20261212-06-giai-ma-gia-chao-ban-can-ho"
+      ]
+    },
+    {
+      "id": "kw-global-01",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "AI agent cho thầu phụ và mua sắm",
+      "gloss": "AI agent làm việc lặp lại của nhà thầu và phòng mua sắm",
+      "theme": "tech",
+      "derived_from": [
+        "kw-cn-01",
+        "kw-us-02"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Suy ra từ 2 từ khóa",
+      "note": "Suy ra từ cuộc thi agent ở Trung Quốc và công cụ Trimble ở Mỹ; không phải số đo.",
+      "idea_ids": [
+        "20261212-02-nhan-vien-ai-cho-thau-phu-nho",
+        "20261212-08-dau-truong-agent-cong-truong-cho-sinh-vien"
+      ]
+    },
+    {
+      "id": "kw-global-02",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "Cước và thuế quan trước Tết 2027",
+      "gloss": "Cước tuyến Á–Âu tăng, xuyên Thái Bình Dương hạ, thuế Mỹ còn dự thảo",
+      "theme": "money",
+      "derived_from": [
+        "kw-us-03",
+        "kw-us-01"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Suy ra từ 2 từ khóa",
+      "note": "Suy ra từ hai bài Mỹ về cước và thuế; không phải số đo.",
+      "idea_ids": [
+        "20261212-04-lich-chot-cuoc-truoc-tet-2027",
+        "20261212-05-dieu-khoan-thue-moi-cho-don-xuat-my"
+      ]
+    }
+  ],
+  "keyword_sources": [
+    {
+      "id": "ks-cn-1",
+      "name": "Tân Hoa Xã (news.cn)",
+      "title": "建筑业高校AI智能体挑战计划在深圳举行",
+      "url": "https://www.news.cn/house/20261208/ade092d1ae8a467dbf97c01ea9c25e5c/c.html",
+      "published": "2026-12-08",
+      "accessed": "2026-12-12",
+      "captured_at": "2026-12-12T06:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "CN",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-us-1",
+      "name": "Flexport (Global Logistics Update)",
+      "title": "USTR Proposes Section 301 Excess Capacity Tariffs on 14 Economies With Comments Due January 5; TPEB Spot Rates Fall for 8 Straight Weeks",
+      "url": "https://www.flexport.com/global-logistics-update/ustr-proposes-section-301-excess-capacity-tariffs-on-14-economies-with-comments-due-january-5/",
+      "published": "2026-12-03",
+      "accessed": "2026-12-12",
+      "captured_at": "2026-12-12T06:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "US",
+      "note": "Từ khóa rút từ nội dung bài, không có hạng."
+    },
+    {
+      "id": "ks-us-2",
+      "name": "Wisevoter (Tech Desk)",
+      "title": "Trimble Launches AI Construction Scheduling Tool",
+      "url": "https://wisevoter.com/world/2026/12/08/trimble-connect-scheduling-ai-launch",
+      "published": "2026-12-08",
+      "accessed": "2026-12-12",
+      "captured_at": "2026-12-12T06:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "US",
+      "note": "Từ khóa rút từ nội dung bài, không có hạng."
+    },
+    {
+      "id": "ks-us-3",
+      "name": "FreightWaves",
+      "title": "Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush",
+      "url": "https://www.freightwaves.com/news/asia-west-coast-container-rates-higher-on-capacity-squeeze-ahead-of-lunar-new-year-rush",
+      "published": "2026-12-08",
+      "accessed": "2026-12-12",
+      "captured_at": "2026-12-12T06:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "US",
+      "note": "Từ khóa rút từ nội dung bài, không có hạng."
+    },
+    {
+      "id": "ks-vn-1",
+      "name": "Báo Đấu thầu",
+      "title": "Điểm tin kế hoạch lựa chọn nhà thầu một số gói thầu lớn ngày 7/12/2026",
+      "url": "https://baodauthau.vn/diem-tin-ke-hoach-lua-chon-nha-thau-mot-so-goi-thau-lon-ngay-7122026-post215006.html",
+      "published": "2026-12-09",
+      "accessed": "2026-12-12",
+      "captured_at": "2026-12-12T06:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "VN",
+      "note": "Từ khóa rút từ nội dung bài, không có hạng."
+    },
+    {
+      "id": "ks-vn-2",
+      "name": "CafeF",
+      "title": "Giá bất động sản khu vực lõi TP.HCM biến động mạnh",
+      "url": "https://cafef.vn/gia-bat-dong-san-khu-vuc-loi-tphcm-bien-dong-manh-188261209095620165.chn",
+      "published": "2026-12-09",
+      "accessed": "2026-12-12",
+      "captured_at": "2026-12-12T06:00:00+07:00",
+      "how_read": "mở trang",
+      "region": "VN",
+      "note": "Từ khóa rút từ nội dung bài, không có hạng."
+    }
+  ],
+  "keyword_unreachable": [
+    {
+      "region": "VN",
+      "source": "Google Trends RSS VN",
+      "reason": "WebFetch của tác vụ con trả PROVENANCE_REQUIRED (không được duyệt quyền mở trang) và shell bị proxy chặn 403 (12/12/2026); không dùng cách vòng."
+    },
+    {
+      "region": "KR",
+      "source": "Google Trends RSS KR",
+      "reason": "WebFetch của tác vụ con trả PROVENANCE_REQUIRED (không được duyệt quyền mở trang) và shell bị proxy chặn 403 (12/12/2026); không dùng cách vòng. Chưa thử nguồn thứ ba KR/JP hôm nay; không có từ khóa KR."
+    },
+    {
+      "region": "JP",
+      "source": "Google Trends RSS JP; Yahoo! JAPAN リアルタイム検索 (matome)",
+      "reason": "WebFetch của tác vụ con trả PROVENANCE_REQUIRED (không được duyệt quyền mở trang) và shell bị proxy chặn 403 (12/12/2026); không dùng cách vòng. Chưa thử nguồn thứ ba; không có từ khóa JP."
+    },
+    {
+      "region": "US",
+      "source": "Google Trends RSS US; Z Media TikTok Shop Index",
+      "reason": "WebFetch của tác vụ con trả PROVENANCE_REQUIRED (không được duyệt quyền mở trang) và shell bị proxy chặn 403 (12/12/2026); không dùng cách vòng. Z Media Index chưa thử hôm nay."
+    },
+    {
+      "region": "CN",
+      "source": "Baidu 热搜 (top.baidu.com); Weibo/Douyin/Xiaohongshu",
+      "reason": "WebFetch của tác vụ con trả PROVENANCE_REQUIRED (không được duyệt quyền mở trang) và shell bị proxy chặn 403 (12/12/2026); không dùng cách vòng. Weibo/Douyin/Xiaohongshu cần đăng nhập/JS (trạng thái từ các ngày trước), không thử lại."
+    },
+    {
+      "region": "SEA",
+      "source": "Shopee/Lazada/TikTok Shop VN trending, TikTok Creative Center",
+      "reason": "JS shell/cần đăng nhập (trạng thái từ các ngày trước); không thử lại ngày 12/12/2026."
+    }
+  ]
+}
