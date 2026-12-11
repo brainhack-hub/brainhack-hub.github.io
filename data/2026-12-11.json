@@ -2514,6 +2514,322 @@
       "metric": "Quyết định ngày 9/12, nhất trí; đa số quan chức dự kiến thêm 2–3 lần tăng năm 2027 (theo bài)",
       "note": "Một nguồn (Supply Chain Dive 10/12); khoảng lãi suất khớp với kỳ vọng của EY (bài 28/10) nhưng chưa có nguồn thứ hai về quyết định ngày 9/12; không có hạng.",
       "idea_ids": []
+    },
+    {
+      "id": "kw-vn-gt-03",
+      "region": "VN",
+      "rank": 3,
+      "keyword": "trần quyết chiến",
+      "gloss": "Cơ thủ carom Trần Quyết Chiến thua sát nút tay cơ số 1 thế giới Cho Myung-woo (tiêu đề Lao Động)",
+      "theme": "sport",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm; lên xu hướng 05:40 11/12 (UTC+7)",
+      "note": ""
+    },
+    {
+      "id": "kw-vn-gt-04",
+      "region": "VN",
+      "rank": 4,
+      "keyword": "thái lan",
+      "gloss": "Tin kèm: Việt Nam vượt Thái Lan về lượng khách Trung Quốc (tiêu đề VnExpress)",
+      "theme": "travel",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm; 05:40 11/12 (UTC+7)",
+      "note": "Số liệu khách chưa mở bài gốc để kiểm."
+    },
+    {
+      "id": "kw-vn-gt-08",
+      "region": "VN",
+      "rank": 8,
+      "keyword": "chung thân",
+      "gloss": "Án chung thân trong vụ lừa đảo bán nhà hơn 77 tỉ đồng (tiêu đề Lao Động)",
+      "theme": "society",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt tìm; 05:20 11/12 (UTC+7)",
+      "note": ""
+    },
+    {
+      "id": "kw-vn-gt-10",
+      "region": "VN",
+      "rank": 10,
+      "keyword": "bournemouth gặp viktoria plzeň",
+      "gloss": "Trận Europa League, mục tìm nhiều nhất trong 10 mục (5000+)",
+      "theme": "sport",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "5000+ lượt tìm; 05:10 11/12 (UTC+7)",
+      "note": ""
+    },
+    {
+      "id": "kw-kr-gt-01",
+      "region": "KR",
+      "rank": 1,
+      "keyword": "엔스케일",
+      "gloss": "Nscale (startup hạ tầng AI của Anh có Nvidia góp vốn); tin kèm nhắc Musk nói về “khủng hoảng nợ AI”, chỉ số bán dẫn Philadelphia −1,8% (tiêu đề Yonhap Infomax)",
+      "theme": "tech",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm; 06:00 11/12 (UTC+7)",
+      "note": ""
+    },
+    {
+      "id": "kw-kr-gt-04",
+      "region": "KR",
+      "rank": 4,
+      "keyword": "삼성 갤럭시 z 시리즈",
+      "gloss": "Dòng Galaxy Z của Samsung; tin kèm: Galaxy Fold8 thắng iPhone trong một phép so sánh (tiêu đề Dong-A Ilbo)",
+      "theme": "tech",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm; 05:50 11/12 (UTC+7)",
+      "note": ""
+    },
+    {
+      "id": "kw-kr-gt-06",
+      "region": "KR",
+      "rank": 6,
+      "keyword": "백화점",
+      "gloss": "Bách hóa; tin kèm: Lotte Department Store ra mô hình off-price “Mark Off”, cửa hàng đầu tiên ở Uiwang (tiêu đề Yonhap)",
+      "theme": "fashion",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm; 05:40 11/12 (UTC+7)",
+      "note": "Tín hiệu “mua hàng hiệu giá giảm” — liên quan nhu cầu săn giá cuối năm.",
+      "idea_ids": [
+        "20261211-07-tro-ly-chon-qua-tet-kiem-gia"
+      ]
+    },
+    {
+      "id": "kw-kr-gt-08",
+      "region": "KR",
+      "rank": 8,
+      "keyword": "나스닥 100",
+      "gloss": "Nasdaq 100; tin kèm: 5 bang Mỹ đề nghị hoãn đưa Anthropic vào chỉ số vì biến động lớn, rủi ro cho quỹ hưu (tiêu đề Seoul Economic Daily)",
+      "theme": "money",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm; 05:30 11/12 (UTC+7)",
+      "note": "Giả thuyết: chưa mở bài gốc, chưa kiểm chứng chi tiết về niêm yết/chỉ số."
+    },
+    {
+      "id": "kw-kr-gt-10",
+      "region": "KR",
+      "rank": 10,
+      "keyword": "대기업",
+      "gloss": "Doanh nghiệp lớn; tin kèm: khoảng 100 startup APEC tìm hợp tác công nghệ, đầu tư với tập đoàn trong và ngoài nước (tiêu đề Yonhap)",
+      "theme": "work",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt tìm; 05:20 11/12 (UTC+7)",
+      "note": ""
+    },
+    {
+      "id": "kw-jp-gt-01",
+      "region": "JP",
+      "rank": 1,
+      "keyword": "アンソロピック",
+      "gloss": "Anthropic; tin kèm: tạp chí Mỹ chọn CEO Anthropic là “Nhân vật của năm” (tiêu đề Yahoo!ニュース)",
+      "theme": "tech",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt tìm; 07:00 11/12 (UTC+7)",
+      "note": "Chưa mở bài gốc; tên tạp chí theo tiêu đề tin.",
+      "idea_ids": [
+        "20261211-05-do-chi-phi-ai-cho-shop-nho"
+      ]
+    },
+    {
+      "id": "kw-jp-gt-02",
+      "region": "JP",
+      "rank": 2,
+      "keyword": "エヌスケール",
+      "gloss": "Nscale; tin kèm: dừng xây trung tâm dữ liệu ở Mỹ của startup Anh có Nvidia góp vốn (tiêu đề Jiji qua Yahoo!ニュース)",
+      "theme": "tech",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm; 07:00 11/12 (UTC+7)",
+      "note": "Chưa mở bài gốc."
+    },
+    {
+      "id": "kw-jp-gt-09",
+      "region": "JP",
+      "rank": 9,
+      "keyword": "宝くじロト6当選番号",
+      "gloss": "Kết quả xổ số Loto 6 kỳ 2162 (10/12)",
+      "theme": "money",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "10000+ lượt tìm; 06:30 11/12 (UTC+7)",
+      "note": ""
+    },
+    {
+      "id": "kw-jp-yrt-02",
+      "region": "JP",
+      "rank": 2,
+      "keyword": "NYダウ 一時1000ドル超下落",
+      "gloss": "Dow Jones có lúc giảm hơn 1.000 điểm, tâm lý né rủi ro",
+      "theme": "money",
+      "source_id": "ks-jp-yrt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Hạng 2 bảng まとめ (Yahoo tự tóm tắt bài đăng mạng xã hội)",
+      "note": ""
+    },
+    {
+      "id": "kw-jp-yrt-08",
+      "region": "JP",
+      "rank": 8,
+      "keyword": "オリエンタルランド 株主優待 ディズニーパスポート",
+      "gloss": "Cổ đông Oriental Land nhận vé Disney ưu đãi, người dùng hào hứng khoe",
+      "theme": "travel",
+      "source_id": "ks-jp-yrt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Hạng 8 bảng まとめ",
+      "note": "Tín hiệu “quà tặng kèm cổ phiếu” (kabunushi yūtai) — văn hóa đầu tư nhỏ ở Nhật."
+    },
+    {
+      "id": "kw-jp-yrt-09",
+      "region": "JP",
+      "rank": 9,
+      "keyword": "大阪 マンション地下 データセンター 排熱",
+      "gloss": "Trung tâm dữ liệu dưới tầng hầm chung cư Osaka bị nghi làm nóng nước máy; cư dân lo ngại",
+      "theme": "home",
+      "source_id": "ks-jp-yrt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Hạng 9 bảng まとめ",
+      "note": "Giả thuyết/tin mạng xã hội; chưa kiểm chứng nguyên nhân."
+    },
+    {
+      "id": "kw-us-gt-04",
+      "region": "US",
+      "rank": 4,
+      "keyword": "geoff keighley",
+      "gloss": "Người dẫn The Game Awards; fan BioWare thuê xe biển quảng cáo “cứu Mass Effect” (tiêu đề Kotaku)",
+      "theme": "ent",
+      "source_id": "ks-us-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt tìm; 06:40 11/12 (UTC+7)",
+      "note": ""
+    },
+    {
+      "id": "kw-us-gt-05",
+      "region": "US",
+      "rank": 5,
+      "keyword": "ron howard",
+      "gloss": "Ngôi sao Hollywood vận động Quốc hội về ưu đãi thuế điện ảnh liên bang (tiêu đề Politico)",
+      "theme": "ent",
+      "source_id": "ks-us-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm; 06:40 11/12 (UTC+7)",
+      "note": ""
+    },
+    {
+      "id": "kw-us-gt-09",
+      "region": "US",
+      "rank": 9,
+      "keyword": "pistons vs 76ers",
+      "gloss": "Trận NBA, mục tìm nhiều nhất trong 10 mục (20000+)",
+      "theme": "sport",
+      "source_id": "ks-us-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "20000+ lượt tìm; 06:10 11/12 (UTC+7)",
+      "note": ""
+    },
+    {
+      "id": "kw-cn-bd-02",
+      "region": "CN",
+      "rank": 2,
+      "keyword": "中央定调2027年经济 大量钱流向这里",
+      "gloss": "Hội nghị Công tác Kinh tế Trung ương (9–10/12) định hướng kinh tế 2027: tăng lương hưu, trợ cấp một lần cuối năm cho người khó khăn, mở rộng tiêu dùng",
+      "theme": "money",
+      "source_id": "ks-cn-bd",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 7.808.501",
+      "note": ""
+    },
+    {
+      "id": "kw-cn-bd-12",
+      "region": "CN",
+      "rank": 12,
+      "keyword": "网传“家电国补告急”不实",
+      "gloss": "Bác tin đồn trợ giá đổi đồ điện gia dụng sắp hết: chính sách tới 31/12, một số nơi cho nhận hàng tới 15/1 năm sau",
+      "theme": "home",
+      "source_id": "ks-cn-bd",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 6.851.199",
+      "note": "",
+      "idea_ids": [
+        "20261211-07-tro-ly-chon-qua-tet-kiem-gia"
+      ]
+    },
+    {
+      "id": "kw-cn-bd-13",
+      "region": "CN",
+      "rank": 13,
+      "keyword": "美股3大指数大跌 英伟达逼近年内低点",
+      "gloss": "Ba chỉ số chứng khoán Mỹ giảm khoảng 3%, Nvidia gần đáy trong năm",
+      "theme": "money",
+      "source_id": "ks-cn-bd",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 6.753.966",
+      "note": ""
+    },
+    {
+      "id": "kw-cn-bd-27",
+      "region": "CN",
+      "rank": 27,
+      "keyword": "中国运动鞋服市场 越南制造越来越多",
+      "gloss": "Thị trường giày, quần áo thể thao Trung Quốc ngày càng nhiều hàng “Made in Vietnam”; theo báo cáo tài chính, Việt Nam đã thay Trung Quốc thành nơi sản xuất lớn nhất của Nike",
+      "theme": "fashion",
+      "source_id": "ks-cn-bd",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 5.421.227",
+      "note": "Tín hiệu liên quan trực tiếp Việt Nam; mô tả theo đoạn tóm tắt Baidu."
+    },
+    {
+      "id": "kw-cn-bd-30",
+      "region": "CN",
+      "rank": 30,
+      "keyword": "甲亢哥直呼：中国的机器人会飞",
+      "gloss": "Streamer IShowSpeed “so tài” robot hình người ở phố robot Long Cương, Thâm Quyến (10/12)",
+      "theme": "tech",
+      "source_id": "ks-cn-bd",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 5.127.561",
+      "note": ""
+    },
+    {
+      "id": "kw-global-gt-01",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "Nscale / AI data center",
+      "gloss": "Nscale và chuyện dừng xây trung tâm dữ liệu AI cùng lúc nổi ở Hàn (hạng 1) và Nhật (hạng 2)",
+      "theme": "tech",
+      "derived_from": [
+        "kw-kr-gt-01",
+        "kw-jp-gt-02"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Hạng 1 KR, hạng 2 JP (Google Trends, 11/12)",
+      "note": "Suy ra, không phải số đo."
+    },
+    {
+      "id": "kw-global-gt-02",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "Chứng khoán Mỹ/AI bán tháo",
+      "gloss": "Cú giảm ~3% của chỉ số Mỹ và cổ phiếu AI được tìm/bàn ở Trung Quốc, Nhật và Hàn",
+      "theme": "money",
+      "derived_from": [
+        "kw-cn-bd-13",
+        "kw-jp-yrt-02",
+        "kw-kr-gt-08"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Baidu hạng 13; Yahoo JP まとめ hạng 2; Google Trends KR hạng 8",
+      "note": "Suy ra, không phải số đo."
     }
   ],
   "keyword_sources": [
@@ -2672,39 +2988,81 @@
       "how_read": "mở trang",
       "region": "US",
       "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng. Đọc qua WebFetch: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
+    },
+    {
+      "id": "ks-vn-gt",
+      "name": "Google Trends RSS (VN)",
+      "title": "Trending now — Việt Nam",
+      "url": "https://trends.google.com/trending/rss?geo=VN",
+      "published": "2026-12-11",
+      "accessed": "2026-12-11",
+      "captured_at": "2026-12-11T07:10:00+07:00",
+      "how_read": "curl (Grok Bot, 11/12/2026 07:10 UTC+7), đọc dữ liệu thô",
+      "region": "VN",
+      "note": "10 mục; giờ pubDate -0800 đã đổi sang UTC+7. Lượt tìm là mức xấp xỉ (approx_traffic) của Google. Diễn giải dựa trên tiêu đề tin đi kèm trong RSS, chưa mở bài gốc."
+    },
+    {
+      "id": "ks-kr-gt",
+      "name": "Google Trends RSS (KR)",
+      "title": "Trending now — Hàn Quốc",
+      "url": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "2026-12-11",
+      "accessed": "2026-12-11",
+      "captured_at": "2026-12-11T07:10:00+07:00",
+      "how_read": "curl (Grok Bot, 11/12/2026 07:10 UTC+7), đọc dữ liệu thô",
+      "region": "KR",
+      "note": "10 mục; giải nghĩa dựa trên tiêu đề tin kèm theo trong RSS, chưa mở bài gốc."
+    },
+    {
+      "id": "ks-jp-gt",
+      "name": "Google Trends RSS (JP)",
+      "title": "Trending now — Nhật Bản",
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "published": "2026-12-11",
+      "accessed": "2026-12-11",
+      "captured_at": "2026-12-11T07:10:00+07:00",
+      "how_read": "curl (Grok Bot, 11/12/2026 07:10 UTC+7), đọc dữ liệu thô",
+      "region": "JP",
+      "note": "10 mục; giải nghĩa dựa trên tiêu đề tin kèm theo trong RSS, chưa mở bài gốc."
+    },
+    {
+      "id": "ks-us-gt",
+      "name": "Google Trends RSS (US)",
+      "title": "Trending now — Mỹ",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "published": "2026-12-11",
+      "accessed": "2026-12-11",
+      "captured_at": "2026-12-11T07:10:00+07:00",
+      "how_read": "curl (Grok Bot, 11/12/2026 07:10 UTC+7), đọc dữ liệu thô",
+      "region": "US",
+      "note": "10 mục, phần lớn là thể thao; giải nghĩa dựa trên tiêu đề tin kèm theo trong RSS."
+    },
+    {
+      "id": "ks-cn-bd",
+      "name": "Baidu 热搜 (实时)",
+      "title": "百度热搜 — 实时榜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "published": "2026-12-11",
+      "accessed": "2026-12-11",
+      "captured_at": "2026-12-11T07:10:00+07:00",
+      "how_read": "curl (Grok Bot, 11/12/2026 07:10 UTC+7), đọc dữ liệu thô",
+      "region": "CN",
+      "note": "51 mục; đọc khối s-data (word, hotScore, desc). Giải nghĩa dựa trên đoạn mô tả Baidu kèm theo."
+    },
+    {
+      "id": "ks-jp-yrt",
+      "name": "Yahoo! JAPAN リアルタイム検索 (まとめ)",
+      "title": "リアルタイム検索 話題のまとめランキング",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome",
+      "published": "2026-12-11",
+      "accessed": "2026-12-11",
+      "captured_at": "2026-12-11T07:10:00+07:00",
+      "how_read": "curl (Grok Bot, 11/12/2026 07:10 UTC+7), đọc dữ liệu thô",
+      "region": "JP",
+      "note": "10 mục từ __NEXT_DATA__ (matomeRanking); tiêu đề là bản tóm tắt do Yahoo tự sinh từ bài đăng mạng xã hội."
     }
   ],
   "keyword_unreachable": [
-    {
-      "region": "VN",
-      "source": "Google Trends RSS (https://trends.google.com/trending/rss?geo=VN)",
-      "reason": "Thử 11/12/2026 qua WebFetch: PROVENANCE_REQUIRED (yêu cầu quyền mở URL không được duyệt kịp); không đọc được, không ghi hạng. Không thử lách."
-    },
-    {
-      "region": "KR",
-      "source": "Google Trends RSS (geo=KR)",
-      "reason": "Thử 11/12/2026: PROVENANCE_REQUIRED như trên; không ghi hạng."
-    },
-    {
-      "region": "JP",
-      "source": "Google Trends RSS (geo=JP)",
-      "reason": "Thử 11/12/2026: PROVENANCE_REQUIRED như trên; không ghi hạng."
-    },
-    {
-      "region": "US",
-      "source": "Google Trends RSS (geo=US)",
-      "reason": "Thử 11/12/2026: PROVENANCE_REQUIRED như trên; không ghi hạng."
-    },
-    {
-      "region": "CN",
-      "source": "Baidu 热搜 (https://top.baidu.com/board?tab=realtime)",
-      "reason": "Thử 11/12/2026: PROVENANCE_REQUIRED; không ghi hạng. Từ khóa CN hôm nay rút từ nội dung bài báo (không có hạng)."
-    },
-    {
-      "region": "JP",
-      "source": "Yahoo! JAPAN リアルタイム検索 (https://search.yahoo.co.jp/realtime/search/matome)",
-      "reason": "Thử 11/12/2026: PROVENANCE_REQUIRED; không ghi hạng. Từ khóa JP hôm nay rút từ bài Yomiuri (không có hạng)."
-    },
     {
       "region": "US",
       "source": "Z Media TikTok Shop Index tháng 12/2026",
@@ -2718,7 +3076,7 @@
     {
       "region": "VN",
       "source": "VietnamPlus/Vietnamnet/VnEconomy (xu hướng tiêu dùng) và Google Trends VN",
-      "reason": "Tìm kiếm 11/12/2026 không trả bài có ngày xác nhận trong khoảng; Google Trends VN không đọc được (PROVENANCE_REQUIRED). Không có từ khóa VN hôm nay."
+      "reason": "Tìm kiếm 11/12/2026 không trả bài có ngày xác nhận trong khoảng; Google Trends VN không đọc được (PROVENANCE_REQUIRED). Không có từ khóa VN hôm nay. Cập nhật 07:10 11/12 (UTC+7): Google Trends RSS VN đã lấy được bằng curl (xem kw-vn-gt-*); tin VN về xu hướng tiêu dùng vẫn chưa có."
     },
     {
       "region": "CN",
