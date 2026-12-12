@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T07:00:00+07:00",
-  "headline": "AI vào công trường và mua sắm (Trimble, Veebar, cuộc thi agent ở Thâm Quyến); cước Á–Âu tăng, xuyên Thái Bình Dương hạ trước Tết 2027; Mỹ dự thảo thuế Section 301 trần 35% cho Việt Nam; trung tâm dữ liệu AI trễ vốn",
-  "summary": "Hôm nay trọng tâm là AI agent vào việc hằng ngày của nhà thầu và phòng mua sắm, cùng cước và thuế trước Tết 2027. Trung Quốc: cuộc thi AI agent cho sinh viên xây dựng ở Thâm Quyến (28 đội chung kết, 188 trường đăng ký theo ban tổ chức). Mỹ: Trimble ra công cụ lập tiến độ dùng AI, Freightos ghi cước Á–Bắc Âu +16% và Á–bờ Tây Mỹ −9% trong tuần đến 8/12, USTR dự thảo thuế Section 301 với trần 35% cho Việt Nam (chưa có hiệu lực). Các bảng từ khóa (Google Trends, Baidu, Yahoo JP) không mở được nên từ khóa hôm nay rút từ nội dung bài, không có hạng; một số tin AI toàn cầu mới đọc qua trang tổng hợp, chưa mở bài gốc.",
+  "generated_at": "2026-12-12T09:30:00+07:00",
+  "headline": "AI vào công trường và mua sắm (Trimble, Veebar, cuộc thi agent ở Thâm Quyến); cước Á–Âu tăng, xuyên Thái Bình Dương hạ trước Tết 2027; Mỹ dự thảo thuế Section 301 trần 35% cho Việt Nam; trung tâm dữ liệu AI trễ vốn; bổ sung 7 ý tưởng: clip highlight bi-a, clip an toàn máy xúc, chợ việc FDE cho sinh viên, lịch vào rổ chỉ số, bộ cứu áo len, giải vui tất niên, đêm phim dở",
+  "summary": "Hôm nay trọng tâm là AI agent vào việc hằng ngày của nhà thầu và phòng mua sắm, cùng cước và thuế trước Tết 2027. Trung Quốc: cuộc thi AI agent cho sinh viên xây dựng ở Thâm Quyến (28 đội chung kết, 188 trường đăng ký theo ban tổ chức). Mỹ: Trimble ra công cụ lập tiến độ dùng AI, Freightos ghi cước Á–Bắc Âu +16% và Á–bờ Tây Mỹ −9% trong tuần đến 8/12, USTR dự thảo thuế Section 301 với trần 35% cho Việt Nam (chưa có hiệu lực). Cập nhật lúc 09:30: bảng từ khóa Google Trends (VN, KR, JP, US), Baidu và Yahoo Nhật đã đọc được lúc 07:12 nên có thêm từ khóa có hạng; buổi sáng một số tin AI toàn cầu mới đọc qua trang tổng hợp, chưa mở bài gốc. Bản bổ sung 09:30 thêm 7 ý tưởng từ tín hiệu mới: GPT-6.3 Astra hiểu video (Mỹ), FDE thành nghề nóng (Trung Quốc), Anthropic vào Nasdaq-100 và cổ phiếu HNX sang HoSE, rét đầu mùa và mùa xếp hạng cuối năm (Trung Quốc, Nhật).",
   "trends": [
     {
       "id": "20261212-t1-ai-agent-cong-truong-thau-phu",
@@ -456,9 +456,678 @@
           "note": "Số liệu là kế hoạch lựa chọn nhà thầu đăng trên hệ thống, không phải hợp đồng đã trao. Đọc qua WebFetch của tác vụ con: nội dung là bản trích xuất/lưu của trang, không phải HTML thô; ngày đăng lấy từ trang bài."
         }
       ]
+    },
+    {
+      "id": "20261212-t7-gpt-6-3-astra-ai-hieu-video-am-thanh",
+      "title": "GPT-6.3 Astra: AI lớn bắt đầu 'xem và nghe' video trực tiếp — mở cửa cho dịch vụ nhận xét clip",
+      "summary": "OpenAI ra GPT-6.3 Astra ngày 11/12 (giờ Mỹ), lần đầu xử lý trực tiếp âm thanh và chuyển động trong video; hãng nói xử lý video tốn ít token hơn và người dùng ChatGPT trả phí được dùng gấp ba lần bản 6.2. Ở Hàn Quốc, 'gpt 6.3' vào bảng Google Trends sáng 12/12.",
+      "why_it_matters": "Các dịch vụ 'quay clip – nhận nhận xét' (thể thao, an toàn công trường, video bán hàng) có thể rẻ hơn; nhưng độ chính xác trong từng lĩnh vực phải tự kiểm. Đây là phân tích của tôi.",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "video",
+        "đa phương thức"
+      ],
+      "regions": [
+        "US",
+        "KR"
+      ],
+      "key_facts": [
+        {
+          "text": "GPT-6.3 Astra tự nhận biết âm thanh và chuyển động thay vì đổi sang ảnh tĩnh và văn bản; có trong ChatGPT, Codex và API (gpt-6.3-astra).",
+          "source_ids": [
+            "cnbc",
+            "verge"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Năng lực do OpenAI mô tả; hai báo đưa tin độc lập."
+        },
+        {
+          "text": "Người dùng ChatGPT Plus, Pro, Business được dùng gấp ba lần so với GPT-6.2 Astra mà không tăng giá.",
+          "source_ids": [
+            "cnbc"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Google Trends Hàn Quốc sáng 12/12: 'gpt 6.3' hạng 9 (200+ lượt).",
+          "source_ids": [
+            "gtkr"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "cnbc",
+          "name": "CNBC",
+          "title": "OpenAI announces GPT-6.3 Astra, its latest AI model",
+          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl, HTTP 200)."
+        },
+        {
+          "id": "verge",
+          "name": "The Verge",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl, HTTP 200)."
+        },
+        {
+          "id": "gtkr",
+          "name": "Google Trends (RSS, Hàn Quốc)",
+          "title": "Trending searches – geo=KR",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl RSS, HTTP 200, lúc 07:12 ngày 12/12 giờ VN)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl RSS, HTTP 200, lúc 07:12 ngày 12/12 giờ VN)."
+        }
+      ]
+    },
+    {
+      "id": "20261212-t8-fde-ky-su-trien-khai-ai-thanh-nghe-nong",
+      "title": "FDE — 'kỹ sư triển khai AI tại chỗ khách' thành nghề nóng ở Trung Quốc và Mỹ",
+      "summary": "Báo Trung Quốc tuần này viết nhiều về FDE (Forward Deployed Engineer): Tencent định đào tạo 10.000 FDE trong một năm, AWS và OpenAI lập đội FDE chung; khảo sát dẫn lại cho thấy lương trung vị 366.000 nhân dân tệ/năm và tin tuyển FDE ở Mỹ tăng 729% trong 12 tháng (Indeed). Chủ đề lên hạng 28 Baidu sáng 12/12.",
+      "why_it_matters": "AI chỉ tạo giá trị khi có người đưa vào quy trình thật; với Việt Nam, đây là cơ hội việc làm cho sinh viên công nghệ và là gợi ý cho doanh nghiệp: ngân sách AI nên có phần 'người triển khai'. Đây là phân tích của tôi.",
+      "tags": [
+        "FDE",
+        "việc làm AI",
+        "triển khai AI",
+        "Tencent",
+        "OpenAI"
+      ],
+      "regions": [
+        "CN",
+        "US"
+      ],
+      "key_facts": [
+        {
+          "text": "Tencent sẽ mở lớp FDE, đào tạo 10.000 người trong một năm; AWS và OpenAI lập đội FDE chung; bản cáo bạch Anthropic nhắc 'Applied AI teams' 18 lần.",
+          "source_ids": [
+            "cls"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Lương FDE trung vị 366.000 nhân dân tệ/năm; dưới 30% vị trí trên 500.000; tin tuyển FDE ở Mỹ từ 643 (4/2025) lên 5.330 sau 12 tháng.",
+          "source_ids": [
+            "cns"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số liệu do Trung Quốc Tân Văn Xã dẫn lại từ Bắc Kinh Thanh niên báo và Indeed."
+        },
+        {
+          "text": "FDE thành chủ đề nóng mùa tuyển dụng ở Trung Quốc (hai bài của hai cơ quan báo chí khác nhau trong tuần, và hạng 28 Baidu sáng 12/12).",
+          "source_ids": [
+            "cns",
+            "cls",
+            "baidu"
+          ],
+          "verification": "2+ nguồn độc lập"
+        }
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 – 实时榜",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200, đọc khối s-data, lúc 07:12 ngày 12/12 giờ VN)",
+          "note": "Bảng xếp hạng đo trực tiếp của Baidu; mô tả mỗi mục do Baidu tóm tắt."
+        },
+        {
+          "id": "cns",
+          "name": "Trung Quốc Tân Văn Xã (chinanews.com.cn)",
+          "title": "前沿部署工程师成秋招热门选项，什么人能站上FDE的风口？",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746665.shtml",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Tiếng Trung, người soạn tự dịch."
+        },
+        {
+          "id": "cls",
+          "name": "Tài Liên Xã (cls.cn)",
+          "title": "大厂竞相建设FDE体系，这笔账软件企业怎么算？",
+          "url": "https://www.cls.cn/detail/2554143",
+          "published": "2026-12-06",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Tiếng Trung, người soạn tự dịch."
+        }
+      ]
+    },
+    {
+      "id": "20261212-t9-mua-vao-ro-chi-so-cuoi-nam",
+      "title": "Mùa 'vào rổ' cuối năm: Anthropic vào Nasdaq-100 ngày 21/12, gần 300 cổ phiếu HNX sang HoSE từ 28/12",
+      "summary": "Anthropic vào Nasdaq-100 trước giờ mở cửa 21/12 (giờ Mỹ), JPMorgan ước nhu cầu mua của quỹ thụ động khoảng 12,7 tỷ USD và hai ETF Hàn Quốc giữ khoảng 25% cổ phiếu này. Ở Việt Nam, gần 300 cổ phiếu HNX chuyển sang HoSE từ 28/12 với biên độ ±7%.",
+      "why_it_matters": "Các mốc đổi rổ và đổi sàn thường kèm biến động thanh khoản ngắn hạn; nhà đầu tư cá nhân cần hiểu quy tắc trước khi giao dịch. Không phải khuyến nghị đầu tư — đây là phân tích của tôi.",
+      "tags": [
+        "Nasdaq-100",
+        "Anthropic",
+        "HoSE",
+        "HNX",
+        "ETF"
+      ],
+      "regions": [
+        "US",
+        "KR",
+        "VN"
+      ],
+      "key_facts": [
+        {
+          "text": "Anthropic vào Nasdaq-100 trước giờ mở cửa 21/12/2026; JPMorgan ước 12,7 tỷ USD nhu cầu mua của quỹ thụ động; ETF HANARO giữ 25,4% Anthropic (9/12).",
+          "source_ids": [
+            "news21"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Gần 300 cổ phiếu HNX chuyển sang HoSE từ 28/12/2026 với biên độ ±7% thay vì ±10%.",
+          "source_ids": [
+            "vne",
+            "dantri"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Hai báo ghi khác nhau ngày đóng cửa làm giá tham chiếu (23/11 và 23/12)."
+        }
+      ],
+      "sources": [
+        {
+          "id": "news21",
+          "name": "News21 통신 (Hàn Quốc)",
+          "title": "앤트로픽, 오는 21일 나스닥100 공식 입성…‘25% 집중 투자‘ 국내 ETF 수혜 주목",
+          "url": "https://www.news21tongsin.co.kr/news/312822",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Tiếng Hàn, người soạn tự dịch."
+        },
+        {
+          "id": "vne",
+          "name": "VnExpress",
+          "title": "Cổ phiếu HNX chuyển sang HoSE sẽ có biên độ 7%",
+          "url": "https://vnexpress.net/co-phieu-hnx-chuyen-sang-hose-se-co-bien-do-7-5155186.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl, HTTP 200)."
+        },
+        {
+          "id": "dantri",
+          "name": "Dân trí",
+          "title": "Gần 300 cổ phiếu HNX sang HoSE từ 28/12: Những thay đổi nhà đầu tư cần biết",
+          "url": "https://dantri.com.vn/kinh-doanh/gan-300-co-phieu-hnx-sang-hose-tu-2812-nhung-thay-doi-nha-dau-tu-can-biet-20261211213749278.htm",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl, HTTP 200)."
+        }
+      ]
     }
   ],
   "ideas": [
+    {
+      "id": "20261212-12-lich-vao-ro-chi-so-cuoi-nam",
+      "date": "2026-12-12",
+      "title": "Watchlist “Lịch vào rổ chỉ số cuối năm”",
+      "pitch": "Bản tin và bảng lịch ngắn cho nhà đầu tư cá nhân trẻ: các mốc chỉ số đổi rổ cuối năm (Anthropic vào Nasdaq-100 ngày 21/12, gần 300 cổ phiếu HNX sang HoSE từ 28/12), quy tắc giao dịch thay đổi gì, và những rủi ro biến động khi quỹ chỉ số mua bán dồn. Chỉ giải thích lịch và quy tắc đã công bố, không khuyến nghị mua bán.",
+      "type": "invest",
+      "category": [
+        "invest",
+        "content"
+      ],
+      "tags": [
+        "chỉ số",
+        "Nasdaq-100",
+        "HoSE",
+        "HNX",
+        "ETF",
+        "watchlist"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: News21 (Hàn Quốc, 12/12) — Anthropic vào Nasdaq-100 trước giờ mở cửa ngày 21/12 (giờ Mỹ), JPMorgan ước nhu cầu mua của quỹ thụ động khoảng 12,7 tỷ USD, hai ETF Hàn Quốc giữ khoảng 25% Anthropic; Business Insider: Anthropic cao hơn gần 50% so với giá IPO 83 USD. VnExpress và Dân trí (11–12/12): gần 300 cổ phiếu HNX sang HoSE từ 28/12, biên độ ±7%. Chưa có: dữ liệu người trẻ Việt quan tâm tới lịch chỉ số. Không phải khuyến nghị đầu tư.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/20261212-12-lich-vao-ro-chi-so-cuoi-nam.webp",
+      "image_alt": "Lịch tháng 12 với hai ô khoanh màu cam, bên cạnh biểu đồ cột xanh ngọc và mũi tên đi vào một chiếc rổ",
+      "regions": [
+        "US",
+        "KR",
+        "VN"
+      ],
+      "signal_text": "Mỹ/Hàn Quốc: Anthropic (mã ANT) vào Nasdaq-100 trước giờ mở cửa 21/12 (giờ Mỹ); JPMorgan ước nhu cầu mua của quỹ thụ động khoảng 12,7 tỷ USD; ETF HANARO 미국에이전틱AI TOP2+ giữ 25,4% Anthropic (ngày 9/12), TIGER 글로벌LLM액티브 khoảng 25%; giao dịch tái cân bằng dồn vào phiên đóng cửa 18/12 (News21 12/12/2026). '나스닥 100' hạng 5 Google Trends Hàn Quốc sáng 12/12. Business Insider (11/12): Anthropic cao hơn gần 50% so với giá IPO 83 USD. Việt Nam: gần 300 cổ phiếu HNX chuyển sang HoSE từ 28/12, biên độ ±7% thay vì ±10%; được tính vào VN-Index ngay ngày đầu (VnExpress, Dân trí).",
+      "vn_youth_fit": "Người trẻ Việt dùng ví điện tử và thanh toán số rộng rãi (vi-dien-tu) và đọc tin qua mạng xã hội (mxh-top); bản tin giải thích quy tắc giao dịch mới bằng ví dụ dễ hiểu có thể hợp. Chưa có dữ kiện về số nhà đầu tư chứng khoán trẻ trong vn-youth.json.",
+      "vn_fit_refs": [
+        "vi-dien-tu",
+        "mxh-top"
+      ],
+      "key_facts": [
+        {
+          "text": "Anthropic vào Nasdaq-100 trước giờ mở cửa ngày 21/12/2026 (giờ Mỹ), khoảng một tháng sau IPO ngày 19/11 với giá 83 USD.",
+          "source_ids": [
+            "news21",
+            "bi"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "News21 nêu ngày vào rổ và giá IPO; Business Insider nêu giá IPO 83 USD."
+        },
+        {
+          "text": "JPMorgan ước nhu cầu mua mới của quỹ thụ động khoảng 12,7 tỷ USD; tái cân bằng dồn vào phiên đóng cửa 18/12; năm thủ quỹ bang Mỹ từng đề nghị hoãn vào rổ.",
+          "source_ids": [
+            "news21"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Barchart (10/12) có tiêu đề cùng con số 12,7 tỷ USD nhưng trang không đọc được nên không tính."
+        },
+        {
+          "text": "ETF HANARO 미국에이전틱AI TOP2+ (NH-Amundi) giữ 25,4% Anthropic tại ngày 9/12; TIGER 글로벌LLM액티브 (Mirae Asset) niêm yết 24/11 với khoảng 25% Anthropic.",
+          "source_ids": [
+            "news21"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Từ 28/12, cổ phiếu HNX chuyển sang HoSE với biên độ ±7% thay vì ±10%; phiên đầu chỉ khớp lệnh, lô chẵn 100 cổ phiếu, tối đa 500.000 cổ phiếu/lệnh; được tính vào VN-Index ngay ngày đầu, xét vào các chỉ số khác ở kỳ lọc tháng 1/2027.",
+          "source_ids": [
+            "vne",
+            "dantri"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "VnExpress ghi giá tham chiếu theo đóng cửa '23/11', Dân trí ghi '23/12' — có thể lỗi đánh máy ở một bài; cần kiểm thông báo của HoSE."
+        },
+        {
+          "text": "Google Trends Hàn Quốc sáng 12/12: '나스닥 100' hạng 5 (200+ lượt), tin kèm là Anthropic vào Nasdaq-100 và ETF Hàn Quốc tập trung 25%.",
+          "source_ids": [
+            "gtkr"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "news21",
+          "name": "News21 통신 (Hàn Quốc)",
+          "title": "앤트로픽, 오는 21일 나스닥100 공식 입성…‘25% 집중 투자‘ 국내 ETF 수혜 주목",
+          "url": "https://www.news21tongsin.co.kr/news/312822",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Tiếng Hàn, người soạn tự dịch; ngày lấy từ JSON-LD (2026-12-12T06:07:58+09:00)."
+        },
+        {
+          "id": "bi",
+          "name": "Business Insider",
+          "title": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut",
+          "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl, HTTP 200)."
+        },
+        {
+          "id": "vne",
+          "name": "VnExpress",
+          "title": "Cổ phiếu HNX chuyển sang HoSE sẽ có biên độ 7%",
+          "url": "https://vnexpress.net/co-phieu-hnx-chuyen-sang-hose-se-co-bien-do-7-5155186.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl, HTTP 200)."
+        },
+        {
+          "id": "dantri",
+          "name": "Dân trí",
+          "title": "Gần 300 cổ phiếu HNX sang HoSE từ 28/12: Những thay đổi nhà đầu tư cần biết",
+          "url": "https://dantri.com.vn/kinh-doanh/gan-300-co-phieu-hnx-sang-hose-tu-2812-nhung-thay-doi-nha-dau-tu-can-biet-20261211213749278.htm",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl, HTTP 200)."
+        },
+        {
+          "id": "gtkr",
+          "name": "Google Trends (RSS, Hàn Quốc)",
+          "title": "Trending searches – geo=KR",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl RSS, HTTP 200, lúc 07:12 ngày 12/12 giờ VN)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl RSS, HTTP 200, lúc 07:12 ngày 12/12 giờ VN)."
+        }
+      ],
+      "localize_vn": "Giả thuyết: nhà đầu tư cá nhân trẻ ở Việt Nam bối rối khi quy tắc giao dịch đổi (biên độ, lô, chỉ số) và khi tin 'vào rổ' của cổ phiếu Mỹ lan qua mạng xã hội; một bản tin ngắn, có lịch và ví dụ tính trần/sàn, có thể hữu ích. Không đưa giá mục tiêu, không khuyến nghị.",
+      "first_steps": [
+        "Ngày 1: lập lịch 3 mốc (18/12 tái cân bằng Nasdaq-100, 21/12 Anthropic vào rổ, 28/12 cổ phiếu HNX sang HoSE) kèm nguồn.",
+        "Ngày 2: viết ví dụ tính giá trần/sàn ±7% và ±10% cho một mã giá 10.000 đồng.",
+        "Ngày 3: làm 1 bài đăng và 1 video 60 giây giải thích, ghi rõ không phải khuyến nghị.",
+        "Ngày 4: đăng ở 2 nhóm nhà đầu tư trẻ (đúng nội quy nhóm), ghi số lưu/chia sẻ.",
+        "Ngày 5: hỏi 10 người đọc họ muốn theo dõi mốc nào tiếp theo.",
+        "Ngày 6: thử mở danh sách nhận bản tin qua Zalo.",
+        "Ngày 7: tổng kết số người đăng ký; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 3,
+        "note": "Ước tính của người soạn: 0–3 triệu đồng, chủ yếu công sức; công cụ có bản miễn phí.",
+        "usd_min": 0,
+        "usd_max": 115
+      },
+      "risks": [
+        "Dễ bị hiểu là khuyến nghị đầu tư; phải ghi rõ chỉ giải thích lịch và quy tắc.",
+        "Hoạt động tư vấn đầu tư chứng khoán có điều kiện cấp phép [cần xác minh].",
+        "Số liệu quỹ và ước tính của ngân hàng có thể đổi; cần cập nhật sát ngày.",
+        "Hai báo Việt ghi khác nhau ngày tham chiếu (23/11 và 23/12); nếu chép sai sẽ mất uy tín.",
+        "Quan điểm trái chiều: hiệu ứng 'vào rổ' có thể đã phản ánh vào giá trước ngày hiệu lực."
+      ],
+      "scores": {
+        "ease": 8,
+        "demand": 5,
+        "novelty": 5,
+        "lowcap": 10,
+        "signal": 7,
+        "vnfit": 4
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "trung bình",
+        "wow": "Một tấm lịch ba mốc cuối năm giúp người mới hiểu vì sao giá có thể biến động mạnh quanh ngày quỹ chỉ số mua bán — giải thích, không phán.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Tóm tắt quy tắc, viết bài giải thích và câu miễn trừ trách nhiệm.",
+            "why": "Viết rõ ràng; phải đối chiếu lại số với nguồn.",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm lịch 3 mốc và ảnh ví dụ trần/sàn.",
+            "why": "Mẫu dễ chỉnh.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Dựng video 60 giây giải thích.",
+            "why": "Có bản miễn phí.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi bản tin cho người đăng ký.",
+            "why": "Kênh quen thuộc.",
+            "alt_ids": []
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude Free 0 USD theo trang giá mở 12/12/2026; Canva Free 0 USD theo trang giá đọc 9/12/2026 (1 nguồn gốc); Zalo OA chưa xác minh giá.",
+          "tradeoff": "Ít video, chủ yếu ảnh và chữ."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "capcut",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude Pro 17 USD/tháng khi trả năm và CapCut Pro 19,99 USD/tháng (trang giá mở 12/12/2026); Canva Pro 144 USD/năm theo trang giá đọc 9/12/2026.",
+          "tradeoff": "Có video và mẫu đẹp hơn, tốn phí hơn."
+        }
+      },
+      "from_keywords": [
+        "kw-vn-gt-10",
+        "kw-kr-gt-05"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: Watchlist “Lịch vào rổ chỉ số cuối năm” — Bản tin và bảng lịch ngắn cho nhà đầu tư cá nhân trẻ: các mốc chỉ số đổi rổ cuối năm (Anthropic vào Nasdaq-100 ngày 21/12, gần 300 cổ phiếu HNX sang HoSE từ 28/12), quy tắc giao dịch thay đổi gì, và những rủi ro biến động khi quỹ chỉ số mua bán dồn\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: Watchlist “Lịch vào rổ chỉ số cuối năm”\nMô tả: Bản tin và bảng lịch ngắn cho nhà đầu tư cá nhân trẻ: các mốc chỉ số đổi rổ cuối năm (Anthropic vào Nasdaq-100 ngày 21/12, gần 300 cổ phiếu HNX sang HoSE từ 28/12), quy tắc giao dịch thay đổi gì, và những rủi ro biến động khi quỹ chỉ số mua bán dồn. Chỉ giải thích lịch và quy tắc đã công bố, không khuyến nghị mua bán.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\nLưu ý: đây là watchlist/phân tích, KHÔNG phải khuyến nghị đầu tư; không đưa giá mục tiêu hay lời khuyên mua bán.\n\n## 2. Tín hiệu đã có nguồn\nMỹ/Hàn Quốc: Anthropic (mã ANT) vào Nasdaq-100 trước giờ mở cửa 21/12 (giờ Mỹ); JPMorgan ước nhu cầu mua của quỹ thụ động khoảng 12,7 tỷ USD; ETF HANARO 미국에이전틱AI TOP2+ giữ 25,4% Anthropic (ngày 9/12), TIGER 글로벌LLM액티브 khoảng 25%; giao dịch tái cân bằng dồn vào phiên đóng cửa 18/12 (News21 12/12/2026). '나스닥 100' hạng 5 Google Trends Hàn Quốc sáng 12/12. Business Insider (11/12): Anthropic cao hơn gần 50% so với giá IPO 83 USD. Việt Nam: gần 300 cổ phiếu HNX chuyển sang HoSE từ 28/12, biên độ ±7% thay vì ±10%; được tính vào VN-Index ngay ngày đầu (VnExpress, Dân trí).\n\nCác dữ kiện đã ghi nguồn:\n- Anthropic vào Nasdaq-100 trước giờ mở cửa ngày 21/12/2026 (giờ Mỹ), khoảng một tháng sau IPO ngày 19/11 với giá 83 USD. [2+ nguồn độc lập]\n- JPMorgan ước nhu cầu mua mới của quỹ thụ động khoảng 12,7 tỷ USD; tái cân bằng dồn vào phiên đóng cửa 18/12; năm thủ quỹ bang Mỹ từng đề nghị hoãn vào rổ. [1 nguồn gốc]\n- ETF HANARO 미국에이전틱AI TOP2+ (NH-Amundi) giữ 25,4% Anthropic tại ngày 9/12; TIGER 글로벌LLM액티브 (Mirae Asset) niêm yết 24/11 với khoảng 25% Anthropic. [1 nguồn gốc]\n- Từ 28/12, cổ phiếu HNX chuyển sang HoSE với biên độ ±7% thay vì ±10%; phiên đầu chỉ khớp lệnh, lô chẵn 100 cổ phiếu, tối đa 500.000 cổ phiếu/lệnh; được tính vào VN-Index ngay ngày đầu, xét vào các chỉ số khác ở kỳ lọc tháng 1/2027. [2+ nguồn độc lập]\n- Google Trends Hàn Quốc sáng 12/12: '나스닥 100' hạng 5 (200+ lượt), tin kèm là Anthropic vào Nasdaq-100 và ETF Hàn Quốc tập trung 25%. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: News21 (Hàn Quốc, 12/12) — Anthropic vào Nasdaq-100 trước giờ mở cửa ngày 21/12 (giờ Mỹ), JPMorgan ước nhu cầu mua của quỹ thụ động khoảng 12,7 tỷ USD, hai ETF Hàn Quốc giữ khoảng 25% Anthropic; Business Insider: Anthropic cao hơn gần 50% so với giá IPO 83 USD. VnExpress và Dân trí (11–12/12): gần 300 cổ phiếu HNX sang HoSE từ 28/12, biên độ ±7%. Chưa có: dữ liệu người trẻ Việt quan tâm tới lịch chỉ số. Không phải khuyến nghị đầu tư.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nNgười trẻ Việt dùng ví điện tử và thanh toán số rộng rãi (vi-dien-tu) và đọc tin qua mạng xã hội (mxh-top); bản tin giải thích quy tắc giao dịch mới bằng ví dụ dễ hiểu có thể hợp. Chưa có dữ kiện về số nhà đầu tư chứng khoán trẻ trong vn-youth.json.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: nhà đầu tư cá nhân trẻ ở Việt Nam bối rối khi quy tắc giao dịch đổi (biên độ, lô, chỉ số) và khi tin 'vào rổ' của cổ phiếu Mỹ lan qua mạng xã hội; một bản tin ngắn, có lịch và ví dụ tính trần/sàn, có thể hữu ích. Không đưa giá mục tiêu, không khuyến nghị.\n\n## 4. Ràng buộc\n- Vốn: 0–3 triệu đồng (khoảng 0–115 USD). Ước tính của người soạn: 0–3 triệu đồng, chủ yếu công sức; công cụ có bản miễn phí.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Tóm tắt quy tắc, viết bài giải thích và câu miễn trừ trách nhiệm.\n  - Canva: Làm lịch 3 mốc và ảnh ví dụ trần/sàn.\n  - CapCut: Dựng video 60 giây giải thích.\n  - Zalo Official Account (OA): Gửi bản tin cho người đăng ký.\n- Rủi ro đã biết:\n  - Dễ bị hiểu là khuyến nghị đầu tư; phải ghi rõ chỉ giải thích lịch và quy tắc.\n  - Hoạt động tư vấn đầu tư chứng khoán có điều kiện cấp phép [cần xác minh].\n  - Số liệu quỹ và ước tính của ngân hàng có thể đổi; cần cập nhật sát ngày.\n  - Hai báo Việt ghi khác nhau ngày tham chiếu (23/11 và 23/12); nếu chép sai sẽ mất uy tín.\n  - Quan điểm trái chiều: hiệu ứng 'vào rổ' có thể đã phản ánh vào giá trước ngày hiệu lực.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: lập lịch 3 mốc (18/12 tái cân bằng Nasdaq-100, 21/12 Anthropic vào rổ, 28/12 cổ phiếu HNX sang HoSE) kèm nguồn.\n- Ngày 2: viết ví dụ tính giá trần/sàn ±7% và ±10% cho một mã giá 10.000 đồng.\n- Ngày 3: làm 1 bài đăng và 1 video 60 giây giải thích, ghi rõ không phải khuyến nghị.\n- Ngày 4: đăng ở 2 nhóm nhà đầu tư trẻ (đúng nội quy nhóm), ghi số lưu/chia sẻ.\n- Ngày 5: hỏi 10 người đọc họ muốn theo dõi mốc nào tiếp theo.\n- Ngày 6: thử mở danh sách nhận bản tin qua Zalo.\n- Ngày 7: tổng kết số người đăng ký; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nBảng lịch 3 mốc có nguồn; bài giải thích quy tắc HoSE mới với ví dụ tính trần/sàn; kịch bản video 60 giây; câu miễn trừ trách nhiệm chuẩn; khung watchlist (mốc, nguồn, điều cần theo dõi, quan điểm trái chiều) — KHÔNG khuyến nghị mua bán; bảng đo người đăng ký.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 6.44,
+      "rank": 1
+    },
+    {
+      "id": "20261212-11-cho-viec-fde-mini-cho-sinh-vien",
+      "date": "2026-12-12",
+      "title": "“Chợ việc FDE mini cho sinh viên”",
+      "pitch": "Bảng việc nhỏ nơi tiệm, văn phòng, xưởng đăng một việc triển khai AI 1–2 tuần với giá cố định (dựng trợ lý trả lời Zalo, tự động hóa báo giá, tóm tắt đơn hàng); cặp sinh viên công nghệ thông tin nhận việc, làm tại chỗ khách như ‘kỹ sư triển khai AI’ (FDE) và có người hướng dẫn duyệt trước khi bàn giao. Thu phí phần trăm trên mỗi việc.",
+      "type": "startup",
+      "category": [
+        "ai",
+        "b2b",
+        "service"
+      ],
+      "tags": [
+        "FDE",
+        "kỹ sư triển khai AI",
+        "sinh viên",
+        "việc làm",
+        "doanh nghiệp nhỏ"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: FDE là chủ đề nóng ở Trung Quốc (hạng 28 Baidu sáng 12/12; Trung Quốc Tân Văn Xã dẫn Bắc Kinh Thanh niên báo: lương trung vị 366.000 nhân dân tệ/năm; Tài Liên Xã: Tencent định đào tạo 10.000 FDE trong một năm, AWS và OpenAI lập đội FDE chung). Ở Việt Nam đã có khóa học FDE (NobleProg, FAOSX Academy, SotaTek) — nhưng chưa thấy bảng việc nhỏ cho sinh viên làm FDE tại doanh nghiệp nhỏ (mới tìm một lần). Chưa có: nhu cầu thật của doanh nghiệp nhỏ Việt Nam và mức giá họ chấp nhận. Áp dụng Việt Nam là giả thuyết.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/20261212-11-cho-viec-fde-mini-cho-sinh-vien.webp",
+      "image_alt": "Hai sinh viên trừu tượng mang laptop đi vào một cửa hàng nhỏ, phía trên là bảng ghim các thẻ việc màu cam và xanh ngọc",
+      "regions": [
+        "CN",
+        "US"
+      ],
+      "signal_text": "Trung Quốc: 'AI圈杀疯了的FDE' đứng hạng 28 bảng Baidu sáng 12/12/2026. Trung Quốc Tân Văn Xã (11/12) dẫn khảo sát của Bắc Kinh Thanh niên báo: lương FDE trung vị 366.000 nhân dân tệ/năm, dưới 30% vị trí trên 500.000; Liepin ghi tỷ lệ cung/cầu 0,28; Indeed ghi số tin tuyển FDE ở Mỹ từ 643 (4/2025) lên 5.330 sau 12 tháng (+729%). Tài Liên Xã (6/12): Tencent sẽ mở lớp tinh hoa FDE, đào tạo 10.000 người trong một năm; AWS và OpenAI lập đội FDE chung; bản cáo bạch của Anthropic nhắc 'Applied AI teams' 18 lần.",
+      "vn_youth_fit": "Người trẻ quen AI (81% người dùng Việt tương tác với công cụ AI hằng ngày, ai) và đang chịu áp lực việc làm: thất nghiệp thanh niên 15–24 tuổi quý III/2026 là 9,07% (viec-lam-tre); việc nhỏ có trả tiền và có sản phẩm thật để đưa vào hồ sơ là động lực. Chưa có dữ kiện về mức sẵn sàng của doanh nghiệp nhỏ thuê sinh viên.",
+      "vn_fit_refs": [
+        "ai",
+        "viec-lam-tre"
+      ],
+      "key_facts": [
+        {
+          "text": "FDE được nhiều công ty AI lớn xây đội ngũ: Tencent định đào tạo 10.000 FDE trong một năm; AWS và OpenAI lập đội FDE chung (Tài Liên Xã 6/12); FDE thành lựa chọn nóng mùa tuyển dụng thu (Trung Quốc Tân Văn Xã 11/12).",
+          "source_ids": [
+            "cls",
+            "cns"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Hai cơ quan báo chí khác nhau, nội dung bổ sung cho nhau."
+        },
+        {
+          "text": "Lương FDE trung vị 366.000 nhân dân tệ/năm; dưới 30% vị trí trên 500.000 nhân dân tệ (khảo sát của Bắc Kinh Thanh niên báo, qua Trung Quốc Tân Văn Xã).",
+          "source_ids": [
+            "cns"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Indeed: tin tuyển FDE ở Mỹ từ 643 (4/2025) lên 5.330 sau 12 tháng, tăng 729%; Liepin: tỷ lệ cung/cầu FDE 0,28 (khoảng 3,5 vị trí cho mỗi người tìm việc).",
+          "source_ids": [
+            "cns"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số liệu thứ cấp do báo dẫn lại, chưa mở báo cáo gốc."
+        },
+        {
+          "text": "Đã có khóa học FDE ở Việt Nam: NobleProg (khóa do giảng viên dẫn), FAOSX Academy (6 tuần, 36 giờ, TP.HCM và trực tuyến), SotaTek (Korea-Ready AI FDE, đăng 1/12).",
+          "source_ids": [
+            "noble",
+            "faosx"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm ngày 12/12."
+        },
+        {
+          "text": "Baidu 热搜 sáng 12/12/2026: 'AI圈“杀”疯了的FDE 真有这么香吗' hạng 28.",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 – 实时榜",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200, đọc khối s-data, lúc 07:12 ngày 12/12 giờ VN)",
+          "note": "Bảng xếp hạng đo trực tiếp của Baidu; mô tả mỗi mục do Baidu tóm tắt."
+        },
+        {
+          "id": "cns",
+          "name": "Trung Quốc Tân Văn Xã (chinanews.com.cn)",
+          "title": "前沿部署工程师成秋招热门选项，什么人能站上FDE的风口？",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746665.shtml",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Tiếng Trung, người soạn tự dịch; bài dẫn nguồn Bắc Kinh Thanh niên báo. Trang không có meta ngày; ngày lấy từ đường dẫn bài."
+        },
+        {
+          "id": "cls",
+          "name": "Tài Liên Xã (cls.cn)",
+          "title": "大厂竞相建设FDE体系，这笔账软件企业怎么算？",
+          "url": "https://www.cls.cn/detail/2554143",
+          "published": "2026-12-06",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Tiếng Trung, người soạn tự dịch; ngày lấy từ dòng 'Tài Liên Xã ngày 6/12'."
+        },
+        {
+          "id": "noble",
+          "name": "NobleProg Việt Nam",
+          "title": "Kỹ sư Triển khai AI Tiến công – khóa đào tạo",
+          "url": "https://www.nobleprog.com.vn/cc/fdeai",
+          "published": null,
+          "accessed": "2026-12-12",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Chỉ đọc đoạn trích kết quả tìm kiếm."
+        },
+        {
+          "id": "faosx",
+          "name": "FAOSX Academy",
+          "title": "Forward Deployment Practice for Regulated Enterprise AI",
+          "url": "https://www.faosx.ai/vi-VN/academy",
+          "published": null,
+          "accessed": "2026-12-12",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Chỉ đọc đoạn trích kết quả tìm kiếm."
+        }
+      ],
+      "localize_vn": "Giả thuyết: tiệm, phòng khám nhỏ, xưởng và văn phòng ở Việt Nam muốn dùng AI nhưng không thuê nổi công ty tư vấn; một việc giá cố định, làm trong 1–2 tuần tại chỗ, có người hướng dẫn duyệt, có thể vừa túi. Khác với các khóa học FDE đã có: đây là bảng việc có trả tiền, sinh viên học bằng việc thật.",
+      "first_steps": [
+        "Ngày 1: liệt kê 10 việc AI nhỏ, làm được trong 1–2 tuần (trả lời Zalo, tóm tắt đơn hàng, báo giá từ bảng giá).",
+        "Ngày 2: hỏi 8 chủ tiệm/văn phòng quen xem việc nào họ muốn và trả được bao nhiêu.",
+        "Ngày 3: hỏi 10 sinh viên công nghệ thông tin năm 3–4 có muốn nhận việc theo cặp không.",
+        "Ngày 4: viết quy tắc dữ liệu (không lấy dữ liệu khách ra ngoài), mẫu hợp đồng việc nhỏ và mẫu nghiệm thu.",
+        "Ngày 5: dựng trang bảng việc đơn giản và đăng 3 việc đầu tiên.",
+        "Ngày 6: ghép 1 cặp sinh viên với 1 khách, người hướng dẫn họp 30 phút với khách.",
+        "Ngày 7: tổng kết số việc được đăng, số sinh viên đăng ký, mức giá chấp nhận; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 2,
+        "vnd_max_m": 15,
+        "note": "Ước tính của người soạn: 2–15 triệu đồng cho tên miền, công cụ, in tài liệu và thù lao người hướng dẫn tuần đầu.",
+        "usd_min": 77,
+        "usd_max": 577
+      },
+      "risks": [
+        "Sinh viên làm sai có thể gây hại dữ liệu hoặc uy tín khách; cần người hướng dẫn duyệt và quyền truy cập tối thiểu.",
+        "Hợp đồng, thuế thu nhập và bảo vệ dữ liệu cá nhân cần xác minh [cần xác minh].",
+        "Khách nhỏ có thể muốn giá quá thấp.",
+        "Đã có khóa học FDE; trường và công ty có thể làm chương trình thực tập tương tự.",
+        "Số liệu FDE Trung Quốc và Mỹ là số liệu thứ cấp, không nói gì về thị trường Việt Nam."
+      ],
+      "scores": {
+        "ease": 5,
+        "demand": 6,
+        "novelty": 5,
+        "lowcap": 8,
+        "signal": 8,
+        "vnfit": 6
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "trung bình",
+        "wow": "Một tấm bảng việc biến cơn sốt 'FDE lương cao' ở Trung Quốc thành việc 2 tuần có trả tiền cho sinh viên Việt ngay ở tiệm đầu ngõ.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Viết mẫu việc, tiêu chí nghiệm thu, hợp đồng nháp và hỗ trợ sinh viên viết mã.",
+            "why": "Viết và lập trình tốt; có gói Free.",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Mẫu tự động hóa sinh viên hay dùng khi làm việc cho khách (Zalo/email → bảng tính).",
+            "why": "Tự lưu trữ được, nhiều mẫu sẵn.",
+            "alt_ids": [
+              "zapier"
+            ]
+          },
+          {
+            "tool_id": "github_pages",
+            "role": "Đăng trang bảng việc tĩnh.",
+            "why": "Miễn phí cho trang tĩnh, không dùng làm trang thanh toán.",
+            "alt_ids": [
+              "cloudflare_pages"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận việc từ chủ tiệm và báo cho sinh viên.",
+            "why": "Kênh người Việt dùng hằng ngày.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "payos",
+            "role": "Thu tiền việc bằng QR, tách phí nền tảng.",
+            "why": "Cổng QR của Việt Nam.",
+            "alt_ids": [
+              "vietqr"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "github_pages",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude Free 0 USD theo trang giá mở ngày 12/12/2026 (1 nguồn gốc); GitHub Pages, Zalo OA, VietQR chưa có giá đã xác minh trong data/tools.json.",
+          "tradeoff": "Ghép việc bằng tay, thu tiền chuyển khoản."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "n8n",
+            "github_pages",
+            "zalo_oa",
+            "payos"
+          ],
+          "monthly_cost_note": "Claude Pro 17 USD/tháng khi trả năm (trang giá mở 12/12/2026); n8n Starter 20 €/tháng trả năm theo data/tools.json (1 nguồn gốc, kiểm 9/12); payOS ghi miễn phí trên trang chủ.",
+          "tradeoff": "Tự động nhắc việc và thu tiền, cần thiết lập."
+        }
+      },
+      "from_keywords": [
+        "kw-cn-bd-28"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Chợ việc FDE mini cho sinh viên” — Bảng việc nhỏ nơi tiệm, văn phòng, xưởng đăng một việc triển khai AI 1–2 tuần với giá cố định (dựng trợ lý trả lời Zalo, tự động hóa báo giá, tóm tắt đơn hàng); cặp sinh viên công nghệ thông tin nhận việc, làm tại chỗ khách như ‘kỹ sư triển khai AI’ (FDE) và có người hướng dẫn duyệt trước khi bàn giao\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Chợ việc FDE mini cho sinh viên”\nMô tả: Bảng việc nhỏ nơi tiệm, văn phòng, xưởng đăng một việc triển khai AI 1–2 tuần với giá cố định (dựng trợ lý trả lời Zalo, tự động hóa báo giá, tóm tắt đơn hàng); cặp sinh viên công nghệ thông tin nhận việc, làm tại chỗ khách như ‘kỹ sư triển khai AI’ (FDE) và có người hướng dẫn duyệt trước khi bàn giao. Thu phí phần trăm trên mỗi việc.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nTrung Quốc: 'AI圈杀疯了的FDE' đứng hạng 28 bảng Baidu sáng 12/12/2026. Trung Quốc Tân Văn Xã (11/12) dẫn khảo sát của Bắc Kinh Thanh niên báo: lương FDE trung vị 366.000 nhân dân tệ/năm, dưới 30% vị trí trên 500.000; Liepin ghi tỷ lệ cung/cầu 0,28; Indeed ghi số tin tuyển FDE ở Mỹ từ 643 (4/2025) lên 5.330 sau 12 tháng (+729%). Tài Liên Xã (6/12): Tencent sẽ mở lớp tinh hoa FDE, đào tạo 10.000 người trong một năm; AWS và OpenAI lập đội FDE chung; bản cáo bạch của Anthropic nhắc 'Applied AI teams' 18 lần.\n\nCác dữ kiện đã ghi nguồn:\n- FDE được nhiều công ty AI lớn xây đội ngũ: Tencent định đào tạo 10.000 FDE trong một năm; AWS và OpenAI lập đội FDE chung (Tài Liên Xã 6/12); FDE thành lựa chọn nóng mùa tuyển dụng thu (Trung Quốc Tân Văn Xã 11/12). [2+ nguồn độc lập]\n- Lương FDE trung vị 366.000 nhân dân tệ/năm; dưới 30% vị trí trên 500.000 nhân dân tệ (khảo sát của Bắc Kinh Thanh niên báo, qua Trung Quốc Tân Văn Xã). [1 nguồn gốc]\n- Indeed: tin tuyển FDE ở Mỹ từ 643 (4/2025) lên 5.330 sau 12 tháng, tăng 729%; Liepin: tỷ lệ cung/cầu FDE 0,28 (khoảng 3,5 vị trí cho mỗi người tìm việc). [1 nguồn gốc]\n- Đã có khóa học FDE ở Việt Nam: NobleProg (khóa do giảng viên dẫn), FAOSX Academy (6 tuần, 36 giờ, TP.HCM và trực tuyến), SotaTek (Korea-Ready AI FDE, đăng 1/12). [1 nguồn gốc]\n- Baidu 热搜 sáng 12/12/2026: 'AI圈“杀”疯了的FDE 真有这么香吗' hạng 28. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: FDE là chủ đề nóng ở Trung Quốc (hạng 28 Baidu sáng 12/12; Trung Quốc Tân Văn Xã dẫn Bắc Kinh Thanh niên báo: lương trung vị 366.000 nhân dân tệ/năm; Tài Liên Xã: Tencent định đào tạo 10.000 FDE trong một năm, AWS và OpenAI lập đội FDE chung). Ở Việt Nam đã có khóa học FDE (NobleProg, FAOSX Academy, SotaTek) — nhưng chưa thấy bảng việc nhỏ cho sinh viên làm FDE tại doanh nghiệp nhỏ (mới tìm một lần). Chưa có: nhu cầu thật của doanh nghiệp nhỏ Việt Nam và mức giá họ chấp nhận. Áp dụng Việt Nam là giả thuyết.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nNgười trẻ quen AI (81% người dùng Việt tương tác với công cụ AI hằng ngày, ai) và đang chịu áp lực việc làm: thất nghiệp thanh niên 15–24 tuổi quý III/2026 là 9,07% (viec-lam-tre); việc nhỏ có trả tiền và có sản phẩm thật để đưa vào hồ sơ là động lực. Chưa có dữ kiện về mức sẵn sàng của doanh nghiệp nhỏ thuê sinh viên.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: tiệm, phòng khám nhỏ, xưởng và văn phòng ở Việt Nam muốn dùng AI nhưng không thuê nổi công ty tư vấn; một việc giá cố định, làm trong 1–2 tuần tại chỗ, có người hướng dẫn duyệt, có thể vừa túi. Khác với các khóa học FDE đã có: đây là bảng việc có trả tiền, sinh viên học bằng việc thật.\n\n## 4. Ràng buộc\n- Vốn: 2–15 triệu đồng (khoảng 77–577 USD). Ước tính của người soạn: 2–15 triệu đồng cho tên miền, công cụ, in tài liệu và thù lao người hướng dẫn tuần đầu.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Viết mẫu việc, tiêu chí nghiệm thu, hợp đồng nháp và hỗ trợ sinh viên viết mã.\n  - n8n: Mẫu tự động hóa sinh viên hay dùng khi làm việc cho khách (Zalo/email → bảng tính).\n  - GitHub Pages: Đăng trang bảng việc tĩnh.\n  - Zalo Official Account (OA): Nhận việc từ chủ tiệm và báo cho sinh viên.\n  - payOS (Casso): Thu tiền việc bằng QR, tách phí nền tảng.\n- Rủi ro đã biết:\n  - Sinh viên làm sai có thể gây hại dữ liệu hoặc uy tín khách; cần người hướng dẫn duyệt và quyền truy cập tối thiểu.\n  - Hợp đồng, thuế thu nhập và bảo vệ dữ liệu cá nhân cần xác minh [cần xác minh].\n  - Khách nhỏ có thể muốn giá quá thấp.\n  - Đã có khóa học FDE; trường và công ty có thể làm chương trình thực tập tương tự.\n  - Số liệu FDE Trung Quốc và Mỹ là số liệu thứ cấp, không nói gì về thị trường Việt Nam.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: liệt kê 10 việc AI nhỏ, làm được trong 1–2 tuần (trả lời Zalo, tóm tắt đơn hàng, báo giá từ bảng giá).\n- Ngày 2: hỏi 8 chủ tiệm/văn phòng quen xem việc nào họ muốn và trả được bao nhiêu.\n- Ngày 3: hỏi 10 sinh viên công nghệ thông tin năm 3–4 có muốn nhận việc theo cặp không.\n- Ngày 4: viết quy tắc dữ liệu (không lấy dữ liệu khách ra ngoài), mẫu hợp đồng việc nhỏ và mẫu nghiệm thu.\n- Ngày 5: dựng trang bảng việc đơn giản và đăng 3 việc đầu tiên.\n- Ngày 6: ghép 1 cặp sinh viên với 1 khách, người hướng dẫn họp 30 phút với khách.\n- Ngày 7: tổng kết số việc được đăng, số sinh viên đăng ký, mức giá chấp nhận; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nDanh sách 10 mẫu việc AI nhỏ kèm phạm vi, thời gian, tiêu chí nghiệm thu; bảng hỏi chủ tiệm và sinh viên; quy tắc dữ liệu và mẫu hợp đồng việc nhỏ (đánh dấu cần luật sư rà); mã nguồn một trang bảng việc tĩnh chạy được; mẫu báo cáo bàn giao; bảng đo và ngưỡng quyết định.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 6.3,
+      "rank": 2
+    },
     {
       "id": "20261212-01-bien-ban-hop-cong-truong-giong-noi",
       "date": "2026-12-12",
@@ -634,7 +1303,7 @@
       },
       "claude_prompt": "# Dự án thử trong 1 tuần: “Biên bản họp công trường bằng giọng nói” — Dịch vụ biến file ghi âm cuộc họp giao ban công trường thành biên bản có đầu việc, người phụ trách và hạn xong, để chỉ huy trưởng và nhân viên mua sắm không phải ngồi gõ lại\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Biên bản họp công trường bằng giọng nói”\nMô tả: Dịch vụ biến file ghi âm cuộc họp giao ban công trường thành biên bản có đầu việc, người phụ trách và hạn xong, để chỉ huy trưởng và nhân viên mua sắm không phải ngồi gõ lại. Người dùng đưa ghi âm, người làm dịch vụ chạy công cụ chuyển giọng nói thành chữ rồi dùng AI tóm tắt và tự rà lại bằng tai; chỉ nhận ghi âm khi mọi người trong cuộc họp đồng ý.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nMỹ: Google ra Gemini Transcribe 1 (theo lô) và Gemini Transcribe Live 1 (trực tiếp) ngày 10/12/2026; theo AI Weekly: 93 ngôn ngữ, ghi âm tới 8 giờ, tối đa 8 người nói với đoạn dưới 15 phút, 1.000 thuật ngữ tùy chỉnh (trang tổng hợp, chưa mở bài gốc). Chưa có tín hiệu Trung Quốc/Hàn/Nhật cho ý tưởng này nên chấm tín hiệu ở mức trung bình.\n\nCác dữ kiện đã ghi nguồn:\n- Google ra Gemini Transcribe 1 và Gemini Transcribe Live 1 ngày 10/12/2026; AI Weekly nêu 93 ngôn ngữ, ghi âm tới 8 giờ, tối đa 8 người nói cho đoạn dưới 15 phút và 1.000 thuật ngữ tùy chỉnh. [1 nguồn gốc]\n- Tỷ lệ lỗi từ do các trang nêu không thống nhất (2,2% theo một trang, 2,58% theo trang khác cho bản trực tiếp, 6,1% theo trang thứ ba) và chưa thấy trang nào xác nhận tiếng Việt nằm trong danh sách 93 ngôn ngữ. [chưa xác minh]\n\nLưu ý trung thực: Có nguồn: Google ra Gemini Transcribe 1 và Gemini Transcribe Live 1 ngày 10/12/2026 (các trang tổng hợp dẫn The Decoder). Chưa có: bằng chứng công cụ nhận tiếng Việt tốt (chưa thấy danh sách ngôn ngữ), tỷ lệ lỗi do các trang nêu khác nhau, chưa khảo sát đối thủ làm biên bản họp ở Việt Nam, chưa có người trả tiền. Phần áp dụng cho công trường Việt Nam là giả thuyết.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nGiới trẻ làm công trường dùng điện thoại thành thạo và quen AI: 89,1 triệu người dùng internet (87,1% dân số) cuối 2026 (ket-noi) và 81% người dùng Việt tương tác với công cụ AI hằng ngày theo e-Conomy SEA 2025 (ai). Chưa có dữ kiện riêng về ghi âm họp công trường nên không chấm cao.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: một số nhóm thầu phụ và ban chỉ huy công trường vẫn ghi biên bản họp bằng tay hoặc nhắn Zalo rời rạc; dịch vụ nhận ghi âm, trả biên bản có đầu việc. Cần thử công cụ chuyển giọng nói với ghi âm tiếng Việt ồn ở công trường trước khi hứa chất lượng, và xin sự đồng ý ghi âm của người tham dự (quy định về dữ liệu cá nhân cần xác minh).\n\n## 4. Ràng buộc\n- Vốn: 0–2 triệu đồng (khoảng 0–77 USD). Ước tính của người soạn: chủ yếu là thời gian; tối đa khoảng 2 triệu đồng cho gói công cụ và in mẫu biên bản; chưa gồm chi phí tư vấn pháp lý về dữ liệu ghi âm.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Gemini (Google): Chuyển file ghi âm giao ban thành bản chữ có phân biệt người nói.\n  - Claude (Anthropic): Viết biên bản có đầu việc, người phụ trách, hạn và danh mục vật tư cần mua từ bản chữ.\n  - Canva: Trình bày mẫu biên bản một trang để in hoặc gửi.\n  - Zalo Official Account (OA): Nhận ghi âm và gửi lại biên bản cho nhóm công trường.\n- Rủi ro đã biết:\n  - Chất lượng nhận dạng tiếng Việt ồn ở công trường chưa được kiểm chứng; biên bản sai có thể gây tranh chấp.\n  - Ghi âm người khác cần sự đồng ý; quy định về dữ liệu cá nhân cần xác minh.\n  - Công ty lớn có thể đã có quy trình hoặc phần mềm riêng, ít người trả tiền cho dịch vụ nhỏ.\n  - Công cụ của Google có hạn chế khả dụng ở Việt Nam trong tools.json; cần kiểm lại trước khi dùng.\n  - Tỷ lệ lỗi các trang tổng hợp nêu khác nhau, chưa có số đo của riêng mình.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: xin 3 chỉ huy trưởng hoặc nhân viên mua sắm cho nghe một đoạn ghi âm giao ban của họ (có sự đồng ý) và hỏi hiện họ ghi biên bản thế nào.\n- Ngày 2: thử chuyển giọng nói thành chữ bằng Gemini trên 3 đoạn ghi âm tiếng Việt khác nhau (phòng yên tĩnh, công trường ồn, nhiều người nói); ghi số lỗi tự đếm.\n- Ngày 3: viết khung biên bản (đầu việc, người phụ trách, hạn, vật tư cần mua) và để Claude điền thử từ bản chữ.\n- Ngày 4: gửi 3 biên bản thử cho người cung cấp ghi âm, hỏi chỗ nào sai hoặc thiếu.\n- Ngày 5: chỉnh khung, thêm danh sách thuật ngữ công trường (tên vật tư, hạng mục).\n- Ngày 6: chạy thử với 2 buổi họp thật khác nhau và đo thời gian biên bản được duyệt xong.\n- Ngày 7: tổng kết số người muốn dùng tiếp, số người sẵn sàng trả, quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nBa biên bản mẫu có đầu việc, người phụ trách, hạn và vật tư cần mua (đánh dấu [cần xác minh] chỗ nghe không rõ); bảng đo lỗi nhận dạng cho ba loại ghi âm; mẫu xin sự đồng ý ghi âm; tin nhắn gửi 3 người thử; bảng đo kết quả và ngưỡng đi tiếp/điều chỉnh/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.\n",
       "total_score": 6.22,
-      "rank": 1
+      "rank": 3
     },
     {
       "id": "20261212-06-giai-ma-gia-chao-ban-can-ho",
@@ -787,7 +1456,7 @@
         "kw-vn-02"
       ],
       "total_score": 6.22,
-      "rank": 2
+      "rank": 4
     },
     {
       "id": "20261212-04-lich-chot-cuoc-truoc-tet-2027",
@@ -1001,7 +1670,7 @@
         "kw-us-03"
       ],
       "total_score": 6.2,
-      "rank": 3
+      "rank": 5
     },
     {
       "id": "20261212-05-dieu-khoan-thue-moi-cho-don-xuat-my",
@@ -1167,7 +1836,7 @@
         "kw-us-01"
       ],
       "total_score": 6.14,
-      "rank": 4
+      "rank": 6
     },
     {
       "id": "20261212-07-watchlist-tien-do-trung-tam-du-lieu-ai",
@@ -1340,7 +2009,263 @@
       },
       "claude_prompt": "# Dự án thử trong 1 tuần: Watchlist “Tiến độ trung tâm dữ liệu AI” — Bảng theo dõi một vài dự án trung tâm dữ liệu AI trên thế giới (nguồn vốn, tiến độ, nhà cung cấp làm mát và điện) dành cho người làm mua sắm công trình và nhà đầu tư nhỏ muốn biết khi nào cầu vật tư điện–làm mát có thể tăng hoặc chậm lại\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: Watchlist “Tiến độ trung tâm dữ liệu AI”\nMô tả: Bảng theo dõi một vài dự án trung tâm dữ liệu AI trên thế giới (nguồn vốn, tiến độ, nhà cung cấp làm mát và điện) dành cho người làm mua sắm công trình và nhà đầu tư nhỏ muốn biết khi nào cầu vật tư điện–làm mát có thể tăng hoặc chậm lại. Chỉ để theo dõi, không phải khuyến nghị đầu tư.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nMỹ: Nscale tạm dừng thi công cơ sở West Virginia vì chưa chốt vốn, dự kiến chốt Q1/2027 (The CODEW dẫn Reuters 9–10/12/2026); một trang tổng hợp khác nói Anthropic đã cam kết 45 tỷ USD thuê năng lực tính toán từ cơ sở này (Distill). Singapore: Sea Limited cam kết S$1,2 tỷ trong một thập kỷ cho trung tâm 40 MW, khởi công đầu 2027, vận hành 2029. Hàn Quốc: Samsung mua Modexus Solutions 14,5 tỷ USD, dự kiến hoàn tất giữa 2027 (AP 9/12 qua The CODEW).\n\nCác dữ kiện đã ghi nguồn:\n- Nscale tạm dừng thi công Monarch Compute Campus ở West Virginia vì chưa chốt đủ vốn; dự kiến thi công lại sau khi chốt tài chính, công ty kỳ vọng vào Q1/2027; một trang tổng hợp nói Anthropic đã cam kết 45 tỷ USD thuê năng lực tính toán từ cơ sở này. [1 nguồn gốc]\n- Sea Limited cam kết S$1,2 tỷ (khoảng 929 triệu USD) trong một thập kỷ cho trung tâm dữ liệu 40 MW ở Singapore; khởi công đầu 2027, vận hành 2029. [1 nguồn gốc]\n- Samsung sẽ mua Modexus Solutions (làm mát trung tâm dữ liệu) với giá 14,5 tỷ USD, dự kiến hoàn tất giữa 2027. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn (qua trang tổng hợp, chưa mở bài gốc Reuters/AP): Nscale tạm dừng thi công Monarch Compute Campus vì chưa chốt vốn; Sea Limited cam kết S$1,2 tỷ cho trung tâm 40 MW ở Singapore; Samsung mua Modexus 14,5 tỷ USD. Chưa có: số liệu dự án ở Việt Nam, mối liên hệ định lượng với giá vật tư, ý kiến trái chiều ngoài các trang tổng hợp. Đây là bảng theo dõi, không phải khuyến nghị đầu tư.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nKhông nhắm giới trẻ đại chúng; chỉ một phần người trẻ làm mua sắm hoặc đầu tư đọc tin ngành. Dữ kiện dùng được: 89,1 triệu người dùng internet (ket-noi); chưa có dữ kiện giới trẻ về đầu tư hạ tầng AI nên chấm hợp hành vi thấp.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người làm mua sắm công trình ở Việt Nam có thể dùng bảng theo dõi như một chỉ báo xa về cầu thiết bị điện và làm mát, nhưng chưa có số liệu liên hệ trực tiếp với thị trường trong nước; cần tìm nguồn về dự án trung tâm dữ liệu trong nước và đối chiếu. Không khuyến nghị đầu tư.\n\n## 4. Ràng buộc\n- Vốn: 0–1 triệu đồng (khoảng 0–38 USD). Ước tính của người soạn: gần như chỉ là thời gian; tối đa khoảng 1 triệu đồng cho công cụ và hosting trong tuần thử.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Tóm tắt tin dự án và dựng bảng theo dõi từ nguồn đã ghi.\n  - n8n: Nhắc cập nhật bảng hằng tuần và gom tin mới.\n  - GitHub Pages: Đăng bảng theo dõi tĩnh.\n  - Canva: Trình bày bảng 1 trang để gửi.\n- Rủi ro đã biết:\n  - Số liệu dựa trên trang tổng hợp, chưa mở bài gốc; cần đối chiếu bài gốc.\n  - Không phải khuyến nghị đầu tư; người đọc có thể hiểu nhầm.\n  - Mối liên hệ với vật tư trong nước chưa có số liệu.\n  - Dự án có thể thay đổi nhanh khi tài chính chốt hoặc đổ vỡ.\n  - Ý kiến trái chiều cần được nêu đầy đủ.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: chọn 5 dự án trung tâm dữ liệu để theo dõi và ghi nguồn chính thức cho từng dự án.\n- Ngày 2: lập bảng gồm cột nguồn vốn, tiến độ, nhà cung cấp điện–làm mát (nếu có nguồn) và ngày cập nhật.\n- Ngày 3: viết bản tóm tắt tuần bằng Claude, mỗi dòng có đường dẫn nguồn.\n- Ngày 4: tìm ít nhất 2 dự án trong nước để so sánh và ghi nguồn.\n- Ngày 5: gửi bảng cho 3 người làm mua sắm hoặc đầu tư, hỏi cột nào hữu ích.\n- Ngày 6: bỏ cột không ai dùng, thêm ý kiến trái chiều có nguồn.\n- Ngày 7: tổng kết cách người đọc dùng bảng; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nKhung watchlist (cột, nguồn, ngày cập nhật); bản tóm tắt tuần số 1 chỉ dùng dữ kiện đã ghi nguồn; danh sách ý kiến trái chiều cần tìm; câu nhắc 'không phải khuyến nghị đầu tư'; bảng đo cách người đọc dùng và ngưỡng đi tiếp/điều chỉnh/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.\n",
       "total_score": 6.12,
-      "rank": 5
+      "rank": 7
+    },
+    {
+      "id": "20261212-09-highlight-bi-a-cho-cau-lac-bo",
+      "date": "2026-12-12",
+      "title": "“Clip highlight bi-a sau mỗi trận”",
+      "pitch": "Câu lạc bộ bi-a gắn một điện thoại cố định trên bàn; sau trận, người chơi nhận clip 30 giây gồm các đường cơ đẹp nhất, bảng điểm và lời bình vui do AI gợi ý rồi người duyệt, để đăng mạng xã hội. Thu tiền theo bàn mỗi tháng từ câu lạc bộ hoặc theo clip từ người chơi.",
+      "type": "startup",
+      "category": [
+        "ai",
+        "service",
+        "content"
+      ],
+      "tags": [
+        "bi-a",
+        "billiards",
+        "clip highlight",
+        "câu lạc bộ",
+        "AI hiểu video"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: 'trần quyết chiến' lọt bảng Google Trends Việt Nam sáng 12/12 khi hai cơ thủ Việt vào bán kết World Cup carom 3 băng (Thanh Niên); GPT-6.3 Astra được mô tả hiểu trực tiếp chuyển động và âm thanh trong video (CNBC, The Verge). Đã có đối thủ: RackAI (Mỹ) bán gói cho quán theo bàn, PerformStars và ShotLens AI phân tích video pool; ở Việt Nam có 3C Friend, 3ball giải thế bi từ ảnh. Chưa có: dữ liệu về mức sẵn sàng trả tiền của câu lạc bộ Việt Nam, độ chính xác của AI với bi-a carom. Áp dụng Việt Nam là giả thuyết.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261212-09-highlight-bi-a-cho-cau-lac-bo.webp",
+      "image_alt": "Bàn bi-a xanh nhìn từ trên với ba viên bi và đường cong quỹ đạo màu cam, một điện thoại cố định ở góc bàn",
+      "regions": [
+        "US",
+        "VN",
+        "KR"
+      ],
+      "signal_text": "Việt Nam: sáng 12/12 'trần quyết chiến' đứng hạng 8 bảng Google Trends Việt Nam (200+ lượt) khi Trần Quyết Chiến và Trần Thanh Lực cùng vào bán kết World Cup carom 3 băng (Thanh Niên 12/12). Mỹ: OpenAI ra GPT-6.3 Astra ngày 11/12, lần đầu tự nhận biết âm thanh và chuyển động trong video; bản demo dựng lại một pha tennis bằng cách xem chuyển động và nghe tiếng vợt (CNBC, The Verge). Mỹ: RackAI bán gói cho quán bi-a 149 USD/bàn/tháng kèm mã QR và bảng xếp hạng (trang hãng, đọc qua kết quả tìm kiếm). Hàn Quốc: ứng dụng Hello Billiard (tiếng Hàn/Anh) gợi ý đường bi từ một tấm ảnh bàn.",
+      "vn_youth_fit": "Người trẻ Việt xem video nhiều: YouTube, Facebook và Zalo là ba nền tảng phổ biến nhất (mxh-top); clip ngắn có tên mình và đường cơ đẹp dễ được chia sẻ. Chưa có dữ kiện riêng về số người chơi bi-a trẻ hay mức chi cho câu lạc bộ.",
+      "vn_fit_refs": [
+        "mxh-top",
+        "ket-noi"
+      ],
+      "key_facts": [
+        {
+          "text": "Bảng Google Trends Việt Nam lúc 07:12 ngày 12/12/2026: 'trần quyết chiến' hạng 8 (200+ lượt), tin kèm là Trần Thanh Lực và Trần Quyết Chiến vào bán kết World Cup billiards.",
+          "source_ids": [
+            "gtvn",
+            "tn"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Google Trends là số đo tìm kiếm; Thanh Niên là bài tường thuật độc lập xác nhận sự kiện."
+        },
+        {
+          "text": "Thanh Niên (12/12): ở tứ kết, Trần Thanh Lực thắng ngược Eddy Merckx (16 lần vô địch World Cup) sau khi bị dẫn 6-26 giờ nghỉ, cùng Trần Quyết Chiến vào bán kết.",
+          "source_ids": [
+            "tn"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "GPT-6.3 Astra (ra 11/12/2026) xử lý trực tiếp âm thanh và video thay vì đổi sang ảnh tĩnh và văn bản; OpenAI nói xử lý video tốn ít token hơn; có trong ChatGPT (Plus, Pro, Business, Edu, Enterprise), Codex và API.",
+          "source_ids": [
+            "cnbc",
+            "verge"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Mô tả năng lực là lời OpenAI, hai báo tường thuật độc lập."
+        },
+        {
+          "text": "RackAI (Mỹ) niêm yết gói Pro 12,99 USD/tháng cho người chơi và gói Venue 149 USD/bàn/tháng cho quán, có mã QR ở mỗi bàn và bảng xếp hạng tuần.",
+          "source_ids": [
+            "rackai"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm; trang tải bằng JavaScript nên curl không đọc được nội dung."
+        },
+        {
+          "text": "Ở Việt Nam đã có ứng dụng 3C Friend (giải thế bi carom 3 băng từ ảnh, số liệu do cơ thủ Nguyễn Duy Trung rà soát); ShotLens AI phân tích video pool 9 bi có nhà phát triển tên Việt.",
+          "source_ids": [
+            "c3f",
+            "shotlens"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Các ứng dụng này tập trung luyện tập/giải thế bi, không làm clip highlight trận cho câu lạc bộ — theo những gì trang mô tả."
+        }
+      ],
+      "sources": [
+        {
+          "id": "gtvn",
+          "name": "Google Trends (RSS, Việt Nam)",
+          "title": "Trending searches – geo=VN",
+          "url": "https://trends.google.com/trending/rss?geo=VN",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl RSS, HTTP 200, lúc 07:12 ngày 12/12 giờ VN)",
+          "note": "Bảng 10 mục; pubDate theo giờ -0800 đã đổi sang UTC+7."
+        },
+        {
+          "id": "tn",
+          "name": "Thanh Niên",
+          "title": "Billiards: Trần Thanh Lực ngược dòng không tưởng, cùng Trần Quyết Chiến vào bán kết World Cup",
+          "url": "https://thanhnien.vn/billiards-tran-thanh-luc-nguoc-dong-khong-tuong-cung-tran-quyet-chien-vao-ban-ket-world-cup-185261212025032039.htm",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl, HTTP 200)."
+        },
+        {
+          "id": "cnbc",
+          "name": "CNBC",
+          "title": "OpenAI announces GPT-6.3 Astra, its latest AI model",
+          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl, HTTP 200)."
+        },
+        {
+          "id": "verge",
+          "name": "The Verge",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl, HTTP 200)."
+        },
+        {
+          "id": "rackai",
+          "name": "RackAI",
+          "title": "RackAI – AI Pool Coaching and Statistics",
+          "url": "https://rackai.app/",
+          "published": null,
+          "accessed": "2026-12-12",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Trang tải bằng JavaScript; curl chỉ lấy được tiêu đề. Giá đọc từ đoạn trích kết quả tìm kiếm ngày 12/12."
+        },
+        {
+          "id": "c3f",
+          "name": "3C Friend",
+          "title": "3C Friend — Dạy đánh trúng và gài sườn bida 3 băng",
+          "url": "https://3cfriend.app/",
+          "published": null,
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Trang sản phẩm, không ghi ngày."
+        },
+        {
+          "id": "shotlens",
+          "name": "App Store (ShotLens AI)",
+          "title": "ShotLens AI – Pool video analysis",
+          "url": "https://apps.apple.com/au/app/shotlens-ai/id6835016265",
+          "published": null,
+          "accessed": "2026-12-12",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm; chưa mở trang App Store."
+        }
+      ],
+      "localize_vn": "Giả thuyết: câu lạc bộ bi-a ở Hà Nội và TP.HCM muốn có nội dung đăng fanpage và giữ chân khách; người chơi trẻ muốn clip 'đường cơ đẹp' của mình. Bản đầu không cần AI tự động hoàn toàn: điện thoại quay cố định, người làm dịch vụ cắt nhanh bằng CapCut, AI gợi ý lời bình. Cần xin phép người chơi trước khi quay và đăng.",
+      "localize_global": "Ở Mỹ, RackAI và PerformStars đi theo hướng thống kê luyện tập; khác biệt ở đây là clip giải trí có lời bình kiểu bình luận viên.",
+      "first_steps": [
+        "Ngày 1: đến 3 câu lạc bộ bi-a gần nhà, hỏi chủ quán có muốn clip cho fanpage không và ghi câu trả lời.",
+        "Ngày 2: gắn một điện thoại trên giá đỡ nhìn toàn bàn ở 1 câu lạc bộ đồng ý thử, xin phép người chơi.",
+        "Ngày 3: quay 5 trận, cắt 5 clip 30 giây bằng CapCut, thử nhờ AI gợi ý lời bình rồi tự sửa.",
+        "Ngày 4: gửi clip qua Zalo cho người chơi, hỏi có muốn trả tiền cho clip tiếp theo không.",
+        "Ngày 5: đăng 3 clip (đã xin phép) trên fanpage câu lạc bộ, ghi lượt xem và chia sẻ.",
+        "Ngày 6: chào giá thử theo bàn mỗi tháng cho 2 câu lạc bộ khác.",
+        "Ngày 7: tổng kết số clip được trả tiền, số câu lạc bộ đồng ý thử; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 5,
+        "vnd_max_m": 25,
+        "note": "Ước tính của người soạn: 5–25 triệu đồng cho 2–4 điện thoại cũ, giá đỡ nhìn từ trên, thẻ nhớ và một tháng công cụ dựng video; chưa gồm công người cắt clip.",
+        "usd_min": 192,
+        "usd_max": 962
+      },
+      "risks": [
+        "Quay và đăng hình người chơi cần xin phép rõ ràng; trẻ vị thành niên không quay.",
+        "AI có thể nhận sai đường bi carom; lời bình phải được người duyệt trước khi gửi.",
+        "Đã có đối thủ quốc tế và ứng dụng Việt; khác biệt về clip giải trí có thể bị sao chép nhanh.",
+        "Câu lạc bộ nhỏ có thể không sẵn sàng trả tiền hằng tháng.",
+        "Ánh sáng và góc quay ở quán khác nhau làm chất lượng clip không đều."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 6,
+        "novelty": 4,
+        "lowcap": 8,
+        "signal": 6,
+        "vnfit": 6
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "trung bình",
+        "wow": "Người chơi bước ra khỏi bàn là đã có clip 30 giây ‘như bình luận viên World Cup’ để đăng ngay — điều mà câu lạc bộ nhỏ chưa ai làm đều đặn.",
+        "tools": [
+          {
+            "tool_id": "capcut",
+            "role": "Cắt clip 30 giây, thêm phụ đề, chữ số điểm và nhạc.",
+            "why": "Có bản miễn phí, mẫu nhanh; bản Pro có thêm tính năng AI.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "chatgpt",
+            "role": "Thử cho GPT-6.3 Astra xem clip để gợi ý khoảnh khắc đẹp và lời bình.",
+            "why": "Theo CNBC/The Verge, mô hình mới hiểu trực tiếp video và âm thanh; cần tự kiểm độ chính xác với bi-a.",
+            "alt_ids": [
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "claude",
+            "role": "Viết mẫu lời bình, kịch bản chào hàng, bảng giá và quy tắc xin phép.",
+            "why": "Viết tiếng Việt tốt, có gói Free.",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi clip và nhận phản hồi từ người chơi, chủ quán.",
+            "why": "Kênh người Việt dùng hằng ngày.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "payos",
+            "role": "Thu tiền clip hoặc gói tháng bằng QR.",
+            "why": "Cổng QR của Việt Nam.",
+            "alt_ids": [
+              "vietqr",
+              "momo"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "capcut",
+            "claude",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "CapCut Free 0 USD và Claude Free 0 USD theo trang giá chính thức mở ngày 12/12/2026 (1 nguồn gốc mỗi trang); Zalo OA và VietQR chưa có bảng giá đã xác minh trong data/tools.json — xem trang Công cụ trước khi dùng.",
+          "tradeoff": "Cắt tay, chưa có AI xem video; chậm hơn nhưng gần như không tốn phí công cụ."
+        },
+        "premium": {
+          "tool_ids": [
+            "capcut",
+            "chatgpt",
+            "claude",
+            "zalo_oa",
+            "payos"
+          ],
+          "monthly_cost_note": "CapCut Pro 19,99 USD/tháng và Claude Pro 17 USD/tháng khi trả năm (20 USD nếu trả tháng) theo trang giá mở ngày 12/12/2026 (1 nguồn gốc); giá ChatGPT không đọc được trên trang chính thức nên không cộng; payOS ghi miễn phí trên trang chủ (1 nguồn gốc).",
+          "tradeoff": "Nhanh hơn nhờ AI gợi ý khoảnh khắc, nhưng tốn phí và vẫn phải người duyệt."
+        }
+      },
+      "from_keywords": [
+        "kw-vn-gt-08",
+        "kw-kr-gt-09"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Clip highlight bi-a sau mỗi trận” — Câu lạc bộ bi-a gắn một điện thoại cố định trên bàn; sau trận, người chơi nhận clip 30 giây gồm các đường cơ đẹp nhất, bảng điểm và lời bình vui do AI gợi ý rồi người duyệt, để đăng mạng xã hội\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Clip highlight bi-a sau mỗi trận”\nMô tả: Câu lạc bộ bi-a gắn một điện thoại cố định trên bàn; sau trận, người chơi nhận clip 30 giây gồm các đường cơ đẹp nhất, bảng điểm và lời bình vui do AI gợi ý rồi người duyệt, để đăng mạng xã hội. Thu tiền theo bàn mỗi tháng từ câu lạc bộ hoặc theo clip từ người chơi.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nViệt Nam: sáng 12/12 'trần quyết chiến' đứng hạng 8 bảng Google Trends Việt Nam (200+ lượt) khi Trần Quyết Chiến và Trần Thanh Lực cùng vào bán kết World Cup carom 3 băng (Thanh Niên 12/12). Mỹ: OpenAI ra GPT-6.3 Astra ngày 11/12, lần đầu tự nhận biết âm thanh và chuyển động trong video; bản demo dựng lại một pha tennis bằng cách xem chuyển động và nghe tiếng vợt (CNBC, The Verge). Mỹ: RackAI bán gói cho quán bi-a 149 USD/bàn/tháng kèm mã QR và bảng xếp hạng (trang hãng, đọc qua kết quả tìm kiếm). Hàn Quốc: ứng dụng Hello Billiard (tiếng Hàn/Anh) gợi ý đường bi từ một tấm ảnh bàn.\n\nCác dữ kiện đã ghi nguồn:\n- Bảng Google Trends Việt Nam lúc 07:12 ngày 12/12/2026: 'trần quyết chiến' hạng 8 (200+ lượt), tin kèm là Trần Thanh Lực và Trần Quyết Chiến vào bán kết World Cup billiards. [2+ nguồn độc lập]\n- Thanh Niên (12/12): ở tứ kết, Trần Thanh Lực thắng ngược Eddy Merckx (16 lần vô địch World Cup) sau khi bị dẫn 6-26 giờ nghỉ, cùng Trần Quyết Chiến vào bán kết. [1 nguồn gốc]\n- GPT-6.3 Astra (ra 11/12/2026) xử lý trực tiếp âm thanh và video thay vì đổi sang ảnh tĩnh và văn bản; OpenAI nói xử lý video tốn ít token hơn; có trong ChatGPT (Plus, Pro, Business, Edu, Enterprise), Codex và API. [2+ nguồn độc lập]\n- RackAI (Mỹ) niêm yết gói Pro 12,99 USD/tháng cho người chơi và gói Venue 149 USD/bàn/tháng cho quán, có mã QR ở mỗi bàn và bảng xếp hạng tuần. [1 nguồn gốc]\n- Ở Việt Nam đã có ứng dụng 3C Friend (giải thế bi carom 3 băng từ ảnh, số liệu do cơ thủ Nguyễn Duy Trung rà soát); ShotLens AI phân tích video pool 9 bi có nhà phát triển tên Việt. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: 'trần quyết chiến' lọt bảng Google Trends Việt Nam sáng 12/12 khi hai cơ thủ Việt vào bán kết World Cup carom 3 băng (Thanh Niên); GPT-6.3 Astra được mô tả hiểu trực tiếp chuyển động và âm thanh trong video (CNBC, The Verge). Đã có đối thủ: RackAI (Mỹ) bán gói cho quán theo bàn, PerformStars và ShotLens AI phân tích video pool; ở Việt Nam có 3C Friend, 3ball giải thế bi từ ảnh. Chưa có: dữ liệu về mức sẵn sàng trả tiền của câu lạc bộ Việt Nam, độ chính xác của AI với bi-a carom. Áp dụng Việt Nam là giả thuyết.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nNgười trẻ Việt xem video nhiều: YouTube, Facebook và Zalo là ba nền tảng phổ biến nhất (mxh-top); clip ngắn có tên mình và đường cơ đẹp dễ được chia sẻ. Chưa có dữ kiện riêng về số người chơi bi-a trẻ hay mức chi cho câu lạc bộ.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: câu lạc bộ bi-a ở Hà Nội và TP.HCM muốn có nội dung đăng fanpage và giữ chân khách; người chơi trẻ muốn clip 'đường cơ đẹp' của mình. Bản đầu không cần AI tự động hoàn toàn: điện thoại quay cố định, người làm dịch vụ cắt nhanh bằng CapCut, AI gợi ý lời bình. Cần xin phép người chơi trước khi quay và đăng.\n\n## 4. Ràng buộc\n- Vốn: 5–25 triệu đồng (khoảng 192–962 USD). Ước tính của người soạn: 5–25 triệu đồng cho 2–4 điện thoại cũ, giá đỡ nhìn từ trên, thẻ nhớ và một tháng công cụ dựng video; chưa gồm công người cắt clip.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - CapCut: Cắt clip 30 giây, thêm phụ đề, chữ số điểm và nhạc.\n  - ChatGPT / OpenAI: Thử cho GPT-6.3 Astra xem clip để gợi ý khoảnh khắc đẹp và lời bình.\n  - Claude (Anthropic): Viết mẫu lời bình, kịch bản chào hàng, bảng giá và quy tắc xin phép.\n  - Zalo Official Account (OA): Gửi clip và nhận phản hồi từ người chơi, chủ quán.\n  - payOS (Casso): Thu tiền clip hoặc gói tháng bằng QR.\n- Rủi ro đã biết:\n  - Quay và đăng hình người chơi cần xin phép rõ ràng; trẻ vị thành niên không quay.\n  - AI có thể nhận sai đường bi carom; lời bình phải được người duyệt trước khi gửi.\n  - Đã có đối thủ quốc tế và ứng dụng Việt; khác biệt về clip giải trí có thể bị sao chép nhanh.\n  - Câu lạc bộ nhỏ có thể không sẵn sàng trả tiền hằng tháng.\n  - Ánh sáng và góc quay ở quán khác nhau làm chất lượng clip không đều.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: đến 3 câu lạc bộ bi-a gần nhà, hỏi chủ quán có muốn clip cho fanpage không và ghi câu trả lời.\n- Ngày 2: gắn một điện thoại trên giá đỡ nhìn toàn bàn ở 1 câu lạc bộ đồng ý thử, xin phép người chơi.\n- Ngày 3: quay 5 trận, cắt 5 clip 30 giây bằng CapCut, thử nhờ AI gợi ý lời bình rồi tự sửa.\n- Ngày 4: gửi clip qua Zalo cho người chơi, hỏi có muốn trả tiền cho clip tiếp theo không.\n- Ngày 5: đăng 3 clip (đã xin phép) trên fanpage câu lạc bộ, ghi lượt xem và chia sẻ.\n- Ngày 6: chào giá thử theo bàn mỗi tháng cho 2 câu lạc bộ khác.\n- Ngày 7: tổng kết số clip được trả tiền, số câu lạc bộ đồng ý thử; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nKịch bản chào dịch vụ cho chủ câu lạc bộ; mẫu tin nhắn xin phép người chơi; quy trình quay và cắt clip 30 giây (vị trí điện thoại, khung hình, nhạc không bản quyền); 10 mẫu lời bình vui, không xúc phạm; bảng giá thử theo bàn và theo clip; bảng theo dõi clip gửi/clip được trả tiền; ngưỡng đi tiếp/điều chỉnh/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 6.08,
+      "rank": 8
     },
     {
       "id": "20261212-02-nhan-vien-ai-cho-thau-phu-nho",
@@ -1509,7 +2434,230 @@
         "kw-global-01"
       ],
       "total_score": 6.02,
-      "rank": 6
+      "rank": 9
+    },
+    {
+      "id": "20261212-14-giai-mam-xoi-tat-nien",
+      "date": "2026-12-12",
+      "title": "“Giải Mâm Xôi tất niên” cho văn phòng nhỏ",
+      "pitch": "Gói làm lễ trao giải vui cuối năm cho văn phòng 10–50 người: danh sách hạng mục hài hước nhưng tử tế, phiếu bình chọn qua Zalo, giấy chứng nhận và ảnh vinh danh làm bằng AI rồi in, cúp nhựa nhỏ. Lấy cảm hứng từ mùa ‘xếp hạng cuối năm’ đang nóng ở Nhật và Trung Quốc.",
+      "type": "startup",
+      "category": [
+        "service",
+        "content",
+        "ai"
+      ],
+      "tags": [
+        "tất niên",
+        "giải thưởng vui",
+        "văn phòng",
+        "bình chọn",
+        "xếp hạng cuối năm"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: mùa xếp hạng cuối năm — Nhật: bảng 'nữ phát thanh viên được yêu thích' của Oricon (11/12) và '神田愛花' hạng 10 Google Trends Nhật (5.000+); Trung Quốc: 'ai là phim tệ nhất 2026' hạng 11 Baidu, Tencent News đăng 'năm phim Hoa ngữ tệ nhất 2026' (8/12). Việt Nam: đã có nhiều bài và đơn vị sự kiện gợi ý giải vui tất niên (Asiavina, VBE). Chưa có: nhu cầu mua 'gói làm sẵn' của văn phòng nhỏ. Áp dụng Việt Nam là giả thuyết.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261212-14-giai-mam-xoi-tat-nien.webp",
+      "image_alt": "Chiếc cúp nhỏ màu cam trên bục, xung quanh là thẻ bình chọn xanh ngọc và pháo giấy",
+      "regions": [
+        "JP",
+        "CN"
+      ],
+      "signal_text": "Nhật: Oricon (11/12/2026) công bố bảng 'nữ phát thanh viên được yêu thích' 2026, Tamura Mako (TBS) giữ hạng 1 năm thứ ba liên tiếp; '神田愛花' hạng 10 Google Trends Nhật (5.000+ lượt) sáng 12/12 với tin kèm về bảng xếp hạng này. Trung Quốc: '谁是2026年最烂电影' (ai là phim tệ nhất 2026) hạng 11 Baidu sáng 12/12; Tencent News (8/12) đăng 'năm phim Hoa ngữ tệ nhất 2026'.",
+      "vn_youth_fit": "Người trẻ đi làm dùng Zalo và Facebook hằng ngày (mxh-top), nên bình chọn qua nhóm chat dễ tổ chức; Gen Z đặt hạn mức chi tiêu chặt (ngan-sach) nên gói phải rẻ và do công ty trả. Chưa có dữ kiện về ngân sách tất niên của văn phòng nhỏ.",
+      "vn_fit_refs": [
+        "mxh-top",
+        "ngan-sach"
+      ],
+      "key_facts": [
+        {
+          "text": "Oricon (11/12/2026): Tamura Mako (TBS) đứng đầu bảng 'nữ phát thanh viên được yêu thích' năm thứ ba liên tiếp; Google Trends Nhật sáng 12/12 có '神田愛花' hạng 10 (5.000+) với tin kèm về bảng này.",
+          "source_ids": [
+            "oricon",
+            "gtjp"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Oricon là nguồn gốc bảng xếp hạng; Google Trends đo lượt tìm kiếm."
+        },
+        {
+          "text": "Baidu 热搜 sáng 12/12/2026: '谁是2026年最烂电影' hạng 11; mô tả của Baidu nêu phim hoạt hình '牛来' đứng đầu danh sách phim tệ vì không quảng bá và dựng hình thô.",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Tencent News (8/12/2026) đăng bài 'năm phim Hoa ngữ tệ nhất 2026' với lời bình chê kịch bản và kỹ xảo.",
+          "source_ids": [
+            "qqfilm"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Ở Việt Nam đã có bài hướng dẫn và đơn vị sự kiện gợi ý giải thưởng vui tất niên (ví dụ danh hiệu 'Chiến thần tăng ca'); các trang quốc tế khuyên giải vui phải tử tế, không đụng ngoại hình hay chuyện riêng.",
+          "source_ids": [
+            "asiavina",
+            "aha"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm."
+        }
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 – 实时榜",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200, đọc khối s-data, lúc 07:12 ngày 12/12 giờ VN)",
+          "note": "Bảng xếp hạng đo trực tiếp của Baidu; mô tả mỗi mục do Baidu tóm tắt."
+        },
+        {
+          "id": "oricon",
+          "name": "Oricon News",
+          "title": "【好きな女性アナ】TBS・田村真子アナ、3連覇達成に涙",
+          "url": "https://www.oricon.co.jp/news/2498897/full/",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200, giải mã Shift_JIS)",
+          "note": "Tiếng Nhật, người soạn tự dịch; ngày lấy từ JSON-LD (2026-12-11T09:14:00+09:00)."
+        },
+        {
+          "id": "gtjp",
+          "name": "Google Trends (RSS, Nhật Bản)",
+          "title": "Trending searches – geo=JP",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl RSS, HTTP 200, lúc 07:12 ngày 12/12 giờ VN)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl RSS, HTTP 200, lúc 07:12 ngày 12/12 giờ VN)."
+        },
+        {
+          "id": "qqfilm",
+          "name": "Tencent News (腾讯新闻)",
+          "title": "2026年最烂五部华语电影，评分一部比一部低，你要都能看太幸运！",
+          "url": "https://news.qq.com/rain/a/20261207A0D2Z500",
+          "published": "2026-12-08",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Tiếng Trung, người soạn tự dịch."
+        },
+        {
+          "id": "asiavina",
+          "name": "Asiavina",
+          "title": "Top 6 ý tưởng tổ chức tiệc tất niên công ty sôi động, đáng thử",
+          "url": "https://asiavina.net/top-6-y-tuong-to-chuc-tiec-tat-nien-cong-ty-soi-dong-dang-thu-1",
+          "published": null,
+          "accessed": "2026-12-12",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Chỉ đọc đoạn trích."
+        },
+        {
+          "id": "aha",
+          "name": "AhaSlides",
+          "title": "Funny awards for employees: 50 office party ideas",
+          "url": "https://ahaslides.com/blog/funny-awards-for-employees/",
+          "published": null,
+          "accessed": "2026-12-12",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Chỉ đọc đoạn trích."
+        }
+      ],
+      "localize_vn": "Giả thuyết: văn phòng nhỏ (10–50 người) muốn tất niên vui mà không thuê công ty sự kiện; một gói làm sẵn trong 1 tuần (hạng mục, bình chọn, chứng nhận, cúp) có thể đủ. Mùa bán ngắn: từ cuối tháng 12 đến trước Tết.",
+      "first_steps": [
+        "Ngày 1: viết 30 hạng mục giải vui, tử tế (không đụng ngoại hình, chuyện riêng).",
+        "Ngày 2: làm mẫu phiếu bình chọn qua Zalo và 3 mẫu giấy chứng nhận.",
+        "Ngày 3: hỏi giá cúp nhựa nhỏ và in giấy ở 2 nơi.",
+        "Ngày 4: chào gói thử cho 5 văn phòng quen, ghi phản hồi về giá.",
+        "Ngày 5: làm trọn gói cho 1 văn phòng đầu tiên.",
+        "Ngày 6: hỏi văn phòng đó chấm điểm và cho phép đăng ảnh (đã xin phép).",
+        "Ngày 7: tổng kết số gói bán được; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 2,
+        "vnd_max_m": 10,
+        "note": "Ước tính của người soạn: 2–10 triệu đồng cho mẫu in, cúp mẫu và công cụ.",
+        "usd_min": 77,
+        "usd_max": 385
+      },
+      "risks": [
+        "Giải 'vui' có thể làm người nhận tổn thương; cần bộ quy tắc và người duyệt hạng mục.",
+        "Mùa bán rất ngắn.",
+        "Ý tưởng phổ biến, nhiều mẫu miễn phí trên mạng.",
+        "Ảnh AI của nhân viên cần xin phép và không làm méo mó hình ảnh.",
+        "Tên gọi 'Mâm Xôi' có thể gợi giải thưởng có thương hiệu ở nước ngoài; nên kiểm tên trước khi dùng thương mại [cần xác minh]."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 6,
+        "novelty": 3,
+        "lowcap": 9,
+        "signal": 5,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "trung bình",
+        "wow": "Trong 15 phút tất niên, cả văn phòng có ‘bảng xếp hạng cuối năm’ của riêng mình — đúng mùa cả Nhật và Trung Quốc đang mê xếp hạng.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Viết hạng mục, lời vinh danh, kịch bản dẫn.",
+            "why": "Viết tiếng Việt hài hước, có thể đặt quy tắc tử tế.",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "nano_banana",
+            "role": "Tạo ảnh vinh danh từ ảnh nhân viên (đã xin phép).",
+            "why": "Chỉnh ảnh hội thoại; giữ nét mặt tốt theo mô tả của hãng.",
+            "alt_ids": [
+              "seedream"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm giấy chứng nhận và slide trao giải.",
+            "why": "Mẫu dễ chỉnh, in nhanh.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi phiếu bình chọn và nhận kết quả.",
+            "why": "Văn phòng Việt dùng Zalo hằng ngày.",
+            "alt_ids": []
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude Free 0 USD (trang giá mở 12/12/2026) và Canva Free 0 USD (đọc 9/12/2026); Zalo OA chưa xác minh giá.",
+          "tradeoff": "Không có ảnh AI, chỉ chứng nhận chữ."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "nano_banana",
+            "canva",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude Pro 17 USD/tháng khi trả năm (12/12/2026); Nano Banana 2 khoảng 0,067 USD/ảnh 1K qua API (data/tools.json, 1 nguồn gốc); Canva Pro 144 USD/năm (9/12).",
+          "tradeoff": "Ảnh vinh danh đẹp hơn, cần xin phép và tốn phí theo ảnh."
+        }
+      },
+      "from_keywords": [
+        "kw-jp-gt-10",
+        "kw-cn-bd-11"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Giải Mâm Xôi tất niên” cho văn phòng nhỏ — Gói làm lễ trao giải vui cuối năm cho văn phòng 10–50 người: danh sách hạng mục hài hước nhưng tử tế, phiếu bình chọn qua Zalo, giấy chứng nhận và ảnh vinh danh làm bằng AI rồi in, cúp nhựa nhỏ\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Giải Mâm Xôi tất niên” cho văn phòng nhỏ\nMô tả: Gói làm lễ trao giải vui cuối năm cho văn phòng 10–50 người: danh sách hạng mục hài hước nhưng tử tế, phiếu bình chọn qua Zalo, giấy chứng nhận và ảnh vinh danh làm bằng AI rồi in, cúp nhựa nhỏ. Lấy cảm hứng từ mùa ‘xếp hạng cuối năm’ đang nóng ở Nhật và Trung Quốc.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nNhật: Oricon (11/12/2026) công bố bảng 'nữ phát thanh viên được yêu thích' 2026, Tamura Mako (TBS) giữ hạng 1 năm thứ ba liên tiếp; '神田愛花' hạng 10 Google Trends Nhật (5.000+ lượt) sáng 12/12 với tin kèm về bảng xếp hạng này. Trung Quốc: '谁是2026年最烂电影' (ai là phim tệ nhất 2026) hạng 11 Baidu sáng 12/12; Tencent News (8/12) đăng 'năm phim Hoa ngữ tệ nhất 2026'.\n\nCác dữ kiện đã ghi nguồn:\n- Oricon (11/12/2026): Tamura Mako (TBS) đứng đầu bảng 'nữ phát thanh viên được yêu thích' năm thứ ba liên tiếp; Google Trends Nhật sáng 12/12 có '神田愛花' hạng 10 (5.000+) với tin kèm về bảng này. [2+ nguồn độc lập]\n- Baidu 热搜 sáng 12/12/2026: '谁是2026年最烂电影' hạng 11; mô tả của Baidu nêu phim hoạt hình '牛来' đứng đầu danh sách phim tệ vì không quảng bá và dựng hình thô. [1 nguồn gốc]\n- Tencent News (8/12/2026) đăng bài 'năm phim Hoa ngữ tệ nhất 2026' với lời bình chê kịch bản và kỹ xảo. [1 nguồn gốc]\n- Ở Việt Nam đã có bài hướng dẫn và đơn vị sự kiện gợi ý giải thưởng vui tất niên (ví dụ danh hiệu 'Chiến thần tăng ca'); các trang quốc tế khuyên giải vui phải tử tế, không đụng ngoại hình hay chuyện riêng. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: mùa xếp hạng cuối năm — Nhật: bảng 'nữ phát thanh viên được yêu thích' của Oricon (11/12) và '神田愛花' hạng 10 Google Trends Nhật (5.000+); Trung Quốc: 'ai là phim tệ nhất 2026' hạng 11 Baidu, Tencent News đăng 'năm phim Hoa ngữ tệ nhất 2026' (8/12). Việt Nam: đã có nhiều bài và đơn vị sự kiện gợi ý giải vui tất niên (Asiavina, VBE). Chưa có: nhu cầu mua 'gói làm sẵn' của văn phòng nhỏ. Áp dụng Việt Nam là giả thuyết.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nNgười trẻ đi làm dùng Zalo và Facebook hằng ngày (mxh-top), nên bình chọn qua nhóm chat dễ tổ chức; Gen Z đặt hạn mức chi tiêu chặt (ngan-sach) nên gói phải rẻ và do công ty trả. Chưa có dữ kiện về ngân sách tất niên của văn phòng nhỏ.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: văn phòng nhỏ (10–50 người) muốn tất niên vui mà không thuê công ty sự kiện; một gói làm sẵn trong 1 tuần (hạng mục, bình chọn, chứng nhận, cúp) có thể đủ. Mùa bán ngắn: từ cuối tháng 12 đến trước Tết.\n\n## 4. Ràng buộc\n- Vốn: 2–10 triệu đồng (khoảng 77–385 USD). Ước tính của người soạn: 2–10 triệu đồng cho mẫu in, cúp mẫu và công cụ.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Viết hạng mục, lời vinh danh, kịch bản dẫn.\n  - Nano Banana (Gemini image, Google): Tạo ảnh vinh danh từ ảnh nhân viên (đã xin phép).\n  - Canva: Làm giấy chứng nhận và slide trao giải.\n  - Zalo Official Account (OA): Gửi phiếu bình chọn và nhận kết quả.\n- Rủi ro đã biết:\n  - Giải 'vui' có thể làm người nhận tổn thương; cần bộ quy tắc và người duyệt hạng mục.\n  - Mùa bán rất ngắn.\n  - Ý tưởng phổ biến, nhiều mẫu miễn phí trên mạng.\n  - Ảnh AI của nhân viên cần xin phép và không làm méo mó hình ảnh.\n  - Tên gọi 'Mâm Xôi' có thể gợi giải thưởng có thương hiệu ở nước ngoài; nên kiểm tên trước khi dùng thương mại [cần xác minh].\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: viết 30 hạng mục giải vui, tử tế (không đụng ngoại hình, chuyện riêng).\n- Ngày 2: làm mẫu phiếu bình chọn qua Zalo và 3 mẫu giấy chứng nhận.\n- Ngày 3: hỏi giá cúp nhựa nhỏ và in giấy ở 2 nơi.\n- Ngày 4: chào gói thử cho 5 văn phòng quen, ghi phản hồi về giá.\n- Ngày 5: làm trọn gói cho 1 văn phòng đầu tiên.\n- Ngày 6: hỏi văn phòng đó chấm điểm và cho phép đăng ảnh (đã xin phép).\n- Ngày 7: tổng kết số gói bán được; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n30 hạng mục giải vui có quy tắc tử tế; mẫu phiếu bình chọn Zalo; 3 mẫu giấy chứng nhận; kịch bản dẫn chương trình 15 phút; bảng giá gói và bảng giá vốn; tin nhắn chào văn phòng; bảng đo và ngưỡng quyết định.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.98,
+      "rank": 10
     },
     {
       "id": "20261212-08-dau-truong-agent-cong-truong-cho-sinh-vien",
@@ -1676,7 +2824,423 @@
         "kw-cn-01"
       ],
       "total_score": 5.88,
-      "rank": 7
+      "rank": 11
+    },
+    {
+      "id": "20261212-13-bo-cuu-ao-len",
+      "date": "2026-12-12",
+      "title": "“Bộ cứu áo len” mùa rét",
+      "pitch": "Bộ nhỏ gồm lược gỡ xù, túi giặt lưới, nước giặt len trung tính và khăn phơi phẳng, kèm thẻ QR dẫn tới video 60 giây ‘không vò, không vắt, ngâm dầu xả’; bán theo đợt rét qua TikTok Shop và nhận ‘ca khó’ (áo len co, xù) gửi về tiệm giặt đối tác.",
+      "type": "startup",
+      "category": [
+        "product",
+        "ecom",
+        "content"
+      ],
+      "tags": [
+        "áo len",
+        "mùa rét",
+        "giặt đồ len",
+        "bộ sản phẩm",
+        "video hướng dẫn"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Baidu 12/12 — chủ đề 'bao nhiêu áo len tốt hỏng vì giặt' hạng 29, chủ đề rét 'lạnh như tam cửu tứ cửu' hạng 5; Tencent News (7/12) đăng video thợ may 40 năm khuyên không vò, không vắt, không dùng bột giặt có tính kiềm và ngâm dầu xả để 'cứu' áo. Việt Nam: không khí lạnh bao phủ miền Bắc (VietNamNet 11/12), 'thời tiết' hạng 3 Google Trends Việt Nam (200.000+). Đã có nhiều tiệm giặt hấp đồ len ở Hà Nội. Chưa có: nhu cầu mua bộ dụng cụ tự làm. Áp dụng Việt Nam là giả thuyết.",
+      "confidence": "thấp",
+      "image": "assets/ideas/20261212-13-bo-cuu-ao-len.webp",
+      "image_alt": "Chiếc áo len cam gấp phẳng trên khăn, bên cạnh lược gỡ xù, túi lưới và chai nước giặt màu xanh ngọc",
+      "regions": [
+        "CN",
+        "VN"
+      ],
+      "signal_text": "Trung Quốc: sáng 12/12/2026 Baidu 热搜 có '多少好毛衣都毁在了“洗”上' (bao nhiêu áo len tốt hỏng vì giặt) hạng 29 và '全国多地将冷如三九四九' (nhiều nơi rét như giữa mùa đông) hạng 5. Tencent News (7/12) đăng video thợ may 40 năm: không vò, không vắt; bột giặt và nước giặt thường có tính kiềm, không hợp đồ len; ngâm dầu xả có thể cứu áo. Việt Nam: 'thời tiết' hạng 3 Google Trends (200.000+ lượt) sáng 12/12; không khí lạnh bao phủ miền Bắc, Hà Nội cao nhất 21–23 độ ngày 11/12 (VietNamNet).",
+      "vn_youth_fit": "Người trẻ mua sắm nhiều trên sàn và video: TikTok Shop chiếm 41,31% GMV năm 2025 theo Metric (san-tmdt) và Việt Nam là thị trường video commerce lớn thứ hai Đông Nam Á (video-commerce); bộ nhỏ giá mềm kèm video hướng dẫn hợp kiểu mua này. Chưa có dữ kiện riêng về việc người trẻ tự giặt đồ len.",
+      "vn_fit_refs": [
+        "san-tmdt",
+        "video-commerce"
+      ],
+      "key_facts": [
+        {
+          "text": "Baidu 热搜 lúc 07:12 ngày 12/12/2026: chủ đề giặt hỏng áo len hạng 29; chủ đề rét đậm toàn quốc hạng 5 (Baidu mô tả rét kéo dài tới khoảng 20/12).",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Tencent News (7/12): thợ may 40 năm khuyên không vò, không vắt áo len; bột giặt và nước giặt thường có tính kiềm nên không dùng cho đồ lông cừu; ngâm dầu xả có thể cứu áo.",
+          "source_ids": [
+            "qq"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Chỉ đọc tiêu đề video (nội dung là video); Sohu đăng cùng câu chuyện nên không tính là nguồn độc lập."
+        },
+        {
+          "text": "Google Trends Việt Nam sáng 12/12: 'thời tiết' hạng 3 (200.000+ lượt), tin kèm là dự báo mưa và không khí lạnh một tháng tới; VietNamNet (11/12): không khí lạnh ảnh hưởng hầu khắp miền Bắc, Hà Nội cao nhất 21–23 độ.",
+          "source_ids": [
+            "gtvn",
+            "vnn"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Ở Hà Nội đã có tiệm giặt nhận đồ len, cashmere, giao nhận tận nơi (Giặt là Tokyo, Giặt là Thu Hương, Vua Giặt).",
+          "source_ids": [
+            "tokyo"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm."
+        }
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 – 实时榜",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200, đọc khối s-data, lúc 07:12 ngày 12/12 giờ VN)",
+          "note": "Bảng xếp hạng đo trực tiếp của Baidu; mô tả mỗi mục do Baidu tóm tắt."
+        },
+        {
+          "id": "gtvn",
+          "name": "Google Trends (RSS, Việt Nam)",
+          "title": "Trending searches – geo=VN",
+          "url": "https://trends.google.com/trending/rss?geo=VN",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl RSS, HTTP 200, lúc 07:12 ngày 12/12 giờ VN)",
+          "note": "Bảng 10 mục; pubDate theo giờ -0800 đã đổi sang UTC+7."
+        },
+        {
+          "id": "qq",
+          "name": "Tencent News (腾讯新闻)",
+          "title": "多少好毛衣毁在了“洗”上! 40年老裁缝经验:千万不能拧和搓 洗衣粉和普通洗衣液带碱性 不能洗羊毛制品 “用护发素泡一泡毛衣还能救”",
+          "url": "https://news.qq.com/rain/a/20261207V0EH3600",
+          "published": "2026-12-07",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200) — chỉ đọc tiêu đề và metadata; nội dung là video",
+          "note": "Tiếng Trung, người soạn tự dịch."
+        },
+        {
+          "id": "vnn",
+          "name": "VietNamNet",
+          "title": "Dự báo thời tiết 11/12/2026: Không khí lạnh ảnh hưởng miền Bắc",
+          "url": "https://vietnamnet.vn/du-bao-thoi-tiet-11-12-2026-khong-khi-lanh-anh-huong-mien-bac-2582499.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl, HTTP 200)."
+        },
+        {
+          "id": "tokyo",
+          "name": "Giặt là Tokyo",
+          "title": "Giặt khô tận nhà — An toàn cho vải, lấy & giao trong 4 giờ",
+          "url": "https://giatlatokyo.com/giat-kho/",
+          "published": null,
+          "accessed": "2026-12-12",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Trang dịch vụ; chỉ đọc đoạn trích."
+        }
+      ],
+      "localize_vn": "Giả thuyết: sinh viên và người đi làm ở Hà Nội có áo len giá vừa, không muốn mang đi giặt hấp mỗi lần, sẽ mua một bộ nhỏ để tự chăm; ca khó thì gửi tiệm đối tác. Mùa bán ngắn (theo đợt rét), cần nhập ít và bán nhanh.",
+      "first_steps": [
+        "Ngày 1: chọn 4 món cho bộ và hỏi giá sỉ ở 2 nhà cung cấp trong nước.",
+        "Ngày 2: tự thử giặt 2 áo len cũ theo hướng dẫn, quay video 60 giây trước/sau (không hứa 'cứu' được mọi áo).",
+        "Ngày 3: chụp ảnh bộ sản phẩm, viết mô tả trung thực về giới hạn.",
+        "Ngày 4: đăng video và mở 20 bộ đặt trước trên TikTok Shop hoặc Shopee.",
+        "Ngày 5: hỏi 1 tiệm giặt hấp nhận 'ca khó' theo giá đối tác.",
+        "Ngày 6: ghi lượt xem, số đơn, câu hỏi lặp lại.",
+        "Ngày 7: tổng kết đơn và tỷ lệ chuyển đổi; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 3,
+        "vnd_max_m": 12,
+        "note": "Ước tính của người soạn: 3–12 triệu đồng cho 20–50 bộ đầu tiên, bao bì và mẫu thử; chưa gồm phí sàn.",
+        "usd_min": 115,
+        "usd_max": 462
+      },
+      "risks": [
+        "Mùa rét ngắn; hàng tồn sau Tết.",
+        "Hướng dẫn 'ngâm dầu xả' chỉ là mẹo của một thợ may; không hứa kết quả, áo cashmere đắt nên khuyên giặt hấp.",
+        "Nhiều tiệm giặt đã nhận đồ len; khác biệt thấp.",
+        "Nước giặt là hóa chất tiêu dùng: cần kiểm nhãn, công bố sản phẩm của nhà cung cấp [cần xác minh].",
+        "Sản phẩm dễ bị sao chép trên sàn."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 5,
+        "novelty": 4,
+        "lowcap": 8,
+        "signal": 4,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "trung bình",
+        "wow": "Một video 60 giây ‘áo len co lại thì làm gì’ đúng lúc rét về, kèm bộ dụng cụ mua được ngay trong video.",
+        "tools": [
+          {
+            "tool_id": "capcut",
+            "role": "Dựng video trước/sau và hướng dẫn 60 giây.",
+            "why": "Có bản miễn phí, phụ đề tự động.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "tiktok_shop",
+            "role": "Bán bộ sản phẩm ngay trong video.",
+            "why": "Kênh video commerce lớn ở Việt Nam.",
+            "alt_ids": [
+              "shopee_seller"
+            ]
+          },
+          {
+            "tool_id": "claude",
+            "role": "Viết mô tả, kịch bản, bảng giá vốn và tin nhắn nhà cung cấp.",
+            "why": "Viết tiếng Việt tốt.",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm thẻ hướng dẫn QR và bao bì đơn giản.",
+            "why": "Mẫu dễ chỉnh.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận ảnh 'ca khó' và tư vấn.",
+            "why": "Khách gửi ảnh nhanh.",
+            "alt_ids": []
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "capcut",
+            "shopee_seller",
+            "claude",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "CapCut Free 0 USD và Claude Free 0 USD theo trang giá mở 12/12/2026; phí sàn Shopee chưa xác minh trong data/tools.json.",
+          "tradeoff": "Ít video, bán qua sàn quen."
+        },
+        "premium": {
+          "tool_ids": [
+            "capcut",
+            "tiktok_shop",
+            "claude",
+            "canva",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "CapCut Pro 19,99 USD/tháng và Claude Pro 17 USD/tháng khi trả năm (trang giá mở 12/12/2026); phí TikTok Shop theo data/tools.json; Canva Pro 144 USD/năm (đọc 9/12).",
+          "tradeoff": "Nhiều video hơn, bán trong video, chi phí cao hơn."
+        }
+      },
+      "from_keywords": [
+        "kw-vn-gt-03",
+        "kw-cn-bd-05",
+        "kw-cn-bd-29"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Bộ cứu áo len” mùa rét — Bộ nhỏ gồm lược gỡ xù, túi giặt lưới, nước giặt len trung tính và khăn phơi phẳng, kèm thẻ QR dẫn tới video 60 giây ‘không vò, không vắt, ngâm dầu xả’; bán theo đợt rét qua TikTok Shop và nhận ‘ca khó’ (áo len co, xù) gửi về tiệm giặt đối tác.\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Bộ cứu áo len” mùa rét\nMô tả: Bộ nhỏ gồm lược gỡ xù, túi giặt lưới, nước giặt len trung tính và khăn phơi phẳng, kèm thẻ QR dẫn tới video 60 giây ‘không vò, không vắt, ngâm dầu xả’; bán theo đợt rét qua TikTok Shop và nhận ‘ca khó’ (áo len co, xù) gửi về tiệm giặt đối tác.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nTrung Quốc: sáng 12/12/2026 Baidu 热搜 có '多少好毛衣都毁在了“洗”上' (bao nhiêu áo len tốt hỏng vì giặt) hạng 29 và '全国多地将冷如三九四九' (nhiều nơi rét như giữa mùa đông) hạng 5. Tencent News (7/12) đăng video thợ may 40 năm: không vò, không vắt; bột giặt và nước giặt thường có tính kiềm, không hợp đồ len; ngâm dầu xả có thể cứu áo. Việt Nam: 'thời tiết' hạng 3 Google Trends (200.000+ lượt) sáng 12/12; không khí lạnh bao phủ miền Bắc, Hà Nội cao nhất 21–23 độ ngày 11/12 (VietNamNet).\n\nCác dữ kiện đã ghi nguồn:\n- Baidu 热搜 lúc 07:12 ngày 12/12/2026: chủ đề giặt hỏng áo len hạng 29; chủ đề rét đậm toàn quốc hạng 5 (Baidu mô tả rét kéo dài tới khoảng 20/12). [1 nguồn gốc]\n- Tencent News (7/12): thợ may 40 năm khuyên không vò, không vắt áo len; bột giặt và nước giặt thường có tính kiềm nên không dùng cho đồ lông cừu; ngâm dầu xả có thể cứu áo. [1 nguồn gốc]\n- Google Trends Việt Nam sáng 12/12: 'thời tiết' hạng 3 (200.000+ lượt), tin kèm là dự báo mưa và không khí lạnh một tháng tới; VietNamNet (11/12): không khí lạnh ảnh hưởng hầu khắp miền Bắc, Hà Nội cao nhất 21–23 độ. [2+ nguồn độc lập]\n- Ở Hà Nội đã có tiệm giặt nhận đồ len, cashmere, giao nhận tận nơi (Giặt là Tokyo, Giặt là Thu Hương, Vua Giặt). [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Baidu 12/12 — chủ đề 'bao nhiêu áo len tốt hỏng vì giặt' hạng 29, chủ đề rét 'lạnh như tam cửu tứ cửu' hạng 5; Tencent News (7/12) đăng video thợ may 40 năm khuyên không vò, không vắt, không dùng bột giặt có tính kiềm và ngâm dầu xả để 'cứu' áo. Việt Nam: không khí lạnh bao phủ miền Bắc (VietNamNet 11/12), 'thời tiết' hạng 3 Google Trends Việt Nam (200.000+). Đã có nhiều tiệm giặt hấp đồ len ở Hà Nội. Chưa có: nhu cầu mua bộ dụng cụ tự làm. Áp dụng Việt Nam là giả thuyết.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nNgười trẻ mua sắm nhiều trên sàn và video: TikTok Shop chiếm 41,31% GMV năm 2025 theo Metric (san-tmdt) và Việt Nam là thị trường video commerce lớn thứ hai Đông Nam Á (video-commerce); bộ nhỏ giá mềm kèm video hướng dẫn hợp kiểu mua này. Chưa có dữ kiện riêng về việc người trẻ tự giặt đồ len.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: sinh viên và người đi làm ở Hà Nội có áo len giá vừa, không muốn mang đi giặt hấp mỗi lần, sẽ mua một bộ nhỏ để tự chăm; ca khó thì gửi tiệm đối tác. Mùa bán ngắn (theo đợt rét), cần nhập ít và bán nhanh.\n\n## 4. Ràng buộc\n- Vốn: 3–12 triệu đồng (khoảng 115–462 USD). Ước tính của người soạn: 3–12 triệu đồng cho 20–50 bộ đầu tiên, bao bì và mẫu thử; chưa gồm phí sàn.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - CapCut: Dựng video trước/sau và hướng dẫn 60 giây.\n  - TikTok Shop Việt Nam (Seller Center): Bán bộ sản phẩm ngay trong video.\n  - Claude (Anthropic): Viết mô tả, kịch bản, bảng giá vốn và tin nhắn nhà cung cấp.\n  - Canva: Làm thẻ hướng dẫn QR và bao bì đơn giản.\n  - Zalo Official Account (OA): Nhận ảnh 'ca khó' và tư vấn.\n- Rủi ro đã biết:\n  - Mùa rét ngắn; hàng tồn sau Tết.\n  - Hướng dẫn 'ngâm dầu xả' chỉ là mẹo của một thợ may; không hứa kết quả, áo cashmere đắt nên khuyên giặt hấp.\n  - Nhiều tiệm giặt đã nhận đồ len; khác biệt thấp.\n  - Nước giặt là hóa chất tiêu dùng: cần kiểm nhãn, công bố sản phẩm của nhà cung cấp [cần xác minh].\n  - Sản phẩm dễ bị sao chép trên sàn.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: chọn 4 món cho bộ và hỏi giá sỉ ở 2 nhà cung cấp trong nước.\n- Ngày 2: tự thử giặt 2 áo len cũ theo hướng dẫn, quay video 60 giây trước/sau (không hứa 'cứu' được mọi áo).\n- Ngày 3: chụp ảnh bộ sản phẩm, viết mô tả trung thực về giới hạn.\n- Ngày 4: đăng video và mở 20 bộ đặt trước trên TikTok Shop hoặc Shopee.\n- Ngày 5: hỏi 1 tiệm giặt hấp nhận 'ca khó' theo giá đối tác.\n- Ngày 6: ghi lượt xem, số đơn, câu hỏi lặp lại.\n- Ngày 7: tổng kết đơn và tỷ lệ chuyển đổi; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nDanh sách 4 món kèm tiêu chí chọn nhà cung cấp và tin nhắn hỏi giá; bảng giá vốn – giá bán; kịch bản 3 video 60 giây; mô tả sản phẩm trung thực; trang đặt trước; mẫu thỏa thuận với tiệm giặt đối tác; bảng đo đơn và ngưỡng quyết định.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.58,
+      "rank": 12
+    },
+    {
+      "id": "20261212-15-dem-phim-do-co-binh-luan",
+      "date": "2026-12-12",
+      "title": "“Đêm phim dở có bình luận”",
+      "pitch": "Buổi chiếu nhỏ ở quán cà phê mỗi tháng một lần: chọn một phim ‘dở mà vui’ đã có quyền chiếu, khán giả vừa xem vừa bình luận theo thẻ gợi ý (‘đoán lời thoại’, ‘đếm lỗi dựng’), cuối buổi bình chọn ‘cảnh dở nhất’. Vé kèm đồ uống, bán qua Zalo.",
+      "type": "startup",
+      "category": [
+        "content",
+        "service",
+        "fnb"
+      ],
+      "tags": [
+        "phim dở",
+        "cộng đồng",
+        "quán cà phê",
+        "sự kiện nhỏ",
+        "meme"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Trung Quốc — 'ai là phim tệ nhất 2026' hạng 11 Baidu sáng 12/12, Baidu mô tả phim hoạt hình '牛来' đứng đầu; Tencent News (8/12) đăng 'năm phim Hoa ngữ tệ nhất 2026'; một podcast trên Douban (6/12) có tiêu đề nói '牛来' nổi vì xấu, thành meme và 'cuộc vui ngoài dự kiến'. Việt Nam: đã có câu lạc bộ chiếu phim ở quán (Flamingo Cinema Club tại GIAO, vé bằng một phần nước 75.000đ); chưa thấy buổi chiếu 'phim dở có bình luận' qua một lần tìm. Chưa có: nhu cầu thật, và quyền chiếu công cộng là rào cản lớn. Áp dụng Việt Nam là giả thuyết.",
+      "confidence": "thấp",
+      "image": "assets/ideas/20261212-15-dem-phim-do-co-binh-luan.webp",
+      "image_alt": "Màn chiếu nhỏ trong quán, hàng ghế với bóng người trừu tượng giơ thẻ màu cam, bỏng ngô và cốc nước",
+      "regions": [
+        "CN"
+      ],
+      "signal_text": "Trung Quốc: sáng 12/12/2026 '谁是2026年最烂电影' hạng 11 Baidu 热搜; Baidu mô tả phim '牛来' đứng đầu vì không quảng bá và dựng hình thô. Tencent News (8/12) đăng 'năm phim Hoa ngữ tệ nhất 2026'. Douban podcast (6/12) có tiêu đề '《牛来》丑火了！玩梗、邪典与迷因' — phim nổi vì xấu, thành meme. Việt Nam: Flamingo Cinema Club chiếu phim và trò chuyện tại GIAO Coffee & Wine, vào cửa bằng một phần nước đặt trước 75.000đ (trang sự kiện, đọc qua kết quả tìm kiếm).",
+      "vn_youth_fit": "Gen Z đặt hạn mức chi tiêu (ngan-sach) nên vé kèm nước giá mềm hợp hơn vé rạp; người trẻ hay chia sẻ meme trên Facebook, Zalo, YouTube (mxh-top). Chưa có dữ kiện về sở thích 'phim dở' ở Việt Nam.",
+      "vn_fit_refs": [
+        "ngan-sach",
+        "mxh-top"
+      ],
+      "key_facts": [
+        {
+          "text": "Baidu 热搜 sáng 12/12/2026: 'ai là phim tệ nhất 2026' hạng 11; mô tả nêu '牛来' đứng đầu vì không quảng bá và dựng hình thô.",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Tencent News (8/12/2026) đăng bài 'năm phim Hoa ngữ tệ nhất 2026'; Douban podcast (6/12) nói '牛来' nổi vì xấu, thành meme.",
+          "source_ids": [
+            "qqfilm",
+            "douban"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Douban chỉ đọc tiêu đề tập podcast."
+        },
+        {
+          "text": "Ở TP.HCM đã có câu lạc bộ chiếu phim ở quán: Flamingo Cinema Club tại GIAO Coffee & Wine, vào cửa bằng một phần nước đặt trước 75.000đ.",
+          "source_ids": [
+            "flamingo"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm."
+        }
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 – 实时榜",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-12",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200, đọc khối s-data, lúc 07:12 ngày 12/12 giờ VN)",
+          "note": "Bảng xếp hạng đo trực tiếp của Baidu; mô tả mỗi mục do Baidu tóm tắt."
+        },
+        {
+          "id": "qqfilm",
+          "name": "Tencent News (腾讯新闻)",
+          "title": "2026年最烂五部华语电影，评分一部比一部低，你要都能看太幸运！",
+          "url": "https://news.qq.com/rain/a/20261207A0D2Z500",
+          "published": "2026-12-08",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Tiếng Trung, người soạn tự dịch."
+        },
+        {
+          "id": "douban",
+          "name": "Douban (podcast)",
+          "title": "#220 《牛来》丑火了！玩梗、邪典与迷因｜一场母子“手搓”动画片的意外狂欢",
+          "url": "https://www.douban.com/podcast_episode/506156?show_pc=1",
+          "published": "2026-12-06",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200) — chỉ đọc tiêu đề tập",
+          "note": "Ngày lấy từ kết quả Google News; trang không hiện ngày khi đọc bằng curl."
+        },
+        {
+          "id": "flamingo",
+          "name": "Discover Saigon",
+          "title": "Một cuộc đời bị đánh cắp – chiếu phim và trò chuyện cùng Flamingo Cinema Club tại GIAO Coffee & Wine",
+          "url": "https://www.discoversaigon.vn/su-kien/a-stolen-life-flamingo-cinema-club-giao-coffee",
+          "published": null,
+          "accessed": "2026-12-12",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Chỉ đọc đoạn trích."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người trẻ ở Hà Nội và TP.HCM thích buổi xem chung có tương tác và cười cùng nhau; quán cà phê muốn lấp tối ngày thường. Điều kiện bắt buộc: chọn phim có quyền chiếu công cộng (phim hết bảo hộ, phim của nhà làm phim độc lập cho phép, hoặc mua quyền) — không chiếu phim tải lậu.",
+      "first_steps": [
+        "Ngày 1: lập danh sách 10 phim 'dở mà vui' và kiểm khả năng xin quyền chiếu từng phim.",
+        "Ngày 2: hỏi 3 quán cà phê có máy chiếu về tối ngày thường trống.",
+        "Ngày 3: làm bộ thẻ gợi ý bình luận và luật chơi 1 trang.",
+        "Ngày 4: đăng sự kiện thử 30 chỗ, vé kèm đồ uống, nhận đặt qua Zalo.",
+        "Ngày 5: hỏi 10 người đăng ký vì sao họ muốn đi.",
+        "Ngày 6: tổ chức buổi đầu, ghi số người đến và mức vui (bình chọn cuối buổi).",
+        "Ngày 7: tổng kết tỷ lệ lấp chỗ, chi phí quyền chiếu; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 2,
+        "vnd_max_m": 10,
+        "note": "Ước tính của người soạn: 2–10 triệu đồng cho quyền chiếu (nếu có phí), in thẻ và quảng bá; dùng máy chiếu của quán.",
+        "usd_min": 77,
+        "usd_max": 385
+      },
+      "risks": [
+        "Quyền chiếu công cộng: chiếu phim không có quyền là vi phạm bản quyền [cần xác minh thủ tục].",
+        "Chê phim của người làm phim còn hoạt động có thể gây tranh cãi; nên chọn phim đã có văn hóa 'cult' hoặc được nhà làm phim đồng ý.",
+        "Nhu cầu chưa được kiểm ở Việt Nam.",
+        "Phụ thuộc lịch và không gian của quán.",
+        "Khó mở rộng vì mỗi phim cần xử lý quyền riêng."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 4,
+        "novelty": 6,
+        "lowcap": 9,
+        "signal": 4,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "thấp–trung bình",
+        "wow": "Biến ‘phim dở’ thành trò chơi tập thể có thẻ và bình chọn — kiểu meme ‘dở mà nổi’ đang lan ở Trung Quốc.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Viết luật chơi, thẻ gợi ý, thư xin quyền chiếu.",
+            "why": "Viết nhanh; cần người kiểm pháp lý.",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm poster sự kiện và thẻ in.",
+            "why": "Mẫu dễ chỉnh.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận đặt chỗ và nhắc lịch.",
+            "why": "Kênh quen thuộc.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Thu tiền vé bằng mã QR ngân hàng.",
+            "why": "Ai cũng quét được.",
+            "alt_ids": [
+              "momo",
+              "payos"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude Free 0 USD (trang giá mở 12/12/2026) và Canva Free 0 USD (đọc 9/12/2026); Zalo OA và VietQR chưa có giá đã xác minh.",
+          "tradeoff": "Thủ công, đủ cho 1 buổi/tháng."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa",
+            "payos"
+          ],
+          "monthly_cost_note": "Claude Pro 17 USD/tháng khi trả năm (12/12/2026); Canva Pro 144 USD/năm (9/12); payOS ghi miễn phí trên trang chủ.",
+          "tradeoff": "Thu tiền tự động, đối soát dễ hơn."
+        }
+      },
+      "from_keywords": [
+        "kw-cn-bd-11"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Đêm phim dở có bình luận” — Buổi chiếu nhỏ ở quán cà phê mỗi tháng một lần: chọn một phim ‘dở mà vui’ đã có quyền chiếu, khán giả vừa xem vừa bình luận theo thẻ gợi ý (‘đoán lời thoại’, ‘đếm lỗi dựng’), cuối buổi bình chọn ‘cảnh dở nhất’\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Đêm phim dở có bình luận”\nMô tả: Buổi chiếu nhỏ ở quán cà phê mỗi tháng một lần: chọn một phim ‘dở mà vui’ đã có quyền chiếu, khán giả vừa xem vừa bình luận theo thẻ gợi ý (‘đoán lời thoại’, ‘đếm lỗi dựng’), cuối buổi bình chọn ‘cảnh dở nhất’. Vé kèm đồ uống, bán qua Zalo.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nTrung Quốc: sáng 12/12/2026 '谁是2026年最烂电影' hạng 11 Baidu 热搜; Baidu mô tả phim '牛来' đứng đầu vì không quảng bá và dựng hình thô. Tencent News (8/12) đăng 'năm phim Hoa ngữ tệ nhất 2026'. Douban podcast (6/12) có tiêu đề '《牛来》丑火了！玩梗、邪典与迷因' — phim nổi vì xấu, thành meme. Việt Nam: Flamingo Cinema Club chiếu phim và trò chuyện tại GIAO Coffee & Wine, vào cửa bằng một phần nước đặt trước 75.000đ (trang sự kiện, đọc qua kết quả tìm kiếm).\n\nCác dữ kiện đã ghi nguồn:\n- Baidu 热搜 sáng 12/12/2026: 'ai là phim tệ nhất 2026' hạng 11; mô tả nêu '牛来' đứng đầu vì không quảng bá và dựng hình thô. [1 nguồn gốc]\n- Tencent News (8/12/2026) đăng bài 'năm phim Hoa ngữ tệ nhất 2026'; Douban podcast (6/12) nói '牛来' nổi vì xấu, thành meme. [2+ nguồn độc lập]\n- Ở TP.HCM đã có câu lạc bộ chiếu phim ở quán: Flamingo Cinema Club tại GIAO Coffee & Wine, vào cửa bằng một phần nước đặt trước 75.000đ. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Trung Quốc — 'ai là phim tệ nhất 2026' hạng 11 Baidu sáng 12/12, Baidu mô tả phim hoạt hình '牛来' đứng đầu; Tencent News (8/12) đăng 'năm phim Hoa ngữ tệ nhất 2026'; một podcast trên Douban (6/12) có tiêu đề nói '牛来' nổi vì xấu, thành meme và 'cuộc vui ngoài dự kiến'. Việt Nam: đã có câu lạc bộ chiếu phim ở quán (Flamingo Cinema Club tại GIAO, vé bằng một phần nước 75.000đ); chưa thấy buổi chiếu 'phim dở có bình luận' qua một lần tìm. Chưa có: nhu cầu thật, và quyền chiếu công cộng là rào cản lớn. Áp dụng Việt Nam là giả thuyết.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nGen Z đặt hạn mức chi tiêu (ngan-sach) nên vé kèm nước giá mềm hợp hơn vé rạp; người trẻ hay chia sẻ meme trên Facebook, Zalo, YouTube (mxh-top). Chưa có dữ kiện về sở thích 'phim dở' ở Việt Nam.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người trẻ ở Hà Nội và TP.HCM thích buổi xem chung có tương tác và cười cùng nhau; quán cà phê muốn lấp tối ngày thường. Điều kiện bắt buộc: chọn phim có quyền chiếu công cộng (phim hết bảo hộ, phim của nhà làm phim độc lập cho phép, hoặc mua quyền) — không chiếu phim tải lậu.\n\n## 4. Ràng buộc\n- Vốn: 2–10 triệu đồng (khoảng 77–385 USD). Ước tính của người soạn: 2–10 triệu đồng cho quyền chiếu (nếu có phí), in thẻ và quảng bá; dùng máy chiếu của quán.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Viết luật chơi, thẻ gợi ý, thư xin quyền chiếu.\n  - Canva: Làm poster sự kiện và thẻ in.\n  - Zalo Official Account (OA): Nhận đặt chỗ và nhắc lịch.\n  - VietQR Kit (Casso): Thu tiền vé bằng mã QR ngân hàng.\n- Rủi ro đã biết:\n  - Quyền chiếu công cộng: chiếu phim không có quyền là vi phạm bản quyền [cần xác minh thủ tục].\n  - Chê phim của người làm phim còn hoạt động có thể gây tranh cãi; nên chọn phim đã có văn hóa 'cult' hoặc được nhà làm phim đồng ý.\n  - Nhu cầu chưa được kiểm ở Việt Nam.\n  - Phụ thuộc lịch và không gian của quán.\n  - Khó mở rộng vì mỗi phim cần xử lý quyền riêng.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: lập danh sách 10 phim 'dở mà vui' và kiểm khả năng xin quyền chiếu từng phim.\n- Ngày 2: hỏi 3 quán cà phê có máy chiếu về tối ngày thường trống.\n- Ngày 3: làm bộ thẻ gợi ý bình luận và luật chơi 1 trang.\n- Ngày 4: đăng sự kiện thử 30 chỗ, vé kèm đồ uống, nhận đặt qua Zalo.\n- Ngày 5: hỏi 10 người đăng ký vì sao họ muốn đi.\n- Ngày 6: tổ chức buổi đầu, ghi số người đến và mức vui (bình chọn cuối buổi).\n- Ngày 7: tổng kết tỷ lệ lấp chỗ, chi phí quyền chiếu; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nDanh sách 10 phim kèm tình trạng quyền chiếu cần kiểm; mẫu thư xin quyền chiếu; luật chơi và 20 thẻ gợi ý bình luận; mẫu bài đăng sự kiện; bảng chia doanh thu với quán; bảng đo lấp chỗ và ngưỡng quyết định.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.58,
+      "rank": 13
     },
     {
       "id": "20261212-03-radar-goi-thau-cho-nha-cung-cap-vat-lieu",
@@ -1844,7 +3408,224 @@
         "kw-vn-01"
       ],
       "total_score": 5.32,
-      "rank": 8
+      "rank": 14
+    },
+    {
+      "id": "20261212-10-clip-an-toan-tu-camera-may-xuc",
+      "date": "2026-12-12",
+      "title": "“Clip an toàn 60 giây từ camera máy xúc”",
+      "pitch": "Dịch vụ cho đội máy xúc, máy cẩu cho thuê: mỗi tuần lọc video từ camera đã lắp trên máy, chọn vài tình huống (dùng điện thoại khi vận hành, không thắt dây, người đi vào vùng quay), làm clip huấn luyện 60 giây che mặt và bản tin an toàn gửi qua Zalo. Không bán camera, chỉ bán phần xem và huấn luyện.",
+      "type": "startup",
+      "category": [
+        "b2b",
+        "service",
+        "ai"
+      ],
+      "tags": [
+        "an toàn lao động",
+        "máy xúc",
+        "camera AI",
+        "huấn luyện",
+        "cho thuê thiết bị"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Samsara ra camera 360 độ có AI cho máy công trình, gắn cờ dùng điện thoại, không thắt dây, va đập mạnh và dùng clip để huấn luyện người lái (Equipment World 9/12, The Construction Index 10/12 — cùng gốc thông tin hãng); Physical Turing thử chó robot tuần tra công trường (TechTarget 11/12). Ở Việt Nam đã có đơn vị bán và lắp camera AI cho xe nâng/máy công trình (NMT Auto, AIOVINA, Cartrack theo kết quả tìm kiếm). Chưa có: bằng chứng đội máy Việt Nam sẵn sàng trả tiền cho phần 'xem và huấn luyện'. Áp dụng Việt Nam là giả thuyết.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261212-10-clip-an-toan-tu-camera-may-xuc.webp",
+      "image_alt": "Máy xúc màu cam nhìn nghiêng, phía trên là khung camera tròn 360 độ và biểu tượng khiên an toàn màu xanh ngọc",
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "signal_text": "Mỹ/Anh: Samsara giới thiệu camera 360 độ một khối cho máy công trình (Equipment World 9/12/2026, The Construction Index 10/12/2026): AI gắn cờ dùng điện thoại, che camera, không thắt dây an toàn, va đập mạnh; mỗi va chạm tự đẩy video vào hộp thư an toàn; quản lý dùng chính clip của người lái để huấn luyện. Mỹ: Physical Turing thử chó robot Riff với 21 lượt tuần tra mỗi tuần ở Industry City, Brooklyn; bài nêu độ tin cậy và ROI còn là rào cản (TechTarget 11/12/2026).",
+      "vn_youth_fit": "Ý tưởng B2B, khách hàng không phải giới trẻ; người làm dịch vụ có thể là người trẻ quen AI (81% người dùng Việt tương tác với công cụ AI hằng ngày theo e-Conomy SEA 2025, ai) và quen Zalo (mxh-top). Độ hợp với hành vi giới trẻ thấp.",
+      "vn_fit_refs": [
+        "ai",
+        "mxh-top"
+      ],
+      "key_facts": [
+        {
+          "text": "Camera 360 của Samsara: một khối hai ống kính mắt cá, IP66, vẫn ghi khi không có mạng di động, Wi‑Fi hay GPS; AI gắn cờ dùng điện thoại, che camera, không thắt dây an toàn, va đập mạnh.",
+          "source_ids": [
+            "eqw",
+            "tci"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Hai bài đều dựa trên thông tin của Samsara nên tính là 1 nguồn gốc."
+        },
+        {
+          "text": "Theo Samsara, quản lý thấy người lái, công trường và loại máy nào lặp lại hành vi rủi ro và dùng chính clip để huấn luyện người lái.",
+          "source_ids": [
+            "eqw"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Lời hãng."
+        },
+        {
+          "text": "Physical Turing (được Y Combinator hậu thuẫn) dự kiến 21 lượt tuần tra mỗi tuần quanh khu Industry City 35 mẫu Anh; người điều khiển từ xa có thể can thiệp khi khẩn cấp.",
+          "source_ids": [
+            "tt"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Ở Việt Nam đã có đơn vị bán camera AI cho xe nâng và máy công trình (cảnh báo người lái, giám sát DMS) và dịch vụ lắp camera xem từ xa cho máy xúc, máy lu.",
+          "source_ids": [
+            "nmt",
+            "aiovina"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm ngày 12/12; chưa mở từng trang."
+        }
+      ],
+      "sources": [
+        {
+          "id": "eqw",
+          "name": "Equipment World",
+          "title": "Samsara Launches 360-Degree AI Camera for Open-Cab Construction Equipment",
+          "url": "https://www.equipmentworld.com/technology/article/16580512/samsara-launches-360degree-ai-camera-for-opencab-construction-equipment",
+          "published": "2026-12-09",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (WebFetch; curl trả 403)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (WebFetch; curl trả 403)."
+        },
+        {
+          "id": "tci",
+          "name": "The Construction Index",
+          "title": "Samsara launches 360-degree AI camera for site plant",
+          "url": "https://www.theconstructionindex.co.uk/news/view/samsara-launches-360-degree-ai-camera-for-site-plant",
+          "published": "2026-12-10",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl, HTTP 200)."
+        },
+        {
+          "id": "tt",
+          "name": "TechTarget",
+          "title": "Robot dogs target construction site monitoring",
+          "url": "https://www.techtarget.com/news/robot-dogs-target-construction-site-monitoring/877048/",
+          "published": "2026-12-11",
+          "accessed": "2026-12-12",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Cách đọc ngày 12/12/2026: mở trang (curl, HTTP 200)."
+        },
+        {
+          "id": "nmt",
+          "name": "NMT Auto",
+          "title": "Camera AI Cho Xe Nâng và Máy công trình – Tự Động Dừng & Giám Sát DMS",
+          "url": "https://nmtauto.com/san-pham/camera-ai-cho-xe-nang-va-may-cong-trinh-tu-dong-dung-giam-sat-dms",
+          "published": null,
+          "accessed": "2026-12-12",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Trang sản phẩm; chỉ đọc đoạn trích kết quả tìm kiếm."
+        },
+        {
+          "id": "aiovina",
+          "name": "AIOVINA",
+          "title": "Lắp camera cho máy công trình, xem từ xa",
+          "url": "https://aiovina.com/quan-ly-may-cong-trinh/lap-camera-cho-may-cong-trinh/",
+          "published": null,
+          "accessed": "2026-12-12",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Trang dịch vụ; chỉ đọc đoạn trích kết quả tìm kiếm."
+        }
+      ],
+      "localize_vn": "Giả thuyết: đội máy cho thuê và nhà thầu san lấp ở Việt Nam đã hoặc sắp lắp camera nhưng không ai có thời gian xem lại; một người làm dịch vụ có thể xem nhanh theo tuần, chọn 3–5 tình huống và làm clip huấn luyện đã che mặt. Cần hỏi chủ đội máy về quy định nội bộ và sự đồng ý của người lái trước khi dùng hình.",
+      "first_steps": [
+        "Ngày 1: gọi 5 chủ đội máy xúc cho thuê hoặc nhà thầu san lấp, hỏi họ đã có camera trên máy chưa và ai xem lại video.",
+        "Ngày 2: xin 1 tuần video (đã được người lái đồng ý) từ 1 đội máy thử.",
+        "Ngày 3: xem nhanh, đánh dấu 5 tình huống rủi ro, làm 2 clip 60 giây đã che mặt kèm lời nhắc an toàn.",
+        "Ngày 4: soạn bản tin an toàn 1 trang và gửi chủ đội máy qua Zalo.",
+        "Ngày 5: hỏi chủ đội máy có dùng clip trong buổi họp đầu ca không và sẵn sàng trả bao nhiêu mỗi tháng.",
+        "Ngày 6: chào thử gói tháng cho 2 đội máy khác.",
+        "Ngày 7: tổng kết số đội máy đồng ý trả tiền và thời gian làm mỗi clip; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 3,
+        "vnd_max_m": 15,
+        "note": "Ước tính của người soạn: 3–15 triệu đồng cho máy tính đủ dựng video, ổ lưu trữ và một tháng công cụ; không gồm camera vì dùng camera khách đã có.",
+        "usd_min": 115,
+        "usd_max": 577
+      },
+      "risks": [
+        "Video có hình người lái và công nhân: cần đồng ý bằng văn bản, che mặt, lưu trữ và xóa theo quy định [cần xác minh pháp lý].",
+        "Chủ đội máy có thể dùng clip để phạt thay vì huấn luyện, gây phản ứng.",
+        "Đối thủ bán camera có thể tặng kèm phần xem lại.",
+        "Tốn công xem video nếu không có AI gắn cờ sẵn.",
+        "Số liệu Samsara là lời hãng, chưa có kiểm chứng độc lập về hiệu quả giảm tai nạn."
+      ],
+      "scores": {
+        "ease": 5,
+        "demand": 5,
+        "novelty": 4,
+        "lowcap": 8,
+        "signal": 6,
+        "vnfit": 3
+      },
+      "toolstack": {
+        "checked": "2026-12-12",
+        "confidence": "trung bình",
+        "wow": "Biến hàng giờ video không ai xem thành 60 giây huấn luyện mỗi tuần — đúng câu Samsara bán ở Mỹ, nhưng làm bằng camera khách đã có.",
+        "tools": [
+          {
+            "tool_id": "gemini",
+            "role": "Thử cho AI xem đoạn video dài để gợi ý mốc thời gian có tình huống rủi ro.",
+            "why": "Có gói miễn phí; độ chính xác với video công trường phải tự kiểm.",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Cắt clip 60 giây, làm mờ mặt, thêm phụ đề tiếng Việt.",
+            "why": "Có bản miễn phí và mẫu nhanh.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "claude",
+            "role": "Viết bản tin an toàn, kịch bản lời nhắc, mẫu đồng ý dùng hình.",
+            "why": "Viết tiếng Việt tốt; cần người có chuyên môn an toàn duyệt.",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi bản tin và clip hằng tuần cho chủ đội máy.",
+            "why": "Kênh nhà thầu Việt dùng hằng ngày.",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm bản tin 1 trang và poster dán cabin.",
+            "why": "Mẫu dễ chỉnh.",
+            "alt_ids": []
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "capcut",
+            "claude",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "CapCut Free 0 USD và Claude Free 0 USD theo trang giá mở ngày 12/12/2026 (1 nguồn gốc); Zalo OA chưa có bảng giá đã xác minh.",
+          "tradeoff": "Xem video bằng mắt, tốn thời gian hơn."
+        },
+        "premium": {
+          "tool_ids": [
+            "gemini",
+            "capcut",
+            "claude",
+            "zalo_oa",
+            "canva"
+          ],
+          "monthly_cost_note": "Claude Pro 17 USD/tháng khi trả năm và CapCut Pro 19,99 USD/tháng theo trang giá mở 12/12/2026; Gemini AI Pro 489.000đ/tháng theo trang gói hiển thị cho Việt Nam ngày 31/10 (1 nguồn gốc, chưa kiểm lại hôm nay); Canva chưa xác minh giá hôm nay.",
+          "tradeoff": "Nhanh hơn nhờ AI gợi ý mốc thời gian, chi phí cao hơn."
+        }
+      },
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Clip an toàn 60 giây từ camera máy xúc” — Dịch vụ cho đội máy xúc, máy cẩu cho thuê: mỗi tuần lọc video từ camera đã lắp trên máy, chọn vài tình huống (dùng điện thoại khi vận hành, không thắt dây, người đi vào vùng quay), làm clip huấn luyện 60 giây che mặt và bản tin an toàn gửi qua Zalo\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Clip an toàn 60 giây từ camera máy xúc”\nMô tả: Dịch vụ cho đội máy xúc, máy cẩu cho thuê: mỗi tuần lọc video từ camera đã lắp trên máy, chọn vài tình huống (dùng điện thoại khi vận hành, không thắt dây, người đi vào vùng quay), làm clip huấn luyện 60 giây che mặt và bản tin an toàn gửi qua Zalo. Không bán camera, chỉ bán phần xem và huấn luyện.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nMỹ/Anh: Samsara giới thiệu camera 360 độ một khối cho máy công trình (Equipment World 9/12/2026, The Construction Index 10/12/2026): AI gắn cờ dùng điện thoại, che camera, không thắt dây an toàn, va đập mạnh; mỗi va chạm tự đẩy video vào hộp thư an toàn; quản lý dùng chính clip của người lái để huấn luyện. Mỹ: Physical Turing thử chó robot Riff với 21 lượt tuần tra mỗi tuần ở Industry City, Brooklyn; bài nêu độ tin cậy và ROI còn là rào cản (TechTarget 11/12/2026).\n\nCác dữ kiện đã ghi nguồn:\n- Camera 360 của Samsara: một khối hai ống kính mắt cá, IP66, vẫn ghi khi không có mạng di động, Wi‑Fi hay GPS; AI gắn cờ dùng điện thoại, che camera, không thắt dây an toàn, va đập mạnh. [1 nguồn gốc]\n- Theo Samsara, quản lý thấy người lái, công trường và loại máy nào lặp lại hành vi rủi ro và dùng chính clip để huấn luyện người lái. [1 nguồn gốc]\n- Physical Turing (được Y Combinator hậu thuẫn) dự kiến 21 lượt tuần tra mỗi tuần quanh khu Industry City 35 mẫu Anh; người điều khiển từ xa có thể can thiệp khi khẩn cấp. [1 nguồn gốc]\n- Ở Việt Nam đã có đơn vị bán camera AI cho xe nâng và máy công trình (cảnh báo người lái, giám sát DMS) và dịch vụ lắp camera xem từ xa cho máy xúc, máy lu. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Samsara ra camera 360 độ có AI cho máy công trình, gắn cờ dùng điện thoại, không thắt dây, va đập mạnh và dùng clip để huấn luyện người lái (Equipment World 9/12, The Construction Index 10/12 — cùng gốc thông tin hãng); Physical Turing thử chó robot tuần tra công trường (TechTarget 11/12). Ở Việt Nam đã có đơn vị bán và lắp camera AI cho xe nâng/máy công trình (NMT Auto, AIOVINA, Cartrack theo kết quả tìm kiếm). Chưa có: bằng chứng đội máy Việt Nam sẵn sàng trả tiền cho phần 'xem và huấn luyện'. Áp dụng Việt Nam là giả thuyết.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nÝ tưởng B2B, khách hàng không phải giới trẻ; người làm dịch vụ có thể là người trẻ quen AI (81% người dùng Việt tương tác với công cụ AI hằng ngày theo e-Conomy SEA 2025, ai) và quen Zalo (mxh-top). Độ hợp với hành vi giới trẻ thấp.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: đội máy cho thuê và nhà thầu san lấp ở Việt Nam đã hoặc sắp lắp camera nhưng không ai có thời gian xem lại; một người làm dịch vụ có thể xem nhanh theo tuần, chọn 3–5 tình huống và làm clip huấn luyện đã che mặt. Cần hỏi chủ đội máy về quy định nội bộ và sự đồng ý của người lái trước khi dùng hình.\n\n## 4. Ràng buộc\n- Vốn: 3–15 triệu đồng (khoảng 115–577 USD). Ước tính của người soạn: 3–15 triệu đồng cho máy tính đủ dựng video, ổ lưu trữ và một tháng công cụ; không gồm camera vì dùng camera khách đã có.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Gemini (Google): Thử cho AI xem đoạn video dài để gợi ý mốc thời gian có tình huống rủi ro.\n  - CapCut: Cắt clip 60 giây, làm mờ mặt, thêm phụ đề tiếng Việt.\n  - Claude (Anthropic): Viết bản tin an toàn, kịch bản lời nhắc, mẫu đồng ý dùng hình.\n  - Zalo Official Account (OA): Gửi bản tin và clip hằng tuần cho chủ đội máy.\n  - Canva: Làm bản tin 1 trang và poster dán cabin.\n- Rủi ro đã biết:\n  - Video có hình người lái và công nhân: cần đồng ý bằng văn bản, che mặt, lưu trữ và xóa theo quy định [cần xác minh pháp lý].\n  - Chủ đội máy có thể dùng clip để phạt thay vì huấn luyện, gây phản ứng.\n  - Đối thủ bán camera có thể tặng kèm phần xem lại.\n  - Tốn công xem video nếu không có AI gắn cờ sẵn.\n  - Số liệu Samsara là lời hãng, chưa có kiểm chứng độc lập về hiệu quả giảm tai nạn.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: gọi 5 chủ đội máy xúc cho thuê hoặc nhà thầu san lấp, hỏi họ đã có camera trên máy chưa và ai xem lại video.\n- Ngày 2: xin 1 tuần video (đã được người lái đồng ý) từ 1 đội máy thử.\n- Ngày 3: xem nhanh, đánh dấu 5 tình huống rủi ro, làm 2 clip 60 giây đã che mặt kèm lời nhắc an toàn.\n- Ngày 4: soạn bản tin an toàn 1 trang và gửi chủ đội máy qua Zalo.\n- Ngày 5: hỏi chủ đội máy có dùng clip trong buổi họp đầu ca không và sẵn sàng trả bao nhiêu mỗi tháng.\n- Ngày 6: chào thử gói tháng cho 2 đội máy khác.\n- Ngày 7: tổng kết số đội máy đồng ý trả tiền và thời gian làm mỗi clip; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\nKịch bản gọi điện chủ đội máy; mẫu đồng ý dùng hình cho người lái; quy trình xem video theo tuần và tiêu chí chọn tình huống; 2 kịch bản clip 60 giây; mẫu bản tin an toàn 1 trang; bảng giá thử; bảng đo thời gian làm và tỷ lệ trả tiền; ngưỡng đi tiếp/điều chỉnh/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.14,
+      "rank": 15
     }
   ],
   "keywords": [
@@ -1975,6 +3756,311 @@
         "20261212-04-lich-chot-cuoc-truoc-tet-2027",
         "20261212-05-dieu-khoan-thue-moi-cho-don-xuat-my"
       ]
+    },
+    {
+      "id": "kw-vn-gt-03",
+      "region": "VN",
+      "rank": 3,
+      "keyword": "thời tiết",
+      "gloss": "Thời tiết — không khí lạnh và dự báo mưa rét một tháng tới",
+      "theme": "home",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200.000+ lượt (ước tính Google)",
+      "note": "Tin kèm: dự báo mưa và không khí lạnh một tháng tới.",
+      "idea_ids": [
+        "20261212-13-bo-cuu-ao-len"
+      ]
+    },
+    {
+      "id": "kw-vn-gt-06",
+      "region": "VN",
+      "rank": 6,
+      "keyword": "luật đất đai",
+      "gloss": "Luật Đất đai (sửa đổi) vừa được công bố: sổ đỏ điện tử gắn mã thửa đất",
+      "theme": "money",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt",
+      "note": "Tin kèm: công bố Luật Đất đai (sửa đổi); xem tab Đọc báo.",
+      "idea_ids": [
+        "20261212-06-giai-ma-gia-chao-ban-can-ho"
+      ]
+    },
+    {
+      "id": "kw-vn-gt-08",
+      "region": "VN",
+      "rank": 8,
+      "keyword": "trần quyết chiến",
+      "gloss": "Cơ thủ bi-a carom Trần Quyết Chiến vào bán kết World Cup",
+      "theme": "sport",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt",
+      "note": "Tin kèm: Trần Thanh Lực và Trần Quyết Chiến vào bán kết World Cup.",
+      "idea_ids": [
+        "20261212-09-highlight-bi-a-cho-cau-lac-bo"
+      ]
+    },
+    {
+      "id": "kw-vn-gt-10",
+      "region": "VN",
+      "rank": 10,
+      "keyword": "chứng khoán",
+      "gloss": "Chứng khoán — gần 300 cổ phiếu HNX chuyển sang HoSE từ 28/12",
+      "theme": "money",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt",
+      "note": "Tin kèm: thay đổi khi cổ phiếu HNX sang HoSE.",
+      "idea_ids": [
+        "20261212-12-lich-vao-ro-chi-so-cuoi-nam"
+      ]
+    },
+    {
+      "id": "kw-kr-gt-01",
+      "region": "KR",
+      "rank": 1,
+      "keyword": "옷",
+      "gloss": "Quần áo — giới MZ chuộng áo 100.000 won thay vì đồ hiệu đắt",
+      "theme": "fashion",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt",
+      "note": "Tin kèm: '1.600만원 샤넬 왜 사요'… MZ thích áo 100.000 won (Trend+)."
+    },
+    {
+      "id": "kw-kr-gt-05",
+      "region": "KR",
+      "rank": 5,
+      "keyword": "나스닥 100",
+      "gloss": "Nasdaq-100 — Anthropic vào rổ, ETF Hàn Quốc tập trung 25%",
+      "theme": "money",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt",
+      "note": "Tin kèm: Anthropic vào Nasdaq-100, ETF trong nước tập trung 25%.",
+      "idea_ids": [
+        "20261212-12-lich-vao-ro-chi-so-cuoi-nam"
+      ]
+    },
+    {
+      "id": "kw-kr-gt-06",
+      "region": "KR",
+      "rank": 6,
+      "keyword": "압구정 현대아파트",
+      "gloss": "Chung cư Hyundai Apgujeong (Seoul) — giá rao giảm mạnh ở Gangnam",
+      "theme": "money",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "1.000+ lượt",
+      "note": "Tin kèm: căn từng 6 tỷ won nay 3,8 tỷ won, 'bán gấp' xuất hiện ở ba quận Gangnam."
+    },
+    {
+      "id": "kw-kr-gt-09",
+      "region": "KR",
+      "rank": 9,
+      "keyword": "gpt 6.3",
+      "gloss": "GPT-6.3 Astra của OpenAI",
+      "theme": "tech",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt",
+      "note": "Tin kèm: thẻ hệ thống GPT-6.3 Astra.",
+      "idea_ids": [
+        "20261212-09-highlight-bi-a-cho-cau-lac-bo"
+      ]
+    },
+    {
+      "id": "kw-jp-gt-04",
+      "region": "JP",
+      "rank": 4,
+      "keyword": "貴金属",
+      "gloss": "Kim loại quý — Tanaka bắt buộc đăng ký hội viên khi mua bán vàng tại quầy từ 1/2027",
+      "theme": "money",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt",
+      "note": "Tin kèm: Tanaka Kikinzoku bắt đầu yêu cầu đăng ký hội viên từ tháng 1/2027."
+    },
+    {
+      "id": "kw-jp-gt-10",
+      "region": "JP",
+      "rank": 10,
+      "keyword": "神田愛花",
+      "gloss": "Phát thanh viên Kanda Aika — lần đầu vào bảng 'nữ phát thanh viên được yêu thích' của Oricon",
+      "theme": "ent",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "5.000+ lượt",
+      "note": "Tin kèm: bảng xếp hạng Oricon cuối năm.",
+      "idea_ids": [
+        "20261212-14-giai-mam-xoi-tat-nien"
+      ]
+    },
+    {
+      "id": "kw-jp-yh-05",
+      "region": "JP",
+      "rank": 5,
+      "keyword": "山口組風の猫画像",
+      "gloss": "Ảnh mèo 'kiểu yakuza' lan truyền trên mạng xã hội",
+      "theme": "home",
+      "source_id": "ks-jp-yahoo",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Hạng 5 bảng tổng hợp 'buzz'",
+      "note": "Tóm tắt do AI của Yahoo tạo; chỉ là meme, không gắn ý tưởng."
+    },
+    {
+      "id": "kw-us-gt-02",
+      "region": "US",
+      "rank": 2,
+      "keyword": "chinese-speaking hackers government breaches",
+      "gloss": "Tin tặc nói tiếng Trung dùng AI xâm nhập hơn 80 website chính quyền Mỹ",
+      "theme": "tech",
+      "source_id": "ks-us-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt",
+      "note": "Tin kèm: CNN dẫn Infrawatch; xem tab Đọc báo."
+    },
+    {
+      "id": "kw-us-gt-03",
+      "region": "US",
+      "rank": 3,
+      "keyword": "nasa voyager 1",
+      "gloss": "Voyager 1 của NASA gửi dữ liệu về Trái Đất trở lại",
+      "theme": "society",
+      "source_id": "ks-us-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "1.000+ lượt",
+      "note": "Tin khoa học, không có góc thương mại."
+    },
+    {
+      "id": "kw-cn-bd-05",
+      "region": "CN",
+      "rank": 5,
+      "keyword": "全国多地将冷如三九四九",
+      "gloss": "Nhiều nơi ở Trung Quốc rét như giữa mùa đông, kéo dài tới khoảng 20/12",
+      "theme": "home",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 7.524.146",
+      "note": "Mô tả của Baidu.",
+      "idea_ids": [
+        "20261212-13-bo-cuu-ao-len"
+      ]
+    },
+    {
+      "id": "kw-cn-bd-11",
+      "region": "CN",
+      "rank": 11,
+      "keyword": "谁是2026年最烂电影",
+      "gloss": "Ai là phim tệ nhất 2026 — '牛来' đứng đầu danh sách",
+      "theme": "ent",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 6.948.604",
+      "note": "Mô tả của Baidu.",
+      "idea_ids": [
+        "20261212-14-giai-mam-xoi-tat-nien",
+        "20261212-15-dem-phim-do-co-binh-luan"
+      ]
+    },
+    {
+      "id": "kw-cn-bd-24",
+      "region": "CN",
+      "rank": 24,
+      "keyword": "好客山东 2元配音vs2000元配音",
+      "gloss": "So sánh lồng tiếng câu quảng cáo 'Hiếu khách Sơn Đông' giá 2 tệ và 2.000 tệ",
+      "theme": "ent",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 5.707.980",
+      "note": "Video so sánh mức giá lồng tiếng gây bàn tán."
+    },
+    {
+      "id": "kw-cn-bd-28",
+      "region": "CN",
+      "rank": 28,
+      "keyword": "AI圈“杀”疯了的FDE 真有这么香吗",
+      "gloss": "FDE (kỹ sư triển khai AI) có thật sự 'ngon' như đồn?",
+      "theme": "work",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 5.319.534",
+      "note": "Mô tả của Baidu: lương trung vị 366.000 tệ/năm.",
+      "idea_ids": [
+        "20261212-11-cho-viec-fde-mini-cho-sinh-vien"
+      ]
+    },
+    {
+      "id": "kw-cn-bd-29",
+      "region": "CN",
+      "rank": 29,
+      "keyword": "多少好毛衣都毁在了“洗”上",
+      "gloss": "Bao nhiêu áo len tốt hỏng vì giặt sai",
+      "theme": "fashion",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 5.236.844",
+      "note": "Mô tả của Baidu: không vò, không vắt.",
+      "idea_ids": [
+        "20261212-13-bo-cuu-ao-len"
+      ]
+    },
+    {
+      "id": "kw-global-gt-02",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "Mùa xếp hạng cuối năm",
+      "gloss": "Bảng xếp hạng cuối năm (phim tệ nhất ở Trung Quốc, phát thanh viên được yêu thích ở Nhật) cùng nổi",
+      "theme": "ent",
+      "derived_from": [
+        "kw-cn-bd-11",
+        "kw-jp-gt-10"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Hạng 11 Baidu, hạng 10 Google Trends Nhật (12/12)",
+      "note": "Suy ra, không phải số đo.",
+      "idea_ids": [
+        "20261212-14-giai-mam-xoi-tat-nien"
+      ]
+    },
+    {
+      "id": "kw-global-gt-03",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "Rét đầu mùa",
+      "gloss": "Rét đậm cùng lúc ở Trung Quốc và miền Bắc Việt Nam",
+      "theme": "home",
+      "derived_from": [
+        "kw-cn-bd-05",
+        "kw-vn-gt-03"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Hạng 5 Baidu, hạng 3 Google Trends Việt Nam (12/12)",
+      "note": "Suy ra, không phải số đo.",
+      "idea_ids": [
+        "20261212-13-bo-cuu-ao-len"
+      ]
+    },
+    {
+      "id": "kw-global-gt-04",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "AI và thị trường vốn",
+      "gloss": "Anthropic vào Nasdaq-100 và AI mới của OpenAI cùng nổi ở Hàn Quốc; chứng khoán nổi ở Việt Nam",
+      "theme": "money",
+      "derived_from": [
+        "kw-kr-gt-05",
+        "kw-kr-gt-09",
+        "kw-vn-gt-10"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Hạng 5 và 9 Google Trends Hàn Quốc, hạng 10 Việt Nam (12/12)",
+      "note": "Suy ra, không phải số đo.",
+      "idea_ids": [
+        "20261212-12-lich-vao-ro-chi-so-cuoi-nam"
+      ]
     }
   ],
   "keyword_sources": [
@@ -2049,38 +4135,95 @@
       "how_read": "mở trang",
       "region": "VN",
       "note": "Từ khóa rút từ nội dung bài, không có hạng."
+    },
+    {
+      "id": "ks-vn-gt",
+      "name": "Google Trends (RSS)",
+      "title": "Trending searches – Việt Nam",
+      "url": "https://trends.google.com/trending/rss?geo=VN",
+      "published": "2026-12-12",
+      "accessed": "2026-12-12",
+      "captured_at": "2026-12-12T07:12:00+07:00",
+      "how_read": "mở trang (curl RSS, HTTP 200)",
+      "region": "VN",
+      "note": "Bảng 10 mục đo trực tiếp; số lượt là ước tính 'approx_traffic' của Google; pubDate -0800 đổi sang UTC+7."
+    },
+    {
+      "id": "ks-kr-gt",
+      "name": "Google Trends (RSS)",
+      "title": "Trending searches – Hàn Quốc",
+      "url": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "2026-12-12",
+      "accessed": "2026-12-12",
+      "captured_at": "2026-12-12T07:12:00+07:00",
+      "how_read": "mở trang (curl RSS, HTTP 200)",
+      "region": "KR",
+      "note": "Bảng 10 mục đo trực tiếp."
+    },
+    {
+      "id": "ks-jp-gt",
+      "name": "Google Trends (RSS)",
+      "title": "Trending searches – Nhật Bản",
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "published": "2026-12-12",
+      "accessed": "2026-12-12",
+      "captured_at": "2026-12-12T07:12:00+07:00",
+      "how_read": "mở trang (curl RSS, HTTP 200)",
+      "region": "JP",
+      "note": "Bảng 10 mục đo trực tiếp."
+    },
+    {
+      "id": "ks-us-gt",
+      "name": "Google Trends (RSS)",
+      "title": "Trending searches – Mỹ",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "published": "2026-12-12",
+      "accessed": "2026-12-12",
+      "captured_at": "2026-12-12T07:12:00+07:00",
+      "how_read": "mở trang (curl RSS, HTTP 200)",
+      "region": "US",
+      "note": "Bảng 10 mục đo trực tiếp."
+    },
+    {
+      "id": "ks-cn-baidu",
+      "name": "Baidu 热搜",
+      "title": "百度热搜 – 实时榜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "published": "2026-12-12",
+      "accessed": "2026-12-12",
+      "captured_at": "2026-12-12T07:12:00+07:00",
+      "how_read": "mở trang (curl, HTTP 200, đọc khối s-data, trường hotList)",
+      "region": "CN",
+      "note": "Bảng 50 mục đo trực tiếp; hotScore là chỉ số của Baidu."
+    },
+    {
+      "id": "ks-jp-yahoo",
+      "name": "Yahoo! JAPAN リアルタイム検索",
+      "title": "SNSのバズまとめ ランキング",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome",
+      "published": "2026-12-12",
+      "accessed": "2026-12-12",
+      "captured_at": "2026-12-12T07:12:00+07:00",
+      "how_read": "mở trang (curl, HTTP 200, đọc __NEXT_DATA__ matomeRanking)",
+      "region": "JP",
+      "note": "Bảng tổng hợp 'buzz' trên mạng xã hội của Yahoo Nhật; một số tóm tắt do AI của Yahoo tạo."
     }
   ],
   "keyword_unreachable": [
     {
-      "region": "VN",
-      "source": "Google Trends RSS VN",
-      "reason": "WebFetch của tác vụ con trả PROVENANCE_REQUIRED (không được duyệt quyền mở trang) và shell bị proxy chặn 403 (12/12/2026); không dùng cách vòng."
-    },
-    {
-      "region": "KR",
-      "source": "Google Trends RSS KR",
-      "reason": "WebFetch của tác vụ con trả PROVENANCE_REQUIRED (không được duyệt quyền mở trang) và shell bị proxy chặn 403 (12/12/2026); không dùng cách vòng. Chưa thử nguồn thứ ba KR/JP hôm nay; không có từ khóa KR."
-    },
-    {
-      "region": "JP",
-      "source": "Google Trends RSS JP; Yahoo! JAPAN リアルタイム検索 (matome)",
-      "reason": "WebFetch của tác vụ con trả PROVENANCE_REQUIRED (không được duyệt quyền mở trang) và shell bị proxy chặn 403 (12/12/2026); không dùng cách vòng. Chưa thử nguồn thứ ba; không có từ khóa JP."
-    },
-    {
-      "region": "US",
-      "source": "Google Trends RSS US; Z Media TikTok Shop Index",
-      "reason": "WebFetch của tác vụ con trả PROVENANCE_REQUIRED (không được duyệt quyền mở trang) và shell bị proxy chặn 403 (12/12/2026); không dùng cách vòng. Z Media Index chưa thử hôm nay."
-    },
-    {
       "region": "CN",
-      "source": "Baidu 热搜 (top.baidu.com); Weibo/Douyin/Xiaohongshu",
-      "reason": "WebFetch của tác vụ con trả PROVENANCE_REQUIRED (không được duyệt quyền mở trang) và shell bị proxy chặn 403 (12/12/2026); không dùng cách vòng. Weibo/Douyin/Xiaohongshu cần đăng nhập/JS (trạng thái từ các ngày trước), không thử lại."
+      "source": "Weibo/Douyin/Xiaohongshu",
+      "reason": "Cần đăng nhập/JS (trạng thái từ các ngày trước); không thử lại 12/12/2026. Baidu 热搜 đọc được lúc 07:12 ngày 12/12."
     },
     {
       "region": "SEA",
       "source": "Shopee/Lazada/TikTok Shop VN trending, TikTok Creative Center",
       "reason": "JS shell/cần đăng nhập (trạng thái từ các ngày trước); không thử lại ngày 12/12/2026."
+    },
+    {
+      "region": "US",
+      "source": "Z Media TikTok Shop Index",
+      "reason": "Chưa thử ngày 12/12/2026; Google Trends US đọc được lúc 07:12."
     }
   ]
 }

@@ -76,7 +76,7 @@
       "summary": "Trợ lý AI cho viết/chiến lược/lập trình; có gói web & API.",
       "facts": [
         {
-          "text": "Gói Free $0; Pro $17/tháng khi trả theo năm ($20 nếu trả theo tháng); Max từ $100/tháng (trang giá, giá USD).",
+          "text": "Gói Free $0; Pro $17/tháng khi trả theo năm ($200 trả trước; $20 nếu trả theo tháng); Max $100/tháng; Ultra $200/tháng (mới, kèm $200 tín dụng API/tháng) — trang giá, giá USD.",
           "verification": "1 nguồn gốc"
         },
         {
@@ -87,8 +87,8 @@
       "vn_availability": "đã xác minh",
       "vn_note": "Việt Nam có trong danh sách quốc gia được hỗ trợ (anthropic.com/supported-countries).",
       "vi_support": "Dùng tiếng Việt tốt trong thực tế; trang chính thức không nêu cam kết riêng — chưa xác minh.",
-      "how_read": "mở trang (claude.com/pricing, docs.claude.com pricing, supported-countries) · mở lại 29/10–27/11 (curl, rồi WebFetch qua tác tử): Free, Pro $17 (năm)/$20 (tháng), Max từ $100 và giá API — khớp mọi lần · mở lại 7/12 (WebFetch qua tác tử): claude.com/pricing — Free $0; Pro $17/tháng (năm, $200 trả trước)/$20 (tháng); Max $100 (mức thấp nhất); API Opus 5.5 $4/$20, Sonnet 5.5 $2/$10, Haiku 5.5 $0.10/$0.50 (≤100K token) — khớp (công cụ ghi bản lưu 6/12; lần thử 6/12 bị chặn đã được thay bằng lần mở này) · mở lại 9/12 (WebFetch qua tác tử, bản lưu/trích xuất): claude.com/pricing — Free $0; Pro $17 (năm)/$20 (tháng); Max $100; API Opus 5.5 $4/$20, Sonnet 5.5 $2/$10, Haiku 5.5 $0.10/$0.50 (≤100K token) — khớp (bản lưu 8/12 19:05 UTC)",
-      "checked": "2026-12-09"
+      "how_read": "mở trang (claude.com/pricing, docs.claude.com pricing, supported-countries) · mở lại 29/10–27/11 (curl, rồi WebFetch qua tác tử): Free, Pro $17 (năm)/$20 (tháng), Max từ $100 và giá API — khớp mọi lần · mở lại 7/12 (WebFetch qua tác tử): claude.com/pricing — Free $0; Pro $17/tháng (năm, $200 trả trước)/$20 (tháng); Max $100 (mức thấp nhất); API Opus 5.5 $4/$20, Sonnet 5.5 $2/$10, Haiku 5.5 $0.10/$0.50 (≤100K token) — khớp (công cụ ghi bản lưu 6/12; lần thử 6/12 bị chặn đã được thay bằng lần mở này) · mở lại 9/12 (WebFetch qua tác tử, bản lưu/trích xuất): claude.com/pricing — Free $0; Pro $17 (năm)/$20 (tháng); Max $100; API Opus 5.5 $4/$20, Sonnet 5.5 $2/$10, Haiku 5.5 $0.10/$0.50 (≤100K token) — khớp (bản lưu 8/12 19:05 UTC) · mở lại claude.com/pricing 12/12 (WebFetch): Free $0, Pro $17 (năm)/$20 (tháng), Max $100, thêm gói Ultra $200 — đã cập nhật",
+      "checked": "2026-12-12"
     },
     {
       "id": "chatgpt",
@@ -660,8 +660,8 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh giá/tính năng theo nước (thực tế dùng được ở VN nhưng trang chính thức không nêu).",
       "vi_support": null,
-      "how_read": "mở trang · mở lại trang giá 29/10: Pro USD 19,99/tháng — khớp · mở lại capcut.com/pricing 31/10 (hiển thị cho VN): Pro 290.000đ/tháng hoặc 1.890.000đ/năm; Ultra 2.049.000đ/tháng · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): không thấy $19.99, $79 trong HTML tĩnh (có thể do JS/giá theo vùng) — giữ ngày kiểm cũ, chưa xác nhận lại các mức này · mở lại 27/11 (WebFetch): chỉ khớp một phần — Khớp (hiển thị USD): Free \"USD0\"; Pro \"USD19.99\"/month, \"1200 monthly AI credits\", \"1 TB of space storage\"; Ultra \"USD79\"/month (8645 credit/tháng). Fact 3 khớp: Pro \"Seedance 2.5 from $0.12/sec (first month)\", Ultra \"Se… → giữ ngày kiểm cũ · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức) · mở lại 9/12 (WebFetch qua tác tử, bản lưu/trích xuất): capcut.com/pricing — Free $0, Pro $19.99/tháng, Ultra $79/tháng, Seedance 2.5 từ $0.12/giây (Pro) và $0.18/giây (Ultra, tháng đầu) khớp bản USD; giá VND (fact 2) không thấy ở lần đọc này → giữ ngày kiểm cũ",
-      "checked": "2026-11-02"
+      "how_read": "mở trang · mở lại trang giá 29/10: Pro USD 19,99/tháng — khớp · mở lại capcut.com/pricing 31/10 (hiển thị cho VN): Pro 290.000đ/tháng hoặc 1.890.000đ/năm; Ultra 2.049.000đ/tháng · mở lại 2/11 (curl): các mức giá trong facts vẫn hiển thị — khớp · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): không thấy $19.99, $79 trong HTML tĩnh (có thể do JS/giá theo vùng) — giữ ngày kiểm cũ, chưa xác nhận lại các mức này · mở lại 27/11 (WebFetch): chỉ khớp một phần — Khớp (hiển thị USD): Free \"USD0\"; Pro \"USD19.99\"/month, \"1200 monthly AI credits\", \"1 TB of space storage\"; Ultra \"USD79\"/month (8645 credit/tháng). Fact 3 khớp: Pro \"Seedance 2.5 from $0.12/sec (first month)\", Ultra \"Se… → giữ ngày kiểm cũ · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức) · mở lại 9/12 (WebFetch qua tác tử, bản lưu/trích xuất): capcut.com/pricing — Free $0, Pro $19.99/tháng, Ultra $79/tháng, Seedance 2.5 từ $0.12/giây (Pro) và $0.18/giây (Ultra, tháng đầu) khớp bản USD; giá VND (fact 2) không thấy ở lần đọc này → giữ ngày kiểm cũ · mở lại capcut.com/pricing 12/12 (WebFetch, hiển thị USD): Free 0, Pro 19,99/tháng, Ultra 79/tháng, Team 12,49/tháng mỗi chỗ — khớp facts",
+      "checked": "2026-12-12"
     },
     {
       "id": "canva",
@@ -683,7 +683,7 @@
       "vn_availability": "chưa xác minh",
       "vn_note": "Chưa xác minh.",
       "vi_support": null,
-      "how_read": "không mở được trang giá · thử lại canva.com/pricing 26/10: trang trả nội dung rỗng (JS) — vẫn không nêu giá · thử lại canva.com/pricing 31/10: trang tải bằng JavaScript, không đọc được giá · thử lại 2/11: chưa đọc được số trên trang bằng curl — giữ ngày kiểm cũ · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · thử lại 27/11 (WebFetch): không đọc được trang chính thức (lỗi client/robots) → giữ ngày kiểm cũ, không nêu giá mới · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức) · mở lại 9/12 (WebFetch qua tác tử, bản lưu/trích xuất): mở được canva.com/pricing (trang chủ vẫn bị chặn); trang không liệt kê Việt Nam, có liệt kê tiếng Việt trong ngôn ngữ Canva AI hỗ trợ — vn_availability vẫn ‘chưa xác minh’",
+      "how_read": "không mở được trang giá · thử lại canva.com/pricing 26/10: trang trả nội dung rỗng (JS) — vẫn không nêu giá · thử lại canva.com/pricing 31/10: trang tải bằng JavaScript, không đọc được giá · thử lại 2/11: chưa đọc được số trên trang bằng curl — giữ ngày kiểm cũ · mở lại 5/11 (curl, HTTP 200): trang chính thức tải được; giá trong facts không đọc được bằng curl (JS/theo vùng) nên giữ nguyên mức xác minh cũ · mở lại 10/11 (curl): trang chính thức HTTP 200; facts không nêu giá để đối chiếu · mở lại 12/11 (curl): trang mở được (HTTP 200), đúng nội dung; trang không nêu giá · thử lại 27/11 (WebFetch): không đọc được trang chính thức (lỗi client/robots) → giữ ngày kiểm cũ, không nêu giá mới · 6/12: không mở được (WebFetch bị chặn PROVENANCE_REQUIRED — yêu cầu cấp quyền truy cập URL không được duyệt kịp; chưa đọc được trang chính thức) · mở lại 9/12 (WebFetch qua tác tử, bản lưu/trích xuất): mở được canva.com/pricing (trang chủ vẫn bị chặn); trang không liệt kê Việt Nam, có liệt kê tiếng Việt trong ngôn ngữ Canva AI hỗ trợ — vn_availability vẫn ‘chưa xác minh’ · thử lại 12/12 (WebFetch canva.com/pricing): 'Unsupported client' — giữ facts đọc 9/12",
       "checked": "2026-12-09"
     },
     {

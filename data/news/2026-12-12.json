@@ -1,46 +1,51 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T07:30:00+07:00",
-  "headline": "Trimble và Veebar đưa AI agent vào lập tiến độ và việc của nhà thầu nhỏ; cước Á–Âu tăng, xuyên Thái Bình Dương hạ trước Tết 2027; Claude Duet, Gemini Transcribe và Nscale tạm dừng vì vốn (tin AI toàn cầu qua trang tổng hợp); 2.533 kế hoạch thầu và giá căn hộ lõi TP.HCM",
+  "generated_at": "2026-12-12T09:30:00+07:00",
+  "headline": "GPT-6.3 Astra hiểu video; AI tấn công hơn 80 website chính quyền Mỹ và California chuẩn bị 'nút tắt khẩn cấp'; camera 360 trên máy xúc, AI vệ tinh dự báo ngày xong công trình; ING dự báo quặng sắt dư cung 2027; điều phối cát cho dự án trọng điểm, biệt thự Hà Nội giảm giá",
   "digest": [
     {
-      "title": "Trimble ra công cụ lập tiến độ dùng AI; Veebar bán 'nhân viên AI' cho nhà thầu (đều là tuyên bố của hãng)",
-      "text": "Trimble Connect Scheduling (ra 8/12) nhập được tiến độ Primavera P6 và MS Project; Veebar Tech (11/12) bán agent lọc thầu, nhắc báo giá và so sánh báo giá cho nhà thầu Canada/Mỹ. Cả hai là lời của hãng, chưa có số liệu độc lập; khi đánh giá, hỏi agent đọc/ghi dữ liệu nào và ai duyệt đầu ra.",
+      "title": "AI toàn cầu: OpenAI ra GPT-6.3 Astra, lần đầu 'xem và nghe' video trực tiếp",
+      "text": "Ra ngày 11/12 (giờ Mỹ) trong ChatGPT, Codex và API; người dùng trả phí được dùng gấp ba lần bản 6.2. CNBC và The Verge đưa tin độc lập, nhưng mọi so sánh năng lực là số liệu của OpenAI. Cùng ngày, Anthropic mở rộng Claude Duet và Google ra Gemini Transcribe (đọc qua trang tổng hợp).",
       "item_ids": [
-        "n-20261212-01-veebar-ai-employees-nha-thau",
-        "n-20261212-02-trimble-connect-scheduling-ai"
+        "n-20261212-19-openai-gpt-6-3-astra",
+        "n-20261212-12-claude-duet-bo-danh-sach-cho",
+        "n-20261212-14-gemini-transcribe-1"
       ]
     },
     {
-      "title": "Agent AI trong mua sắm: Coupa báo chu kỳ ngắn hơn (thông cáo hãng, đăng 2/12)",
-      "text": "Coupa (2/12) nói khách hàng dùng agent trong sản xuất rút ngắn chu kỳ yêu cầu mua sắm tới 50% và chu kỳ tìm nguồn tới 40%; đây là số liệu của hãng và khách hàng của hãng, chưa kiểm độc lập. Dùng làm tiêu chí yêu cầu bên bán chứng minh bằng dữ liệu dự án.",
+      "title": "An ninh và quy định AI: tin tặc dùng AI tấn công hàng loạt; California chuẩn bị 'nút tắt khẩn cấp'",
+      "text": "Theo Infrawatch (qua CNN), một nhóm nói tiếng Trung dùng AI xâm nhập hơn 80 website chính quyền Mỹ trong vài giờ — quy kết chưa được cơ quan Mỹ xác nhận. Thống đốc California ký sắc lệnh giao cơ quan bang chuẩn bị quy trình tắt khẩn cấp mô hình nguy hiểm, giới hạn AI tự cải tiến và nâng chuẩn mã hóa.",
       "item_ids": [
-        "n-20261212-04-coupa-agentic-ai-mua-sam"
+        "n-20261212-21-tin-tac-dung-ai-xam-nhap-80-website-my",
+        "n-20261212-20-newsom-sac-lenh-ai-nut-tat-khan-cap"
       ]
     },
     {
-      "title": "Cước và thuế trước Tết 2027: Á–Âu tăng, xuyên Thái Bình Dương hạ; nhập khẩu Mỹ tháng 10 kỷ lục",
-      "text": "FreightWaves (8/12) ghi cước Á–Địa Trung Hải tăng hơn 50% từ giữa tháng 11 trong khi bờ Tây Mỹ giảm 19%; C.H. Robinson (3/12) nêu nhập khẩu container vào Mỹ tháng 10 kỷ lục 2,674 triệu TEU và Tết bắt đầu 6/2/2027. Lên kế hoạch đặt chỗ theo tuyến và mốc Tết.",
+      "title": "AI ở công trường: lập tiến độ, camera 360 trên máy xúc và ảnh vệ tinh dự báo ngày xong",
+      "text": "Trimble ra công cụ lập tiến độ dùng AI; Samsara ra camera 360 có AI gắn cờ dùng điện thoại, không thắt dây (đều là lời hãng). Nhóm Cornell công bố mô hình đọc ảnh vệ tinh dự báo ngày hoàn thành công trình với sai số trung vị 3 ngày (nghiên cứu, chưa là sản phẩm).",
+      "item_ids": [
+        "n-20261212-02-trimble-connect-scheduling-ai",
+        "n-20261212-22-samsara-camera-360-ai-may-cong-trinh",
+        "n-20261212-23-cornell-ai-ve-tinh-du-bao-ngay-hoan-thanh"
+      ]
+    },
+    {
+      "title": "Chuỗi cung ứng: cước trước Tết đi ngược chiều, Mỹ soi xuất xứ, ING dự báo quặng sắt dư cung 2027",
+      "text": "Cước Á–Âu tăng mạnh trong khi xuyên Thái Bình Dương hạ; BMW trả gần 24 triệu USD dàn xếp cáo buộc khai sai xuất xứ để né thuế Section 301 (cáo buộc, chưa xác định trách nhiệm); ING dự báo quặng sắt đường biển dư cung khoảng 23 triệu tấn năm 2027, giá bình quân 90 USD/tấn.",
       "item_ids": [
         "n-20261212-07-freightwaves-cuoc-a-au-tang-lny",
-        "n-20261212-08-chrobinson-ocean-thang-12"
+        "n-20261212-25-bmw-gan-24-trieu-usd-ne-thue-301",
+        "n-20261212-26-ing-du-cung-quang-sat-2027"
       ]
     },
     {
-      "title": "AI toàn cầu: Claude Duet mở rộng, Gemini Transcribe ra mắt, Nscale tạm dừng thi công vì vốn",
-      "text": "Theo các trang tổng hợp ngày 11/12 (chưa mở bài gốc): Anthropic bỏ danh sách chờ Claude Duet ở hơn 150 quốc gia; Google ra Gemini Transcribe 1 và Live 1 (số lỗi các trang nêu không thống nhất); Nscale tạm dừng thi công Monarch Compute Campus vì chưa chốt vốn. Cần kiểm khả dụng ở Việt Nam và chất lượng tiếng Việt trước khi dùng.",
+      "title": "Việt Nam: điều phối lại vật liệu cho dự án trọng điểm; thấp tầng giảm giá, tồn kho cao; Luật Đất đai sửa đổi",
+      "text": "Chính phủ giao Bộ Công Thương điều chỉnh phương án điều phối cát, đất san lấp trong tháng 12 (ưu tiên Gia Bình, Vành đai 4; tỉnh gửi nhu cầu trước 20/12). Biệt thự, liền kề Hà Nội rao giảm hàng tỷ đồng; TP.HCM tồn 6.349 sản phẩm ở 15 dự án (HoREA). Luật Đất đai (sửa đổi) bỏ quy định giá đất cụ thể, bảng giá đất 3 năm/lần từ 1/1/2028.",
       "item_ids": [
-        "n-20261212-12-claude-duet-bo-danh-sach-cho",
-        "n-20261212-14-gemini-transcribe-1",
-        "n-20261212-16-nscale-tam-dung-west-virginia"
-      ]
-    },
-    {
-      "title": "Việt Nam: 2.533 kế hoạch lựa chọn nhà thầu mỗi ngày và giá chào bán căn hộ lõi TP.HCM giảm trên báo cáo quý 3",
-      "text": "Báo Đấu thầu ghi 2.533 kế hoạch đăng ngày 7/12 (kế hoạch, không phải hợp đồng trao). CafeF dẫn Cushman & Wakefield: giá chào bán căn hộ lõi TP.HCM khoảng 102 triệu đồng/m², −39% so với quý trước, nhưng đơn vị tư vấn chưa kết luận xu hướng giảm rộng và nêu cơ cấu nguồn cung là nguyên nhân chính.",
-      "item_ids": [
-        "n-20261212-10-ke-hoach-lua-chon-nha-thau-7-12",
-        "n-20261212-11-gia-can-ho-loi-tphcm-cushman"
+        "n-20261212-27-dieu-phoi-vat-lieu-xay-dung-du-an-trong-diem",
+        "n-20261212-28-biet-thu-lien-ke-ha-noi-giam-gia",
+        "n-20261212-29-horea-ton-kho-tphcm-11629-ty",
+        "n-20261212-30-luat-dat-dai-sua-doi-so-do-dien-tu"
       ]
     }
   ],
@@ -529,60 +534,371 @@
       ]
     },
     {
-      "id": "n-20261212-17-nvidia-giu-quyen-so-huu-gpu-cloud-khu-vuc",
-      "title": "Nvidia to 'retain ownership' of systems supplied to regional cloud providers (Huang's House Intelligence Committee remarks)",
-      "title_vi": "Nvidia nói sẽ giữ quyền sở hữu hệ thống cung cấp cho nhà cung cấp đám mây khu vực để chống buôn lậu chip",
+      "title": "OpenAI announces GPT-6.3 Astra, its latest AI model",
+      "title_vi": "OpenAI ra GPT-6.3 Astra: lần đầu hiểu trực tiếp âm thanh và chuyển động trong video",
       "source": {
-        "name": "AGI Hunt (trang tổng hợp)",
-        "kind": "trang tổng hợp tin AI"
+        "name": "CNBC",
+        "kind": "báo kinh tế"
       },
-      "url": "https://agihunt.info/en/daily/2026-12-11",
-      "published": "2026-12-10",
-      "time_known": false,
-      "date_basis": "Trang tổng hợp có cửa sổ dữ liệu 10/12 06:00 đến 11/12 06:00 (giờ Thượng Hải); các trang khác ghi sự kiện ngày 10/12",
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "published": "2026-12-11T19:00:01+00:00",
+      "time_known": true,
+      "date_basis": "Metadata article:published_time và JSON-LD datePublished của bài (2026-12-11T19:00:01Z = 02:00 ngày 12/12 giờ VN)",
       "topic": "ai_toan_cau",
-      "region": "Global",
-      "summary_vi": "Theo trang tổng hợp (dẫn Financial Times), ông Jensen Huang sẽ nói với Ủy ban Tình báo Hạ viện Mỹ rằng Nvidia muốn cho các nhà cung cấp đám mây nước ngoài thuê chip và giữ quyền sở hữu. Mục tiêu nêu là hạn chế chip bị buôn lậu. Trang này chỉ được đọc một phần nên chi tiết khác có thể nằm ở các nguồn khác.",
-      "why_it_matters": "Mô hình 'thuê thay vì bán' nếu được áp dụng sẽ đổi cách mua hạ tầng AI của các nhà đầu tư trung tâm dữ liệu; đây là phát biểu chuẩn bị, chưa phải quy định.",
+      "region": "US",
+      "summary_vi": "OpenAI ra GPT-6.3 Astra sau khi bản 6.2 ra tháng trước bị người dùng chê khó làm việc cùng; CEO Sam Altman thừa nhận có những điều người dùng không thích ở 6.2. Hãng nói mô hình mới giỏi lập trình, việc văn phòng và thiết kế hình ảnh, và lần đầu tự nhận biết âm thanh và chuyển động thay vì đổi sang ảnh tĩnh và văn bản. Người dùng ChatGPT Plus, Pro và Business được dùng gấp ba lần so với 6.2 mà không tăng giá; mô hình có trong ChatGPT, Codex và API với tên gpt-6.3-astra. The Verge (cùng ngày) mô tả bản demo dựng lại một pha tennis bằng cách xem chuyển động và nghe tiếng vợt, và hãng nói xử lý video tốn ít token hơn.",
+      "why_it_matters": "Mô hình hiểu video kèm âm thanh mở đường cho các dịch vụ 'xem clip rồi nhận xét' (thể thao, an toàn công trường, video bán hàng); nhưng mọi đánh giá chất lượng hiện vẫn là lời hãng.",
       "tags": [
-        "Nvidia",
-        "Jensen Huang",
-        "xuất khẩu chip",
-        "đám mây khu vực"
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "đa phương thức",
+        "video",
+        "ChatGPT"
       ],
-      "verification": "chỉ đọc đoạn trích",
+      "verification": "đọc đầy đủ",
       "source_type": "tin độc lập",
-      "how_read": "Đọc đoạn tóm tắt trên trang tổng hợp (bản lưu qua WebFetch); chưa mở bài gốc mà trang dẫn; ngày lấy từ dòng nguồn của trang tổng hợp. Đã đọc khoảng 39.900 trên ~308.300 ký tự nguyên văn, phần còn lại là bản tóm tắt do công cụ trích xuất",
-      "accessed": "2026-12-12",
-      "note": "Ba trang tổng hợp nhắc sự kiện; trang này đọc một phần và dẫn FT chứ chưa mở bài gốc."
+      "how_read": "curl trang bài CNBC (HTTP 200, đọc toàn văn) và đối chiếu The Verge cùng ngày (curl, HTTP 200); Reuters trả HTTP 401 nên không đọc",
+      "idea_ids": [
+        "20261212-09-highlight-bi-a-cho-cau-lac-bo"
+      ],
+      "note": "Đối chiếu: https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra (11/12/2026). Các so sánh benchmark với Gemini 4 Neon và Claude Fable 5.2 là số liệu của OpenAI, chưa kiểm độc lập.",
+      "id": "n-20261212-19-openai-gpt-6-3-astra",
+      "accessed": "2026-12-12"
     },
     {
-      "id": "n-20261212-18-nvidia-co-phieu-xoa-muc-tang-huang-tro-lai",
-      "title": "Nvidia stock erases all gains since Jensen Huang's return as CEO, closing at $125.57",
-      "title_vi": "Cổ phiếu Nvidia xóa hết mức tăng từ khi ông Huang trở lại làm CEO, đóng cửa 125,57 USD",
+      "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+      "title_vi": "California: Thống đốc Newsom ký sắc lệnh chuẩn bị 'nút tắt khẩn cấp' cho AI nguy hiểm, giới hạn AI tự cải tiến và nâng chuẩn mã hóa",
       "source": {
-        "name": "PulseAugur (trang tổng hợp)",
-        "kind": "trang tổng hợp tin AI"
+        "name": "Văn phòng Thống đốc California (gov.ca.gov)",
+        "kind": "cơ quan nhà nước"
       },
-      "url": "https://pulseaugur.com/brief/2026-12-11",
+      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "published": "2026-12-11T16:01:01+00:00",
+      "time_known": true,
+      "date_basis": "Metadata article:published_time của trang (2026-12-11T16:01:01Z)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Sắc lệnh giao các cơ quan bang chuẩn bị năng lực thực thi luật AI mới: định nghĩa chỉ số mà nhà phát triển phải công bố về AI tự cải tiến (RSI), xây hướng dẫn ngăn chặn rủi ro gồm quy trình tắt khẩn cấp mô hình 'nổi loạn'. Các cơ quan cũng phải thay giao thức mã hóa cũ bằng chuẩn chống được tấn công nhờ AI và máy tính lượng tử, và sửa ngạch tuyển dụng để thu hút chuyên gia đánh giá AI. StateScoop cùng ngày nêu sắc lệnh đi kèm hai dự luật AB 1 và SB 27 được đưa ra đầu tuần, và cuộc điều tra các vụ tấn công có AI hỗ trợ vào hệ thống bảo hiểm thất nghiệp ở ít nhất 17 bang.",
+      "why_it_matters": "California thường đi trước các bang khác về luật công nghệ; doanh nghiệp dùng AI của Mỹ (kể cả ở Việt Nam) nên theo dõi yêu cầu công bố và kiểm thử sắp tới vì có thể lan sang điều khoản hợp đồng với nhà cung cấp AI.",
+      "tags": [
+        "California",
+        "quy định AI",
+        "an toàn AI",
+        "mã hóa",
+        "AB 1",
+        "SB 27"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "curl trang thông cáo (HTTP 200, đọc toàn văn) và đối chiếu StateScoop 11/12 (curl, HTTP 200)",
+      "note": "Đối chiếu: https://statescoop.com/newsom-executive-order-prepares-california-for-tougher-ai-safety-rules/ (11/12/2026). Sắc lệnh không tự đặt giới hạn có hiệu lực ngay; nội dung chính là chuẩn bị cho luật đang bàn.",
+      "id": "n-20261212-20-newsom-sac-lenh-ai-nut-tat-khan-cap",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say",
+      "title_vi": "Nhóm tin tặc nói tiếng Trung dùng AI xâm nhập hơn 80 website chính quyền Mỹ trong vài giờ (theo hãng bảo mật Infrawatch)",
+      "source": {
+        "name": "CNN",
+        "kind": "báo tổng hợp"
+      },
+      "url": "https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites",
+      "published": "2026-12-11T22:31:20+00:00",
+      "time_known": true,
+      "date_basis": "Metadata article:published_time của bài (2026-12-11T22:31:20Z)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo hãng an ninh mạng Infrawatch (Anh), nhóm tin tặc nói tiếng Trung đã dùng một bộ công cụ AI để xâm nhập hơn 80 website chính quyền Mỹ trong vài giờ, gồm 7 cơ quan liên bang, nhiều tòa án liên bang, 10 cơ quan bang và 45 cơ quan cấp thành phố. Infrawatch cho rằng nhóm dùng bộ công cụ tên Artex và cài web shell làm chỗ đứng trên máy chủ nạn nhân; CNN chưa xác định được nhóm đã vào sâu đến đâu. Infrawatch nói đã chia sẻ kết quả cho CISA, cơ quan này chưa trả lời CNN.",
+      "why_it_matters": "Tốc độ tấn công nhờ AI tăng nhanh hơn khả năng vá của nhiều tổ chức; các website và cổng thông tin nhỏ (kể cả của chủ đầu tư, nhà thầu) nên rà lại cập nhật và giám sát web shell.",
+      "tags": [
+        "an ninh mạng",
+        "AI tấn công",
+        "web shell",
+        "CISA",
+        "Mỹ"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài CNN (HTTP 200); đọc phần đầu khoảng 2.000 ký tự gồm các dữ kiện chính, chưa đọc hết phần sau",
+      "note": "Số liệu và quy kết là của Infrawatch, chưa được cơ quan Mỹ xác nhận trong bài.",
+      "id": "n-20261212-21-tin-tac-dung-ai-xam-nhap-80-website-my",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "Samsara Launches 360-Degree AI Camera for Open-Cab Construction Equipment",
+      "title_vi": "Samsara ra camera 360 độ có AI cho máy công trình: cảnh báo dùng điện thoại, không thắt dây an toàn, va đập mạnh",
+      "source": {
+        "name": "Equipment World",
+        "kind": "báo ngành thiết bị xây dựng"
+      },
+      "url": "https://www.equipmentworld.com/technology/article/16580512/samsara-launches-360degree-ai-camera-for-opencab-construction-equipment",
+      "published": "2026-12-09",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang: Dec 9, 2026",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Samsara giới thiệu camera một khối hai ống kính mắt cá cho máy xúc, xe nâng và máy có cabin hở, ghi được tay chân người lái và vùng xung quanh, đạt chuẩn IP66 và vẫn ghi khi không có mạng di động, Wi‑Fi hay GPS. AI của hãng gắn cờ việc dùng điện thoại, che camera, không thắt dây an toàn và va đập mạnh; mỗi va chạm tự đẩy video vào hộp thư an toàn để điều tra. The Construction Index (Anh, 10/12) đăng nội dung tương tự, thêm rằng hệ thống theo dõi giờ chạy máy và nhiên liệu lãng phí.",
+      "why_it_matters": "Camera AI trên máy công trình đang chuyển từ 'quay lại để xem' sang 'tự gắn cờ hành vi rủi ro'; với đội máy thuê ở Việt Nam, câu hỏi là ai xem và huấn luyện từ các clip đó.",
+      "tags": [
+        "Samsara",
+        "camera AI",
+        "máy xúc",
+        "an toàn lao động",
+        "thiết bị"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "WebFetch trang bài Equipment World (curl trả 403); đối chiếu The Construction Index bằng curl (HTTP 200)",
+      "idea_ids": [
+        "20261212-10-clip-an-toan-tu-camera-may-xuc"
+      ],
+      "note": "Hai bài đều dựa trên thông tin của Samsara nên không độc lập; tính năng là lời hãng. Đối chiếu: https://www.theconstructionindex.co.uk/news/view/samsara-launches-360-degree-ai-camera-for-site-plant",
+      "id": "n-20261212-22-samsara-camera-360-ai-may-cong-trinh",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "From data centers to baseball fields, AI spots construction from orbit and predicts when it will finish",
+      "title_vi": "Đại học Cornell: AI soi ảnh vệ tinh phát hiện công trình mới và dự báo ngày hoàn thành, sai số trung vị 3 ngày",
+      "source": {
+        "name": "Tech Xplore (bài của Đại học Cornell)",
+        "kind": "tin khoa học"
+      },
+      "url": "https://techxplore.com/news/2026-12-centers-baseball-fields-ai-orbit.html",
       "published": "2026-12-11",
       "time_known": false,
-      "date_basis": "Trang tổng hợp đề ngày 11/12/2026; mục không ghi ngày riêng nên lấy ngày trang",
-      "topic": "ai_toan_cau",
-      "region": "Global",
-      "summary_vi": "Theo trang tổng hợp, cổ phiếu Nvidia đóng cửa ở mức 125,57 USD, chỉ cao hơn chút so với giá lúc ông Jensen Huang được phục chức CEO ngày 23/11. Trang gắn diễn biến này với rủi ro bị phạt vì quy định xuất khẩu. Các chi tiết khác chưa được đối chiếu với nguồn gốc.",
-      "why_it_matters": "Biến động của nhà cung cấp chip hàng đầu ảnh hưởng chi phí đầu tư hạ tầng AI; đây chỉ là chỉ báo thị trường, không phải khuyến nghị đầu tư.",
+      "date_basis": "Dòng ngày trên trang: December 11, 2026",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Nhóm Cornell cùng Planet Labs dùng embedding của mô hình thị giác–ngôn ngữ trên ảnh vệ tinh ở hai thời điểm để tìm thay đổi như trung tâm dữ liệu, nhà kho, sân bóng chày, trại tị nạn. Bộ dữ liệu gồm hơn 21.000 địa điểm ở sáu châu lục, 64 loại sự kiện và 2 triệu ảnh; mô hình phát hiện thay đổi với độ chính xác trên 90% và dự báo ngày hoàn thành xa tới chín tháng với sai số trung vị ba ngày. Công trình được trình bày tại NeurIPS 2026 và đăng trên arXiv.",
+      "why_it_matters": "Nếu áp dụng được, đây là cách kiểm tiến độ dự án từ xa mà không cần chủ đầu tư công bố — hữu ích cho người mua nhà hình thành trong tương lai và bên cho vay; đây vẫn là nghiên cứu, chưa phải sản phẩm.",
       "tags": [
-        "Nvidia",
-        "cổ phiếu",
-        "Jensen Huang",
-        "xuất khẩu chip"
+        "ảnh vệ tinh",
+        "tiến độ thi công",
+        "thị giác máy tính",
+        "Cornell",
+        "NeurIPS"
       ],
-      "verification": "chỉ đọc đoạn trích",
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "WebFetch trang bài (curl trả 403 trang kiểm tra kết nối)",
+      "note": "Số liệu do nhóm nghiên cứu công bố (bản tiền ấn phẩm arXiv, DOI 10.48550/arxiv.2611.16000), chưa phản biện độc lập trong bài.",
+      "id": "n-20261212-23-cornell-ai-ve-tinh-du-bao-ngay-hoan-thanh",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "Robot dogs target construction site monitoring",
+      "title_vi": "Physical Turing thử chó robot tự hành tuần tra công trường ở Brooklyn; độ tin cậy và ROI vẫn là rào cản",
+      "source": {
+        "name": "TechTarget",
+        "kind": "báo công nghệ doanh nghiệp"
+      },
+      "url": "https://www.techtarget.com/news/robot-dogs-target-construction-site-monitoring/877048/",
+      "published": "2026-12-11",
+      "time_known": false,
+      "date_basis": "Metadata ngày của bài (2026-12-11; JSON-LD 2026-12-11T08:11:19 không ghi múi giờ)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Startup Physical Turing (được Y Combinator hậu thuẫn) chạy chương trình thử chó robot tên Riff tại Industry City (Brooklyn), dự kiến 21 lượt tuần tra mỗi tuần quanh khu 35 mẫu Anh, dùng camera và lidar để lập bản đồ, ghi hiện trạng và gắn cờ rủi ro an toàn; người điều khiển từ xa có thể can thiệp. Một nghiên cứu của Virginia Tech từng dùng robot Spot ở ba dự án đang thi công và thấy dữ liệu thu được đều và tốt hơn. Bài cũng nêu độ tin cậy, an toàn và lợi tức đầu tư vẫn là rào cản.",
+      "why_it_matters": "Robot tuần tra chỉ đáng tiền khi dữ liệu của nó được so với BIM/tiến độ và có người hành động; nhà thầu Việt Nam có thể bắt đầu bằng tuyến chụp 360 cố định trước khi nghĩ đến robot.",
+      "tags": [
+        "robot bốn chân",
+        "giám sát công trường",
+        "Physical Turing",
+        "lidar",
+        "BIM"
+      ],
+      "verification": "đọc một phần",
       "source_type": "tin độc lập",
-      "how_read": "Đọc đoạn tóm tắt trên trang tổng hợp (bản lưu qua WebFetch); chưa mở bài gốc mà trang dẫn; ngày lấy từ dòng nguồn của trang tổng hợp",
+      "how_read": "curl trang bài (HTTP 200); đọc phần đầu khoảng 2.200 ký tự, chưa đọc phần cuối bài",
+      "idea_ids": [
+        "20261212-10-clip-an-toan-tu-camera-may-xuc"
+      ],
+      "id": "n-20261212-24-physical-turing-cho-robot-cong-truong",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "BMW to pay almost $24M for tariff evasion allegations",
+      "title_vi": "BMW trả gần 24 triệu USD dàn xếp cáo buộc khai sai xuất xứ thanh giá nóc để né thuế Section 301",
+      "source": {
+        "name": "Supply Chain Dive",
+        "kind": "báo ngành chuỗi cung ứng"
+      },
+      "url": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
+      "published": "2026-12-11",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang: Published Dec. 11, 2026",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Theo Bộ Tư pháp Mỹ (thông cáo 1/12), ba công ty con của BMW bị cáo buộc khai thanh giá nóc xe X7 có xuất xứ Mexico trong khi hàng gửi từ Trung Quốc, giai đoạn 2017–2023, để né thuế Section 301; bộ này cũng cáo buộc BMW biết linh kiện chứa nhôm Trung Quốc nhưng không khai để tránh thuế chống bán phá giá và chống trợ cấp. Khoản dàn xếp gần 24 triệu USD; Bộ Tư pháp nói đây chỉ là cáo buộc, chưa xác định trách nhiệm, và BMW đã tự nguyện công bố thông tin. Bài nhắc Mỹ đang siết kiểm tra xuất xứ và 'chuyển tải bất hợp pháp'.",
+      "why_it_matters": "Hàng nhôm, thép, linh kiện đi Mỹ qua nước thứ ba đang bị soi xuất xứ kỹ; nhà cung cấp Việt Nam cần hồ sơ chứng minh xuất xứ đến cấp nguyên liệu (kể cả nhôm), không chỉ C/O cuối cùng.",
+      "tags": [
+        "Section 301",
+        "xuất xứ",
+        "chống bán phá giá",
+        "nhôm",
+        "BMW",
+        "hải quan Mỹ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch trang bài (curl trả 403)",
+      "note": "Thông tin gốc là thông cáo của Bộ Tư pháp Mỹ ngày 1/12/2026 (chưa mở trực tiếp).",
+      "id": "n-20261212-25-bmw-gan-24-trieu-usd-ne-thue-301",
       "accessed": "2026-12-12",
-      "note": "Chỉ một trang tổng hợp nêu; mục không có ngày riêng; chưa mở bài gốc."
+      "idea_ids": [
+        "20261212-05-dieu-khoan-thue-moi-cho-don-xuat-my"
+      ]
+    },
+    {
+      "title": "Giá thép hôm nay 11/12: Quặng sắt trái chiều, ING dự báo dư cung gần gấp đôi năm 2027",
+      "title_vi": "ING dự báo quặng sắt đường biển dư cung khoảng 23 triệu tấn năm 2027, giá bình quân 90 USD/tấn",
+      "source": {
+        "name": "VietnamBiz",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://vietnambiz.vn/gia-thep-hom-nay-1112-quang-sat-trai-chieu-ing-du-bao-du-cung-gan-gap-doi-nam-2027-2026121023554844.htm",
+      "published": "2026-12-11T07:51:06+07:00",
+      "time_known": true,
+      "date_basis": "JSON-LD datePublished của bài (2026-12-11T07:51:06+07:00)",
+      "topic": "chuoi_cung_ung",
+      "region": "CN",
+      "summary_vi": "Phiên 10/12, thép thanh kỳ hạn tháng 1/2027 trên sàn Thượng Hải giảm 5 nhân dân tệ (0,16%) còn 3.057 nhân dân tệ/tấn; quặng sắt trên sàn Đại Liên tăng 0,3% lên 669,5 nhân dân tệ/tấn, trên sàn Singapore giảm 1% còn 89,15 USD/tấn. Báo cáo triển vọng hàng hóa 2027 của ING (9/12) dự báo quặng sắt đường biển dư cung khoảng 23 triệu tấn năm 2027, gần gấp đôi năm nay, và giá bình quân 90 USD/tấn so với khoảng 98 USD/tấn năm 2026. Lý do được nêu là sản lượng thép Trung Quốc giảm, tồn kho cảng cao và nguồn cung mới tiếp tục vào thị trường.",
+      "why_it_matters": "Dự báo quặng dư cung là một tín hiệu cho kịch bản giá thép xây dựng 2027 không tăng mạnh; nên đối chiếu với giá thép trong nước và điều khoản điều chỉnh giá trong hợp đồng trước khi quyết định mua trước khối lượng lớn.",
+      "tags": [
+        "quặng sắt",
+        "thép",
+        "ING",
+        "SHFE",
+        "dự báo 2027"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài (HTTP 200); đọc phần đầu khoảng 2.200 ký tự gồm giá phiên 10/12 và dự báo ING, chưa đọc phần giá thép trong nước cuối bài",
+      "note": "Dự báo là của ING (qua VietnamBiz), chưa mở báo cáo gốc.",
+      "id": "n-20261212-26-ing-du-cung-quang-sat-2027",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "Điều chỉnh phương án điều phối vật liệu xây dựng cho các dự án trọng điểm",
+      "title_vi": "Chính phủ giao Bộ Công Thương điều chỉnh phương án điều phối vật liệu xây dựng giữa các tỉnh trong tháng 12/2026",
+      "source": {
+        "name": "VnEconomy",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://vneconomy.vn/dieu-chinh-phuong-an-dieu-phoi-vat-lieu-xay-dung-cho-cac-du-an-trong-diem.htm",
+      "published": "2026-12-11T15:39:00+07:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang: 15:39, 11/12/2026",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Công văn 12658/VPCP-CN ngày 10/12/2026 truyền đạt chỉ đạo giao Bộ trưởng Bộ Công Thương quyết định điều chỉnh, bổ sung phương án điều phối vật liệu xây dựng thông thường giữa các địa phương trong tháng 12/2026, ưu tiên sân bay Gia Bình, đường nối Gia Bình – Hà Nội và Vành đai 4. Các tỉnh phải gửi nhu cầu theo chủng loại, khối lượng, tiến độ từng năm trước ngày 20/12/2026; khối lượng sẽ xác định theo nhu cầu được chủ đầu tư xác nhận cho từng công trình thay vì tổng nhu cầu địa phương. Ninh Bình được đưa ra khỏi nhiệm vụ cấp đất san lấp, Phú Thọ, Thanh Hóa, Nghệ An là nguồn bổ sung, và Hà Nội được đề nghị đẩy nhanh cấp phép các mỏ cát đã khoanh định.",
+      "why_it_matters": "Nguồn cát, đất san lấp cho Hà Nội và các dự án trọng điểm được phân bổ lại — nhà thầu và chủ đầu tư dự án thương mại quanh Hà Nội nên theo dõi giá cát, đất đắp và chi phí vận chuyển những tháng tới.",
+      "tags": [
+        "vật liệu xây dựng",
+        "cát",
+        "đất san lấp",
+        "Gia Bình",
+        "Vành đai 4",
+        "Hà Nội"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "WebFetch trang bài (curl trả trang trống do JavaScript)",
+      "id": "n-20261212-27-dieu-phoi-vat-lieu-xay-dung-du-an-trong-diem",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "Biệt thự, liền kề Hà Nội giảm giá hàng loạt",
+      "title_vi": "Biệt thự, liền kề Hà Nội rao giảm hàng tỷ đồng, có căn giảm 20–30% so với đỉnh nhưng vẫn khó bán",
+      "source": {
+        "name": "VietTimes",
+        "kind": "báo điện tử"
+      },
+      "url": "https://viettimes.vn/biet-thu-lien-ke-ha-noi-giam-gia-hang-loat-post209479.html",
+      "published": "2026-12-12T07:00:00+07:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang: 12/12/2026 07:00",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Khảo sát của VietTimes ghi nhận nhiều chủ biệt thự, liền kề ở Hà Nội hạ giá rao hàng tỷ đồng, có nơi 20–30% so với đỉnh, ví dụ một căn liền kề 110 m² ở Vân Canh từ 23,5 tỷ xuống 17,9 tỷ đồng mà chưa có người mua. Biệt thự khu Vườn Cam phổ biến 115–200 triệu đồng/m², giảm khoảng 15% so với năm trước; một căn ở Dương Nội rao 31 tỷ đồng, thấp hơn khoảng 23% so với đỉnh. Bài dẫn dữ liệu batdongsan.com.vn quý III/2026: giá rao ở Thanh Hà giảm 16%, Văn Phú 10%, Geleximco 8% so với quý trước.",
+      "why_it_matters": "Đây là giá rao thứ cấp, không phải giá giao dịch; nhưng xu hướng hạ giá ở phân khúc thấp tầng ảnh hưởng tiến độ bán hàng và dòng tiền của chủ đầu tư — đáng theo dõi khi đàm phán tiến độ thanh toán với nhà thầu.",
+      "tags": [
+        "biệt thự",
+        "liền kề",
+        "Hà Nội",
+        "giá rao bán",
+        "thanh khoản"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "WebFetch trang bài; đọc phần đầu (khoảng 1/3 bài) tới đoạn dữ liệu batdongsan.com.vn, chưa đọc phần sau",
+      "note": "Giá là giá rao do phóng viên khảo sát, không phải giá giao dịch.",
+      "id": "n-20261212-28-biet-thu-lien-ke-ha-noi-giam-gia",
+      "accessed": "2026-12-12",
+      "idea_ids": [
+        "20261212-06-giai-ma-gia-chao-ban-can-ho"
+      ]
+    },
+    {
+      "title": "HoREA cảnh báo sức mua bất động sản suy yếu, tồn kho tại TP Hồ Chí Minh hơn 11.600 tỷ đồng",
+      "title_vi": "HoREA: sức mua bất động sản giảm từ quý III/2026; TP.HCM tồn 6.349 sản phẩm ở 15 dự án, trị giá hơn 11.629 tỷ đồng",
+      "source": {
+        "name": "Tạp chí Thương trường",
+        "kind": "tạp chí kinh tế"
+      },
+      "url": "https://thuongtruong.com.vn/news/horea-canh-bao-suc-mua-bat-dong-san-suy-yeu-ton-kho-tai-tp-ho-chi-minh-hon-11600-ty-dong-173110.html",
+      "published": "2026-12-11T16:18:18+07:00",
+      "time_known": true,
+      "date_basis": "Metadata article:published_time của bài (2026-12-11T16:18:18+07:00)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "HoREA nhận định sức mua và tổng cầu bất động sản suy giảm từ quý III/2026; theo Bộ Xây dựng, 9 tháng cả nước có khoảng 331.876 giao dịch thành công, riêng quý III khoảng 92.004 giao dịch, bằng 92% quý II, trong đó căn hộ và nhà riêng lẻ giảm 14%. Tại TP.HCM, đến hết 30/11/2026 có 6.349 sản phẩm tồn kho ở 15 dự án, trị giá hơn 11.629 tỷ đồng, chủ yếu là 5.052 căn thấp tầng và 1.266 căn hộ. Bộ Xây dựng ghi nhận giá căn hộ quý III giảm nhẹ nhưng vẫn cao ở đô thị lớn do chi phí xây dựng và vốn tăng.",
+      "why_it_matters": "Tồn kho thấp tầng lớn ở TP.HCM cùng xu hướng giảm giá biệt thự ở Hà Nội cho thấy áp lực dòng tiền của chủ đầu tư phân khúc này — rủi ro thanh toán chậm cho nhà thầu và nhà cung cấp cần được tính trước.",
+      "tags": [
+        "HoREA",
+        "tồn kho",
+        "TP.HCM",
+        "giao dịch bất động sản",
+        "Bộ Xây dựng"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "curl trang bài (HTTP 200); đọc phần đầu khoảng 2.200 ký tự gồm số liệu giao dịch và tồn kho, chưa đọc phần kiến nghị cuối bài",
+      "note": "Số liệu tồn kho do chủ đầu tư báo cáo, HoREA tổng hợp.",
+      "id": "n-20261212-29-horea-ton-kho-tphcm-11629-ty",
+      "accessed": "2026-12-12",
+      "idea_ids": [
+        "20261212-06-giai-ma-gia-chao-ban-can-ho"
+      ]
+    },
+    {
+      "title": "Công bố Luật Đất đai (sửa đổi): Cấp \"sổ đỏ\" điện tử gắn mã định danh thửa đất",
+      "title_vi": "Công bố Luật Đất đai (sửa đổi): bỏ quy định giá đất cụ thể, bảng giá đất 3 năm/lần từ 1/1/2028, sổ đỏ điện tử gắn mã thửa đất",
+      "source": {
+        "name": "VOV",
+        "kind": "báo điện tử"
+      },
+      "url": "https://vov.vn/chinh-tri/cong-bo-luat-dat-dai-sua-doi-cap-so-do-dien-tu-gan-ma-dinh-danh-thua-dat-post1357742.vov",
+      "published": "2026-12-12T05:51:00+07:00",
+      "time_known": true,
+      "date_basis": "Metadata article:published_time của bài (2026-12-12T05:51:00+07:00)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Chiều 11/12, Văn phòng Chủ tịch nước công bố các luật Quốc hội khóa XVI thông qua tại Kỳ họp thứ 2, trong đó có Luật Đất đai (sửa đổi); luật chỉ quy định khung, chi tiết giao Chính phủ, bộ ngành và địa phương. So với Luật 2024, luật mới không còn quy định giá đất cụ thể và tổ chức tư vấn xác định giá đất; HĐND cấp tỉnh quyết định bảng giá đất và hệ số điều chỉnh 3 năm một lần, áp dụng từ 1/1/2028. Quy hoạch sử dụng đất chỉ còn cấp quốc gia, quốc phòng và an ninh; người thuê đất được chọn trả tiền một lần hoặc hằng năm; tiêu đề bài nêu sổ đỏ điện tử gắn mã định danh thửa đất.",
+      "why_it_matters": "Cách tính tiền sử dụng đất và bảng giá đất thay đổi ảnh hưởng trực tiếp chi phí đầu vào và tiến độ pháp lý dự án; nhóm hợp đồng và phát triển dự án nên đọc văn bản gốc và nghị định hướng dẫn khi có.",
+      "tags": [
+        "Luật Đất đai",
+        "bảng giá đất",
+        "sổ đỏ điện tử",
+        "quy hoạch",
+        "pháp lý dự án"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "curl trang bài (HTTP 200); đọc phần đầu khoảng 2.200 ký tự, chưa đọc phần về thu hồi đất và sổ đỏ điện tử",
+      "note": "Phần 'sổ đỏ điện tử gắn mã định danh' chỉ lấy từ tiêu đề; chưa đọc đoạn chi tiết.",
+      "id": "n-20261212-30-luat-dat-dai-sua-doi-so-do-dien-tu",
+      "accessed": "2026-12-12"
     }
   ],
   "unreachable": [
@@ -620,6 +936,16 @@
       "source": "Tin AI trong xây dựng mới đăng 9–12/12",
       "status": "WebSearch chỉ trả danh sách liên kết không kèm ngày; tìm được ít bài có ngày trong 7 ngày",
       "impact": "Chỉ có 6 tin AI trong xây dựng (mục tiêu ≥ 8): 3 bài đọc đủ trong 7 ngày, 2 bài chỉ đọc tiêu đề và 1 bài cũ hơn 7 ngày (đã gắn nhãn); các bài Construction Dive 18/11 (Suffolk, MasTec) đã đăng ở ngày trước nên bỏ"
+    },
+    {
+      "source": "Reuters (bài GPT-6.3 Astra), nasdaq.com (Anthropic vào Nasdaq-100), barchart.com",
+      "status": "curl trả HTTP 401/403/202 (12/12/2026)",
+      "impact": "Dùng CNBC, The Verge, News21 thay thế; con số 12,7 tỷ USD chỉ từ News21"
+    },
+    {
+      "source": "Bản bổ sung 09:30: bỏ 2 tin Nvidia (n-17, n-18) chỉ đọc qua trang tổng hợp",
+      "status": "Thay bằng tin có bài gốc (GPT-6.3 Astra, sắc lệnh California, CNN) để giữ 5–8 tin AI toàn cầu",
+      "impact": "Diễn biến Nvidia đã được đưa nhiều ngày trước (11/12 và trước đó)"
     }
   ]
 }
