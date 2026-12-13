@@ -1,0 +1,727 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T08:30:00+07:00",
+  "headline": "Alice Agent sửa được tiến độ khi có người duyệt, Archicad 30 thêm trợ lý AI và MCP, Buildots lên cấp danh mục; Mỹ bàn ‘quốc hữu hóa mềm’ AI, GitHub nâng số kho mã bị sao chép lên 4.300, OpenAI lập công ty ở Thượng Hải; căn hộ TP.HCM phân hóa theo phân khúc",
+  "digest": [
+    {
+      "title": "AI xây dựng: agent chuyển từ trả lời sang hành động, nhưng vẫn có người duyệt",
+      "text": "Alice Agent sửa được tiến độ sau khi người lập kế hoạch duyệt; Archicad 30 có trợ lý AI sửa mô hình BIM kèm máy chủ MCP (đều beta hoặc theo hãng); Benetics AI nối dữ liệu công trường với Claude/ChatGPT, thay đổi lưu dạng bản nháp. Đây là mô hình kiểm soát nên đòi hỏi khi mua phần mềm.",
+      "item_ids": [
+        "n-20261214-08-alice-agent-chinh-sua-tien-do-can-nguoi-duyet",
+        "n-20261214-10-archicad-30-tro-ly-ai-mcp-graphisoft",
+        "n-20261214-11-benetics-ai-mo-may-chu-mcp-cho-chatgpt-claude"
+      ]
+    },
+    {
+      "title": "Dữ liệu công trường lên cấp danh mục, rà bản vẽ bằng AI, nhưng ROI cho thầu phụ chưa rõ",
+      "text": "Buildots Enterprise đưa phân tích tiến độ lên toàn danh mục (hơn 100 khách theo hãng); Geom Redline rà bản vẽ PDF cho nhà thầu xây nhà hàng loạt (số liệu theo hãng); ServiceTitan cho biết chỉ 15% nhà thầu thương mại dùng AI chứng minh được ROI rõ ràng (khảo sát của chính hãng).",
+      "item_ids": [
+        "n-20261214-09-buildots-enterprise-tri-tue-cong-truong-cap-danh-muc",
+        "n-20261214-12-geom-redline-ai-ra-soat-ban-ve-cho-nha-thau-xay-nha-hang-loat",
+        "n-20261214-16-servicetitan-max-800-dia-diem-agent-ai-cho-thau-phu"
+      ]
+    },
+    {
+      "title": "Chuỗi cung ứng & vật liệu: cước nội địa Mỹ yếu, thép Trung Quốc đi ngang",
+      "text": "Diesel Mỹ giảm tuần thứ sáu liên tiếp và Uber Freight dự báo cước xe tải còn chịu sức ép đến giữa tháng 1; PPI luyện cán thép Trung Quốc tháng 11 đi ngang, 11 tháng giảm 0,4%. Chưa tìm được số liệu giá thép Việt Nam ngày 13–14/12.",
+      "item_ids": [
+        "n-20261214-17-scmr-first-shift-nhap-khau-ky-luc-dau-diesel-giam",
+        "n-20261214-18-trung-quoc-ppi-nganh-thep-11-2026-di-ngang"
+      ]
+    },
+    {
+      "title": "AI toàn cầu: Mỹ bàn ‘quốc hữu hóa mềm’, an ninh agent và hạ tầng AI châu Á",
+      "text": "Axios: chính phủ và các hãng bàn kín việc phê duyệt liên bang cho mô hình tiên tiến, nhưng thẩm tra an ninh nhà nghiên cứu là điểm nghẽn; GitHub nâng số kho mã bị sao chép lên khoảng 4.300 và GitLab bị phát hiện nhúng chỉ dẫn ẩn cho agent; OpenAI lập công ty chuỗi cung ứng ở Thượng Hải; Sea đầu tư trung tâm dữ liệu AI 40 MW ở Singapore (thông cáo hãng).",
+      "item_ids": [
+        "n-20261214-04-my-ban-quoc-huu-hoa-mem-ai-vuong-thu-tuc-an-ninh",
+        "n-20261214-02-github-xac-nhan-4300-kho-ma-noi-bo-bi-sao-chep",
+        "n-20261214-05-gitlab-giau-chi-dan-cho-agent-ai-tro-toi-tep-do-hang-kiem-soat",
+        "n-20261214-01-openai-lap-cong-ty-dau-tien-o-trung-quoc-dai-luc",
+        "n-20261214-07-sea-ltd-trung-tam-du-lieu-ai-40mw-singapore"
+      ]
+    },
+    {
+      "title": "Việt Nam: căn hộ TP.HCM phân hóa, gói thầu nhà ở xã hội và cao tốc",
+      "text": "Giá chào căn hộ dưới 50 triệu đồng/m² còn tăng nhẹ trong khi phân khúc cao và khu vực xa trung tâm phải chiết khấu; giá trung bình khu trung tâm giảm mạnh chủ yếu do cơ cấu nguồn cung; Báo Đấu thầu điểm gói nhà ở xã hội Tân Thành (Cà Mau) và hệ thống ITS cao tốc Bắc–Nam (Ninh Bình).",
+      "item_ids": [
+        "n-20261214-20-tphcm-can-ho-duoi-50-trieu-m2-van-tang-gia",
+        "n-20261214-21-tphcm-sang-loc-tu-gia-ban-sang-nhu-cau-thuc",
+        "n-20261214-22-bao-dau-thau-diem-tin-goi-thau-9-12-nha-o-xa-hoi-ca-mau-its-cao-toc"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "n-20261214-01-openai-lap-cong-ty-dau-tien-o-trung-quoc-dai-luc",
+      "title": "OpenAI sets up first mainland China subsidiary for supply chain work",
+      "title_vi": "OpenAI lập công ty con đầu tiên ở Trung Quốc đại lục, phạm vi chuỗi cung ứng và phần cứng",
+      "source": {
+        "name": "The Next Web",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://thenextweb.com/news/openai-first-mainland-china-subsidiary",
+      "published": "2026-12-11T12:15:49+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 12:15:49 UTC ngày 11/12/2026",
+      "topic": "ai_toan_cau",
+      "region": "CN",
+      "summary_vi": "Theo Caijing dẫn hồ sơ đăng ký, OpenAI đã lập công ty Aolian (Shanghai) Supply Chain Management tại khu thương mại tự do Thượng Hải từ ngày 12/10, vốn đăng ký 500.000 nhân dân tệ và thuộc sở hữu 100% của OAI International. Người phát ngôn OpenAI nói với Reuters đơn vị này nhằm hỗ trợ hoạt động chuỗi cung ứng. Bài nêu ChatGPT và các mô hình của OpenAI vẫn không dùng được ở Trung Quốc đại lục và hồ sơ không cho thấy đơn vị sẽ cung cấp dịch vụ AI tại đây.",
+      "why_it_matters": "Dấu hiệu OpenAI chuẩn bị chuỗi cung ứng cho phần cứng riêng, đặt trong vùng sản xuất điện tử lớn nhất thế giới — đáng theo dõi với người làm mua sắm khi AI bước sang thiết bị vật lý.",
+      "tags": [
+        "OpenAI",
+        "Trung Quốc",
+        "chuỗi cung ứng",
+        "phần cứng AI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Đối chiếu thêm TechNode (ngày 11/12) cho cùng các chi tiết đăng ký; hướng phần cứng là suy luận của bài từ bối cảnh, không phải tuyên bố của OpenAI.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-02-github-xac-nhan-4300-kho-ma-noi-bo-bi-sao-chep",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "title_vi": "GitHub cập nhật: tin tặc sao chép khoảng 4.300 kho mã nội bộ trong vụ xâm nhập tháng 5",
+      "source": {
+        "name": "BleepingComputer",
+        "kind": "báo an ninh mạng"
+      },
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/amp/",
+      "published": "2026-12-11",
+      "time_known": false,
+      "date_basis": "Dòng đăng của bài: 11/12/2026 05:58 AM (không ghi múi giờ)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Trong bản cập nhật hôm thứ Năm, GitHub cho biết kẻ tấn công đã sao chép khoảng 4.300 kho mã nội bộ trong sự cố tháng 5/2026, tăng so với con số khoảng 3.800 công bố ngày 20/5. Điểm vào ban đầu là token OAuth của GitHub CLI bị đánh cắp từ laptop nhân viên qua tiện ích VS Code Nx Console độc hại, gắn với vụ tấn công chuỗi cung ứng npm TanStack. Tin tặc còn chạy GitHub Actions trái phép ở 11 kho nội bộ để lấy bí mật; GitHub nói dữ liệu của khách hàng không bị ảnh hưởng.",
+      "why_it_matters": "Tiện ích môi trường lập trình là mắt xích yếu: đội kỹ thuật dùng trợ lý AI/IDE cần danh mục extension được duyệt và token quyền tối thiểu.",
+      "tags": [
+        "GitHub",
+        "an ninh mạng",
+        "chuỗi cung ứng phần mềm",
+        "VS Code"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Tiêu đề nguyên văn lấy từ H1 trang bài. Sự cố gốc công bố ngày 20/5/2026; tin mới là số liệu được nâng lên.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-03-tom-brown-anthropic-tang-co-phieu-cho-20-trieu-tre-em",
+      "title": "His dad grew up with 'little money for savings.' Now Anthropic cofounder Tom Brown is giving stock to nearly 20 million kids",
+      "title_vi": "Đồng sáng lập Anthropic Tom Brown tặng mỗi trẻ em sinh 2022–2026 một cổ phiếu qua ‘Trump account’",
+      "source": {
+        "name": "Fortune",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/",
+      "published": "2026-12-11T12:25:00-05:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng của bài: 12:25 PM giờ miền Đông Mỹ, 11/12/2026",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Tom Brown, đồng sáng lập kiêm giám đốc điện toán của Anthropic, cùng vợ sẽ tặng mỗi trẻ em Mỹ sinh từ 2022 đến 2026 một cổ phiếu lấy từ phần sở hữu cá nhân, đưa vào tài khoản Trump account, tổng cộng gần 20 triệu em. Bài cho biết đợt IPO tháng 11 của Anthropic thu 93,5 tỷ USD và nhắc các cam kết tương tự của gia đình Dell, Gwynne Shotwell, Ray Dalio và một số người khác. Trang Trump accounts ghi nhận hơn 100 công ty đã cam kết đóng góp.",
+      "why_it_matters": "Cho thấy lượng tài sản mới sinh ra từ làn sóng IPO AI đang được chính trị hóa và đưa vào chính sách phúc lợi — một tín hiệu về quan hệ giữa các hãng AI và Washington.",
+      "tags": [
+        "Anthropic",
+        "IPO",
+        "Trump accounts",
+        "chính sách"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Tin về hành động từ thiện/chính trị, không phải sản phẩm AI; đưa vào vì liên quan Anthropic sau IPO.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-04-my-ban-quoc-huu-hoa-mem-ai-vuong-thu-tuc-an-ninh",
+      "title": "Exclusive: AI's \"soft nationalization\" hits clearance snag",
+      "title_vi": "Mỹ bàn ‘quốc hữu hóa mềm’ AI nhưng vướng thủ tục thẩm tra an ninh cho nhà nghiên cứu",
+      "source": {
+        "name": "Axios",
+        "kind": "báo chính trị – công nghệ"
+      },
+      "url": "https://axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+      "published": "2026-12-11T10:42:35+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 10:42:35 UTC ngày 11/12/2026",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo các nguồn trong ngành và chính phủ, nhiều nhà nghiên cứu AI hàng đầu của Mỹ có thể khó đạt mức thẩm tra an ninh cao nhất vì lý lịch hoặc lối sống, trong khi chính phủ và các hãng đang bàn kín về một dạng quốc hữu hóa ‘mềm’. Các phương án gồm đưa nhân sự an ninh quốc gia vào công ty, yêu cầu liên bang chấp thuận trước khi triển khai mô hình tiên tiến, cùng hỗ trợ tài chính như bảo lãnh vay, ưu đãi thuế hoặc nắm cổ phần. Bài nói thẩm tra có thể mất nhiều tháng đến nhiều năm và nhiều nhà nghiên cứu sinh ra ở nước ngoài không đủ điều kiện.",
+      "why_it_matters": "Nếu mô hình tiên tiến chịu phê duyệt liên bang, tốc độ ra mắt và nguồn cung dịch vụ AI cho doanh nghiệp ngoài Mỹ có thể bị ảnh hưởng; cần đưa rủi ro phụ thuộc nhà cung cấp vào kế hoạch mua sắm công nghệ.",
+      "tags": [
+        "chính sách AI",
+        "Mỹ",
+        "an ninh quốc gia",
+        "Axios"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Tin độc quyền dựa trên nguồn ẩn danh; các phương án mới ở mức thảo luận, chưa phải quyết định.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-05-gitlab-giau-chi-dan-cho-agent-ai-tro-toi-tep-do-hang-kiem-soat",
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "title_vi": "GitLab bị phát hiện nhúng chỉ dẫn ẩn cho agent AI trong trang work item, trỏ tới tệp do hãng kiểm soát",
+      "source": {
+        "name": "The Hacker News",
+        "kind": "báo an ninh mạng"
+      },
+      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "published": "2026-12-11",
+      "time_known": false,
+      "date_basis": "Dòng đăng của bài: Dec 11, 2026 (không ghi giờ)",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Một nhà nghiên cứu tên Mubelotix công bố rằng các trang work item của GitLab (bản 19.2.9 Community Edition được thử) chứa khối văn bản ẩn dành cho agent lập trình AI, trong đó mục glab được ghi là ‘required tooling’. GitLab đã gộp một thay đổi đổi cách diễn đạt sang ‘Available tools’ nhưng chưa có bản phát hành nào chứa nó. Trong thử nghiệm sau đó, agent làm theo chỉ dẫn được đặt ở 5/5 lần chạy, và 0/5 khi chỉ nằm trong tệp được liên kết hoặc không có.",
+      "why_it_matters": "Nội dung ẩn trong trang web mà agent đọc là kênh prompt injection thực tế; doanh nghiệp dùng agent lập trình cần kiểm soát nguồn ngữ cảnh mà agent được phép tin.",
+      "tags": [
+        "GitLab",
+        "prompt injection",
+        "agent AI",
+        "an ninh"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Phát hiện của một nhà nghiên cứu cá nhân; GitLab nói khối này nhằm cung cấp ngữ cảnh cho agent. Bài ghi ngày công bố của nhà nghiên cứu là hôm trước.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-06-thinking-machines-mo-inkling-2-mini-base-apache",
+      "title": "Thinking Machines Opens Inkling 2 Mini Base for Custom AI Persona Training",
+      "title_vi": "Thinking Machines mở trọng số Inkling 2 Mini Base (Apache 2.0) cho nhóm muốn huấn luyện lại",
+      "source": {
+        "name": "AlphaSignal",
+        "kind": "bản tin AI (tổng hợp)"
+      },
+      "url": "https://alphasignal.ai/news/thinking-machines-opens-inkling-2-mini-base-for-custom-ai-persona-training",
+      "published": "2026-12-11T22:12:08+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 22:12:08 UTC ngày 11/12/2026",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Thinking Machines phát hành Inkling 2 Mini Base, checkpoint tiền huấn luyện phía sau mô hình chat Inkling 2 Mini, chưa có nhân cách trợ lý nên hoạt động giống công cụ tự hoàn thành văn bản. Mô hình theo giấy phép Apache 2.0, trọng số trên Hugging Face, có thể tinh chỉnh qua Tinker. Kiến trúc là MoE dạng vòng lặp với 26,4 tỷ tham số tổng, 3,4 tỷ tham số kích hoạt mỗi token.",
+      "why_it_matters": "Mô hình mở cỡ nhỏ dưới Apache 2.0 mở đường cho doanh nghiệp tự tinh chỉnh chạy nội bộ, giảm phụ thuộc API đóng — cần so sánh chi phí và rủi ro vận hành trước khi dùng.",
+      "tags": [
+        "Thinking Machines",
+        "mô hình mở",
+        "Apache 2.0",
+        "MoE"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Nguồn thứ cấp: trang chính thức thinkingmachines.ai không mở được qua công cụ đọc (xem unreachable). Chưa có benchmark độc lập trong bài.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-07-sea-ltd-trung-tam-du-lieu-ai-40mw-singapore",
+      "title": "Sea granted approval to develop 40MW AI data center in Singapore",
+      "title_vi": "Sea Limited được duyệt xây trung tâm dữ liệu AI 40 MW trên đảo Jurong, Singapore, vốn hơn 1,2 tỷ SGD",
+      "source": {
+        "name": "Cơ quan Phát triển Kinh tế Singapore (EDB)",
+        "kind": "cơ quan nhà nước"
+      },
+      "url": "https://www.edb.gov.sg/en/news-and-insights/sea-granted-approval-to-develop-40mw-ai-data-center-in-singapore",
+      "published": "2026-12-11",
+      "time_known": false,
+      "date_basis": "Dòng đăng của trang EDB: 11/12/2026 (không ghi giờ)",
+      "topic": "ai_toan_cau",
+      "region": "SEA",
+      "summary_vi": "Sea Limited sẽ đầu tư hơn 1,2 tỷ đô la Singapore trong 10 năm cho trung tâm dữ liệu AI công suất IT 40 MW tại Công viên Trung tâm Dữ liệu đảo Jurong. Dự kiến khởi công đầu 2027 và vận hành năm 2029, dùng thiết kế làm mát bằng chất lỏng, tạo hơn 90 việc làm mới. Công viên rộng 20 ha được thiết kế cho tối đa 700 MW.",
+      "why_it_matters": "Hạ tầng tính toán AI đang mọc ở Đông Nam Á kéo theo nhu cầu thi công, vật tư điện – làm mát và nhân lực kỹ thuật cao trong khu vực — liên quan đến giá và nguồn cung thầu phụ MEP.",
+      "tags": [
+        "trung tâm dữ liệu",
+        "Singapore",
+        "hạ tầng AI",
+        "làm mát chất lỏng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "note": "Thông cáo do Sea công bố qua EDB (số liệu là của Sea). TNGlobal cùng ngày (10:36 UTC) đăng cùng nội dung và bổ sung rằng đây là trung tâm dữ liệu đầu tiên Sea tự thiết kế và phát triển.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-08-alice-agent-chinh-sua-tien-do-can-nguoi-duyet",
+      "title": "Alice Agent moves from analysing schedules to editing them",
+      "title_vi": "Alice Agent chuyển từ phân tích sang chỉnh sửa tiến độ, chỉ áp dụng sau khi người lập kế hoạch duyệt",
+      "source": {
+        "name": "AEC Magazine",
+        "kind": "báo chuyên ngành AEC"
+      },
+      "url": "https://aecmag.com/project-management/alice-agent-moves-from-analysing-schedules-to-editing-them/",
+      "published": "2026-12-09T08:12:00+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 08:12 UTC ngày 9/12/2026",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Alice Technologies nâng cấp Alice Agent trong nền tảng lập tiến độ để agent có thể soạn và áp dụng hàng loạt thay đổi, không chỉ trả lời câu hỏi. Người dùng mô tả mục tiêu bằng ngôn ngữ thường, agent trả về kế hoạch rà soát liệt kê từng hành động, tác vụ đích và lý do, và không có gì thay đổi cho đến khi người lập kế hoạch duyệt. Thử nghiệm trên tiến độ hơn 5.000 hoạt động cho thấy có thể tạo WBS, gán tài nguyên và cập nhật logic từ một lời nhắc; tính năng có sẵn cho khách hàng Alice Optimize không tính thêm phí, bài không nêu số liệu tiết kiệm thời gian.",
+      "why_it_matters": "Mô hình ‘agent soạn – người duyệt’ là kiểu kiểm soát hợp lý để đưa AI vào tiến độ và kế hoạch cấp vật tư; điểm cần hỏi nhà cung cấp là nhật ký thay đổi và khả năng hoàn tác.",
+      "tags": [
+        "Alice Technologies",
+        "tiến độ",
+        "agent AI",
+        "WBS"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Mô tả tính năng theo hãng; chưa có đánh giá độc lập hay số liệu hiệu quả.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-09-buildots-enterprise-tri-tue-cong-truong-cap-danh-muc",
+      "title": "Buildots takes construction intelligence enterprise-wide",
+      "title_vi": "Buildots ra mắt bản Enterprise: AI phân tích tiến độ công trường mở rộng lên cấp danh mục dự án",
+      "source": {
+        "name": "AEC Magazine",
+        "kind": "báo chuyên ngành AEC"
+      },
+      "url": "https://aecmag.com/construction/buildots-takes-construction-intelligence-enterprise-wide/",
+      "published": "2026-12-08T08:42:00+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 08:42 UTC ngày 8/12/2026",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Buildots ra mắt Buildots Enterprise, đưa nền tảng thông tin công trường từ từng dự án lên toàn danh mục, và trợ lý AI tạo sinh Dot nay có thể truy vấn dữ liệu xuyên danh mục. Bài nói hơn 100 nhà thầu và chủ đầu tư lớn đã dùng công nghệ này, sau vòng gọi vốn 130 triệu USD hồi tháng 9/2026 nâng tổng vốn lên 297 triệu USD. Đại diện Digital Realty được dẫn lời rằng mọi dự án giờ được đo theo cùng một chuẩn.",
+      "why_it_matters": "Dữ liệu tiến độ chuẩn hóa giữa nhiều dự án giúp chủ đầu tư so sánh nhà thầu và dự báo chậm trễ cấp vật tư; giá trị thật phụ thuộc chất lượng ảnh 360° thu thập.",
+      "tags": [
+        "Buildots",
+        "tiến độ",
+        "portfolio",
+        "AI tạo sinh"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "note": "Nội dung theo thông tin hãng cung cấp; số lượng khách hàng và vốn do hãng nêu.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-10-archicad-30-tro-ly-ai-mcp-graphisoft",
+      "title": "Graphisoft and the next chapter of BIM",
+      "title_vi": "Archicad 30: trợ lý AI sửa mô hình BIM có duyệt, máy chủ MCP bản beta và gói Archicad Max giá 5.700 USD/ghế/năm",
+      "source": {
+        "name": "AEC Magazine",
+        "kind": "báo chuyên ngành AEC"
+      },
+      "url": "https://aecmag.com/bim/graphisoft-and-the-next-chapter-of-bim/",
+      "published": "2026-12-08T08:44:56+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 08:44:56 UTC ngày 8/12/2026",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Archicad 30 có trợ lý AI (beta) thay đổi mô hình đang mở qua API của Archicad và hiển thị thay đổi đề xuất để người dùng duyệt, cùng máy chủ MCP gốc (beta) cho phép dùng gói AI sẵn có hoặc mô hình chạy nội bộ qua Ollama. Bậc cao cấp Archicad Max giá 5.700 USD mỗi ghế mỗi năm, kèm 250 tín dụng AI mỗi tháng, so với 50 ở các bậc khác. Bài nói Graphisoft vẫn đang tìm hiểu chi phí vận hành các tính năng AI, và doanh thu mảng xây dựng của Nemetschek quý III tăng 56,6% lên 190,8 triệu euro.",
+      "why_it_matters": "Giá theo ghế cộng tín dụng AI cho thấy chi phí AI trong phần mềm thiết kế sẽ thành khoản mục riêng khi đàm phán license; MCP mở khả năng nối BIM với trợ lý do chính doanh nghiệp chọn.",
+      "tags": [
+        "Archicad",
+        "Graphisoft",
+        "BIM",
+        "MCP",
+        "Nemetschek"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Các tính năng AI và máy chủ MCP đang ở bản beta; Open Collaboration Platform chưa có ngày phát hành rộng rãi.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-11-benetics-ai-mo-may-chu-mcp-cho-chatgpt-claude",
+      "title": "Benetics AI Connects Jobsite Tasks, Plans and Photos to ChatGPT and Claude",
+      "title_vi": "Benetics AI mở máy chủ MCP nối dữ liệu công trường (đầu việc, bản vẽ, ảnh) với ChatGPT và Claude",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "báo điện tử chuyên về AI xây dựng"
+      },
+      "url": "https://www.constructionindustry.ai/product/benetics-ai-mcp-server-jobsite-data-chatgpt-claude/",
+      "published": "2026-12-10",
+      "time_known": false,
+      "date_basis": "Dòng đăng/metadata bài: 10/12/2026 (không ghi giờ)",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Benetics AI công bố ngày 9/12 máy chủ MCP không tính thêm phí, cho phép trợ lý như Claude và ChatGPT truy cập đầu việc, bản vẽ và ảnh công trường trong sản phẩm. Hãng nói hơn 5.000 đội thi công ở Bắc Mỹ và châu Âu dùng; gói Pro 25 USD mỗi người dùng mỗi tháng, tính theo năm. Thay đổi do trợ lý tạo ra được lưu dạng bản nháp chỉ người dùng thấy cho đến khi họ đăng, và kết nối chạy trên ứng dụng Claude di động nhưng chưa trên ChatGPT di động.",
+      "why_it_matters": "Cho thấy xu hướng đưa dữ liệu công trường vào trợ lý do doanh nghiệp tự chọn; cần rà phân quyền và nhật ký truy cập trước khi cho trợ lý đọc tài liệu hợp đồng, giá.",
+      "tags": [
+        "Benetics AI",
+        "MCP",
+        "Claude",
+        "ChatGPT",
+        "dữ liệu công trường"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Số liệu về người dùng và tính năng do hãng nêu (bài dựa trên thông cáo của hãng ngày 9/12).",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-12-geom-redline-ai-ra-soat-ban-ve-cho-nha-thau-xay-nha-hang-loat",
+      "title": "Geom Launches AI Plan Review for Homebuilders, Working From the PDF Set They Already Have",
+      "title_vi": "Geom ra mắt Redline: AI rà soát bộ bản vẽ PDF sẵn có của nhà thầu xây nhà hàng loạt, hơn 50 kiểm tra kiến trúc mặc định",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "báo điện tử chuyên về AI xây dựng"
+      },
+      "url": "https://www.constructionindustry.ai/product/geom-redline-ai-plan-review-production-homebuilders/",
+      "published": "2026-12-11",
+      "time_known": false,
+      "date_basis": "Dòng đăng/metadata bài: 11/12/2026 (không ghi giờ)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Geom công bố ngày 3/12 công cụ Redline rà soát bản vẽ bằng AI, làm việc trực tiếp trên bộ PDF mà nhà thầu đã có, không phải đổi phần mềm vẽ. Redline có hơn 50 kiểm tra kiến trúc nền tảng và cho phép nhà thầu thêm tiêu chuẩn riêng; True Homes (Bắc Carolina) được nêu là đơn vị dùng, và một nhà thầu đã rút bảng kiểm QC 130 mục xuống khoảng 15–20 mục quan trọng nhất. Theo Geom, lỗi bắt được ở khâu xin phép có thể làm chậm một đến hai tuần, còn lỗi phát hiện ngoài hiện trường có thể tốn hàng chục nghìn USD.",
+      "why_it_matters": "Rà bản vẽ trước khi ra công trường là điểm can thiệp rẻ nhất cho nhà phát triển nhiều dự án lặp lại; cần hỏi hãng về tỷ lệ báo sai và cách thêm tiêu chuẩn nội bộ.",
+      "tags": [
+        "Geom",
+        "rà soát bản vẽ",
+        "QC",
+        "nhà thầu xây nhà"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Sự kiện (công bố 3/12) đã được đăng ngày 5/12 qua thông cáo PR Newswire; đây là bài phân tích mới ngày 11/12 với URL khác. Các con số là do Geom và khách hàng nêu.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-13-trimble-liebherr-autos-may-xuc-the-he-8-khoi-pho-tu-thang-12",
+      "title": "Trimble Brings Its 'Autos' Excavator Mode to Liebherr Generation 8 Machines",
+      "title_vi": "Trimble đưa chế độ bán tự động ‘Autos’ lên máy xúc Liebherr thế hệ 8 cỡ 22–45 tấn, phân phối dần từ tháng 12",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "báo điện tử chuyên về AI xây dựng"
+      },
+      "url": "https://www.constructionindustry.ai/product/trimble-liebherr-earthworks-autos-excavators/",
+      "published": "2026-12-09",
+      "time_known": false,
+      "date_basis": "Dòng đăng/metadata bài: 9/12/2026 (không ghi giờ)",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Chức năng ‘autos’ của Trimble Earthworks nay có cho máy xúc bánh xích Liebherr thế hệ 8 nặng 22–45 tấn: người vận hành điều khiển tay gàu, hệ thống tự điều khiển cần và gầu để giữ cao độ. Trimble nói nghiên cứu của chính hãng cho thấy cải thiện tới 50% về tốc độ và độ chính xác, bài lưu ý đây là số liệu do hãng nêu, không phải thử nghiệm độc lập. Sản phẩm phân phối dần từ tháng 12 qua đại lý SITECH; thông cáo không nêu giá và không có phương án lắp bổ sung cho máy cũ.",
+      "why_it_matters": "Bán tự động hóa san lấp giúp giảm phụ thuộc tay nghề vận hành, nhưng chỉ dành cho máy mới thế hệ 8 nên ảnh hưởng đến cách thuê hoặc mua thiết bị của nhà thầu san nền.",
+      "tags": [
+        "Trimble",
+        "Liebherr",
+        "san lấp",
+        "máy xúc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "note": "Sự kiện (Trimble công bố 3/12) đã được đăng ngày 7/12 qua highways.today; đây là bài mới ngày 9/12 với URL khác. Số liệu hiệu quả là của Trimble.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-14-reonic-goi-40-trieu-euro-ai-cho-nha-lap-dat-nang-luong",
+      "title": "Reonic Raises €40M to Put AI Agents to Work for Solar and Heat-Pump Installers",
+      "title_vi": "Reonic (Đức) gọi 40 triệu euro Series B để đưa agent AI vào phần mềm cho nhà lắp đặt điện mặt trời và bơm nhiệt",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "báo điện tử chuyên về AI xây dựng"
+      },
+      "url": "https://www.constructionindustry.ai/funding/reonic-40m-series-b-lazard-elaia-ai-installers/",
+      "published": "2026-12-08",
+      "time_known": false,
+      "date_basis": "Dòng đăng/metadata bài: 8/12/2026 (metadata 00:00Z)",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Reonic, hãng phần mềm Đức cho doanh nghiệp lắp đặt năng lượng tái tạo, huy động 40 triệu euro Series B do Lazard Elaia Capital dẫn đầu, nâng tổng vốn lên 57 triệu euro. Hãng nói hơn 4.500 doanh nghiệp lắp đặt dùng nền tảng, 70% người dùng dùng AI và hơn 20% công ty chạy agent tự động; bài lưu ý đây là số liệu do hãng nêu. Khoản tiền dùng để phát triển AI và mở rộng sang Anh và quốc tế, bài không công bố định giá.",
+      "why_it_matters": "Vốn đang chảy vào AI cho các nghề thi công chuyên biệt (điện, M&E), nơi quy trình báo giá – đặt hàng lặp lại nhiều; phần cứng điện mặt trời liên quan trực tiếp đến mua sắm thiết bị.",
+      "tags": [
+        "gọi vốn",
+        "contech",
+        "năng lượng tái tạo",
+        "agent AI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Phạm vi là phần mềm cho nhà lắp đặt điện mặt trời/bơm nhiệt, gần với xây dựng hơn là xây dựng công trình dân dụng. Số liệu người dùng và mức độ dùng AI là của hãng.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-15-zenrobotics-deme-robot-ai-nhan-dien-amiang-phe-thai-pha-do",
+      "title": "ZenRobotics and DEME Have Put an AI Sorting Robot on Suspected Asbestos in Demolition Waste",
+      "title_vi": "ZenRobotics và DEME đưa robot phân loại dùng AI vào dây chuyền xử lý phế thải phá dỡ để tìm vật liệu nghi chứa amiăng",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "báo điện tử chuyên về AI xây dựng"
+      },
+      "url": "https://www.constructionindustry.ai/product/zenrobotics-deme-ai-robot-asbestos-demolition-waste-sorting/",
+      "published": "2026-12-07",
+      "time_known": false,
+      "date_basis": "Dòng đăng của bài: 7/12/2026 (không ghi giờ)",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Robot Heavy Picker của ZenRobotics, kết hợp bộ phân loại AI, đang chạy trên dây chuyền xử lý của nhà thầu Bỉ DEME để nhận diện và gắp vật liệu nghi chứa amiăng trong phế thải phá dỡ. Hai bên báo cáo độ nhận diện trên 96% với nhóm kích thước 60–200 mm khi thử nghiệm, và đang mở rộng sang nhóm 20–60 mm. Robot có thể xử lý mảnh tới 40 kg, nhằm giảm việc công nhân phải xử lý thủ công vật liệu nguy hại.",
+      "why_it_matters": "AI thị giác trong xử lý phế thải xây dựng giúp giảm rủi ro an toàn và mở thêm kênh tái chế vật liệu; con số độ chính xác mới là kết quả thử nghiệm do hai hãng nêu.",
+      "tags": [
+        "robot",
+        "phá dỡ",
+        "amiăng",
+        "tái chế vật liệu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Số liệu độ chính xác do ZenRobotics và DEME công bố; bài tổng hợp từ trang hãng và một bài trên Recycling Product News.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-16-servicetitan-max-800-dia-diem-agent-ai-cho-thau-phu",
+      "title": "ServiceTitan Expects Nearly 800 Locations on Its AI Agent Tier by January. For Commercial, Max Is Still a Pilot.",
+      "title_vi": "ServiceTitan kỳ vọng gần 800 địa điểm dùng gói agent AI ‘Max’ trước tháng 1; mảng thương mại vẫn ở mức thử nghiệm",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "báo điện tử chuyên về AI xây dựng"
+      },
+      "url": "https://www.constructionindustry.ai/analysis/servicetitan-max-500-locations-800-target-commercial-pilot/",
+      "published": "2026-12-11",
+      "time_known": false,
+      "date_basis": "Dòng đăng/metadata bài: 11/12/2026 (metadata 00:00Z)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Bài phân tích cho biết khoảng 500 địa điểm đã đăng ký gói Max của ServiceTitan tại ngày 31/10 và hãng kỳ vọng gần 800 trước cuối năm tài chính 31/1, cao hơn mục tiêu hơn 700 hồi tháng 9. Max gồm hơn 30 agent; mảng thương mại và lợp mái vẫn là thí điểm giới hạn. Khảo sát của chính ServiceTitan cho thấy chỉ 15% nhà thầu thương mại dùng AI chứng minh được tác động tích cực đáng kể với ROI rõ ràng.",
+      "why_it_matters": "Dữ liệu cho thấy việc đưa agent vào nhà thầu chuyên ngành đang chậm hơn kỳ vọng ở phân khúc thương mại — cần yêu cầu bằng chứng ROI từ nhà cung cấp trước khi mở rộng.",
+      "tags": [
+        "ServiceTitan",
+        "agent AI",
+        "thầu phụ",
+        "ROI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Phân tích của Construction Industry AI dựa trên cuộc gọi kết quả kinh doanh và khảo sát của hãng (cỡ mẫu khảo sát không được nêu trong bài); là phần mềm cho thầu phụ M&E/dịch vụ hiện trường.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-17-scmr-first-shift-nhap-khau-ky-luc-dau-diesel-giam",
+      "title": "First Shift: Record imports and freight constraints",
+      "title_vi": "First Shift (SCMR): nhập khẩu công nghệ kỷ lục, dầu diesel Mỹ giảm tuần thứ sáu liên tiếp, giá vận tải đường bộ chịu sức ép",
+      "source": {
+        "name": "Supply Chain Management Review",
+        "kind": "tạp chí chuỗi cung ứng"
+      },
+      "url": "https://www.scmr.com/article/first-shift-record-imports-and-freight-constraints",
+      "published": "2026-12-09",
+      "time_known": false,
+      "date_basis": "Dòng đăng của bài: December 9, 2026 (SCMR Staff; không ghi giờ)",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Bản tin điểm lại các số liệu: nhập khẩu tháng 10 của Mỹ tăng 5,8% lên mức kỷ lục 451,6 tỷ USD và thâm hụt hàng hóa – dịch vụ tăng 15% lên 120,3 tỷ USD. Giá diesel trung bình quốc gia giảm 18,8 cent xuống 5,286 USD/gallon trong tuần 7/12, tuần giảm thứ sáu liên tiếp nhưng vẫn cao hơn cùng kỳ năm trước 1,621 USD. Uber Freight dự báo giá vận tải xe tải (spot) tháng 12 còn bị ép đến giữa tháng 1, tỷ lệ chấp nhận của nhà vận tải ưu tiên giảm còn 80% trong tháng 11.",
+      "why_it_matters": "Cước nội địa Mỹ yếu và diesel hạ nhiệt cho thấy áp lực chi phí logistics đang dịu ở một số tuyến, nhưng tin tổng hợp này không nói về vật tư xây dựng nên chỉ dùng làm bối cảnh tham khảo.",
+      "tags": [
+        "logistics",
+        "diesel",
+        "cước vận tải",
+        "thương mại Mỹ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Bản tin tổng hợp từ nhiều nguồn (Census/BEA, EIA, Supply Chain 24/7…); con số lấy lại theo bản tin, chưa đối chiếu nguồn gốc.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-18-trung-quoc-ppi-nganh-thep-11-2026-di-ngang",
+      "title": "China's steel industry PPI down 0.4 percent in January-November 2026",
+      "title_vi": "Trung Quốc: PPI ngành luyện cán thép tháng 11/2026 đi ngang so với cùng kỳ, 11 tháng giảm 0,4%",
+      "source": {
+        "name": "SteelOrbis",
+        "kind": "trang tin thị trường thép"
+      },
+      "url": "https://www.steelorbis.com/steel-news/latest-news/chinas-steel-industry-ppi-down-04-percent-in-january-november-2026-1496511.htm",
+      "published": "2026-12-09T09:35:25+03:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng của bài: 09:35:25 GMT+3 ngày 9/12/2026 (dateline Thượng Hải)",
+      "topic": "chuoi_cung_ung",
+      "region": "CN",
+      "summary_vi": "Theo số liệu của Cục Thống kê Quốc gia Trung Quốc được bài dẫn, chỉ số giá sản xuất (PPI) ngành luyện và cán kim loại đen tháng 11/2026 đi ngang so với cùng kỳ, giảm từ mức tăng 0,4% của tháng 10, và giảm 0,8% so với tháng trước. Tính 11 tháng đầu năm, PPI ngành này giảm 0,4% so với cùng kỳ, không đổi so với 10 tháng. Trong khi đó PPI chung tháng 11 tăng 5,3% so với cùng kỳ và giảm 0,3% so với tháng trước.",
+      "why_it_matters": "Giá xuất xưởng thép Trung Quốc đi ngang là tín hiệu giá thép khu vực ít bị đẩy lên từ phía nguồn cung; nên đối chiếu với giá thép xây dựng trong nước trước khi chốt giá thầu thép.",
+      "tags": [
+        "thép",
+        "Trung Quốc",
+        "PPI",
+        "giá vật liệu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "bảng giá tổng hợp",
+      "note": "Bản tin ngắn trích số liệu thống kê chính thức; chưa có số liệu giá thép Việt Nam của ngày 13–14/12 (xem unreachable).",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-19-midjourney-v9-xem-truoc-truc-tiep-nang-4k-che-do-suy-luan",
+      "title": "Midjourney V9 Ships 4K Upscaling, Live Previews, and Thinking Mode",
+      "title_vi": "Midjourney V9: xem trước trực tiếp, nâng cấp 2x hướng tới 4K, chế độ ‘thinking’ cho lời nhắc phức tạp",
+      "source": {
+        "name": "AlphaSignal",
+        "kind": "bản tin AI (tổng hợp)"
+      },
+      "url": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode",
+      "published": "2026-12-09T20:19:52+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 20:19:52 UTC ngày 9/12/2026",
+      "topic": "cong_nghe",
+      "region": "Global",
+      "summary_vi": "Midjourney phát hành V9 với xem trước hình ảnh hình thành khi gõ lời nhắc, bộ nâng cấp 2x quảng bá cho đầu ra tới 4K, mô hình chỉnh sửa được dựng lại có công cụ trộn, cải thiện chữ trong ảnh và chế độ thinking. Bài nói Midjourney xác nhận phát hành, còn chi phí là ước tính từ tin trước ra mắt: V9 chuẩn có thể đắt hơn khoảng 20%, chế độ thinking khoảng gấp đôi cho mỗi ảnh. V9 dùng được qua web và Discord cho người đăng ký, chưa có trọng số mở hay API.",
+      "why_it_matters": "Công cụ dựng ảnh phối cảnh nhanh có thể hữu ích cho phương án ý tưởng, nhưng chưa có API và chi phí chưa rõ nên chưa phù hợp đưa vào quy trình chính thức của doanh nghiệp.",
+      "tags": [
+        "Midjourney",
+        "tạo ảnh",
+        "V9",
+        "phối cảnh"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "note": "Nguồn thứ cấp (bản tin tổng hợp); chưa có benchmark độc lập và chưa đọc thông báo chính thức của Midjourney. Phát hành ngày 9/12 nên đặt ở cong_nghe thay vì ai_toan_cau (ngoài cửa sổ ~48h).",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-20-tphcm-can-ho-duoi-50-trieu-m2-van-tang-gia",
+      "title": "Căn hộ dưới 50 triệu đồng/m2 giữ đà tăng ở nhiều dự án tại TPHCM",
+      "title_vi": "TP.HCM: căn hộ dưới 50 triệu đồng/m² tiếp tục tăng giá chào bán, phân khúc 50–190 triệu chịu sức ép giảm",
+      "source": {
+        "name": "Tiền Phong",
+        "kind": "báo điện tử"
+      },
+      "url": "https://tienphong.vn/can-ho-duoi-50-trieu-dongm2-giu-da-tang-o-nhieu-du-an-tai-tphcm-post1902066.tpo",
+      "published": "2026-12-11T09:19:00+07:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng và metadata bài: 09:19 ngày 11/12/2026 (UTC+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Theo Cushman & Wakefield, quý III/2026 TP.HCM có 2.373 căn hộ mở bán mới, tăng 87% so với quý trước, trong đó phân khúc cao cấp chiếm 54% và hạng sang 30%, khu trung tâm không có dự án mới. Số liệu DKRA cho tháng 11 ghi giá sơ cấp trung bình khoảng 69,8 triệu đồng/m², với 119 dự án bán khoảng 11.984 căn. Khảo sát 907 dự án của Batdongsan cho thấy 65,8% giảm giá chào và 32,2% tăng; hơn 42% dự án dưới 50 triệu đồng/m² tăng giá, chủ yếu 3–7%, trong khi khoảng 80% dự án ở khu Đông cũ và Dĩ An giảm 15–20%.",
+      "why_it_matters": "Thị trường phân hóa rõ: phân khúc vừa túi tiền còn hấp thụ, phân khúc cao và xa trung tâm phải chiết khấu — cần cân nhắc khi lập giả định giá bán và tiến độ mở bán trong dự toán đầu tư.",
+      "tags": [
+        "TP.HCM",
+        "căn hộ",
+        "giá bán",
+        "Cushman & Wakefield",
+        "DKRA"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "note": "Tổng hợp số liệu của nhiều đơn vị (Cushman & Wakefield, CBRE, DKRA, Batdongsan); phương pháp và cỡ mẫu từng nguồn không đầy đủ trong bài, riêng Batdongsan nêu 907 dự án.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-21-tphcm-sang-loc-tu-gia-ban-sang-nhu-cau-thuc",
+      "title": "Doanh nghiệp không thể chỉ dựa vào giá để cạnh tranh",
+      "title_vi": "Nhà ở TP.HCM sàng lọc: giá chào căn hộ trung tâm giảm sâu chủ yếu do cơ cấu nguồn cung, dự báo 6–12 tháng đi ngang hoặc giảm nhẹ",
+      "source": {
+        "name": "Thương hiệu & Công luận",
+        "kind": "báo điện tử"
+      },
+      "url": "https://thuonghieucongluan.com.vn/thi-truong-nha-o-tp-hcm-cuoc-sang-loc-chuyen-tu-gia-ban-sang-nhu-cau-thuc-a344731.html",
+      "published": "2026-12-09T06:05:00+07:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng và metadata bài: 06:05 ngày 9/12/2026 (UTC+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Theo số liệu Cushman & Wakefield được bài dẫn, quý III/2026 giá chào căn hộ khu trung tâm TP.HCM (địa giới cũ) trung bình khoảng 102 triệu đồng/m², giảm 39% so với quý trước và 26% so với cùng kỳ; nhà liền thổ khoảng 163 triệu đồng/m², giảm 49% so với cùng kỳ. Bài giải thích mức giảm chủ yếu phản ánh cơ cấu nguồn cung, vì không có dự án giá cao mở bán ở trung tâm và nguồn cung nhà liền thổ mở rộng ra vùng ven giá thấp hơn, chứ không phải chủ đầu tư giảm giá đồng loạt. Dự báo 6–12 tháng tới giá sơ cấp đi ngang hoặc giảm 1–3%, thứ cấp giảm 3–8%; lãi vay thả nổi 12–15% và lợi suất cho thuê chỉ 2–4% (theo Avison Young).",
+      "why_it_matters": "Mặt bằng giá trung bình bị méo bởi cơ cấu sản phẩm; khi so sánh giá đất hay giá bán dự án cần tách theo vị trí và phân khúc để tránh kết luận sai về xu hướng.",
+      "tags": [
+        "TP.HCM",
+        "bất động sản",
+        "giá chào bán",
+        "lãi vay"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "note": "Bài hiển thị ngày xem 14/12/2026 trên trang nhưng ngày đăng lấy theo metadata (9/12). Số liệu thuộc các hãng tư vấn, bài không nêu phương pháp.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "n-20261214-22-bao-dau-thau-diem-tin-goi-thau-9-12-nha-o-xa-hoi-ca-mau-its-cao-toc",
+      "title": "Điểm tin kế hoạch lựa chọn nhà thầu một số gói thầu lớn ngày 9/12/2026",
+      "title_vi": "Điểm tin gói thầu ngày 9/12: nhà ở xã hội Tân Thành (Cà Mau), hệ thống ITS mở rộng cao tốc Bắc–Nam (Ninh Bình)",
+      "source": {
+        "name": "Báo Đấu thầu",
+        "kind": "báo chuyên ngành đấu thầu"
+      },
+      "url": "https://baodauthau.vn/diem-tin-ke-hoach-lua-chon-nha-thau-mot-so-goi-thau-lon-ngay-9122026-post215295.html",
+      "published": "2026-12-11T09:36:00+07:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng của bài: 09:36 ngày 11/12/2026 (UTC+7), bản tin tổng hợp kế hoạch lựa chọn nhà thầu đăng ngày 9/12",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Bản tin liệt kê các gói thầu đáng chú ý, trong đó lớn nhất là gói số 29 hai tòa nhà thuộc dự án nhà ở xã hội Tân Thành do Quỹ Đầu tư phát triển tỉnh Cà Mau làm bên mời thầu, giá gói trên 367 tỷ đồng trong tổng mức đầu tư dự án trên 498 tỷ đồng. Gói số 15 hệ thống ITS, thu phí điện tử và giám sát giao thông của dự án mở rộng cao tốc Bắc–Nam do Sở Xây dựng Ninh Bình mời thầu, giá gói trên 110 tỷ đồng. Các gói còn lại là công trình trường học, đường giao thông, nghĩa trang và hạ tầng kỹ thuật quy mô khoảng 25–32 tỷ đồng, dự kiến lựa chọn nhà thầu trong quý IV/2026 hoặc quý I/2027.",
+      "why_it_matters": "Dòng gói thầu hạ tầng và nhà ở xã hội ở các tỉnh cho thấy nhu cầu vật tư và nhà thầu địa phương sắp tới; bản tin công khai là nguồn quét cơ hội thầu nhanh.",
+      "tags": [
+        "đấu thầu",
+        "nhà ở xã hội",
+        "cao tốc",
+        "Cà Mau",
+        "Ninh Bình"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "note": "Bản tin báo chí tổng hợp từ hệ thống đấu thầu quốc gia; giá gói thầu được bài ghi là ‘trên’ mức nêu. Bài đăng ngày 11/12 nhưng tiêu đề gắn ngày bản tin 9/12.",
+      "how_read": "WebFetch trang bài (bản lưu của trình đọc, trả lời theo câu hỏi) ngày 14/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "thinkingmachines.ai (trang chính thức Inkling 2 Mini Base)",
+      "status": "Công cụ đọc trang báo lỗi quyền truy cập (PROVENANCE_REQUIRED) ngày 14/12/2026",
+      "impact": "Dùng AlphaSignal làm nguồn thứ cấp cho tin Thinking Machines; không đối chiếu được với trang gốc của hãng"
+    },
+    {
+      "source": "Politico (Nvidia/Microsoft vận động chống quy định mô hình trọng số mở), TechCrunch (kỹ sư Google từ chức), Axios Pro (ZaiNar), Google Blog (Gemini 4 cho tác tử lập trình)",
+      "status": "Công cụ đọc trang báo lỗi quyền truy cập (PROVENANCE_REQUIRED)",
+      "impact": "Không đưa vào; không tóm tắt từ trí nhớ hay từ bản tin tổng hợp"
+    },
+    {
+      "source": "techmeme.com (trang ngày 12 và 13/12), aiweekly.co (phiên bản 13/12), constructiondive.com/topic/technology, forconstructionpros.com, constructionowners.com/news, supplychainbrain.com",
+      "status": "Công cụ đọc trang báo lỗi quyền truy cập hoặc không trả lời kịp (PROVENANCE_REQUIRED)",
+      "impact": "Phải dùng trang chuyên mục khác hoặc bản tổng hợp (AEC Magazine, Construction Industry AI, Construction Dive trang chuyên mục ?page=1); có thể bỏ sót tin ngày 12–13/12"
+    },
+    {
+      "source": "moc.gov.vn (Bộ Xây dựng: bài về AI giám sát công trình, khóa đào tạo AI)",
+      "status": "ROBOTS_UNREACHABLE — không đọc được robots.txt của site",
+      "impact": "Không đưa vào; thiếu tin chính sách AI ngành xây dựng Việt Nam trong ngày"
+    },
+    {
+      "source": "Giá thép/vật liệu Việt Nam ngày 13–14/12/2026 (VnExpress, doanhnghiephoinhap, VietnamBiz, Thương hiệu & Công luận)",
+      "status": "Tìm kiếm chỉ trả về bài của ngày 7–12/12 (đã đăng ở các ngày trước) hoặc bài ngày 12–16/12 của năm khác (2023/2025)",
+      "impact": "Không có tin giá thép trong nước mới trong file hôm nay; mục chuỗi cung ứng dựa vào SCMR và SteelOrbis"
+    },
+    {
+      "source": "Tìm kiếm tin AI xây dựng Việt Nam trong 7 ngày (VnExpress, Báo Xây dựng, VIR, VnEconomy)",
+      "status": "Kết quả tìm kiếm chủ yếu là bài cũ (2025 – giữa 2026), ví dụ VIR và VietnamPlus về môi giới BĐS số hóa đăng 31/12/2025",
+      "impact": "Không có tin ai_xd riêng về Việt Nam hôm nay; tin AI xây dựng chủ yếu từ Mỹ/Châu Âu/Trung Quốc"
+    },
+    {
+      "source": "Tin cũ hơn 7 ngày bị loại: Daewoo E&C và Trung tâm xác thực chip AI Gwangju (4/12), Mysteel (3/12, paywall một phần), Flexport Section 301 (3/12, đã đăng ngày trước), Autodesk Forma (16/9), PlanRadar (20/8), Mott MacDonald (17/11), Attentive.ai (12/11)",
+      "status": "Ngày đăng lấy từ trang bài, quá ngưỡng ~7 ngày hoặc đã đăng",
+      "impact": "Không đưa vào"
+    },
+    {
+      "source": "DPR robot (Construction Dive, 9/12) và cuộc thi agent AI của China State Construction International (Tân Hoa Xã, 8/12)",
+      "status": "Đã mở và đọc đầy đủ nhưng URL đã đăng ở các ngày 11/12 và 12/12",
+      "impact": "Không đưa lại (khử trùng URL)"
+    },
+    {
+      "source": "Tin Black Forest Labs/mimic, Google kính thông minh, OpenAI GPT-6.3 Astra, Huawei Ascend, Nscale…",
+      "status": "Đã đăng ở các ngày 10–13/12",
+      "impact": "Không đưa lại để tránh trùng sự kiện"
+    },
+    {
+      "source": "Kiểm tra liên kết bằng script (--check-links)",
+      "status": "Proxy của môi trường chặn nhiều tên miền tin tức (HTTP 403) nên kết quả kiểm tra liên kết của script không đáng tin",
+      "impact": "Mọi URL trong file đều đã được mở bằng công cụ đọc trang trong phiên này; lỗi 403 từ script (nếu có) là do proxy"
+    }
+  ]
+}
