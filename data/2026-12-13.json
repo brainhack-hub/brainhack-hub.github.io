@@ -1,0 +1,2545 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T08:40:00+07:00",
+  "headline": "AI vào dự toán, chọn thầu phụ và an toàn công trường (Hàn Quốc gọi 2027 là ‘năm đầu AI xây dựng’, Skanska, Savvy Build, Cubit); kinh tế cảm xúc với thú bông; Trung Quốc siết sạc dự phòng mùa bay cuối năm; kẻ tấn công săn khóa API AI; thêm 8 ý tưởng: bệnh viện thú bông, sạc dự phòng đúng luật, nhắc điểm thưởng sắp hết hạn, cơm cháu đặt cho ông bà, bóc khối lượng 48 giờ cho thầu phụ, sổ điểm thầu phụ, ảnh công trường ra biên bản an toàn, hội đồng chấm món mới",
+  "summary": "Hôm nay trọng tâm là AI làm việc lặp lại của phòng dự toán, mua sắm và an toàn: Hàn Quốc dự kiến hơn 650 tỷ won đến 2030 cho AI/robot xây dựng và Daejeon phát app chụp ảnh ra biên bản an toàn; Mỹ có Skanska Metriks (dữ liệu hơn 7.400 thầu phụ), Anh có Savvy Build giao dự toán trong 2 ngày, Úc có Cubit thêm AI lập job; Tế Nam (Trung Quốc) yêu cầu BIM cho công trình công trên 30.000 m². Phía tiêu dùng: thú bông lên bảng Yahoo Nhật, Trung Quốc nói Gen Z đóng góp khoảng 40% tiêu dùng; CAAC lấy ý kiến dự thảo sạc dự phòng (hạng 3 Baidu). Bảng từ khóa Google Trends (VN, KR, JP, US), Baidu và Yahoo Nhật đọc lúc 07:10 sáng 13/12 (giờ VN). Mọi cách áp dụng cho Việt Nam là giả thuyết; nhiều số liệu là do doanh nghiệp tự nêu.",
+  "trends": [
+    {
+      "id": "20261213-t1-kinh-te-cam-xuc-thu-bong",
+      "title": "Kinh tế cảm xúc: thú bông lên bảng tìm kiếm Nhật, Trung Quốc nói giới trẻ đóng góp khoảng 40% tiêu dùng",
+      "summary": "Sáng 13/12 hai chủ đề về thú bông (cảnh báo vui ‘nhà có từ 5 con trở lên’, và khỉ Punch gắn bó với thú bông đười ươi qua đời) cùng lọt top 10 bảng tổng hợp Yahoo! JAPAN. Ở Trung Quốc, Bilibili nói kinh tế giới trẻ đạt 4,3 nghìn tỷ tệ năm 2024; Tmall nói nhóm tiêu dùng cảm xúc vượt 100 tỷ tệ dịp 11/11. Các số liệu Trung Quốc do nền tảng tự nêu.",
+      "why_it_matters": "Đồ vật mang cảm xúc (thú bông, đồ chơi) tạo nhu cầu dịch vụ đi kèm như giữ gìn, sửa chữa, trưng bày — phù hợp mô hình vốn nhỏ ở Việt Nam, nhưng đối thủ giặt/sửa gấu bông đã có.",
+      "tags": [
+        "thú bông",
+        "kinh tế cảm xúc",
+        "Gen Z",
+        "Nhật Bản",
+        "Trung Quốc"
+      ],
+      "regions": [
+        "JP",
+        "CN",
+        "US"
+      ],
+      "key_facts": [
+        {
+          "text": "Yahoo! JAPAN リアルタイム検索 (まとめ) lúc 07:10 ngày 13/12 (giờ VN): hạng 3 ‘ぬいぐるみ5体以上は要注意’ (ABEMA), hạng 10 tin khỉ Punch qua đời ở vườn thú Ichikawa (ABC News đưa tin).",
+          "source_ids": [
+            "yh-plush",
+            "yh-punch"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Cùng một bảng của Yahoo; không tính là hai nguồn độc lập."
+        },
+        {
+          "text": "Bilibili (qua China Daily, 11/12): kinh tế giới trẻ Trung Quốc 4,3 nghìn tỷ tệ năm 2024, chiếm 68% lĩnh vực ‘tiêu dùng mới’; Gen Z khoảng 260 triệu người, đóng góp khoảng 40% tiêu dùng.",
+          "source_ids": [
+            "cd"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Tmall (qua cifnews, 27/11): dịp 11/11/2026 nhóm tiêu dùng cảm xúc (đồ chơi, thú cưng, hương thơm) vượt 100 tỷ tệ.",
+          "source_ids": [
+            "cif"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "yh-plush",
+          "name": "Yahoo! JAPAN リアルタイム検索 (まとめ)",
+          "title": "ABEMAが「ぬいぐるみ5体以上は要注意」警告、ネットで賛否と笑いが拡散",
+          "url": "https://search.yahoo.co.jp/realtime/search/matome/post/002-1d81fa4967021d1fdc71f20f",
+          "published": "2026-12-13",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200, lúc 07:10 ngày 13/12 giờ VN)",
+          "note": "Trang tóm tắt do AI của Yahoo tạo từ bài đăng X của ABEMA; hạng 3 bảng まとめ lúc 07:10 13/12 giờ VN."
+        },
+        {
+          "id": "yh-punch",
+          "name": "Yahoo! JAPAN リアルタイム検索 (まとめ)",
+          "title": "パンチ死亡、世界が嘆く―市川市動物園での訃報がSNSで報じられる",
+          "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-a756b1fe82bcaf024bd9b8de",
+          "published": "2026-12-13",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200, lúc 07:10 ngày 13/12 giờ VN)",
+          "note": "Tóm tắt do AI của Yahoo tạo từ bài đăng X của ABC News; hạng 10 bảng まとめ."
+        },
+        {
+          "id": "cd",
+          "name": "China Daily",
+          "title": "Gen Z main drivers of new consumption",
+          "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b4e7be4b03ebf851a18b2.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Số liệu do Phó tổng biên tập Bilibili Wang Xin nêu tại một diễn đàn; China Daily tường thuật."
+        },
+        {
+          "id": "cif",
+          "name": "cifnews (đăng lại 天下网商)",
+          "title": "2026双11情绪消费破千亿 年轻人消费趋势与商家策略",
+          "url": "https://www.cifnews.com/news/e0bc2c777822",
+          "published": "2026-11-27",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Bài phỏng vấn lãnh đạo ngành của Tmall; số liệu do nền tảng nêu. Cũ hơn 7 ngày, dùng làm nền."
+        }
+      ]
+    },
+    {
+      "id": "20261213-t2-sac-du-phong-mua-bay-cuoi-nam",
+      "title": "Mùa bay cuối năm: Trung Quốc siết dự thảo quy định sạc dự phòng, ‘đường bay đi tuyết’ hút khách; Việt Nam đã áp quy định từ 1/7/2026",
+      "summary": "Ngày 11/12 Cục Hàng không dân dụng Trung Quốc lấy ý kiến dự thảo quy định sạc dự phòng (chỉ xách tay, tối đa 2 cái, ≤100 Wh không cần duyệt, bắt buộc dấu CCC với sạc mua trong nước, không dùng trên máy bay; góp ý đến 24/12). Chủ đề đứng hạng 3 Baidu sáng 13/12, cạnh ‘đường bay đi tuyết’ hạng 4. Việt Nam áp quy định tương tự (Chỉ thị 3557/CT-CHK) từ 1/7/2026.",
+      "why_it_matters": "Mùa Tết 2027 nhiều người lần đầu bay sau quy định mới — có chỗ cho công cụ kiểm tra và phụ kiện tuân thủ đơn giản, miễn là nội dung bám văn bản gốc.",
+      "tags": [
+        "sạc dự phòng",
+        "hàng không",
+        "quy định",
+        "du lịch",
+        "Tết"
+      ],
+      "regions": [
+        "CN",
+        "VN",
+        "SEA"
+      ],
+      "key_facts": [
+        {
+          "text": "Dự thảo CAAC 11/12/2026: chỉ xách tay; cấm sạc không ghi Wh; ≤100 Wh không cần duyệt; 100–160 Wh cần hãng duyệt; >160 Wh cấm; tối đa 2 sạc; sạc mua trong nước diện 3C phải có dấu CCC; không dùng trên máy bay; góp ý đến 24/12.",
+          "source_ids": [
+            "caac",
+            "nbd"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Chi tiết đọc từ 每日经济新闻; trang CAAC xác nhận việc lấy ý kiến và hạn góp ý."
+        },
+        {
+          "text": "Baidu 热搜 lúc 07:10 ngày 13/12 (giờ VN): ‘坐飞机带充电宝要求再升级’ hạng 3, ‘追雪航线火了’ hạng 4.",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Việt Nam từ 1/7/2026 (Chỉ thị 3557/CT-CHK): tối đa 2 sạc, xách tay, ≤100 Wh; 100–160 Wh cần hãng chấp thuận; không dùng sạc trên tàu bay.",
+          "source_ids": [
+            "caav"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "caac",
+          "name": "Cục Hàng không dân dụng Trung Quốc (caac.gov.cn)",
+          "title": "关于征求《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》意见的函",
+          "url": "https://www.caac.gov.cn/HDJL/YJZJ/202612/t20261211_232202.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Trang thông báo lấy ý kiến; nội dung chi tiết ở file PDF đính kèm (chưa mở PDF)."
+        },
+        {
+          "id": "nbd",
+          "name": "每日经济新闻 (nbd.com.cn)",
+          "title": "《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》公开征求意见",
+          "url": "https://www.nbd.com.cn/articles/2026-12-11/4675895.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Liệt kê 6 điểm chính của dự thảo."
+        },
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 – 实时榜",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-13",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200, đọc khối s-data, lúc 07:10 ngày 13/12 giờ VN)",
+          "note": "Bảng xếp hạng đo trực tiếp của Baidu; mô tả mỗi mục do Baidu tóm tắt."
+        },
+        {
+          "id": "caav",
+          "name": "Cục Hàng không Việt Nam (caa.gov.vn)",
+          "title": "Từ ngày 01/7/2026, sạc dự phòng phải được vận chuyển trong hành lý xách tay.",
+          "url": "https://caa.gov.vn/hoat-dong-nganh/tu-ngay-01-7-2026-sac-du-phong-phai-duoc-van-chuyen-trong-hanh-ly-xach-tay-20260624135011119.htm",
+          "published": "2026-06-24",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Chỉ thị 3557/CT-CHK; trang không có meta ngày, ngày lấy từ dòng đăng/kết quả tìm kiếm (24/06/2026). Cũ hơn 7 ngày, là quy định đang hiệu lực."
+        }
+      ]
+    },
+    {
+      "id": "20261213-t3-ai-xay-dung-du-toan-an-toan",
+      "title": "AI xây dựng đi vào dự toán, chọn thầu phụ và an toàn: Hàn Quốc gọi 2027 là ‘năm đầu AI xây dựng’; Skanska, Savvy Build, Cubit ra công cụ mới",
+      "summary": "Hàn Quốc dự kiến hơn 650 tỷ won đến 2030 cho AI và robot xây dựng; Daejeon phát miễn phí app ‘trợ lý an toàn AI’ chụp ảnh ra biên bản. Ở Mỹ, Skanska ra bộ Metriks dùng dữ liệu hơn 7.400 thầu phụ; ở Anh, Savvy Build bán ‘dự toán ảo’ giao Excel trong 2 ngày; ở Úc, Cubit thêm AI tự lập job. Trung Quốc (Tế Nam) yêu cầu nộp BIM cho công trình công trên 30.000 m² và khuyến khích AI thẩm tra bản vẽ. Phần lớn lợi ích do hãng tự nêu.",
+      "why_it_matters": "Ba việc lặp lại của phòng dự toán, mua sắm và an toàn (bóc khối lượng, chọn thầu phụ, biên bản kiểm tra) là chỗ AI được thương mại hóa trước — nhóm đấu thầu nên thử trên dữ liệu của mình và đo sai số.",
+      "tags": [
+        "AI xây dựng",
+        "dự toán",
+        "thầu phụ",
+        "an toàn lao động",
+        "BIM"
+      ],
+      "regions": [
+        "KR",
+        "US",
+        "EU",
+        "CN"
+      ],
+      "key_facts": [
+        {
+          "text": "Hàn Quốc (8/12): 56,5 tỷ won ngân sách mới năm 2027, tổng hơn 650 tỷ won đến 2030 cho AI và robot xây dựng.",
+          "source_ids": [
+            "molit"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Skanska Metriks (10/12): dữ liệu hiệu suất của hơn 7.400 thầu phụ, hơn 350 dự án đã hoàn thành.",
+          "source_ids": [
+            "enr"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Savvy Build (Anh, 10/12): AI bóc khối lượng, QS kiểm, giao Excel trong hai ngày; Cubit (Úc, 10/12): AI tìm 99% phòng trong thử nghiệm của hãng.",
+          "source_ids": [
+            "savvy",
+            "cubit"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Hai doanh nghiệp, hai nguồn khác nhau, cùng xu hướng AI dự toán; mỗi con số chỉ có một nguồn."
+        },
+        {
+          "text": "Tế Nam (Trung Quốc): công trình công vốn nhà nước mới trên 30.000 m² (giáo dục, y tế, văn hóa, thể thao) phải nộp BIM ở các bước thẩm tra; khuyến khích AI thẩm tra bản vẽ thi công.",
+          "source_ids": [
+            "jinan"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Daejeon: app ‘trợ lý an toàn AI’ chụp ảnh → nguy cơ → biên bản, ký điện tử; phát miễn phí cho công trường nhỏ.",
+          "source_ids": [
+            "dj"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "molit",
+          "name": "ArchiFi (아키파이)",
+          "title": "국토부 \"2027년은 건설 AI 원년\"…2030년까지 6,500억 원 투입",
+          "url": "https://archifi.kr/article/ai-tech-20261211-3719",
+          "published": "2026-12-12",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Tường thuật phát biểu của Thứ trưởng thứ nhất Bộ Đất đai, Hạ tầng và Giao thông Hàn Quốc tại diễn đàn ngày 8/12."
+        },
+        {
+          "id": "enr",
+          "name": "ENR (Engineering News-Record)",
+          "title": "Skanska's Project Data Fuels Metriks AI Benchmarking Tool",
+          "url": "https://www.enr.com/articles/64522-skanskas-project-data-fuels-metriks-ai-benchmarking-tool",
+          "published": "2026-12-10",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Bài ENR; số thầu phụ và dự án do Skanska nêu."
+        },
+        {
+          "id": "savvy",
+          "name": "Construction Management (CIOB)",
+          "title": "Savvy Build launches virtual estimator for subbies",
+          "url": "https://constructionmanagement.co.uk/savvy-build-launches-virtual-estimator-for-subbies/",
+          "published": "2026-12-10",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Bài của biên tập viên CM; quy trình và số giờ GPU do Savvy Build cung cấp."
+        },
+        {
+          "id": "cubit",
+          "name": "Buildsoft (blog hãng)",
+          "title": "Cubit Estimating 2026 December Release",
+          "url": "https://buildsoft.com.au/blog/cubit-estimating-2026-december-release/",
+          "published": "2026-12-10",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Thông cáo/blog của hãng; con số 99% là kết quả thử nghiệm do hãng nêu."
+        },
+        {
+          "id": "dj",
+          "name": "NewDaily (뉴데일리)",
+          "title": "대전도시공사 'AI 안전비서 앱' 무상 보급…한국행정학회 공공기관 혁신성과 우수상",
+          "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/11/2026121150268.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Tin báo địa phương về giải thưởng; chức năng app theo mô tả của Công ty Đô thị Daejeon."
+        },
+        {
+          "id": "jinan",
+          "name": "央广网 (CNR)",
+          "title": "济南推动人工智能和建筑信息模型技术应用促进数字设计高质量发展",
+          "url": "https://www.cnr.cn/sd/zt/jnzfgb2/gdxw/20261207/t20261207_527895996.shtml",
+          "published": "2026-12-07",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (WebFetch; curl từ máy chủ ngoài Trung Quốc không kết nối được)",
+          "note": "Nguồn gốc: Văn phòng Chính quyền TP Tế Nam."
+        }
+      ]
+    },
+    {
+      "id": "20261213-t4-san-khoa-api-ai",
+      "title": "Kẻ tấn công săn khóa API AI: PostHog mất 329 khóa nhà cung cấp AI; bang Maryland ban bố tình trạng khẩn cấp vì tấn công mạng dùng AI",
+      "summary": "PostHog công bố (11/12) kẻ tấn công nối nhiều lỗi để vào hệ thống nội bộ từ 6–8/12, lấy 329 khóa API AI mà khách dán vào trace, chat, truy vấn SQL; hãng cho rằng mục tiêu là chạy mô hình bằng tài khoản của người khác. Cùng ngày, Thống đốc Maryland ban bố tình trạng khẩn cấp vì làn sóng sự cố mạng do AI, hệ thống bảo hiểm thất nghiệp BEACON phải tạm ngừng.",
+      "why_it_matters": "Doanh nghiệp nhỏ và shop dùng AI qua n8n, Zapier, bảng tính dễ để lộ khóa API; chi phí bị dùng trộm và rò rỉ dữ liệu là rủi ro thật khi đưa AI vào vận hành.",
+      "tags": [
+        "an ninh mạng",
+        "khóa API",
+        "AI",
+        "PostHog",
+        "Maryland"
+      ],
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "key_facts": [
+        {
+          "text": "PostHog (11/12/2026): kẻ tấn công vào từ 6/12 đến 8/12, lấy 329 khóa API của nhà cung cấp AI bên thứ ba và xem tên, email của 321 khách hàng; dưới 0,5% tổ chức dùng PostHog bị ảnh hưởng; không có bằng chứng tải dữ liệu analytics.",
+          "source_ids": [
+            "posthog"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Maryland (11/12/2026): Thống đốc Wes Moore ban bố tình trạng khẩn cấp vì các sự cố an ninh mạng do AI; hệ thống BEACON tạm ngừng; Vệ binh Quốc gia Maryland hỗ trợ.",
+          "source_ids": [
+            "md"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "posthog",
+          "name": "PostHog (blog hãng)",
+          "title": "PostHog got attacked. Here's what we're doing about it",
+          "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+          "published": "2026-12-11",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Công bố sự cố của chính hãng."
+        },
+        {
+          "id": "md",
+          "name": "Văn phòng Thống đốc Maryland",
+          "title": "Governor Moore Declares State of Emergency to Protect Marylanders Against Recent AI-Driven Cyber Incidents",
+          "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+          "published": "2026-12-11",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Thông cáo chính thức của văn phòng Thống đốc."
+        }
+      ]
+    },
+    {
+      "id": "20261213-t5-chuyen-nho-cuoi-nam-trung-quoc",
+      "title": "Chuyện nhỏ cuối năm thành tìm kiếm nóng: bữa ăn của người già, điểm thưởng ‘sắp mất’ ở Trung Quốc; chương trình chấm món ‘đậu/rớt’ ở Nhật",
+      "summary": "Sáng 13/12 Baidu có ‘nhà ăn cho người già 35 tệ hai người ở Hàng Châu sắp đóng cửa’ (hạng 8) và ‘điểm thành viên đường sắt không bị xóa ngày 31/12’ (hạng 12 — đài CNR bác tin đồn). Ở Nhật, món nikusoba của 丸源ラーメン ‘đậu đồng loạt’ trong chương trình ジョブチューン đứng hạng 6 Yahoo. Đây là tín hiệu đơn lẻ, mỗi vùng một nguồn bảng xếp hạng.",
+      "why_it_matters": "Các nỗi lo nhỏ (ăn uống của ông bà, điểm thưởng hết hạn) và định dạng giải trí đơn giản (chấm đậu/rớt) dễ chuyển thành dịch vụ vốn nhỏ ở Việt Nam, nhưng tín hiệu yếu — cần thử nhanh.",
+      "tags": [
+        "người cao tuổi",
+        "điểm thưởng",
+        "ẩm thực",
+        "Trung Quốc",
+        "Nhật Bản"
+      ],
+      "regions": [
+        "CN",
+        "JP"
+      ],
+      "key_facts": [
+        {
+          "text": "Baidu 热搜 lúc 07:10 ngày 13/12 (giờ VN): hạng 8 ‘杭州两人一顿35元的老年食堂将停业’; hạng 12 ‘铁路畅行积分不会12月31日统一清零’.",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "都市快报 (12/12): cụ bà 83 tuổi kể hai vợ chồng ăn trưa 35 tệ, không phải nấu và rửa; nhà hàng sắp đóng vì tiền thuê.",
+          "source_ids": [
+            "dskb"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích; lệch với mô tả của Baidu về tiền thuê và ngày đóng cửa."
+        },
+        {
+          "text": "CNR (12/12): điểm ‘铁路畅行’ có hạn 12 tháng tính từ ngày cộng, không xóa đồng loạt ngày 31/12.",
+          "source_ids": [
+            "cnr-rail"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích."
+        },
+        {
+          "text": "Yahoo! JAPAN lúc 07:10 ngày 13/12 (giờ VN): hạng 6 ‘丸源ラーメン’ — ジョブチューン chấm nikusoba ‘đậu đồng loạt’, 289 bài đăng.",
+          "source_ids": [
+            "yh-ramen"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 – 实时榜",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-13",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200, đọc khối s-data, lúc 07:10 ngày 13/12 giờ VN)",
+          "note": "Bảng xếp hạng đo trực tiếp của Baidu; mô tả mỗi mục do Baidu tóm tắt."
+        },
+        {
+          "id": "dskb",
+          "name": "都市快报橙柿互动 (qua 163.com)",
+          "title": "“两人一顿饭35元，实惠又不用烧洗”，楼下的老年食堂明年停业",
+          "url": "https://www.163.com/dy/article/LDTIQHUC051492LM.html",
+          "published": "2026-12-12",
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm. Bài ghi tiền thuê 45 vạn tệ/năm (lời kể của cụ bà, nghe từ chủ quán) và đóng cửa 1/1; mô tả của Baidu ghi 40 vạn và ngày 15/1/2027 — hai nguồn lệch nhau nên không dùng hai con số này."
+        },
+        {
+          "id": "cnr-rail",
+          "name": "央广网 (CNR, Đài TW Trung Quốc)",
+          "title": "辟谣：铁路畅行积分不会12月31日统一清零",
+          "url": "https://news.cnr.cn/native/gd/20261212/t20261212_527901434.shtml",
+          "published": "2026-12-12",
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm (cùng bài đăng ở CCTV, Chinanews); chưa mở trang gốc từ máy chủ ngoài Trung Quốc."
+        },
+        {
+          "id": "yh-ramen",
+          "name": "Yahoo! JAPAN リアルタイム検索 (まとめ)",
+          "title": "「丸源ラーメン」テレビ特集で満場一致合格、ファンが「頑張れ！」と熱狂",
+          "url": "https://search.yahoo.co.jp/realtime/search/matome/a692f9aaa17a4647a4f43746999e6595-1797076500",
+          "published": "2026-12-12",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200, lúc 07:10 ngày 13/12 giờ VN)",
+          "note": "Tóm tắt do AI của Yahoo tạo từ 289 bài đăng; hạng 6 bảng まとめ."
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "id": "20261213-02-sac-du-phong-bay-dung-luat",
+      "date": "2026-12-13",
+      "title": "“Sạc này có bay được không?” — web 1 ô tính Wh của sạc dự phòng + tem dán thông số cho người về quê, đi chơi Tết bằng máy bay",
+      "pitch": "Người dùng nhập dung lượng mAh và điện áp in trên sạc (hoặc chụp ảnh nhãn), web tính ra Wh và đối chiếu quy định đang áp dụng ở Việt Nam (tối đa 2 sạc, xách tay, ≤100 Wh không cần hỏi hãng). Kèm bộ tem dán ghi rõ Wh, nắp che cực và túi riêng bán theo bộ, cùng video ngắn ‘soi sạc trước khi bay Tết’.",
+      "type": "startup",
+      "category": [
+        "ecom",
+        "content",
+        "product"
+      ],
+      "tags": [
+        "sạc dự phòng",
+        "máy bay",
+        "Tết",
+        "quy định",
+        "tem dán"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Trung Quốc lấy ý kiến dự thảo quy định sạc dự phòng (11/12; hạn góp ý 24/12) và chủ đề này đứng hạng 3 Baidu sáng 13/12; Việt Nam áp dụng Chỉ thị 3557/CT-CHK từ 1/7/2026 (tối đa 2 sạc, xách tay, ≤100 Wh; 100–160 Wh cần hãng chấp thuận; không dùng trên tàu bay). Chưa có: số người bị giữ sạc ở sân bay Việt Nam, mức sẵn lòng mua tem/bộ phụ kiện. Bán chính sạc dự phòng cần giấy tờ chất lượng — bản đầu chỉ bán tem/túi và nội dung; mọi điều kiện pháp lý khi bán pin là ‘cần xác minh’.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/20261213-02-sac-du-phong-bay-dung-luat.webp",
+      "image_alt": "Một sạc dự phòng màu cam có tem dán nhỏ, đặt cạnh hình máy bay và vali xách tay trên nền xanh ngọc",
+      "regions": [
+        "CN",
+        "VN",
+        "SEA"
+      ],
+      "signal_text": "Trung Quốc: Cục Hàng không dân dụng (CAAC) công bố ngày 11/12/2026 dự thảo quy định mang sạc dự phòng lên máy bay, lấy ý kiến đến 24/12: chỉ xách tay; cấm sạc không ghi Wh; ≤100 Wh không cần hãng duyệt, 100–160 Wh cần duyệt, >160 Wh cấm; tối đa 2 sạc; sạc mua trong nước thuộc diện 3C phải có dấu CCC; không dùng trên máy bay (caac.gov.cn, 每日经济新闻). Sáng 13/12 chủ đề ‘坐飞机带充电宝要求再升级’ đứng hạng 3 Baidu 热搜; hạng 4 là ‘追雪航线火了’ (đường bay đi tuyết hút khách mùa thấp điểm). Việt Nam: từ 1/7/2026 mỗi khách không quá 2 sạc, xách tay, ≤100 Wh; 100–160 Wh cần hãng chấp thuận trước; không dùng sạc để sạc thiết bị trên tàu bay (Cục Hàng không Việt Nam).",
+      "vn_youth_fit": "Người trẻ đi du lịch ngắn, nhiều chuyến, theo sự kiện (du-lich) và mua sắm trên Shopee, TikTok Shop (san-tmdt); Tết là cao điểm bay về quê. Chưa có dữ kiện về tỷ lệ người trẻ biết cách tính Wh hay từng bị giữ sạc.",
+      "vn_fit_refs": [
+        "du-lich",
+        "san-tmdt"
+      ],
+      "key_facts": [
+        {
+          "text": "Dự thảo của CAAC (11/12/2026): sạc dự phòng chỉ xách tay; cấm sạc không ghi định mức năng lượng; ≤100 Wh không cần hãng duyệt, 100–160 Wh cần duyệt, >160 Wh cấm; mỗi khách tối đa 2 sạc; sạc mua trong nước thuộc diện 3C phải có dấu CCC; không dùng sạc trên máy bay; hạn góp ý 24/12.",
+          "source_ids": [
+            "caac",
+            "nbd"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Trang CAAC xác nhận việc lấy ý kiến và hạn 24/12; chi tiết 6 điểm đọc từ 每日经济新闻 (chưa mở PDF dự thảo)."
+        },
+        {
+          "text": "Baidu 热搜 lúc 07:10 ngày 13/12/2026 (giờ VN): ‘坐飞机带充电宝要求再升级’ hạng 3; ‘追雪航线火了’ hạng 4.",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Việt Nam (Chỉ thị 3557/CT-CHK, từ 1/7/2026): mỗi hành khách không quá 2 sạc dự phòng, phải để hành lý xách tay; pin lithium-ion ≤100 Wh; 100–160 Wh cần hãng bay chấp thuận trước; không sạc lại sạc và không dùng sạc để sạc thiết bị khác trên tàu bay; cực sạc phải được bảo vệ (bao bì gốc, băng che cực hoặc túi riêng).",
+          "source_ids": [
+            "caav"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "caac",
+          "name": "Cục Hàng không dân dụng Trung Quốc (caac.gov.cn)",
+          "title": "关于征求《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》意见的函",
+          "url": "https://www.caac.gov.cn/HDJL/YJZJ/202612/t20261211_232202.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Trang thông báo lấy ý kiến; nội dung chi tiết ở file PDF đính kèm (chưa mở PDF)."
+        },
+        {
+          "id": "nbd",
+          "name": "每日经济新闻 (nbd.com.cn)",
+          "title": "《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》公开征求意见",
+          "url": "https://www.nbd.com.cn/articles/2026-12-11/4675895.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Liệt kê 6 điểm chính của dự thảo."
+        },
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 – 实时榜",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-13",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200, đọc khối s-data, lúc 07:10 ngày 13/12 giờ VN)",
+          "note": "Bảng xếp hạng đo trực tiếp của Baidu; mô tả mỗi mục do Baidu tóm tắt."
+        },
+        {
+          "id": "caav",
+          "name": "Cục Hàng không Việt Nam (caa.gov.vn)",
+          "title": "Từ ngày 01/7/2026, sạc dự phòng phải được vận chuyển trong hành lý xách tay.",
+          "url": "https://caa.gov.vn/hoat-dong-nganh/tu-ngay-01-7-2026-sac-du-phong-phai-duoc-van-chuyen-trong-hanh-ly-xach-tay-20260624135011119.htm",
+          "published": "2026-06-24",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Chỉ thị 3557/CT-CHK; trang không có meta ngày, ngày lấy từ dòng đăng/kết quả tìm kiếm (24/06/2026). Cũ hơn 7 ngày, là quy định đang hiệu lực."
+        }
+      ],
+      "localize_vn": "Giả thuyết: trước Tết 2027 nhiều người bay về quê lần đầu sau quy định 1/7/2026 sẽ tìm ‘sạc bao nhiêu mAh được mang lên máy bay’. Web 1 ô (tính Wh = mAh × V ÷ 1000) miễn phí kéo lượt truy cập; doanh thu từ bộ tem Wh + nắp che cực + túi riêng bán trên TikTok Shop/Shopee và tiếp thị liên kết. Không tư vấn thay hãng bay: luôn ghi ‘kiểm tra lại với hãng bay của bạn’.",
+      "first_steps": [
+        "Ngày 1: đọc lại Chỉ thị 3557/CT-CHK và trang quy định hành lý của 3 hãng bay nội địa; ghi các điểm khác nhau [cần xác minh].",
+        "Ngày 2: dựng web 1 ô tính Wh từ mAh và điện áp, có ví dụ ảnh nhãn sạc thường gặp.",
+        "Ngày 3: đặt in thử 100 tem ghi Wh và tìm nguồn nắp che cực, túi riêng.",
+        "Ngày 4: quay 3 video ‘sạc này có bay được không’ với sạc của bạn bè.",
+        "Ngày 5: đăng video, gắn link web; theo dõi lượt dùng web và câu hỏi.",
+        "Ngày 6: mở bán thử bộ tem + túi trên một sàn, giá thử.",
+        "Ngày 7: tổng kết lượt dùng web, đơn bán, câu hỏi phổ biến; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 2,
+        "vnd_max_m": 10,
+        "note": "Ước tính của người soạn: 2–10 triệu đồng cho in tem thử, mẫu túi/nắp che cực, tên miền và quay video; web tĩnh có thể host miễn phí.",
+        "usd_min": 77,
+        "usd_max": 385
+      },
+      "risks": [
+        "Quy định có thể thay đổi hoặc hãng bay áp dụng chặt hơn; nội dung sai dễ gây mất uy tín → luôn dẫn văn bản gốc và ngày cập nhật.",
+        "Bán sạc dự phòng hoặc phụ kiện liên quan pin có thể cần giấy tờ chất lượng [cần xác minh]; bản đầu không bán pin.",
+        "Nhu cầu dồn vào mùa Tết, sau đó giảm.",
+        "Nhãn sạc giả/ghi sai dung lượng làm kết quả tính Wh sai.",
+        "Dễ bị sao chép vì công thức đơn giản."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 6,
+        "novelty": 6,
+        "lowcap": 8,
+        "signal": 7,
+        "vnfit": 6
+      },
+      "toolstack": {
+        "checked": "2026-12-13",
+        "confidence": "trung bình",
+        "wow": "Chụp ảnh nhãn sạc, 3 giây sau biết ‘bay được hay không’ theo quy định Việt Nam kèm dẫn nguồn.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Viết mã web 1 ô tính Wh và đọc ảnh nhãn (bản sau), soạn câu hỏi thường gặp",
+            "why": "Viết mã và nội dung tiếng Việt nhanh; người duyệt đối chiếu văn bản gốc",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "cloudflare_pages",
+            "role": "Host web tĩnh tính Wh",
+            "why": "Pages có ‘unlimited sites, requests and bandwidth’ theo trang chính thức",
+            "alt_ids": [
+              "github_pages"
+            ]
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Dựng video ‘soi sạc trước khi bay Tết’",
+            "why": "Mẫu và phụ đề tự động cho video ngắn",
+            "alt_ids": [
+              "canva"
+            ]
+          },
+          {
+            "tool_id": "tiktok_shop",
+            "role": "Bán bộ tem + túi và gắn link trong video",
+            "why": "Video commerce mạnh ở Việt Nam; Seller Center có trang Việt Nam",
+            "alt_ids": [
+              "shopee_seller"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "github_pages",
+            "capcut",
+            "tiktok_shop"
+          ],
+          "monthly_cost_note": "Claude và CapCut gói Free; GitHub Pages miễn phí nhưng không dùng cho giao dịch thương mại (chỉ để công cụ tính, bán hàng trên sàn); phí sàn TikTok Shop theo registry.",
+          "tradeoff": "Không có đọc ảnh nhãn tự động; bán qua sàn chịu phí."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "cloudflare_pages",
+            "capcut",
+            "tiktok_shop",
+            "shopee_seller"
+          ],
+          "monthly_cost_note": "Claude Pro $17/tháng (trả năm) hoặc $20 (tháng); CapCut Pro 290.000đ/tháng; Cloudflare Pages theo trang chính thức; phí Shopee chưa xác minh.",
+          "tradeoff": "Có thêm đọc ảnh nhãn bằng AI và bán hai sàn, tốn thời gian vận hành hơn."
+        }
+      },
+      "from_keywords": [
+        "kw-cn-01",
+        "kw-cn-02"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Sạc này có bay được không?” — web 1 ô tính Wh của sạc dự phòng + tem dán thông số cho người về quê, đi chơi Tết bằng máy bay — Người dùng nhập dung lượng mAh và điện áp in trên sạc (hoặc chụp ảnh nhãn), web tính ra Wh và đối chiếu quy định đang áp dụng ở Việt Nam (tối đa 2 sạc, xách tay, ≤100 Wh không cần hỏi hãng)\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Sạc này có bay được không?” — web 1 ô tính Wh của sạc dự phòng + tem dán thông số cho người về quê, đi chơi Tết bằng máy bay\nMô tả: Người dùng nhập dung lượng mAh và điện áp in trên sạc (hoặc chụp ảnh nhãn), web tính ra Wh và đối chiếu quy định đang áp dụng ở Việt Nam (tối đa 2 sạc, xách tay, ≤100 Wh không cần hỏi hãng). Kèm bộ tem dán ghi rõ Wh, nắp che cực và túi riêng bán theo bộ, cùng video ngắn ‘soi sạc trước khi bay Tết’.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nTrung Quốc: Cục Hàng không dân dụng (CAAC) công bố ngày 11/12/2026 dự thảo quy định mang sạc dự phòng lên máy bay, lấy ý kiến đến 24/12: chỉ xách tay; cấm sạc không ghi Wh; ≤100 Wh không cần hãng duyệt, 100–160 Wh cần duyệt, >160 Wh cấm; tối đa 2 sạc; sạc mua trong nước thuộc diện 3C phải có dấu CCC; không dùng trên máy bay (caac.gov.cn, 每日经济新闻). Sáng 13/12 chủ đề ‘坐飞机带充电宝要求再升级’ đứng hạng 3 Baidu 热搜; hạng 4 là ‘追雪航线火了’ (đường bay đi tuyết hút khách mùa thấp điểm). Việt Nam: từ 1/7/2026 mỗi khách không quá 2 sạc, xách tay, ≤100 Wh; 100–160 Wh cần hãng chấp thuận trước; không dùng sạc để sạc thiết bị trên tàu bay (Cục Hàng không Việt Nam).\n\nCác dữ kiện đã ghi nguồn:\n- Dự thảo của CAAC (11/12/2026): sạc dự phòng chỉ xách tay; cấm sạc không ghi định mức năng lượng; ≤100 Wh không cần hãng duyệt, 100–160 Wh cần duyệt, >160 Wh cấm; mỗi khách tối đa 2 sạc; sạc mua trong nước thuộc diện 3C phải có dấu CCC; không dùng sạc trên máy bay; hạn góp ý 24/12. [2+ nguồn độc lập]\n- Baidu 热搜 lúc 07:10 ngày 13/12/2026 (giờ VN): ‘坐飞机带充电宝要求再升级’ hạng 3; ‘追雪航线火了’ hạng 4. [1 nguồn gốc]\n- Việt Nam (Chỉ thị 3557/CT-CHK, từ 1/7/2026): mỗi hành khách không quá 2 sạc dự phòng, phải để hành lý xách tay; pin lithium-ion ≤100 Wh; 100–160 Wh cần hãng bay chấp thuận trước; không sạc lại sạc và không dùng sạc để sạc thiết bị khác trên tàu bay; cực sạc phải được bảo vệ (bao bì gốc, băng che cực hoặc túi riêng). [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Trung Quốc lấy ý kiến dự thảo quy định sạc dự phòng (11/12; hạn góp ý 24/12) và chủ đề này đứng hạng 3 Baidu sáng 13/12; Việt Nam áp dụng Chỉ thị 3557/CT-CHK từ 1/7/2026 (tối đa 2 sạc, xách tay, ≤100 Wh; 100–160 Wh cần hãng chấp thuận; không dùng trên tàu bay). Chưa có: số người bị giữ sạc ở sân bay Việt Nam, mức sẵn lòng mua tem/bộ phụ kiện. Bán chính sạc dự phòng cần giấy tờ chất lượng — bản đầu chỉ bán tem/túi và nội dung; mọi điều kiện pháp lý khi bán pin là ‘cần xác minh’.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nNgười trẻ đi du lịch ngắn, nhiều chuyến, theo sự kiện (du-lich) và mua sắm trên Shopee, TikTok Shop (san-tmdt); Tết là cao điểm bay về quê. Chưa có dữ kiện về tỷ lệ người trẻ biết cách tính Wh hay từng bị giữ sạc.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: trước Tết 2027 nhiều người bay về quê lần đầu sau quy định 1/7/2026 sẽ tìm ‘sạc bao nhiêu mAh được mang lên máy bay’. Web 1 ô (tính Wh = mAh × V ÷ 1000) miễn phí kéo lượt truy cập; doanh thu từ bộ tem Wh + nắp che cực + túi riêng bán trên TikTok Shop/Shopee và tiếp thị liên kết. Không tư vấn thay hãng bay: luôn ghi ‘kiểm tra lại với hãng bay của bạn’.\n\n## 4. Ràng buộc\n- Vốn: 2–10 triệu đồng (khoảng 77–385 USD). Ước tính của người soạn: 2–10 triệu đồng cho in tem thử, mẫu túi/nắp che cực, tên miền và quay video; web tĩnh có thể host miễn phí.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Viết mã web 1 ô tính Wh và đọc ảnh nhãn (bản sau), soạn câu hỏi thường gặp\n  - Cloudflare Pages / Workers: Host web tĩnh tính Wh\n  - CapCut: Dựng video ‘soi sạc trước khi bay Tết’\n  - TikTok Shop Việt Nam (Seller Center): Bán bộ tem + túi và gắn link trong video\n- Rủi ro đã biết:\n  - Quy định có thể thay đổi hoặc hãng bay áp dụng chặt hơn; nội dung sai dễ gây mất uy tín → luôn dẫn văn bản gốc và ngày cập nhật.\n  - Bán sạc dự phòng hoặc phụ kiện liên quan pin có thể cần giấy tờ chất lượng [cần xác minh]; bản đầu không bán pin.\n  - Nhu cầu dồn vào mùa Tết, sau đó giảm.\n  - Nhãn sạc giả/ghi sai dung lượng làm kết quả tính Wh sai.\n  - Dễ bị sao chép vì công thức đơn giản.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: đọc lại Chỉ thị 3557/CT-CHK và trang quy định hành lý của 3 hãng bay nội địa; ghi các điểm khác nhau [cần xác minh].\n- Ngày 2: dựng web 1 ô tính Wh từ mAh và điện áp, có ví dụ ảnh nhãn sạc thường gặp.\n- Ngày 3: đặt in thử 100 tem ghi Wh và tìm nguồn nắp che cực, túi riêng.\n- Ngày 4: quay 3 video ‘sạc này có bay được không’ với sạc của bạn bè.\n- Ngày 5: đăng video, gắn link web; theo dõi lượt dùng web và câu hỏi.\n- Ngày 6: mở bán thử bộ tem + túi trên một sàn, giá thử.\n- Ngày 7: tổng kết lượt dùng web, đơn bán, câu hỏi phổ biến; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Đặc tả + mã nguồn HTML/JS chạy được cho web 1 ô: nhập mAh và V → ra Wh, kết luận theo 3 mức (≤100, 100–160, >160 Wh), hộp ‘kiểm tra lại với hãng bay’, ghi nguồn Chỉ thị 3557/CT-CHK và ngày cập nhật; (b) 10 câu hỏi thường gặp viết dễ hiểu, không khẳng định ngoài văn bản; (c) bảng giá vốn–giá bán cho bộ tem + nắp che cực + túi [số liệu cần điền]; (d) kịch bản 3 video ngắn (dưới nửa phút); (e) mẫu tin nhắn hỏi nhà in và nhà cung cấp túi.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 6.64,
+      "rank": 1
+    },
+    {
+      "id": "20261213-08-hoi-dong-cham-mon-moi",
+      "date": "2026-12-13",
+      "title": "“Hội đồng chấm món” — quán mời 5 khách quen làm giám khảo món mới, giơ bảng ĐẬU/RỚT trước camera; món đậu mới vào thực đơn",
+      "pitch": "Mỗi tháng quán ra 2–3 món thử; 5 khách quen (hoặc đầu bếp quán bên) chấm mù, giơ bảng ĐẬU/RỚT và nói một câu. Clip 60 giây đăng TikTok/Facebook; món ‘đậu đồng loạt’ được dán tem trên thực đơn. Dịch vụ bán gói tổ chức + quay dựng cho quán ăn nhỏ.",
+      "type": "startup",
+      "category": [
+        "content",
+        "fnb",
+        "service"
+      ],
+      "tags": [
+        "quán ăn",
+        "món mới",
+        "video ngắn",
+        "giám khảo",
+        "marketing F&B"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: ở Nhật, chương trình ジョブチューン (đầu bếp chuyên nghiệp chấm món của chuỗi ăn uống, ‘đậu/rớt’) khiến 丸源ラーメン lên hạng 6 bảng tổng hợp Yahoo! JAPAN sáng 13/12 khi món nikusoba ‘đậu đồng loạt’ (289 bài đăng). Tín hiệu chỉ từ một vùng nên điểm tín hiệu thấp. Ở Việt Nam đã có ‘review là có quà’ (thử thách TikTok của quán) và dịch vụ booking KOC cho nhà hàng; chưa thấy định dạng ‘hội đồng chấm đậu/rớt’ cho quán nhỏ — chưa khảo sát kỹ.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261213-08-hoi-dong-cham-mon-moi.webp",
+      "image_alt": "Ba bảng nhỏ màu cam và xanh ngọc giơ lên phía trên một bát mì nóng, có máy quay điện thoại đặt trên giá",
+      "regions": [
+        "JP"
+      ],
+      "signal_text": "Nhật Bản: sáng 13/12 (07:10 giờ VN) chủ đề ‘丸源ラーメン テレビ特集で満場一致合格’ đứng hạng 6 bảng tổng hợp Yahoo! JAPAN リアルタイム検索 (289 bài đăng): trong chương trình ジョブチューン, món nikusoba được ‘đậu đồng loạt’; fan chia sẻ cách ăn, mong quán mở lại ở nơi đã rút. Không có tín hiệu thứ hai ngoài Nhật trong ngày.",
+      "vn_youth_fit": "Facebook, Zalo, YouTube phủ rộng nhất (mxh-top) và Việt Nam có thương mại video lớn thứ hai Đông Nam Á (video-commerce, 1 nguồn) — clip ngắn có ‘kịch tính đậu/rớt’ hợp cách xem của người trẻ. Chưa có dữ kiện về hiệu quả loại clip này với quán Việt.",
+      "vn_fit_refs": [
+        "mxh-top",
+        "video-commerce"
+      ],
+      "key_facts": [
+        {
+          "text": "Bảng tổng hợp Yahoo! JAPAN lúc 07:10 ngày 13/12/2026 (giờ VN): hạng 6 ‘丸源ラーメン’ — chương trình ジョブチューン chấm món nikusoba ‘đậu đồng loạt’; 289 bài đăng, đa số tích cực.",
+          "source_ids": [
+            "yh-ramen"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Tóm tắt do AI của Yahoo tạo từ bài đăng X."
+        },
+        {
+          "text": "Ở Việt Nam đã có thử thách ‘review là có quà’ trên TikTok của quán (Hồng Ký Mì Gia) và dịch vụ booking KOC/KOL cho nhà hàng (BrandBooking).",
+          "source_ids": [
+            "hongky",
+            "brandbooking"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm."
+        }
+      ],
+      "sources": [
+        {
+          "id": "yh-ramen",
+          "name": "Yahoo! JAPAN リアルタイム検索 (まとめ)",
+          "title": "「丸源ラーメン」テレビ特集で満場一致合格、ファンが「頑張れ！」と熱狂",
+          "url": "https://search.yahoo.co.jp/realtime/search/matome/a692f9aaa17a4647a4f43746999e6595-1797076500",
+          "published": "2026-12-12",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200, lúc 07:10 ngày 13/12 giờ VN)",
+          "note": "Tóm tắt do AI của Yahoo tạo từ 289 bài đăng; hạng 6 bảng まとめ."
+        },
+        {
+          "id": "hongky",
+          "name": "Hồng Ký Mì Gia",
+          "title": "Hồng Ký Mì Gia Challenge - Review Là Có Quà",
+          "url": "https://www.hongkymigia.vn/hong-ky-mi-gia-challenge-review-la-co-qua",
+          "published": "2025-01-21",
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm ngày 13/12."
+        },
+        {
+          "id": "brandbooking",
+          "name": "BrandBooking",
+          "title": "Booking KOC/KOL cho nhà hàng, quán cà phê trên TikTok",
+          "url": "https://brandbooking.vn/booking-koc-nha-hang/",
+          "published": null,
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm ngày 13/12."
+        }
+      ],
+      "localize_vn": "Giả thuyết: quán ăn nhỏ ở Hà Nội/TP.HCM cần nội dung đều đặn và cách thử món mới ít rủi ro; khách quen thích được ‘làm giám khảo’ và lên hình. Bản đầu: 1 quán, 1 buổi tối, 3 món, 5 giám khảo, 1 người quay bằng điện thoại.",
+      "first_steps": [
+        "Ngày 1: chào 5 quán quen, giới thiệu định dạng ‘hội đồng chấm món’ kèm clip mẫu tự quay.",
+        "Ngày 2: chốt 1 quán, 3 món thử, 5 giám khảo khách quen; in bảng ĐẬU/RỚT.",
+        "Ngày 3: quay buổi chấm 45 phút, xin phép người lên hình.",
+        "Ngày 4: dựng 3 clip 60 giây, đăng trên kênh của quán.",
+        "Ngày 5: theo dõi lượt xem, bình luận, số khách gọi món ‘đậu’.",
+        "Ngày 6: báo cáo kết quả cho quán, chào gói tháng giá thử.",
+        "Ngày 7: tổng kết số quán quan tâm, chi phí mỗi buổi; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 1,
+        "vnd_max_m": 6,
+        "note": "Ước tính của người soạn: 1–6 triệu đồng cho bảng in, micro cài áo, giá đỡ điện thoại và quà cảm ơn giám khảo; món thử do quán chịu.",
+        "usd_min": 38,
+        "usd_max": 231
+      },
+      "risks": [
+        "Món bị ‘rớt’ trước camera có thể làm quán ngại — cần thỏa thuận chỉ đăng khi quán đồng ý.",
+        "Giám khảo khách quen dễ thiên vị, clip thiếu kịch tính.",
+        "Định dạng dễ bị sao chép.",
+        "Lượt xem không đảm bảo thành khách thật.",
+        "Quyền hình ảnh của người lên hình phải xin phép."
+      ],
+      "scores": {
+        "ease": 8,
+        "demand": 5,
+        "novelty": 6,
+        "lowcap": 9,
+        "signal": 4,
+        "vnfit": 6
+      },
+      "toolstack": {
+        "checked": "2026-12-13",
+        "confidence": "trung bình",
+        "wow": "Năm tấm bảng giơ lên cùng lúc — ‘ĐẬU!’ — và món đó có tem trên thực đơn ngay tuần sau.",
+        "tools": [
+          {
+            "tool_id": "capcut",
+            "role": "Dựng clip 60 giây có hiệu ứng giơ bảng và phụ đề",
+            "why": "Mẫu sẵn, phụ đề tự động",
+            "alt_ids": [
+              "canva"
+            ]
+          },
+          {
+            "tool_id": "claude",
+            "role": "Viết kịch bản buổi chấm, câu hỏi cho giám khảo, chú thích bài đăng",
+            "why": "Viết nhanh nhiều phương án tiếng Việt",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Thiết kế bảng ĐẬU/RỚT, tem ‘đậu đồng loạt’ trên thực đơn",
+            "why": "Mẫu in nhanh",
+            "alt_ids": [
+              "capcut"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Mời và nhắc lịch giám khảo, gửi clip cho quán duyệt",
+            "why": "Liên lạc quen thuộc với khách quen và chủ quán",
+            "alt_ids": [
+              "zalo_zns"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "capcut",
+            "claude",
+            "canva",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "CapCut, Claude, Canva bản miễn phí; Zalo OA cơ bản — giá Canva chưa xác minh.",
+          "tradeoff": "Dựng thủ công, mỗi tuần 1–2 buổi."
+        },
+        "premium": {
+          "tool_ids": [
+            "capcut",
+            "claude",
+            "canva",
+            "zalo_oa",
+            "zalo_zns"
+          ],
+          "monthly_cost_note": "CapCut Pro 290.000đ/tháng; Claude Pro $17–20/tháng; ZNS từ 200đ/tin; giá Canva Pro chưa xác minh.",
+          "tradeoff": "Dựng nhanh hơn, nhắc lịch tự động; thêm chi phí cố định."
+        }
+      },
+      "from_keywords": [
+        "kw-jp-02"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Hội đồng chấm món” — quán mời 5 khách quen làm giám khảo món mới, giơ bảng ĐẬU/RỚT trước camera; món đậu mới vào thực đơn — Mỗi tháng quán ra 2–3 món thử; 5 khách quen (hoặc đầu bếp quán bên) chấm mù, giơ bảng ĐẬU/RỚT và nói một câu\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Hội đồng chấm món” — quán mời 5 khách quen làm giám khảo món mới, giơ bảng ĐẬU/RỚT trước camera; món đậu mới vào thực đơn\nMô tả: Mỗi tháng quán ra 2–3 món thử; 5 khách quen (hoặc đầu bếp quán bên) chấm mù, giơ bảng ĐẬU/RỚT và nói một câu. Clip 60 giây đăng TikTok/Facebook; món ‘đậu đồng loạt’ được dán tem trên thực đơn. Dịch vụ bán gói tổ chức + quay dựng cho quán ăn nhỏ.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nNhật Bản: sáng 13/12 (07:10 giờ VN) chủ đề ‘丸源ラーメン テレビ特集で満場一致合格’ đứng hạng 6 bảng tổng hợp Yahoo! JAPAN リアルタイム検索 (289 bài đăng): trong chương trình ジョブチューン, món nikusoba được ‘đậu đồng loạt’; fan chia sẻ cách ăn, mong quán mở lại ở nơi đã rút. Không có tín hiệu thứ hai ngoài Nhật trong ngày.\n\nCác dữ kiện đã ghi nguồn:\n- Bảng tổng hợp Yahoo! JAPAN lúc 07:10 ngày 13/12/2026 (giờ VN): hạng 6 ‘丸源ラーメン’ — chương trình ジョブチューン chấm món nikusoba ‘đậu đồng loạt’; 289 bài đăng, đa số tích cực. [1 nguồn gốc]\n- Ở Việt Nam đã có thử thách ‘review là có quà’ trên TikTok của quán (Hồng Ký Mì Gia) và dịch vụ booking KOC/KOL cho nhà hàng (BrandBooking). [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: ở Nhật, chương trình ジョブチューン (đầu bếp chuyên nghiệp chấm món của chuỗi ăn uống, ‘đậu/rớt’) khiến 丸源ラーメン lên hạng 6 bảng tổng hợp Yahoo! JAPAN sáng 13/12 khi món nikusoba ‘đậu đồng loạt’ (289 bài đăng). Tín hiệu chỉ từ một vùng nên điểm tín hiệu thấp. Ở Việt Nam đã có ‘review là có quà’ (thử thách TikTok của quán) và dịch vụ booking KOC cho nhà hàng; chưa thấy định dạng ‘hội đồng chấm đậu/rớt’ cho quán nhỏ — chưa khảo sát kỹ.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nFacebook, Zalo, YouTube phủ rộng nhất (mxh-top) và Việt Nam có thương mại video lớn thứ hai Đông Nam Á (video-commerce, 1 nguồn) — clip ngắn có ‘kịch tính đậu/rớt’ hợp cách xem của người trẻ. Chưa có dữ kiện về hiệu quả loại clip này với quán Việt.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: quán ăn nhỏ ở Hà Nội/TP.HCM cần nội dung đều đặn và cách thử món mới ít rủi ro; khách quen thích được ‘làm giám khảo’ và lên hình. Bản đầu: 1 quán, 1 buổi tối, 3 món, 5 giám khảo, 1 người quay bằng điện thoại.\n\n## 4. Ràng buộc\n- Vốn: 1–6 triệu đồng (khoảng 38–231 USD). Ước tính của người soạn: 1–6 triệu đồng cho bảng in, micro cài áo, giá đỡ điện thoại và quà cảm ơn giám khảo; món thử do quán chịu.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - CapCut: Dựng clip 60 giây có hiệu ứng giơ bảng và phụ đề\n  - Claude (Anthropic): Viết kịch bản buổi chấm, câu hỏi cho giám khảo, chú thích bài đăng\n  - Canva: Thiết kế bảng ĐẬU/RỚT, tem ‘đậu đồng loạt’ trên thực đơn\n  - Zalo Official Account (OA): Mời và nhắc lịch giám khảo, gửi clip cho quán duyệt\n- Rủi ro đã biết:\n  - Món bị ‘rớt’ trước camera có thể làm quán ngại — cần thỏa thuận chỉ đăng khi quán đồng ý.\n  - Giám khảo khách quen dễ thiên vị, clip thiếu kịch tính.\n  - Định dạng dễ bị sao chép.\n  - Lượt xem không đảm bảo thành khách thật.\n  - Quyền hình ảnh của người lên hình phải xin phép.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: chào 5 quán quen, giới thiệu định dạng ‘hội đồng chấm món’ kèm clip mẫu tự quay.\n- Ngày 2: chốt 1 quán, 3 món thử, 5 giám khảo khách quen; in bảng ĐẬU/RỚT.\n- Ngày 3: quay buổi chấm 45 phút, xin phép người lên hình.\n- Ngày 4: dựng 3 clip 60 giây, đăng trên kênh của quán.\n- Ngày 5: theo dõi lượt xem, bình luận, số khách gọi món ‘đậu’.\n- Ngày 6: báo cáo kết quả cho quán, chào gói tháng giá thử.\n- Ngày 7: tổng kết số quán quan tâm, chi phí mỗi buổi; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Kịch bản buổi chấm 45 phút (mở màn, giới thiệu món, chấm mù, giơ bảng, phỏng vấn ngắn); (b) 10 câu hỏi cho giám khảo; (c) kịch bản dựng 3 clip 60 giây; (d) mẫu thỏa thuận với quán (chỉ đăng khi quán duyệt) và giấy đồng ý lên hình; (e) bảng giá gói tháng với cột chi phí [cần điền] và lịch đăng 4 tuần.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 6.34,
+      "rank": 2
+    },
+    {
+      "id": "20261213-01-benh-vien-thu-bong",
+      "date": "2026-12-13",
+      "title": "“Bệnh viện thú bông” — khám, tắm, vá, thay bông cho gấu cưng, trả về kèm sổ khám bệnh và clip ‘ca mổ’",
+      "pitch": "Nhận thú bông cũ qua Zalo hoặc điểm gửi: ‘khám’ (chụp ảnh tình trạng), giặt, vá đường chỉ, thay bông, gắn lại mắt; trả về kèm sổ khám bệnh in tên ‘bệnh nhân’ và clip 30 giây quá trình ‘phẫu thuật’ để chủ đăng mạng xã hội. Có gói ‘khám định kỳ’ cho người nuôi từ 5 con trở lên.",
+      "type": "startup",
+      "category": [
+        "service",
+        "content"
+      ],
+      "tags": [
+        "thú bông",
+        "gấu bông",
+        "kinh tế cảm xúc",
+        "sửa chữa",
+        "clip ngắn"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: chủ đề ‘nhà có từ 5 thú bông trở lên’ đứng hạng 3 bảng tổng hợp Yahoo! JAPAN sáng 13/12; khỉ Punch (gắn bó với thú bông đười ươi) qua đời, hạng 10 cùng bảng; Tmall nói nhóm ‘tiêu dùng cảm xúc’ (đồ chơi, thú cưng, hương thơm) vượt 100 tỷ tệ dịp 11/11 (số do nền tảng nêu). Đã có đối thủ ở Việt Nam: Bemori (giặt gấu bông, bảo hành đường chỉ), DrClean247 (giặt, thay bông, sửa thú bông ở Hà Nội), Beni Bear. Khác biệt dự kiến chỉ là cách đóng gói ‘bệnh viện’ + sổ khám + clip — là giả thuyết, chưa kiểm chứng người Việt có trả thêm cho phần này.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/20261213-01-benh-vien-thu-bong.webp",
+      "image_alt": "Chú gấu bông nằm trên giường bệnh nhỏ có băng dán ở tay, bên cạnh là kéo, cuộn chỉ và một bìa sổ khám màu cam",
+      "regions": [
+        "JP",
+        "CN",
+        "US"
+      ],
+      "signal_text": "Nhật Bản: sáng 13/12 (07:10 giờ VN) chủ đề ABEMA cảnh báo vui ‘nhà có từ 5 thú bông trở lên cần chú ý’ đứng hạng 3 bảng tổng hợp Yahoo! JAPAN リアルタイム検索; người dùng đáp ‘không nỡ vứt’, ‘giặt là ổn’. Cùng bảng, hạng 10: khỉ Punch 1 tuổi ở vườn thú Ichikawa — nổi tiếng thế giới vì gắn bó với thú bông đười ươi — qua đời (ABC News đưa tin). Trung Quốc: Tmall nói dịp 11/11/2026 nhóm tiêu dùng cảm xúc (đồ chơi, thú cưng, hương thơm) vượt 100 tỷ tệ; Jellycat làm thú bông hình bánh sinh nhật, bó hoa (cifnews, 27/11). China Daily (11/12): kinh tế giới trẻ Trung Quốc 4,3 nghìn tỷ tệ năm 2024 theo Bilibili.",
+      "vn_youth_fit": "Facebook, Zalo, YouTube là ba nền tảng phổ biến nhất (mxh-top) — clip ‘ca mổ’ và ảnh trước/sau dễ chia sẻ; người trẻ chi cho món ‘xa xỉ vừa túi tiền’ mang tính cảm xúc (xa-xi-vua-tui). Chưa có dữ kiện về số người Việt sưu tầm thú bông hay mức chi cho sửa chữa.",
+      "vn_fit_refs": [
+        "mxh-top",
+        "xa-xi-vua-tui"
+      ],
+      "key_facts": [
+        {
+          "text": "Bảng tổng hợp Yahoo! JAPAN リアルタイム検索 lúc 07:10 ngày 13/12/2026 (giờ VN): hạng 3 là bài ABEMA ‘nhà có từ 5 thú bông trở lên cần chú ý’, phản hồi gồm ‘không nỡ vứt’, ‘giặt là ổn’; hạng 10 là tin khỉ Punch (gắn bó với thú bông đười ươi) qua đời ở vườn thú Ichikawa.",
+          "source_ids": [
+            "yh-plush",
+            "yh-punch"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Cùng một bảng xếp hạng của Yahoo (tóm tắt do AI của Yahoo tạo từ bài đăng X); không tính là hai nguồn độc lập."
+        },
+        {
+          "text": "Tmall: dịp 11/11/2026 nhóm tiêu dùng cảm xúc (đồ chơi, thú cưng, hương thơm) vượt 100 tỷ tệ; Jellycat làm thú bông hình bánh sinh nhật, bó hoa; tìm kiếm ‘拼豆’ trên Taobao tăng gần 500% trong một năm.",
+          "source_ids": [
+            "cif"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số liệu do lãnh đạo ngành của Tmall nêu trong phỏng vấn; bài ngày 27/11."
+        },
+        {
+          "text": "China Daily (11/12/2026): theo Phó tổng biên tập Bilibili, kinh tế giới trẻ Trung Quốc đạt 4,3 nghìn tỷ tệ năm 2024; Gen Z khoảng 260 triệu người, đóng góp khoảng 40% tiêu dùng; chi tiêu trải rộng đồ chơi trào lưu, sản phẩm văn hóa sáng tạo, cộng đồng sở thích.",
+          "source_ids": [
+            "cd"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số liệu do Bilibili nêu tại diễn đàn."
+        },
+        {
+          "text": "Ở Việt Nam đã có dịch vụ giặt gấu bông (Bemori, có bảo hành đường chỉ trọn đời), giặt và thay bông, sửa thú nhồi bông (DrClean247, Hà Nội), giặt gấu bông (Beni Bear).",
+          "source_ids": [
+            "bemori",
+            "drclean"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm; chưa kiểm giá và chất lượng."
+        }
+      ],
+      "sources": [
+        {
+          "id": "yh-plush",
+          "name": "Yahoo! JAPAN リアルタイム検索 (まとめ)",
+          "title": "ABEMAが「ぬいぐるみ5体以上は要注意」警告、ネットで賛否と笑いが拡散",
+          "url": "https://search.yahoo.co.jp/realtime/search/matome/post/002-1d81fa4967021d1fdc71f20f",
+          "published": "2026-12-13",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200, lúc 07:10 ngày 13/12 giờ VN)",
+          "note": "Trang tóm tắt do AI của Yahoo tạo từ bài đăng X của ABEMA; hạng 3 bảng まとめ lúc 07:10 13/12 giờ VN."
+        },
+        {
+          "id": "yh-punch",
+          "name": "Yahoo! JAPAN リアルタイム検索 (まとめ)",
+          "title": "パンチ死亡、世界が嘆く―市川市動物園での訃報がSNSで報じられる",
+          "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-a756b1fe82bcaf024bd9b8de",
+          "published": "2026-12-13",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200, lúc 07:10 ngày 13/12 giờ VN)",
+          "note": "Tóm tắt do AI của Yahoo tạo từ bài đăng X của ABC News; hạng 10 bảng まとめ."
+        },
+        {
+          "id": "cif",
+          "name": "cifnews (đăng lại 天下网商)",
+          "title": "2026双11情绪消费破千亿 年轻人消费趋势与商家策略",
+          "url": "https://www.cifnews.com/news/e0bc2c777822",
+          "published": "2026-11-27",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Bài phỏng vấn lãnh đạo ngành của Tmall; số liệu do nền tảng nêu. Cũ hơn 7 ngày, dùng làm nền."
+        },
+        {
+          "id": "cd",
+          "name": "China Daily",
+          "title": "Gen Z main drivers of new consumption",
+          "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b4e7be4b03ebf851a18b2.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Số liệu do Phó tổng biên tập Bilibili Wang Xin nêu tại một diễn đàn; China Daily tường thuật."
+        },
+        {
+          "id": "bemori",
+          "name": "Bemori",
+          "title": "Giặt gấu bông gần đây từ 30K: 9 cửa hàng Bemori HN, HCM",
+          "url": "https://bemori.vn/dich-vu-giat-gau-bong-bemori-sach-se-giua-mua-mua-nom-am/",
+          "published": "2025-07-08",
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm ngày 13/12."
+        },
+        {
+          "id": "drclean",
+          "name": "DrClean247",
+          "title": "Dịch Vụ Sửa Thú Nhồi Bông – CỨU CHÚNG TRỞ LẠI NHƯ MỚI",
+          "url": "https://drclean247.com/dich-vu-sua-thu-nhoi-bong-cuu-chung-tro-lai-nhu-moi/",
+          "published": "2025-03-26",
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm ngày 13/12."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người trẻ ở Hà Nội và TP.HCM có thú bông lâu năm (quà người yêu, đồ từ bé) muốn ‘chữa’ thay vì vứt, và thích nhận lại kèm sổ khám, ảnh trước/sau để đăng. Bản đầu hợp tác với một tiệm giặt/may có sẵn, mình lo phần nhận đơn qua Zalo, sổ khám, clip và giao nhận. Mùa cuối năm hợp gói ‘tắm Tết cho gấu’.",
+      "localize_global": "Ở Nhật đã có mô hình ‘ぬいぐるみ病院’; khác biệt ở đây là giá bình dân và clip ngắn cho mạng xã hội.",
+      "first_steps": [
+        "Ngày 1: hỏi 2 tiệm giặt/may gần nhà giá giặt, vá, thay bông theo cỡ; ghi lại thời gian làm.",
+        "Ngày 2: thiết kế mẫu sổ khám bệnh (tên bệnh nhân, ‘chẩn đoán’, ‘điều trị’, ảnh trước/sau) và kịch bản clip 30 giây.",
+        "Ngày 3: nhận thử 5 con từ bạn bè, chụp ảnh ‘nhập viện’, quay quá trình vá và thay bông.",
+        "Ngày 4: trả hàng kèm sổ khám, xin phép đăng clip; hỏi mức giá họ sẵn sàng trả.",
+        "Ngày 5: đăng 3 clip ‘ca mổ’ lên TikTok/Facebook, mở form đặt lịch qua Zalo OA.",
+        "Ngày 6: chạy thử gói ‘tắm Tết cho gấu’ với giá thử, ghi số đơn và câu hỏi khách hay hỏi.",
+        "Ngày 7: tổng kết số đơn, chi phí mỗi con, lượt xem clip; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 3,
+        "vnd_max_m": 15,
+        "note": "Ước tính của người soạn: 3–15 triệu đồng cho bông gòn, chỉ, mắt nhựa thay thế, in sổ khám, túi đựng, giá đỡ quay điện thoại và chi phí giao nhận thử; phần giặt/may thuê theo đơn của tiệm có sẵn.",
+        "usd_min": 115,
+        "usd_max": 577
+      },
+      "risks": [
+        "Thú bông kỷ niệm bị hỏng thêm khi giặt/vá → cần chụp tình trạng và thỏa thuận rủi ro trước khi nhận.",
+        "Đã có nhiều tiệm giặt gấu bông; phần ‘bệnh viện’ dễ bị sao chép.",
+        "Thú bông hàng hiệu (Jellycat…) có chất liệu riêng; xử lý sai dễ mất giá trị.",
+        "Nhu cầu mang tính mùa vụ (Tết, mùa mưa), đơn đều đặn chưa chắc.",
+        "Giao nhận cồng kềnh làm chi phí mỗi đơn cao."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 5,
+        "novelty": 4,
+        "lowcap": 8,
+        "signal": 6,
+        "vnfit": 6
+      },
+      "toolstack": {
+        "checked": "2026-12-13",
+        "confidence": "trung bình",
+        "wow": "Mỗi chú gấu ra viện kèm sổ khám có tên riêng và clip ‘ca mổ’ 30 giây — chủ chỉ việc đăng.",
+        "tools": [
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận lịch ‘nhập viện’, gửi ảnh tình trạng và báo ngày ‘ra viện’",
+            "why": "Khách Việt quen nhắn Zalo; OA cho trả lời tự động và lưu lịch sử",
+            "alt_ids": [
+              "zalo_zns"
+            ]
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Dựng clip 30 giây ‘ca mổ’ trước/sau từ video điện thoại",
+            "why": "Có mẫu, phụ đề tự động; gói Free đủ để thử",
+            "alt_ids": [
+              "canva"
+            ]
+          },
+          {
+            "tool_id": "claude",
+            "role": "Viết ‘chẩn đoán’ vui cho sổ khám và kịch bản clip theo từng con",
+            "why": "Viết tiếng Việt tự nhiên, nhanh; người duyệt lại trước khi in",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Mã QR chuyển khoản in trên phiếu nhận",
+            "why": "Khách chuyển khoản ngân hàng quen thuộc, không phí cổng",
+            "alt_ids": [
+              "payos"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "zalo_oa",
+            "capcut",
+            "claude",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Có thể bắt đầu bằng gói Free của Claude và CapCut, Zalo OA tài khoản cơ bản, VietQR chèn ảnh miễn phí; giá Zalo OA nâng cao chưa xác minh.",
+          "tradeoff": "Clip và sổ khám làm tay, giới hạn số đơn mỗi tuần."
+        },
+        "premium": {
+          "tool_ids": [
+            "zalo_oa",
+            "zalo_zns",
+            "capcut",
+            "claude",
+            "payos",
+            "canva"
+          ],
+          "monthly_cost_note": "Claude Pro $17/tháng (trả năm) hoặc $20 (tháng); CapCut Pro 290.000đ/tháng (trang giá Việt Nam); ZNS từ 200đ/tin; payOS miễn phí theo trang chủ; giá Canva và Zalo OA chưa xác minh.",
+          "tradeoff": "Tự động nhắc lịch ‘tái khám’ và nhận thanh toán qua cổng, nhưng thêm chi phí cố định."
+        }
+      },
+      "from_keywords": [
+        "kw-jp-01",
+        "kw-jp-04"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Bệnh viện thú bông” — khám, tắm, vá, thay bông cho gấu cưng, trả về kèm sổ khám bệnh và clip ‘ca mổ’ — Nhận thú bông cũ qua Zalo hoặc điểm gửi: ‘khám’ (chụp ảnh tình trạng), giặt, vá đường chỉ, thay bông, gắn lại mắt; trả về kèm sổ khám bệnh in tên ‘bệnh nhân’ và clip 30 giây quá trình ‘phẫu thuật’ để chủ đăng mạng xã hội\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Bệnh viện thú bông” — khám, tắm, vá, thay bông cho gấu cưng, trả về kèm sổ khám bệnh và clip ‘ca mổ’\nMô tả: Nhận thú bông cũ qua Zalo hoặc điểm gửi: ‘khám’ (chụp ảnh tình trạng), giặt, vá đường chỉ, thay bông, gắn lại mắt; trả về kèm sổ khám bệnh in tên ‘bệnh nhân’ và clip 30 giây quá trình ‘phẫu thuật’ để chủ đăng mạng xã hội. Có gói ‘khám định kỳ’ cho người nuôi từ 5 con trở lên.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nNhật Bản: sáng 13/12 (07:10 giờ VN) chủ đề ABEMA cảnh báo vui ‘nhà có từ 5 thú bông trở lên cần chú ý’ đứng hạng 3 bảng tổng hợp Yahoo! JAPAN リアルタイム検索; người dùng đáp ‘không nỡ vứt’, ‘giặt là ổn’. Cùng bảng, hạng 10: khỉ Punch 1 tuổi ở vườn thú Ichikawa — nổi tiếng thế giới vì gắn bó với thú bông đười ươi — qua đời (ABC News đưa tin). Trung Quốc: Tmall nói dịp 11/11/2026 nhóm tiêu dùng cảm xúc (đồ chơi, thú cưng, hương thơm) vượt 100 tỷ tệ; Jellycat làm thú bông hình bánh sinh nhật, bó hoa (cifnews, 27/11). China Daily (11/12): kinh tế giới trẻ Trung Quốc 4,3 nghìn tỷ tệ năm 2024 theo Bilibili.\n\nCác dữ kiện đã ghi nguồn:\n- Bảng tổng hợp Yahoo! JAPAN リアルタイム検索 lúc 07:10 ngày 13/12/2026 (giờ VN): hạng 3 là bài ABEMA ‘nhà có từ 5 thú bông trở lên cần chú ý’, phản hồi gồm ‘không nỡ vứt’, ‘giặt là ổn’; hạng 10 là tin khỉ Punch (gắn bó với thú bông đười ươi) qua đời ở vườn thú Ichikawa. [1 nguồn gốc]\n- Tmall: dịp 11/11/2026 nhóm tiêu dùng cảm xúc (đồ chơi, thú cưng, hương thơm) vượt 100 tỷ tệ; Jellycat làm thú bông hình bánh sinh nhật, bó hoa; tìm kiếm ‘拼豆’ trên Taobao tăng gần 500% trong một năm. [1 nguồn gốc]\n- China Daily (11/12/2026): theo Phó tổng biên tập Bilibili, kinh tế giới trẻ Trung Quốc đạt 4,3 nghìn tỷ tệ năm 2024; Gen Z khoảng 260 triệu người, đóng góp khoảng 40% tiêu dùng; chi tiêu trải rộng đồ chơi trào lưu, sản phẩm văn hóa sáng tạo, cộng đồng sở thích. [1 nguồn gốc]\n- Ở Việt Nam đã có dịch vụ giặt gấu bông (Bemori, có bảo hành đường chỉ trọn đời), giặt và thay bông, sửa thú nhồi bông (DrClean247, Hà Nội), giặt gấu bông (Beni Bear). [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: chủ đề ‘nhà có từ 5 thú bông trở lên’ đứng hạng 3 bảng tổng hợp Yahoo! JAPAN sáng 13/12; khỉ Punch (gắn bó với thú bông đười ươi) qua đời, hạng 10 cùng bảng; Tmall nói nhóm ‘tiêu dùng cảm xúc’ (đồ chơi, thú cưng, hương thơm) vượt 100 tỷ tệ dịp 11/11 (số do nền tảng nêu). Đã có đối thủ ở Việt Nam: Bemori (giặt gấu bông, bảo hành đường chỉ), DrClean247 (giặt, thay bông, sửa thú bông ở Hà Nội), Beni Bear. Khác biệt dự kiến chỉ là cách đóng gói ‘bệnh viện’ + sổ khám + clip — là giả thuyết, chưa kiểm chứng người Việt có trả thêm cho phần này.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nFacebook, Zalo, YouTube là ba nền tảng phổ biến nhất (mxh-top) — clip ‘ca mổ’ và ảnh trước/sau dễ chia sẻ; người trẻ chi cho món ‘xa xỉ vừa túi tiền’ mang tính cảm xúc (xa-xi-vua-tui). Chưa có dữ kiện về số người Việt sưu tầm thú bông hay mức chi cho sửa chữa.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người trẻ ở Hà Nội và TP.HCM có thú bông lâu năm (quà người yêu, đồ từ bé) muốn ‘chữa’ thay vì vứt, và thích nhận lại kèm sổ khám, ảnh trước/sau để đăng. Bản đầu hợp tác với một tiệm giặt/may có sẵn, mình lo phần nhận đơn qua Zalo, sổ khám, clip và giao nhận. Mùa cuối năm hợp gói ‘tắm Tết cho gấu’.\n\n## 4. Ràng buộc\n- Vốn: 3–15 triệu đồng (khoảng 115–577 USD). Ước tính của người soạn: 3–15 triệu đồng cho bông gòn, chỉ, mắt nhựa thay thế, in sổ khám, túi đựng, giá đỡ quay điện thoại và chi phí giao nhận thử; phần giặt/may thuê theo đơn của tiệm có sẵn.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Zalo Official Account (OA): Nhận lịch ‘nhập viện’, gửi ảnh tình trạng và báo ngày ‘ra viện’\n  - CapCut: Dựng clip 30 giây ‘ca mổ’ trước/sau từ video điện thoại\n  - Claude (Anthropic): Viết ‘chẩn đoán’ vui cho sổ khám và kịch bản clip theo từng con\n  - VietQR Kit (Casso): Mã QR chuyển khoản in trên phiếu nhận\n- Rủi ro đã biết:\n  - Thú bông kỷ niệm bị hỏng thêm khi giặt/vá → cần chụp tình trạng và thỏa thuận rủi ro trước khi nhận.\n  - Đã có nhiều tiệm giặt gấu bông; phần ‘bệnh viện’ dễ bị sao chép.\n  - Thú bông hàng hiệu (Jellycat…) có chất liệu riêng; xử lý sai dễ mất giá trị.\n  - Nhu cầu mang tính mùa vụ (Tết, mùa mưa), đơn đều đặn chưa chắc.\n  - Giao nhận cồng kềnh làm chi phí mỗi đơn cao.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: hỏi 2 tiệm giặt/may gần nhà giá giặt, vá, thay bông theo cỡ; ghi lại thời gian làm.\n- Ngày 2: thiết kế mẫu sổ khám bệnh (tên bệnh nhân, ‘chẩn đoán’, ‘điều trị’, ảnh trước/sau) và kịch bản clip 30 giây.\n- Ngày 3: nhận thử 5 con từ bạn bè, chụp ảnh ‘nhập viện’, quay quá trình vá và thay bông.\n- Ngày 4: trả hàng kèm sổ khám, xin phép đăng clip; hỏi mức giá họ sẵn sàng trả.\n- Ngày 5: đăng 3 clip ‘ca mổ’ lên TikTok/Facebook, mở form đặt lịch qua Zalo OA.\n- Ngày 6: chạy thử gói ‘tắm Tết cho gấu’ với giá thử, ghi số đơn và câu hỏi khách hay hỏi.\n- Ngày 7: tổng kết số đơn, chi phí mỗi con, lượt xem clip; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Mẫu sổ khám bệnh 1 trang (các ô: tên bệnh nhân, tuổi, chẩn đoán, điều trị, lời dặn) + 10 câu ‘chẩn đoán’ vui mẫu; (b) bảng giá thử theo cỡ và dịch vụ (giặt, vá, thay bông, gắn mắt) với cột giá vốn [cần điền từ báo giá tiệm]; (c) kịch bản 3 clip 30 giây ‘ca mổ’ có lời thoại và phụ đề; (d) mẫu tin nhắn Zalo nhận đơn, xác nhận tình trạng và điều khoản rủi ro; (e) lịch đăng nội dung 7 ngày.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 6.04,
+      "rank": 3
+    },
+    {
+      "id": "20261213-07-anh-cong-truong-ra-bien-ban-an-toan",
+      "date": "2026-12-13",
+      "title": "“Chụp là có biên bản” — chụp ảnh công trường nhỏ, AI chỉ ra nguy cơ an toàn và soạn biên bản kiểm tra song ngữ có chữ ký trong 5 phút",
+      "pitch": "Dành cho công trình nhỏ không có cán bộ an toàn chuyên trách: chụp vài ảnh mỗi sáng, AI đánh dấu nguy cơ (lan can, giàn giáo, điện tạm, đồ bảo hộ) và gợi ý khắc phục; người phụ trách sửa lại theo thực tế rồi xuất biên bản PDF có ký điện tử, kèm bản dịch cho thợ nước ngoài nếu có. Thu phí theo công trình/tháng.",
+      "type": "startup",
+      "category": [
+        "ai",
+        "b2b"
+      ],
+      "tags": [
+        "an toàn lao động",
+        "công trình nhỏ",
+        "AI thị giác",
+        "biên bản",
+        "song ngữ"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Công ty Đô thị Daejeon (Hàn Quốc) tự phát triển và phát miễn phí app ‘trợ lý an toàn AI’ — chụp ảnh công trường, AI phân tích nguy cơ, hỗ trợ viết biên bản và ký điện tử; nhận giải 10/12 và được Dangjin xin dùng chung. Bộ Đất đai, Hạ tầng và Giao thông Hàn Quốc gọi 2027 là ‘năm đầu AI xây dựng’, dự kiến hơn 650 tỷ won đến 2030. Ở Việt Nam đã có nhiều giải pháp camera AI an toàn (INFINIQ IQ Guardian, Zebra, GITS, TekShot) nhưng chủ yếu cho camera cố định ở công trường lớn; bản chụp ảnh điện thoại cho công trình nhỏ chưa thấy — chưa khảo sát kỹ. Giá trị pháp lý của biên bản điện tử là ‘cần xác minh’.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/20261213-07-anh-cong-truong-ra-bien-ban-an-toan.webp",
+      "image_alt": "Điện thoại chụp một giàn giáo, trên màn hình có khung cảnh báo màu cam, bên cạnh tờ biên bản có dấu tích",
+      "regions": [
+        "KR"
+      ],
+      "signal_text": "Hàn Quốc: Công ty Đô thị Daejeon nhận giải đổi mới khu vực công (NewDaily, 11/12/2026) nhờ app ‘trợ lý an toàn AI’ tự phát triển, phát miễn phí: chụp ảnh công trường → AI phân tích nguy cơ và việc cần sửa → hỗ trợ lập báo cáo kiểm tra và ký điện tử; người quản lý sửa lại theo thực tế; giúp công trường nhỏ thiếu cán bộ an toàn và thợ nước ngoài tiếp cận thông tin; đã nộp đơn sáng chế, Dangjin xin dùng chung. Bộ Đất đai, Hạ tầng và Giao thông Hàn Quốc (8/12) gọi 2027 là ‘năm đầu AI xây dựng’: 56,5 tỷ won ngân sách mới năm 2027, tổng hơn 650 tỷ won đến 2030 (ArchiFi, 12/12).",
+      "vn_youth_fit": "Khách hàng là chủ thầu/công trình nhỏ, không phải người tiêu dùng trẻ; người dùng app là cán bộ kỹ thuật trẻ quen dùng AI (ai: 81% người dùng Việt tương tác với công cụ AI hằng ngày, 1 nguồn). Không có dữ kiện về công trình nhỏ ở Việt Nam.",
+      "vn_fit_refs": [
+        "ai"
+      ],
+      "key_facts": [
+        {
+          "text": "Daejeon (11/12/2026): app ‘trợ lý an toàn AI’ — chụp ảnh công trường, AI tự phân tích nguy cơ và việc cần cải thiện, hỗ trợ lập báo cáo kiểm tra và ký điện tử; quản lý chỉnh sửa theo thực tế; phát miễn phí cho công trường nhỏ; đã nộp đơn sáng chế; Dangjin đề nghị dùng chung.",
+          "source_ids": [
+            "dj"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Bộ Đất đai, Hạ tầng và Giao thông Hàn Quốc (diễn đàn 8/12/2026): 2027 là ‘năm đầu AI xây dựng’; 56,5 tỷ won ngân sách mới năm 2027, tổng hơn 650 tỷ won đến 2030 cho thực chứng AI và đưa robot (đeo trên người, thi công từ xa, robot nhỏ) vào công trường.",
+          "source_ids": [
+            "molit"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Tường thuật của ArchiFi; chưa đọc văn bản gốc của Bộ."
+        },
+        {
+          "text": "Ở Việt Nam đã có giải pháp camera AI an toàn lao động: INFINIQ IQ Guardian (nối CCTV có sẵn), Zebra (giá công khai từ 5.000.000đ/camera/tháng), GITS AI-EHS, TekShot.",
+          "source_ids": [
+            "iqg",
+            "zebra"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm."
+        }
+      ],
+      "sources": [
+        {
+          "id": "dj",
+          "name": "NewDaily (뉴데일리)",
+          "title": "대전도시공사 'AI 안전비서 앱' 무상 보급…한국행정학회 공공기관 혁신성과 우수상",
+          "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/11/2026121150268.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Tin báo địa phương về giải thưởng; chức năng app theo mô tả của Công ty Đô thị Daejeon."
+        },
+        {
+          "id": "molit",
+          "name": "ArchiFi (아키파이)",
+          "title": "국토부 \"2027년은 건설 AI 원년\"…2030년까지 6,500억 원 투입",
+          "url": "https://archifi.kr/article/ai-tech-20261211-3719",
+          "published": "2026-12-12",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Tường thuật phát biểu của Thứ trưởng thứ nhất Bộ Đất đai, Hạ tầng và Giao thông Hàn Quốc tại diễn đàn ngày 8/12."
+        },
+        {
+          "id": "iqg",
+          "name": "INFINIQ Vietnam",
+          "title": "IQ Guardian",
+          "url": "https://infiniq.com.vn/vi/iq-guardian",
+          "published": null,
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm ngày 13/12."
+        },
+        {
+          "id": "zebra",
+          "name": "Zebra.vn",
+          "title": "Camera AI an toàn lao động, kiểm chứng trước khi báo",
+          "url": "https://zebra.vn/",
+          "published": null,
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm ngày 13/12."
+        }
+      ],
+      "localize_vn": "Giả thuyết: công trình nhà phố, cải tạo, xưởng nhỏ ở Việt Nam ít có cán bộ an toàn chuyên trách và chưa lắp camera; một app chụp ảnh điện thoại + biên bản mẫu giúp chủ thầu có hồ sơ kiểm tra hằng ngày. AI chỉ gợi ý, người phụ trách quyết định; biểu mẫu theo quy định Việt Nam là ‘cần xác minh’.",
+      "first_steps": [
+        "Ngày 1: thu 30 ảnh công trường nhỏ (xin phép) và liệt kê 10 nguy cơ hay gặp.",
+        "Ngày 2: thử AI nhận diện nguy cơ trên 30 ảnh, ghi đúng/sai so với đánh giá của một kỹ sư an toàn.",
+        "Ngày 3: soạn mẫu biên bản kiểm tra hằng ngày 1 trang [cần xác minh biểu mẫu theo quy định].",
+        "Ngày 4: dựng luồng: gửi ảnh qua Zalo → nhận gợi ý → sửa → xuất PDF.",
+        "Ngày 5–6: cho 3 chủ thầu nhỏ dùng thử mỗi sáng, ghi thời gian và phản hồi.",
+        "Ngày 7: tổng kết tỷ lệ gợi ý đúng, thời gian lập biên bản, mức giá chấp nhận; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 3,
+        "vnd_max_m": 20,
+        "note": "Ước tính của người soạn: 3–20 triệu đồng cho công cụ AI có đọc ảnh, lưu trữ, Zalo OA và công kỹ sư an toàn kiểm thử trong 1 tháng.",
+        "usd_min": 115,
+        "usd_max": 769
+      },
+      "risks": [
+        "AI bỏ sót nguy cơ → người dùng chủ quan; phải ghi rõ AI chỉ hỗ trợ.",
+        "Trách nhiệm pháp lý khi xảy ra tai nạn dù đã có biên bản [cần xác minh].",
+        "Ảnh có người lao động — cần đồng ý và bảo vệ dữ liệu.",
+        "Giải pháp camera AI đã có, có thể mở rộng xuống công trình nhỏ.",
+        "Chủ thầu nhỏ ngại trả phí cho hồ sơ an toàn."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 6,
+        "novelty": 5,
+        "lowcap": 8,
+        "signal": 6,
+        "vnfit": 4
+      },
+      "toolstack": {
+        "checked": "2026-12-13",
+        "confidence": "trung bình",
+        "wow": "Chụp 3 tấm ảnh lúc 7 giờ sáng, 5 phút sau có biên bản kiểm tra song ngữ đã ký.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Đọc ảnh, liệt kê nguy cơ và gợi ý khắc phục, soạn biên bản",
+            "why": "Đọc ảnh và viết tiếng Việt; người phụ trách duyệt",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận ảnh từ công trường và gửi lại biên bản PDF",
+            "why": "Đội công trường dùng Zalo hằng ngày",
+            "alt_ids": [
+              "zalo_zns"
+            ]
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Nối Zalo → AI → mẫu biên bản → lưu trữ",
+            "why": "Luồng tự động hóa có thể tự lưu trữ",
+            "alt_ids": [
+              "zapier"
+            ]
+          },
+          {
+            "tool_id": "supabase",
+            "role": "Lưu ảnh, biên bản, lịch sử theo công trình",
+            "why": "Cơ sở dữ liệu + lưu file, gói Free để thử",
+            "alt_ids": [
+              "vercel"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa",
+            "supabase"
+          ],
+          "monthly_cost_note": "Claude Pro $17/tháng (trả năm) hoặc $20 (tháng); Supabase Free $0; Zalo OA cơ bản.",
+          "tradeoff": "Ghép ảnh và biên bản bán thủ công."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "gemini",
+            "zalo_oa",
+            "n8n",
+            "supabase"
+          ],
+          "monthly_cost_note": "Claude Pro/Max ($17–100/tháng); n8n Starter €20/tháng (trả năm, theo registry kiểm 9/12); Supabase Pro từ $25/tháng; giá Gemini theo registry (chỉ xác minh một phần).",
+          "tradeoff": "So chéo hai mô hình đọc ảnh, tự động hoàn toàn; chi phí cao hơn."
+        }
+      },
+      "from_keywords": [
+        "kw-kr-04"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Chụp là có biên bản” — chụp ảnh công trường nhỏ, AI chỉ ra nguy cơ an toàn và soạn biên bản kiểm tra song ngữ có chữ ký trong 5 phút — Dành cho công trình nhỏ không có cán bộ an toàn chuyên trách: chụp vài ảnh mỗi sáng, AI đánh dấu nguy cơ (lan can, giàn giáo, điện tạm, đồ bảo hộ) và gợi ý khắc phục; người phụ trách sửa lại theo thực tế rồi xuất biên bản PDF có ký điện tử, kèm bản dịch cho thợ nước ngoài nếu có\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Chụp là có biên bản” — chụp ảnh công trường nhỏ, AI chỉ ra nguy cơ an toàn và soạn biên bản kiểm tra song ngữ có chữ ký trong 5 phút\nMô tả: Dành cho công trình nhỏ không có cán bộ an toàn chuyên trách: chụp vài ảnh mỗi sáng, AI đánh dấu nguy cơ (lan can, giàn giáo, điện tạm, đồ bảo hộ) và gợi ý khắc phục; người phụ trách sửa lại theo thực tế rồi xuất biên bản PDF có ký điện tử, kèm bản dịch cho thợ nước ngoài nếu có. Thu phí theo công trình/tháng.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nHàn Quốc: Công ty Đô thị Daejeon nhận giải đổi mới khu vực công (NewDaily, 11/12/2026) nhờ app ‘trợ lý an toàn AI’ tự phát triển, phát miễn phí: chụp ảnh công trường → AI phân tích nguy cơ và việc cần sửa → hỗ trợ lập báo cáo kiểm tra và ký điện tử; người quản lý sửa lại theo thực tế; giúp công trường nhỏ thiếu cán bộ an toàn và thợ nước ngoài tiếp cận thông tin; đã nộp đơn sáng chế, Dangjin xin dùng chung. Bộ Đất đai, Hạ tầng và Giao thông Hàn Quốc (8/12) gọi 2027 là ‘năm đầu AI xây dựng’: 56,5 tỷ won ngân sách mới năm 2027, tổng hơn 650 tỷ won đến 2030 (ArchiFi, 12/12).\n\nCác dữ kiện đã ghi nguồn:\n- Daejeon (11/12/2026): app ‘trợ lý an toàn AI’ — chụp ảnh công trường, AI tự phân tích nguy cơ và việc cần cải thiện, hỗ trợ lập báo cáo kiểm tra và ký điện tử; quản lý chỉnh sửa theo thực tế; phát miễn phí cho công trường nhỏ; đã nộp đơn sáng chế; Dangjin đề nghị dùng chung. [1 nguồn gốc]\n- Bộ Đất đai, Hạ tầng và Giao thông Hàn Quốc (diễn đàn 8/12/2026): 2027 là ‘năm đầu AI xây dựng’; 56,5 tỷ won ngân sách mới năm 2027, tổng hơn 650 tỷ won đến 2030 cho thực chứng AI và đưa robot (đeo trên người, thi công từ xa, robot nhỏ) vào công trường. [1 nguồn gốc]\n- Ở Việt Nam đã có giải pháp camera AI an toàn lao động: INFINIQ IQ Guardian (nối CCTV có sẵn), Zebra (giá công khai từ 5.000.000đ/camera/tháng), GITS AI-EHS, TekShot. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Công ty Đô thị Daejeon (Hàn Quốc) tự phát triển và phát miễn phí app ‘trợ lý an toàn AI’ — chụp ảnh công trường, AI phân tích nguy cơ, hỗ trợ viết biên bản và ký điện tử; nhận giải 10/12 và được Dangjin xin dùng chung. Bộ Đất đai, Hạ tầng và Giao thông Hàn Quốc gọi 2027 là ‘năm đầu AI xây dựng’, dự kiến hơn 650 tỷ won đến 2030. Ở Việt Nam đã có nhiều giải pháp camera AI an toàn (INFINIQ IQ Guardian, Zebra, GITS, TekShot) nhưng chủ yếu cho camera cố định ở công trường lớn; bản chụp ảnh điện thoại cho công trình nhỏ chưa thấy — chưa khảo sát kỹ. Giá trị pháp lý của biên bản điện tử là ‘cần xác minh’.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nKhách hàng là chủ thầu/công trình nhỏ, không phải người tiêu dùng trẻ; người dùng app là cán bộ kỹ thuật trẻ quen dùng AI (ai: 81% người dùng Việt tương tác với công cụ AI hằng ngày, 1 nguồn). Không có dữ kiện về công trình nhỏ ở Việt Nam.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: công trình nhà phố, cải tạo, xưởng nhỏ ở Việt Nam ít có cán bộ an toàn chuyên trách và chưa lắp camera; một app chụp ảnh điện thoại + biên bản mẫu giúp chủ thầu có hồ sơ kiểm tra hằng ngày. AI chỉ gợi ý, người phụ trách quyết định; biểu mẫu theo quy định Việt Nam là ‘cần xác minh’.\n\n## 4. Ràng buộc\n- Vốn: 3–20 triệu đồng (khoảng 115–769 USD). Ước tính của người soạn: 3–20 triệu đồng cho công cụ AI có đọc ảnh, lưu trữ, Zalo OA và công kỹ sư an toàn kiểm thử trong 1 tháng.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Đọc ảnh, liệt kê nguy cơ và gợi ý khắc phục, soạn biên bản\n  - Zalo Official Account (OA): Nhận ảnh từ công trường và gửi lại biên bản PDF\n  - n8n: Nối Zalo → AI → mẫu biên bản → lưu trữ\n  - Supabase: Lưu ảnh, biên bản, lịch sử theo công trình\n- Rủi ro đã biết:\n  - AI bỏ sót nguy cơ → người dùng chủ quan; phải ghi rõ AI chỉ hỗ trợ.\n  - Trách nhiệm pháp lý khi xảy ra tai nạn dù đã có biên bản [cần xác minh].\n  - Ảnh có người lao động — cần đồng ý và bảo vệ dữ liệu.\n  - Giải pháp camera AI đã có, có thể mở rộng xuống công trình nhỏ.\n  - Chủ thầu nhỏ ngại trả phí cho hồ sơ an toàn.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: thu 30 ảnh công trường nhỏ (xin phép) và liệt kê 10 nguy cơ hay gặp.\n- Ngày 2: thử AI nhận diện nguy cơ trên 30 ảnh, ghi đúng/sai so với đánh giá của một kỹ sư an toàn.\n- Ngày 3: soạn mẫu biên bản kiểm tra hằng ngày 1 trang [cần xác minh biểu mẫu theo quy định].\n- Ngày 4: dựng luồng: gửi ảnh qua Zalo → nhận gợi ý → sửa → xuất PDF.\n- Ngày 5–6: cho 3 chủ thầu nhỏ dùng thử mỗi sáng, ghi thời gian và phản hồi.\n- Ngày 7: tổng kết tỷ lệ gợi ý đúng, thời gian lập biên bản, mức giá chấp nhận; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Danh mục 10 nguy cơ thường gặp ở công trình nhỏ với mô tả ảnh nhận biết; (b) prompt chuẩn để AI đọc ảnh và trả về bảng nguy cơ–mức độ–gợi ý; (c) mẫu biên bản kiểm tra hằng ngày 1 trang [cần xác minh biểu mẫu theo quy định]; (d) mô tả luồng n8n từng bước; (e) bảng đo độ chính xác AI so với kỹ sư trên 30 ảnh thử.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.84,
+      "rank": 4
+    },
+    {
+      "id": "20261213-03-nhac-diem-thuong-sap-het-han",
+      "date": "2026-12-13",
+      "title": "“Điểm sắp bay màu” — bản tin Zalo cuối năm nhắc dặm bay, điểm ngân hàng, xu ví sắp hết hạn và cách tiêu sao cho đáng",
+      "pitch": "Người dùng tự khai các chương trình đang có (dặm bay, điểm thẻ, điểm siêu thị, xu ví) và ngày hết hạn họ thấy trong app; dịch vụ gửi nhắc trước 30/7/1 ngày qua Zalo và gợi ý cách đổi lợi nhất (vé, voucher, quà). Không xin mật khẩu, không đăng nhập hộ — chỉ lưu những gì người dùng tự nhập.",
+      "type": "startup",
+      "category": [
+        "ai",
+        "service"
+      ],
+      "tags": [
+        "điểm thưởng",
+        "dặm bay",
+        "hết hạn",
+        "cuối năm",
+        "nhắc việc"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: ở Trung Quốc tin đồn ‘điểm thành viên đường sắt bị xóa ngày 31/12’ khiến nhiều người dồn đổi vé; đài CNR/CCTV bác tin (điểm có hạn 12 tháng cuốn chiếu) — chủ đề đứng hạng 12 Baidu sáng 13/12. Tín hiệu chỉ từ một vùng và là tin đồn, nên điểm tín hiệu thấp. Ở Việt Nam: Vietnam Airlines có dịch vụ gia hạn dặm sắp hết hạn (tối đa 6 tháng, có phí) và app Lotusmiles; chưa thấy dịch vụ gom nhiều chương trình — chưa khảo sát kỹ. Nhu cầu người Việt là giả thuyết.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261213-03-nhac-diem-thuong-sap-het-han.webp",
+      "image_alt": "Đồng hồ cát màu cam bên cạnh vài đồng xu và thẻ thành viên, chuông báo nhỏ phía trên trên nền xanh ngọc",
+      "regions": [
+        "CN",
+        "VN"
+      ],
+      "signal_text": "Trung Quốc: sáng 13/12 (07:10 giờ VN) chủ đề ‘铁路畅行积分不会12月31日统一清零’ đứng hạng 12 Baidu 热搜. Đài CNR (12/12) cho biết tin đồn điểm thành viên đường sắt bị xóa ngày 31/12 khiến nhiều người mở 12306 và dồn đổi vé; thực tế điểm có hạn 12 tháng tính từ ngày cộng, không xóa theo năm. Việt Nam: Vietnam Airlines cho gia hạn dặm thưởng sắp hết hạn thêm tối đa 6 tháng (có phí).",
+      "vn_youth_fit": "Người trẻ dẫn đầu thanh toán số và dùng nhiều ví để săn mã (tre-thanh-toan); có 30–36 triệu ví điện tử đang hoạt động (vi-dien-tu) — nhiều chương trình điểm rải rác. Chưa có dữ kiện về lượng điểm bị hết hạn ở Việt Nam.",
+      "vn_fit_refs": [
+        "vi-dien-tu",
+        "tre-thanh-toan"
+      ],
+      "key_facts": [
+        {
+          "text": "Baidu 热搜 lúc 07:10 ngày 13/12/2026 (giờ VN): ‘铁路畅行积分不会12月31日统一清零’ hạng 12.",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "CNR (12/12/2026): tin đồn điểm ‘铁路畅行’ bị xóa ngày 31/12 khiến nhiều hành khách dồn đổi vé; ngành đường sắt cho biết điểm có hạn 12 tháng liên tục kể từ ngày cộng, không hết hạn đồng loạt theo năm.",
+          "source_ids": [
+            "cnr-rail",
+            "baidu"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "CNR (đọc qua đoạn trích) và mô tả của Baidu cùng nêu; CCTV, Chinanews đăng cùng bài của CNR nên không tính thêm."
+        },
+        {
+          "text": "Vietnam Airlines: dặm thưởng sắp hết hạn có thể gia hạn thêm tối đa 6 tháng kể từ ngày hết hạn (có phí).",
+          "source_ids": [
+            "vna"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm; chưa kiểm mức phí."
+        }
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 – 实时榜",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-13",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200, đọc khối s-data, lúc 07:10 ngày 13/12 giờ VN)",
+          "note": "Bảng xếp hạng đo trực tiếp của Baidu; mô tả mỗi mục do Baidu tóm tắt."
+        },
+        {
+          "id": "cnr-rail",
+          "name": "央广网 (CNR, Đài TW Trung Quốc)",
+          "title": "辟谣：铁路畅行积分不会12月31日统一清零",
+          "url": "https://news.cnr.cn/native/gd/20261212/t20261212_527901434.shtml",
+          "published": "2026-12-12",
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm (cùng bài đăng ở CCTV, Chinanews); chưa mở trang gốc từ máy chủ ngoài Trung Quốc."
+        },
+        {
+          "id": "vna",
+          "name": "Vietnam Airlines",
+          "title": "Gia hạn dặm thưởng",
+          "url": "https://www.vietnamairlines.com/go/vi/lotusmiles/buy-transfer-miles/extend-bonus-miles",
+          "published": null,
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Trang dịch vụ, không ghi ngày; đọc qua đoạn trích ngày 13/12."
+        }
+      ],
+      "localize_vn": "Giả thuyết: cuối năm là lúc nhiều điểm thẻ, dặm bay, voucher hết hạn; người trẻ có 4–6 chương trình nhưng không nhớ hạn. Bản đầu là nhóm Zalo/Zalo OA: người dùng gửi ảnh chụp màn hình hạn điểm, mình nhập tay vào bảng và đặt nhắc; AI chỉ gợi ý cách đổi dựa trên thông tin công khai của chương trình. Tuyệt đối không xin mật khẩu/OTP.",
+      "first_steps": [
+        "Ngày 1: liệt kê 10 chương trình điểm phổ biến ở Việt Nam và quy tắc hết hạn công khai của từng cái [cần xác minh].",
+        "Ngày 2: hỏi 15 người quen họ có bao nhiêu chương trình, từng mất điểm vì quên hạn chưa.",
+        "Ngày 3: dựng bảng nhập tay + mẫu nhắc Zalo trước 30/7/1 ngày.",
+        "Ngày 4: nhận 10 người dùng thử, nhận ảnh chụp hạn điểm (không nhận mật khẩu).",
+        "Ngày 5: gửi nhắc đầu tiên và 1 gợi ý ‘đổi gì cho đáng’ cho mỗi người.",
+        "Ngày 6: hỏi ai muốn trả phí nhỏ theo năm hoặc thích bản miễn phí có quảng cáo ưu đãi.",
+        "Ngày 7: tổng kết số người giữ lại, số điểm ‘cứu’ được; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 1,
+        "vnd_max_m": 8,
+        "note": "Ước tính của người soạn: 1–8 triệu đồng cho Zalo OA, tin nhắn nhắc và công cụ bảng/tự động hóa trong 1–2 tháng; làm tay ở giai đoạn đầu.",
+        "usd_min": 38,
+        "usd_max": 308
+      },
+      "risks": [
+        "Dữ liệu tài chính cá nhân nhạy cảm — không xin mật khẩu/OTP, cần chính sách bảo vệ dữ liệu cá nhân [cần xác minh quy định].",
+        "Quy tắc điểm của từng chương trình thay đổi; gợi ý sai gây thiệt hại cho người dùng.",
+        "Người dùng lười tự nhập dữ liệu, tỷ lệ bỏ cao.",
+        "Các app gốc có thể tự nhắc hạn, làm dịch vụ thừa.",
+        "Tín hiệu quốc tế yếu (một vùng, xuất phát từ tin đồn)."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 5,
+        "novelty": 6,
+        "lowcap": 8,
+        "signal": 4,
+        "vnfit": 6
+      },
+      "toolstack": {
+        "checked": "2026-12-13",
+        "confidence": "trung bình",
+        "wow": "Mỗi sáng chỉ một tin Zalo: ‘3 ngày nữa mất 1.200 điểm — đổi được món này’.",
+        "tools": [
+          {
+            "tool_id": "zalo_zns",
+            "role": "Gửi tin nhắc hạn điểm trước 30/7/1 ngày",
+            "why": "Gửi không cần khách follow OA, tính phí theo tin thành công",
+            "alt_ids": [
+              "zalo_oa"
+            ]
+          },
+          {
+            "tool_id": "supabase",
+            "role": "Lưu bảng chương trình, hạn điểm và lịch nhắc của từng người",
+            "why": "Gói Free đủ cho thử nghiệm, có xác thực người dùng",
+            "alt_ids": [
+              "n8n"
+            ]
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Chạy lịch hằng ngày lấy các hạn sắp tới và gọi gửi tin",
+            "why": "Tự động hóa theo lịch, có bản tự lưu trữ",
+            "alt_ids": [
+              "zapier"
+            ]
+          },
+          {
+            "tool_id": "claude",
+            "role": "Soạn gợi ý ‘đổi gì cho đáng’ từ quy tắc công khai của chương trình",
+            "why": "Tóm tắt điều kiện đổi điểm dài thành 2 câu dễ hiểu",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "zalo_oa",
+            "supabase",
+            "claude"
+          ],
+          "monthly_cost_note": "Supabase Free $0; Claude gói Free; Zalo OA tài khoản cơ bản, nhắc tay — giá OA nâng cao chưa xác minh.",
+          "tradeoff": "Nhắc thủ công, chỉ phục vụ vài chục người."
+        },
+        "premium": {
+          "tool_ids": [
+            "zalo_zns",
+            "supabase",
+            "n8n",
+            "claude",
+            "zapier"
+          ],
+          "monthly_cost_note": "ZNS từ 200đ/tin; n8n Starter €20/tháng (trả năm, theo registry kiểm 9/12 — chưa đọc lại hôm nay); Supabase Pro từ $25/tháng khi cần; Claude Pro $17–20/tháng.",
+          "tradeoff": "Tự động hoàn toàn, nhưng phải đăng ký mẫu ZNS và có chi phí cố định."
+        }
+      },
+      "from_keywords": [
+        "kw-cn-05"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Điểm sắp bay màu” — bản tin Zalo cuối năm nhắc dặm bay, điểm ngân hàng, xu ví sắp hết hạn và cách tiêu sao cho đáng — Người dùng tự khai các chương trình đang có (dặm bay, điểm thẻ, điểm siêu thị, xu ví) và ngày hết hạn họ thấy trong app; dịch vụ gửi nhắc trước 30/7/1 ngày qua Zalo và gợi ý cách đổi lợi nhất (vé, voucher, quà)\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Điểm sắp bay màu” — bản tin Zalo cuối năm nhắc dặm bay, điểm ngân hàng, xu ví sắp hết hạn và cách tiêu sao cho đáng\nMô tả: Người dùng tự khai các chương trình đang có (dặm bay, điểm thẻ, điểm siêu thị, xu ví) và ngày hết hạn họ thấy trong app; dịch vụ gửi nhắc trước 30/7/1 ngày qua Zalo và gợi ý cách đổi lợi nhất (vé, voucher, quà). Không xin mật khẩu, không đăng nhập hộ — chỉ lưu những gì người dùng tự nhập.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nTrung Quốc: sáng 13/12 (07:10 giờ VN) chủ đề ‘铁路畅行积分不会12月31日统一清零’ đứng hạng 12 Baidu 热搜. Đài CNR (12/12) cho biết tin đồn điểm thành viên đường sắt bị xóa ngày 31/12 khiến nhiều người mở 12306 và dồn đổi vé; thực tế điểm có hạn 12 tháng tính từ ngày cộng, không xóa theo năm. Việt Nam: Vietnam Airlines cho gia hạn dặm thưởng sắp hết hạn thêm tối đa 6 tháng (có phí).\n\nCác dữ kiện đã ghi nguồn:\n- Baidu 热搜 lúc 07:10 ngày 13/12/2026 (giờ VN): ‘铁路畅行积分不会12月31日统一清零’ hạng 12. [1 nguồn gốc]\n- CNR (12/12/2026): tin đồn điểm ‘铁路畅行’ bị xóa ngày 31/12 khiến nhiều hành khách dồn đổi vé; ngành đường sắt cho biết điểm có hạn 12 tháng liên tục kể từ ngày cộng, không hết hạn đồng loạt theo năm. [2+ nguồn độc lập]\n- Vietnam Airlines: dặm thưởng sắp hết hạn có thể gia hạn thêm tối đa 6 tháng kể từ ngày hết hạn (có phí). [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: ở Trung Quốc tin đồn ‘điểm thành viên đường sắt bị xóa ngày 31/12’ khiến nhiều người dồn đổi vé; đài CNR/CCTV bác tin (điểm có hạn 12 tháng cuốn chiếu) — chủ đề đứng hạng 12 Baidu sáng 13/12. Tín hiệu chỉ từ một vùng và là tin đồn, nên điểm tín hiệu thấp. Ở Việt Nam: Vietnam Airlines có dịch vụ gia hạn dặm sắp hết hạn (tối đa 6 tháng, có phí) và app Lotusmiles; chưa thấy dịch vụ gom nhiều chương trình — chưa khảo sát kỹ. Nhu cầu người Việt là giả thuyết.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nNgười trẻ dẫn đầu thanh toán số và dùng nhiều ví để săn mã (tre-thanh-toan); có 30–36 triệu ví điện tử đang hoạt động (vi-dien-tu) — nhiều chương trình điểm rải rác. Chưa có dữ kiện về lượng điểm bị hết hạn ở Việt Nam.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: cuối năm là lúc nhiều điểm thẻ, dặm bay, voucher hết hạn; người trẻ có 4–6 chương trình nhưng không nhớ hạn. Bản đầu là nhóm Zalo/Zalo OA: người dùng gửi ảnh chụp màn hình hạn điểm, mình nhập tay vào bảng và đặt nhắc; AI chỉ gợi ý cách đổi dựa trên thông tin công khai của chương trình. Tuyệt đối không xin mật khẩu/OTP.\n\n## 4. Ràng buộc\n- Vốn: 1–8 triệu đồng (khoảng 38–308 USD). Ước tính của người soạn: 1–8 triệu đồng cho Zalo OA, tin nhắn nhắc và công cụ bảng/tự động hóa trong 1–2 tháng; làm tay ở giai đoạn đầu.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Zalo Business Message (ZNS/ZBS): Gửi tin nhắc hạn điểm trước 30/7/1 ngày\n  - Supabase: Lưu bảng chương trình, hạn điểm và lịch nhắc của từng người\n  - n8n: Chạy lịch hằng ngày lấy các hạn sắp tới và gọi gửi tin\n  - Claude (Anthropic): Soạn gợi ý ‘đổi gì cho đáng’ từ quy tắc công khai của chương trình\n- Rủi ro đã biết:\n  - Dữ liệu tài chính cá nhân nhạy cảm — không xin mật khẩu/OTP, cần chính sách bảo vệ dữ liệu cá nhân [cần xác minh quy định].\n  - Quy tắc điểm của từng chương trình thay đổi; gợi ý sai gây thiệt hại cho người dùng.\n  - Người dùng lười tự nhập dữ liệu, tỷ lệ bỏ cao.\n  - Các app gốc có thể tự nhắc hạn, làm dịch vụ thừa.\n  - Tín hiệu quốc tế yếu (một vùng, xuất phát từ tin đồn).\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: liệt kê 10 chương trình điểm phổ biến ở Việt Nam và quy tắc hết hạn công khai của từng cái [cần xác minh].\n- Ngày 2: hỏi 15 người quen họ có bao nhiêu chương trình, từng mất điểm vì quên hạn chưa.\n- Ngày 3: dựng bảng nhập tay + mẫu nhắc Zalo trước 30/7/1 ngày.\n- Ngày 4: nhận 10 người dùng thử, nhận ảnh chụp hạn điểm (không nhận mật khẩu).\n- Ngày 5: gửi nhắc đầu tiên và 1 gợi ý ‘đổi gì cho đáng’ cho mỗi người.\n- Ngày 6: hỏi ai muốn trả phí nhỏ theo năm hoặc thích bản miễn phí có quảng cáo ưu đãi.\n- Ngày 7: tổng kết số người giữ lại, số điểm ‘cứu’ được; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Bảng mẫu (Google Sheets) gồm chương trình, số điểm, ngày hết hạn, kênh nhắc, gợi ý đổi; (b) 3 mẫu tin nhắc Zalo (30/7/1 ngày) ngắn gọn, không chứa thông tin nhạy cảm; (c) chính sách dữ liệu 1 trang bằng tiếng Việt dễ hiểu (không xin mật khẩu/OTP) [cần xác minh pháp lý]; (d) quy trình n8n mô tả từng node; (e) bài đăng tuyển 10 người dùng thử.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.82,
+      "rank": 5
+    },
+    {
+      "id": "20261213-05-boc-khoi-luong-48-gio-cho-thau-phu",
+      "date": "2026-12-13",
+      "title": "“Bóc khối lượng 48 giờ” cho thầu phụ điện nước, hoàn thiện — gửi bản vẽ PDF qua Zalo, nhận Excel khối lượng có người kiểm, trễ hạn thì miễn phí",
+      "pitch": "Thầu phụ nhỏ (điện nước, trần thạch cao, sơn bả, ốp lát) gửi bản vẽ PDF/ảnh scan qua Zalo; AI đọc bản vẽ và bóc khối lượng nháp, một kỹ sư dự toán kiểm lại; trong 48 giờ khách nhận file Excel mở được (khối lượng, đơn giá tham khảo, tổng theo hạng mục) để tự cộng lãi. Cam kết: trễ hạn thì lần sau miễn phí.",
+      "type": "startup",
+      "category": [
+        "ai",
+        "b2b",
+        "service"
+      ],
+      "tags": [
+        "bóc khối lượng",
+        "dự toán",
+        "thầu phụ",
+        "AI đọc bản vẽ",
+        "xây dựng"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Savvy Build (Anh) ra ‘virtual estimator’ cho thầu phụ (10/12): AI đọc bản vẽ, QS người Anh kiểm, giao Excel trong 2 ngày, trễ thì lần sau miễn phí; Cubit Estimating (Úc, 10/12) thêm AI tự tìm phòng (99% trong thử nghiệm của hãng) và tự lập job; SLZ (Hàn Quốc, 11/12) nói AI tự thiết kế tuyến ống và xuất báo cáo khối lượng. Ở Việt Nam đã có nhiều dịch vụ bóc khối lượng thuê: BuildLab (‘nhận dự toán trong 72 giờ’, có bóc tự động + kiểm tay), SH Design (10.000đ/m²), các đơn vị dự toán truyền thống — nên độ mới thấp. Khác biệt dự kiến: chuyên thầu phụ MEP/hoàn thiện, nhận qua Zalo, cam kết 48 giờ — là giả thuyết.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/20261213-05-boc-khoi-luong-48-gio-cho-thau-phu.webp",
+      "image_alt": "Bản vẽ mặt bằng màu xanh ngọc với các phòng được tô cam, bên cạnh là bảng tính và đồng hồ đếm 48",
+      "regions": [
+        "EU",
+        "KR",
+        "US"
+      ],
+      "signal_text": "Anh: Savvy Build ra mắt ‘virtual estimator’ cho thầu phụ (Construction Management, 10/12/2026): gửi PDF/scan qua upload, email hoặc WhatsApp; AI đọc bản vẽ và bóc khối lượng; một QS ở Anh kiểm khối lượng và giá; trong hai ngày khách nhận Excel có khối lượng, đơn giá, tổng theo phần; trễ hạn thì lần sau miễn phí. Nhà sáng lập nói Anh có 100.000 bản dự toán mỗi tuần. Úc: Cubit Estimating bản tháng 12 (10/12) — AI tìm và vẽ phòng (99% trong thử nghiệm của hãng), tự lập job và gợi ý hạng mục theo độ tin cậy. Hàn Quốc: SLZ (11/12) nói AI ROUTi-AR thiết kế tuyến ống tránh va chạm, nối Revit và xuất báo cáo khối lượng; giảm khoảng 88% thời gian mô hình hóa ở dự án Dubai và EPC Mỹ (theo hãng).",
+      "vn_youth_fit": "Khách hàng là thầu phụ nhỏ, không phải người tiêu dùng trẻ; người làm dịch vụ có thể là kỹ sư trẻ dùng AI hằng ngày (ai: 81% người dùng Việt tương tác với công cụ AI hằng ngày, 1 nguồn). Không có dữ kiện về hành vi thầu phụ Việt Nam.",
+      "vn_fit_refs": [
+        "ai"
+      ],
+      "key_facts": [
+        {
+          "text": "Savvy Build (Anh, 10/12/2026): nhận PDF/scan qua upload, email, WhatsApp; AI bóc khối lượng từng hạng mục; QS người Anh kiểm khối lượng và giá; giao Excel trong hai ngày; trễ thì lần sau miễn phí. AI được phát triển với 20.000 giờ GPU trên siêu máy tính Dawn (Đại học Cambridge).",
+          "source_ids": [
+            "savvy"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Báo ngành tường thuật, thông tin chủ yếu do doanh nghiệp cung cấp."
+        },
+        {
+          "text": "Cubit Estimating bản tháng 12/2026 (Úc): Auto Area tìm và vẽ phòng — 99% phòng trong thử nghiệm của hãng; ‘Create Job with Cubit AI’ nhập bản vẽ và gợi ý hạng mục tô màu theo độ tin cậy (gói AI Estimating add-on).",
+          "source_ids": [
+            "cubit"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Blog của hãng."
+        },
+        {
+          "text": "SLZ (Hàn Quốc, COMEUP 11/12/2026): ROUTi-AR dùng AI tự tính tuyến ống tránh va chạm, liên kết hai chiều với Revit, xuất bản vẽ và báo cáo khối lượng; doanh nghiệp nói giảm khoảng 88% thời gian mô hình hóa.",
+          "source_ids": [
+            "slz"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số liệu do doanh nghiệp nêu."
+        },
+        {
+          "text": "Ở Việt Nam: BuildLab quảng cáo ‘gửi bản vẽ — nhận dự toán hoàn chỉnh trong 72 giờ’ với bóc tự động và kiểm tay; SH Design bóc khối lượng 10.000đ/m².",
+          "source_ids": [
+            "buildlab",
+            "shdesign"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm ngày 13/12."
+        }
+      ],
+      "sources": [
+        {
+          "id": "savvy",
+          "name": "Construction Management (CIOB)",
+          "title": "Savvy Build launches virtual estimator for subbies",
+          "url": "https://constructionmanagement.co.uk/savvy-build-launches-virtual-estimator-for-subbies/",
+          "published": "2026-12-10",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Bài của biên tập viên CM; quy trình và số giờ GPU do Savvy Build cung cấp."
+        },
+        {
+          "id": "cubit",
+          "name": "Buildsoft (blog hãng)",
+          "title": "Cubit Estimating 2026 December Release",
+          "url": "https://buildsoft.com.au/blog/cubit-estimating-2026-december-release/",
+          "published": "2026-12-10",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Thông cáo/blog của hãng; con số 99% là kết quả thử nghiệm do hãng nêu."
+        },
+        {
+          "id": "slz",
+          "name": "Digital Chosun (디지틀조선일보)",
+          "title": "[컴업 2026] 한 달 걸리던 플랜트 배관 설계, AI로 하루 만에…에스엘즈 '공간지능 건설 SW' 공개",
+          "url": "https://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180140.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Số liệu (giảm 88% thời gian mô hình hóa) do doanh nghiệp nêu."
+        },
+        {
+          "id": "buildlab",
+          "name": "BuildLab (congcuxaydung.com)",
+          "title": "Dự toán trọn gói — gửi bản vẽ, nhận dự toán trong 72h",
+          "url": "https://www.congcuxaydung.com/vi/du-toan-tron-goi",
+          "published": null,
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm ngày 13/12."
+        },
+        {
+          "id": "shdesign",
+          "name": "SH Design",
+          "title": "Dịch vụ bóc tách khối lượng bản vẽ toàn quốc",
+          "url": "https://shdesign.vn/du-toan-chi-tiet/",
+          "published": null,
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm ngày 13/12."
+        }
+      ],
+      "localize_vn": "Giả thuyết: thầu phụ MEP/hoàn thiện ở Hà Nội, TP.HCM phải báo giá nhiều công trình nhỏ mỗi tuần nhưng không có người dự toán riêng. Dịch vụ chuyên hạng mục của họ (ống, dây, thiết bị, m² trần/sơn) và theo mẫu Excel họ quen dùng; đơn giá chỉ là tham khảo để họ tự điều chỉnh. Bản đầu: AI bóc nháp + một kỹ sư kiểm, 5 khách quen.",
+      "first_steps": [
+        "Ngày 1: xin 3 bộ bản vẽ đã có kết quả bóc tay từ người quen để đo sai lệch AI.",
+        "Ngày 2: chạy AI bóc nháp hạng mục điện nước/trần/sơn, ghi sai số so với bản tay.",
+        "Ngày 3: thiết kế mẫu Excel đầu ra theo cách thầu phụ hay báo giá.",
+        "Ngày 4: chào thử 10 thầu phụ qua Zalo: gửi bản vẽ, nhận file trong 48 giờ, lần đầu miễn phí.",
+        "Ngày 5–6: làm 3–5 đơn thật, ghi thời gian kiểm của kỹ sư mỗi đơn.",
+        "Ngày 7: tính giá vốn/đơn, tỷ lệ đơn đúng hạn và mức giá khách chấp nhận; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 5,
+        "vnd_max_m": 25,
+        "note": "Ước tính của người soạn: 5–25 triệu đồng cho công cụ AI trả phí, công kỹ sư kiểm thử 1 tháng và mẫu Excel; chưa gồm lương toàn thời gian.",
+        "usd_min": 192,
+        "usd_max": 962
+      },
+      "risks": [
+        "AI bóc sai khối lượng gây lỗ cho thầu phụ → luôn có người kiểm và ghi rõ giới hạn trách nhiệm.",
+        "Bản vẽ scan mờ, thiếu thông tin làm sai lệch.",
+        "Đã có nhiều dịch vụ bóc khối lượng ở Việt Nam, giá cạnh tranh.",
+        "Bảo mật bản vẽ của khách/chủ đầu tư.",
+        "Cam kết 48 giờ khó giữ khi dồn đơn cuối năm."
+      ],
+      "scores": {
+        "ease": 5,
+        "demand": 6,
+        "novelty": 3,
+        "lowcap": 7,
+        "signal": 7,
+        "vnfit": 4
+      },
+      "toolstack": {
+        "checked": "2026-12-13",
+        "confidence": "trung bình",
+        "wow": "Gửi PDF lúc 9 giờ sáng thứ Hai, sáng thứ Tư có file Excel khối lượng đã có người kiểm.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Đọc bản vẽ PDF, liệt kê hạng mục và khối lượng nháp, tạo file Excel",
+            "why": "Đọc tài liệu dài và ảnh; kỹ sư kiểm lại từng dòng",
+            "alt_ids": [
+              "chatgpt",
+              "gemini"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận bản vẽ, báo tiến độ và gửi file kết quả",
+            "why": "Thầu phụ Việt chủ yếu trao đổi qua Zalo",
+            "alt_ids": [
+              "zalo_zns"
+            ]
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Ghi nhận đơn, đếm giờ cam kết 48 giờ, nhắc kỹ sư",
+            "why": "Tự động hóa theo sự kiện và lịch",
+            "alt_ids": [
+              "zapier"
+            ]
+          },
+          {
+            "tool_id": "payos",
+            "role": "Thu phí từng đơn bằng link/QR",
+            "why": "Cổng thanh toán miễn phí theo trang chủ",
+            "alt_ids": [
+              "vietqr"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude Pro $17/tháng (trả năm) hoặc $20 (tháng) cho tài liệu dài; Zalo OA cơ bản; VietQR miễn phí.",
+          "tradeoff": "Đếm hạn và đối soát làm tay."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "chatgpt",
+            "zalo_oa",
+            "n8n",
+            "payos"
+          ],
+          "monthly_cost_note": "Claude Max $100/tháng khi khối lượng lớn; n8n Starter €20/tháng (trả năm, theo registry kiểm 9/12); payOS miễn phí theo trang chủ; giá ChatGPT chưa xác minh.",
+          "tradeoff": "So chéo hai mô hình để giảm sai sót, chi phí cao hơn."
+        }
+      },
+      "from_keywords": [
+        "kw-kr-04"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Bóc khối lượng 48 giờ” cho thầu phụ điện nước, hoàn thiện — gửi bản vẽ PDF qua Zalo, nhận Excel khối lượng có người kiểm, trễ hạn thì miễn phí — Thầu phụ nhỏ (điện nước, trần thạch cao, sơn bả, ốp lát) gửi bản vẽ PDF/ảnh scan qua Zalo; AI đọc bản vẽ và bóc khối lượng nháp, một kỹ sư dự toán kiểm lại; trong 48 giờ khách nhận file Excel mở được (khối lượng, đơn giá tham khảo, tổng theo hạng mục) để tự cộng lãi\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Bóc khối lượng 48 giờ” cho thầu phụ điện nước, hoàn thiện — gửi bản vẽ PDF qua Zalo, nhận Excel khối lượng có người kiểm, trễ hạn thì miễn phí\nMô tả: Thầu phụ nhỏ (điện nước, trần thạch cao, sơn bả, ốp lát) gửi bản vẽ PDF/ảnh scan qua Zalo; AI đọc bản vẽ và bóc khối lượng nháp, một kỹ sư dự toán kiểm lại; trong 48 giờ khách nhận file Excel mở được (khối lượng, đơn giá tham khảo, tổng theo hạng mục) để tự cộng lãi. Cam kết: trễ hạn thì lần sau miễn phí.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nAnh: Savvy Build ra mắt ‘virtual estimator’ cho thầu phụ (Construction Management, 10/12/2026): gửi PDF/scan qua upload, email hoặc WhatsApp; AI đọc bản vẽ và bóc khối lượng; một QS ở Anh kiểm khối lượng và giá; trong hai ngày khách nhận Excel có khối lượng, đơn giá, tổng theo phần; trễ hạn thì lần sau miễn phí. Nhà sáng lập nói Anh có 100.000 bản dự toán mỗi tuần. Úc: Cubit Estimating bản tháng 12 (10/12) — AI tìm và vẽ phòng (99% trong thử nghiệm của hãng), tự lập job và gợi ý hạng mục theo độ tin cậy. Hàn Quốc: SLZ (11/12) nói AI ROUTi-AR thiết kế tuyến ống tránh va chạm, nối Revit và xuất báo cáo khối lượng; giảm khoảng 88% thời gian mô hình hóa ở dự án Dubai và EPC Mỹ (theo hãng).\n\nCác dữ kiện đã ghi nguồn:\n- Savvy Build (Anh, 10/12/2026): nhận PDF/scan qua upload, email, WhatsApp; AI bóc khối lượng từng hạng mục; QS người Anh kiểm khối lượng và giá; giao Excel trong hai ngày; trễ thì lần sau miễn phí. AI được phát triển với 20.000 giờ GPU trên siêu máy tính Dawn (Đại học Cambridge). [1 nguồn gốc]\n- Cubit Estimating bản tháng 12/2026 (Úc): Auto Area tìm và vẽ phòng — 99% phòng trong thử nghiệm của hãng; ‘Create Job with Cubit AI’ nhập bản vẽ và gợi ý hạng mục tô màu theo độ tin cậy (gói AI Estimating add-on). [1 nguồn gốc]\n- SLZ (Hàn Quốc, COMEUP 11/12/2026): ROUTi-AR dùng AI tự tính tuyến ống tránh va chạm, liên kết hai chiều với Revit, xuất bản vẽ và báo cáo khối lượng; doanh nghiệp nói giảm khoảng 88% thời gian mô hình hóa. [1 nguồn gốc]\n- Ở Việt Nam: BuildLab quảng cáo ‘gửi bản vẽ — nhận dự toán hoàn chỉnh trong 72 giờ’ với bóc tự động và kiểm tay; SH Design bóc khối lượng 10.000đ/m². [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Savvy Build (Anh) ra ‘virtual estimator’ cho thầu phụ (10/12): AI đọc bản vẽ, QS người Anh kiểm, giao Excel trong 2 ngày, trễ thì lần sau miễn phí; Cubit Estimating (Úc, 10/12) thêm AI tự tìm phòng (99% trong thử nghiệm của hãng) và tự lập job; SLZ (Hàn Quốc, 11/12) nói AI tự thiết kế tuyến ống và xuất báo cáo khối lượng. Ở Việt Nam đã có nhiều dịch vụ bóc khối lượng thuê: BuildLab (‘nhận dự toán trong 72 giờ’, có bóc tự động + kiểm tay), SH Design (10.000đ/m²), các đơn vị dự toán truyền thống — nên độ mới thấp. Khác biệt dự kiến: chuyên thầu phụ MEP/hoàn thiện, nhận qua Zalo, cam kết 48 giờ — là giả thuyết.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nKhách hàng là thầu phụ nhỏ, không phải người tiêu dùng trẻ; người làm dịch vụ có thể là kỹ sư trẻ dùng AI hằng ngày (ai: 81% người dùng Việt tương tác với công cụ AI hằng ngày, 1 nguồn). Không có dữ kiện về hành vi thầu phụ Việt Nam.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: thầu phụ MEP/hoàn thiện ở Hà Nội, TP.HCM phải báo giá nhiều công trình nhỏ mỗi tuần nhưng không có người dự toán riêng. Dịch vụ chuyên hạng mục của họ (ống, dây, thiết bị, m² trần/sơn) và theo mẫu Excel họ quen dùng; đơn giá chỉ là tham khảo để họ tự điều chỉnh. Bản đầu: AI bóc nháp + một kỹ sư kiểm, 5 khách quen.\n\n## 4. Ràng buộc\n- Vốn: 5–25 triệu đồng (khoảng 192–962 USD). Ước tính của người soạn: 5–25 triệu đồng cho công cụ AI trả phí, công kỹ sư kiểm thử 1 tháng và mẫu Excel; chưa gồm lương toàn thời gian.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Đọc bản vẽ PDF, liệt kê hạng mục và khối lượng nháp, tạo file Excel\n  - Zalo Official Account (OA): Nhận bản vẽ, báo tiến độ và gửi file kết quả\n  - n8n: Ghi nhận đơn, đếm giờ cam kết 48 giờ, nhắc kỹ sư\n  - payOS (Casso): Thu phí từng đơn bằng link/QR\n- Rủi ro đã biết:\n  - AI bóc sai khối lượng gây lỗ cho thầu phụ → luôn có người kiểm và ghi rõ giới hạn trách nhiệm.\n  - Bản vẽ scan mờ, thiếu thông tin làm sai lệch.\n  - Đã có nhiều dịch vụ bóc khối lượng ở Việt Nam, giá cạnh tranh.\n  - Bảo mật bản vẽ của khách/chủ đầu tư.\n  - Cam kết 48 giờ khó giữ khi dồn đơn cuối năm.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: xin 3 bộ bản vẽ đã có kết quả bóc tay từ người quen để đo sai lệch AI.\n- Ngày 2: chạy AI bóc nháp hạng mục điện nước/trần/sơn, ghi sai số so với bản tay.\n- Ngày 3: thiết kế mẫu Excel đầu ra theo cách thầu phụ hay báo giá.\n- Ngày 4: chào thử 10 thầu phụ qua Zalo: gửi bản vẽ, nhận file trong 48 giờ, lần đầu miễn phí.\n- Ngày 5–6: làm 3–5 đơn thật, ghi thời gian kiểm của kỹ sư mỗi đơn.\n- Ngày 7: tính giá vốn/đơn, tỷ lệ đơn đúng hạn và mức giá khách chấp nhận; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Quy trình 6 bước từ nhận PDF đến giao Excel, có chỗ kỹ sư kiểm; (b) mẫu Excel đầu ra cho 4 hạng mục (điện, nước, trần thạch cao, sơn bả) với cột khối lượng, đơn vị, đơn giá tham khảo [cần điền], ghi chú nghi sai bản vẽ; (c) prompt chuẩn để AI bóc từng hạng mục; (d) điều khoản dịch vụ 1 trang (giới hạn trách nhiệm, bảo mật bản vẽ, cam kết 48 giờ); (e) tin nhắn chào 10 thầu phụ đầu tiên.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.4,
+      "rank": 6
+    },
+    {
+      "id": "20261213-06-so-diem-thau-phu",
+      "date": "2026-12-13",
+      "title": "“Sổ điểm thầu phụ” — sau mỗi công trình, chỉ huy trưởng chấm 6 tiêu chí qua Zalo trong 2 phút; phòng mua sắm có bảng xếp hạng thầu phụ để chọn đội cho dự án sau",
+      "pitch": "Mỗi khi một gói thầu phụ kết thúc (hoặc mỗi tháng), hệ thống gửi phiếu 6 câu qua Zalo cho chỉ huy trưởng: đúng tiến độ, chất lượng, an toàn, hồ sơ, phát sinh, thái độ. Điểm gom về bảng xếp hạng theo hạng mục và khu vực, giúp phòng mua sắm/đấu thầu chọn thầu phụ bằng dữ liệu thay vì trí nhớ của từng đội.",
+      "type": "startup",
+      "category": [
+        "b2b",
+        "ai"
+      ],
+      "tags": [
+        "thầu phụ",
+        "đánh giá nhà thầu",
+        "mua sắm",
+        "đấu thầu",
+        "dữ liệu dự án"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Skanska ra bộ Metriks (ENR, 10/12) dùng dữ liệu hơn 10 năm, gồm Metriks Trades với dữ liệu hiệu suất của hơn 7.400 thầu phụ để chọn đội; lãnh đạo Skanska nói trước đây ‘dữ liệu nằm ở một đội dự án’. Meissa (Hàn Quốc) cho thấy công trường có chuẩn của công ty thì ghi dữ liệu đều hơn gấp đôi (56% so với 28%). Ở Việt Nam đã có phần mềm quản lý thầu phụ có mục đánh giá (Faceworks, Greensys ERP) và Autodesk TradeTapp được phân phối — nên độ mới vừa. Khác biệt dự kiến: phiếu 2 phút qua Zalo cho doanh nghiệp vừa và nhỏ chưa có ERP — là giả thuyết.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/20261213-06-so-diem-thau-phu.webp",
+      "image_alt": "Bảng xếp hạng với các thanh ngang màu xanh ngọc và cam, bên cạnh mũ bảo hộ và biểu tượng ngôi sao",
+      "regions": [
+        "US",
+        "KR"
+      ],
+      "signal_text": "Mỹ: Skanska ra Skanska Metriks (ENR, 10/12/2026) — bộ công cụ AI dựa trên hơn một thập kỷ dữ liệu dự án, gồm Benchmarking, Cost Modeling, Scheduling, Trades (dữ liệu hiệu suất của hơn 7.400 thầu phụ) và Project View; dữ liệu từ hơn 350 dự án đã hoàn thành. Ví dụ: dự án y tế 104.000 sq ft ở Virginia, thiết kế ban đầu ước 8,9 lb thép/sq ft so với chuẩn lịch sử 14,4 lb — Skanska điều chỉnh sớm. Hàn Quốc: Meissa (11/12) — ở công trường có chuẩn chụp dữ liệu của công ty, 56% ghi dữ liệu ít nhất mỗi tuần, gấp đôi nơi không có chuẩn (28%).",
+      "vn_youth_fit": "Khách hàng là doanh nghiệp xây dựng (phòng mua sắm, chỉ huy trưởng), không phải người tiêu dùng trẻ. Zalo phổ biến (mxh-top) nên phiếu chấm qua Zalo hợp thói quen của đội công trường. Không có dữ kiện về cách doanh nghiệp Việt đang đánh giá thầu phụ.",
+      "vn_fit_refs": [
+        "mxh-top"
+      ],
+      "key_facts": [
+        {
+          "text": "Skanska Metriks (ENR, 10/12/2026): xây từ hơn 10 năm dữ liệu dự án; Metriks Trades chứa dữ liệu hiệu suất lịch sử của hơn 7.400 thầu phụ; bộ công cụ có dữ liệu hơn 350 dự án đã hoàn thành; gồm Benchmarking, Cost Modeling, Scheduling, Trades, Project View.",
+          "source_ids": [
+            "enr"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Ví dụ của Skanska: dự án mở rộng trung tâm y tế 104.000 sq ft ở Virginia — giả định thép ban đầu 8,9 lb/sq ft, thấp hơn nhiều chuẩn lịch sử 14,4 lb; khối lượng cuối cùng gần chuẩn lịch sử.",
+          "source_ids": [
+            "enr"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Meissa (Hàn Quốc, 11/12/2026): công trường có chuẩn chụp dữ liệu do trụ sở đặt ra ghi dữ liệu ít nhất mỗi tuần ở mức 56%, gấp đôi nơi không có chuẩn (28%); tần suất bay drone tăng lên 4,1 lần/tháng.",
+          "source_ids": [
+            "meissa"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số liệu từ nền tảng của Meissa, doanh nghiệp tự nêu."
+        },
+        {
+          "text": "Ở Việt Nam đã có phần mềm quản lý thầu phụ có mục đánh giá chất lượng (Faceworks), ERP quản lý đối tác nhà thầu (Greensys), và Autodesk TradeTapp (đánh giá, chọn thầu phụ) được đại lý phân phối.",
+          "source_ids": [
+            "faceworks",
+            "tradetapp"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm."
+        }
+      ],
+      "sources": [
+        {
+          "id": "enr",
+          "name": "ENR (Engineering News-Record)",
+          "title": "Skanska's Project Data Fuels Metriks AI Benchmarking Tool",
+          "url": "https://www.enr.com/articles/64522-skanskas-project-data-fuels-metriks-ai-benchmarking-tool",
+          "published": "2026-12-10",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Bài ENR; số thầu phụ và dự án do Skanska nêu."
+        },
+        {
+          "id": "meissa",
+          "name": "Construction News Korea (대한경제/cnews)",
+          "title": "메이사, 스마트건설 포럼 개최…“건설 AI 병목은 ‘현장 상태’ 데이터”",
+          "url": "https://m.cnews.co.kr/m_home/view.jsp?idxno=202612110840129570890",
+          "published": "2026-12-11",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200)",
+          "note": "Số liệu do Meissa nêu từ dữ liệu nền tảng của hãng."
+        },
+        {
+          "id": "faceworks",
+          "name": "Faceworks",
+          "title": "Phần mềm quản lý Thầu phụ cho ngành Xây dựng",
+          "url": "https://faceworks.vn/chi-tiet/phan-mem-quan-ly-thau-phu-cho-nganh-xay-dung/",
+          "published": null,
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm ngày 13/12."
+        },
+        {
+          "id": "tradetapp",
+          "name": "SoftA2Z (đại lý Autodesk TradeTapp)",
+          "title": "Autodesk TradeTapp Bản Quyền: Tư Vấn & Báo Giá",
+          "url": "https://softa2z.vn/san-pham/tu-van-autodesk-tradetapp-ban-quyen-co-vat/",
+          "published": null,
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm ngày 13/12."
+        }
+      ],
+      "localize_vn": "Giả thuyết: tổng thầu và chủ đầu tư vừa/nhỏ ở Việt Nam chọn thầu phụ chủ yếu theo quan hệ và trí nhớ của chỉ huy trưởng; một phiếu chấm 6 câu qua Zalo sau mỗi gói, gom thành bảng điểm, đủ để phòng mua sắm có dữ liệu ban đầu. Bản đầu dùng Google Form/Zalo, chưa cần phần mềm. Cần quy tắc minh bạch để thầu phụ không bị chấm thiếu công bằng.",
+      "first_steps": [
+        "Ngày 1: phỏng vấn 3 người phòng mua sắm/đấu thầu: hiện chọn thầu phụ dựa vào gì, tiêu chí nào quan trọng nhất.",
+        "Ngày 2: chốt 6 tiêu chí và thang điểm 1–5 có mô tả từng mức.",
+        "Ngày 3: dựng phiếu 6 câu gửi qua Zalo + bảng tổng hợp tự động.",
+        "Ngày 4–5: nhờ 5 chỉ huy trưởng chấm các thầu phụ vừa làm xong, đo thời gian điền.",
+        "Ngày 6: dựng bảng xếp hạng theo hạng mục, gửi phòng mua sắm xem thử.",
+        "Ngày 7: hỏi họ có dùng bảng này khi chọn thầu phụ không, sẵn sàng trả bao nhiêu/tháng; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 3,
+        "vnd_max_m": 20,
+        "note": "Ước tính của người soạn: 3–20 triệu đồng cho công cụ biểu mẫu/cơ sở dữ liệu, tin nhắn Zalo và công dựng bảng điểm trong 1 tháng.",
+        "usd_min": 115,
+        "usd_max": 769
+      },
+      "risks": [
+        "Chấm điểm chủ quan, có thể thiên vị hoặc trả đũa → cần quy tắc, nhiều người chấm, cho thầu phụ phản hồi.",
+        "Dữ liệu nhạy cảm về đối tác; rò rỉ gây mất quan hệ.",
+        "Chỉ huy trưởng bận, bỏ qua phiếu.",
+        "Doanh nghiệp lớn đã có ERP/phần mềm riêng.",
+        "Khó bán cho doanh nghiệp nhỏ nếu không thấy lợi ích ngay."
+      ],
+      "scores": {
+        "ease": 5,
+        "demand": 5,
+        "novelty": 5,
+        "lowcap": 7,
+        "signal": 6,
+        "vnfit": 4
+      },
+      "toolstack": {
+        "checked": "2026-12-13",
+        "confidence": "trung bình",
+        "wow": "Trước khi ký thầu phụ mới, phòng mua sắm mở một trang và thấy đội đó từng được 5 chỉ huy trưởng chấm thế nào.",
+        "tools": [
+          {
+            "tool_id": "zalo_zns",
+            "role": "Gửi phiếu chấm 6 câu cho chỉ huy trưởng khi gói thầu kết thúc",
+            "why": "Tin giao dịch không cần follow OA, tính phí theo tin thành công",
+            "alt_ids": [
+              "zalo_oa"
+            ]
+          },
+          {
+            "tool_id": "supabase",
+            "role": "Lưu điểm, thầu phụ, dự án; phân quyền xem",
+            "why": "Cơ sở dữ liệu + xác thực, gói Free để thử",
+            "alt_ids": [
+              "n8n"
+            ]
+          },
+          {
+            "tool_id": "vercel",
+            "role": "Host trang bảng xếp hạng nội bộ",
+            "why": "Gói Hobby $0 để thử; Pro khi dùng thương mại",
+            "alt_ids": [
+              "cloudflare_pages"
+            ]
+          },
+          {
+            "tool_id": "claude",
+            "role": "Tóm tắt nhận xét tự do thành điểm mạnh/yếu của từng thầu phụ",
+            "why": "Đọc nhiều nhận xét tiếng Việt và tóm tắt trung lập",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "zalo_oa",
+            "supabase",
+            "cloudflare_pages",
+            "claude"
+          ],
+          "monthly_cost_note": "Supabase Free $0; Cloudflare Pages theo trang chính thức; Claude gói Free; Zalo OA cơ bản.",
+          "tradeoff": "Gửi phiếu tay, chỉ vài dự án."
+        },
+        "premium": {
+          "tool_ids": [
+            "zalo_zns",
+            "supabase",
+            "vercel",
+            "claude",
+            "n8n"
+          ],
+          "monthly_cost_note": "ZNS từ 200đ/tin; Supabase Pro từ $25/tháng; Vercel Pro $20/tháng; Claude Pro $17–20/tháng; n8n Starter €20/tháng (trả năm, theo registry kiểm 9/12).",
+          "tradeoff": "Tự động hoàn toàn và phân quyền, chi phí cố định cao hơn."
+        }
+      },
+      "from_keywords": [
+        "kw-us-03"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Sổ điểm thầu phụ” — sau mỗi công trình, chỉ huy trưởng chấm 6 tiêu chí qua Zalo trong 2 phút; phòng mua sắm có bảng xếp hạng thầu phụ để chọn đội cho dự án sau — Mỗi khi một gói thầu phụ kết thúc (hoặc mỗi tháng), hệ thống gửi phiếu 6 câu qua Zalo cho chỉ huy trưởng: đúng tiến độ, chất lượng, an toàn, hồ sơ, phát sinh, thái độ\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Sổ điểm thầu phụ” — sau mỗi công trình, chỉ huy trưởng chấm 6 tiêu chí qua Zalo trong 2 phút; phòng mua sắm có bảng xếp hạng thầu phụ để chọn đội cho dự án sau\nMô tả: Mỗi khi một gói thầu phụ kết thúc (hoặc mỗi tháng), hệ thống gửi phiếu 6 câu qua Zalo cho chỉ huy trưởng: đúng tiến độ, chất lượng, an toàn, hồ sơ, phát sinh, thái độ. Điểm gom về bảng xếp hạng theo hạng mục và khu vực, giúp phòng mua sắm/đấu thầu chọn thầu phụ bằng dữ liệu thay vì trí nhớ của từng đội.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nMỹ: Skanska ra Skanska Metriks (ENR, 10/12/2026) — bộ công cụ AI dựa trên hơn một thập kỷ dữ liệu dự án, gồm Benchmarking, Cost Modeling, Scheduling, Trades (dữ liệu hiệu suất của hơn 7.400 thầu phụ) và Project View; dữ liệu từ hơn 350 dự án đã hoàn thành. Ví dụ: dự án y tế 104.000 sq ft ở Virginia, thiết kế ban đầu ước 8,9 lb thép/sq ft so với chuẩn lịch sử 14,4 lb — Skanska điều chỉnh sớm. Hàn Quốc: Meissa (11/12) — ở công trường có chuẩn chụp dữ liệu của công ty, 56% ghi dữ liệu ít nhất mỗi tuần, gấp đôi nơi không có chuẩn (28%).\n\nCác dữ kiện đã ghi nguồn:\n- Skanska Metriks (ENR, 10/12/2026): xây từ hơn 10 năm dữ liệu dự án; Metriks Trades chứa dữ liệu hiệu suất lịch sử của hơn 7.400 thầu phụ; bộ công cụ có dữ liệu hơn 350 dự án đã hoàn thành; gồm Benchmarking, Cost Modeling, Scheduling, Trades, Project View. [1 nguồn gốc]\n- Ví dụ của Skanska: dự án mở rộng trung tâm y tế 104.000 sq ft ở Virginia — giả định thép ban đầu 8,9 lb/sq ft, thấp hơn nhiều chuẩn lịch sử 14,4 lb; khối lượng cuối cùng gần chuẩn lịch sử. [1 nguồn gốc]\n- Meissa (Hàn Quốc, 11/12/2026): công trường có chuẩn chụp dữ liệu do trụ sở đặt ra ghi dữ liệu ít nhất mỗi tuần ở mức 56%, gấp đôi nơi không có chuẩn (28%); tần suất bay drone tăng lên 4,1 lần/tháng. [1 nguồn gốc]\n- Ở Việt Nam đã có phần mềm quản lý thầu phụ có mục đánh giá chất lượng (Faceworks), ERP quản lý đối tác nhà thầu (Greensys), và Autodesk TradeTapp (đánh giá, chọn thầu phụ) được đại lý phân phối. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Skanska ra bộ Metriks (ENR, 10/12) dùng dữ liệu hơn 10 năm, gồm Metriks Trades với dữ liệu hiệu suất của hơn 7.400 thầu phụ để chọn đội; lãnh đạo Skanska nói trước đây ‘dữ liệu nằm ở một đội dự án’. Meissa (Hàn Quốc) cho thấy công trường có chuẩn của công ty thì ghi dữ liệu đều hơn gấp đôi (56% so với 28%). Ở Việt Nam đã có phần mềm quản lý thầu phụ có mục đánh giá (Faceworks, Greensys ERP) và Autodesk TradeTapp được phân phối — nên độ mới vừa. Khác biệt dự kiến: phiếu 2 phút qua Zalo cho doanh nghiệp vừa và nhỏ chưa có ERP — là giả thuyết.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nKhách hàng là doanh nghiệp xây dựng (phòng mua sắm, chỉ huy trưởng), không phải người tiêu dùng trẻ. Zalo phổ biến (mxh-top) nên phiếu chấm qua Zalo hợp thói quen của đội công trường. Không có dữ kiện về cách doanh nghiệp Việt đang đánh giá thầu phụ.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: tổng thầu và chủ đầu tư vừa/nhỏ ở Việt Nam chọn thầu phụ chủ yếu theo quan hệ và trí nhớ của chỉ huy trưởng; một phiếu chấm 6 câu qua Zalo sau mỗi gói, gom thành bảng điểm, đủ để phòng mua sắm có dữ liệu ban đầu. Bản đầu dùng Google Form/Zalo, chưa cần phần mềm. Cần quy tắc minh bạch để thầu phụ không bị chấm thiếu công bằng.\n\n## 4. Ràng buộc\n- Vốn: 3–20 triệu đồng (khoảng 115–769 USD). Ước tính của người soạn: 3–20 triệu đồng cho công cụ biểu mẫu/cơ sở dữ liệu, tin nhắn Zalo và công dựng bảng điểm trong 1 tháng.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Zalo Business Message (ZNS/ZBS): Gửi phiếu chấm 6 câu cho chỉ huy trưởng khi gói thầu kết thúc\n  - Supabase: Lưu điểm, thầu phụ, dự án; phân quyền xem\n  - Vercel: Host trang bảng xếp hạng nội bộ\n  - Claude (Anthropic): Tóm tắt nhận xét tự do thành điểm mạnh/yếu của từng thầu phụ\n- Rủi ro đã biết:\n  - Chấm điểm chủ quan, có thể thiên vị hoặc trả đũa → cần quy tắc, nhiều người chấm, cho thầu phụ phản hồi.\n  - Dữ liệu nhạy cảm về đối tác; rò rỉ gây mất quan hệ.\n  - Chỉ huy trưởng bận, bỏ qua phiếu.\n  - Doanh nghiệp lớn đã có ERP/phần mềm riêng.\n  - Khó bán cho doanh nghiệp nhỏ nếu không thấy lợi ích ngay.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: phỏng vấn 3 người phòng mua sắm/đấu thầu: hiện chọn thầu phụ dựa vào gì, tiêu chí nào quan trọng nhất.\n- Ngày 2: chốt 6 tiêu chí và thang điểm 1–5 có mô tả từng mức.\n- Ngày 3: dựng phiếu 6 câu gửi qua Zalo + bảng tổng hợp tự động.\n- Ngày 4–5: nhờ 5 chỉ huy trưởng chấm các thầu phụ vừa làm xong, đo thời gian điền.\n- Ngày 6: dựng bảng xếp hạng theo hạng mục, gửi phòng mua sắm xem thử.\n- Ngày 7: hỏi họ có dùng bảng này khi chọn thầu phụ không, sẵn sàng trả bao nhiêu/tháng; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Bộ 6 tiêu chí + thang 1–5 có mô tả từng mức; (b) phiếu chấm 2 phút (câu hỏi + câu nhận xét tự do); (c) đặc tả và mã nguồn chạy được cho bảng xếp hạng (Supabase + trang web) gồm lọc theo hạng mục, khu vực; (d) quy tắc minh bạch và quyền phản hồi của thầu phụ; (e) kịch bản demo 10 phút cho phòng mua sắm.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.28,
+      "rank": 7
+    },
+    {
+      "id": "20261213-04-com-chau-dat-cho-ong-ba",
+      "date": "2026-12-13",
+      "title": "“Cơm cháu đặt” — con cháu ở xa đặt bữa trưa hằng ngày cho ông bà từ bếp gia đình trong khu, nhận ảnh xác nhận qua Zalo",
+      "pitch": "Con cháu đi làm xa trả theo tuần/tháng; bếp gia đình trong cùng phường nấu suất mềm, ít muối cho ông bà, giao tận cửa giờ cố định và gửi ảnh ‘ông bà đã nhận’ qua Zalo. Bản đầu chỉ một phường, một bếp, 10–20 suất.",
+      "type": "startup",
+      "category": [
+        "fnb",
+        "service"
+      ],
+      "tags": [
+        "người cao tuổi",
+        "bữa trưa",
+        "con cháu ở xa",
+        "Zalo",
+        "bếp gia đình"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: ở Hàng Châu (Trung Quốc) một nhà ăn cho người già giá rẻ (hai người 35 tệ một bữa) sắp đóng cửa vì tiền thuê, đứng hạng 8 Baidu sáng 13/12; báo 都市快报 thuật lời cụ bà 83 tuổi lo không có chỗ ăn. Hai nguồn lệch nhau về tiền thuê và ngày đóng cửa nên không dùng các con số đó. Ở Việt Nam đã có dịch vụ nấu/giao món gia đình (Vieasy Care ở TP.HCM) và thực đơn dinh dưỡng cho người cao tuổi (Mooncare). Mô hình ‘con cháu ở xa đặt + ảnh xác nhận’ là giả thuyết; an toàn thực phẩm và giấy phép bếp là ‘cần xác minh’.",
+      "confidence": "thấp–trung bình",
+      "image": "assets/ideas/20261213-04-com-chau-dat-cho-ong-ba.webp",
+      "image_alt": "Hộp cơm ba ngăn màu cam đặt trên bàn gỗ, bên cạnh cặp kính lão và điện thoại hiện biểu tượng tin nhắn",
+      "regions": [
+        "CN",
+        "VN"
+      ],
+      "signal_text": "Trung Quốc: sáng 13/12 (07:10 giờ VN) ‘杭州两人一顿35元的老年食堂将停业’ đứng hạng 8 Baidu 热搜 — nhà ăn cho người già ở khu Tân Châu Hoa Uyển (Tân Giang, Hàng Châu) sắp đóng cửa vì tiền thuê cao và khách giảm. 都市快报 (12/12) thuật lời cụ bà 83 tuổi: hai vợ chồng ăn trưa 35 tệ, ‘không phải nấu, không phải rửa’; con gái không sống cùng.",
+      "vn_youth_fit": "Zalo là một trong ba nền tảng phổ biến nhất (mxh-top) nên ảnh xác nhận gửi qua Zalo hợp thói quen; 30–36 triệu ví điện tử (vi-dien-tu) giúp trả tiền từ xa. Chưa có dữ kiện về số người trẻ sống xa ông bà và sẵn sàng trả cho bữa ăn hằng ngày.",
+      "vn_fit_refs": [
+        "mxh-top",
+        "vi-dien-tu"
+      ],
+      "key_facts": [
+        {
+          "text": "Baidu 热搜 lúc 07:10 ngày 13/12/2026 (giờ VN): ‘杭州两人一顿35元的老年食堂将停业’ hạng 8; Baidu mô tả nhà ăn đóng cửa vì tiền thuê cao và khách giảm, người già lo khó tìm chỗ ăn.",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "都市快报 (12/12/2026): cụ bà 83 tuổi ở khu Tân Châu Hoa Uyển kể hai vợ chồng ăn trưa 35 tệ ở nhà hàng tự chọn trước cửa, ‘không phải nấu, không phải rửa’; nhà hàng sắp đóng vì không trả nổi tiền thuê.",
+          "source_ids": [
+            "dskb",
+            "baidu"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Cùng sự kiện, hai nguồn khác nhau (Baidu tóm tắt, 都市快报 phỏng vấn) — nhưng lệch về tiền thuê và ngày đóng cửa."
+        },
+        {
+          "text": "Ở TP.HCM đã có dịch vụ nấu chín và giao món gia đình (Vieasy Care, đặt trước 22h giao hôm sau) và thực đơn dinh dưỡng cho người cao tuổi tại nhà (Mooncare).",
+          "source_ids": [
+            "vieasy",
+            "mooncare"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm."
+        }
+      ],
+      "sources": [
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 – 实时榜",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-13",
+          "accessed": "2026-12-13",
+          "how_read": "mở trang (curl, HTTP 200, đọc khối s-data, lúc 07:10 ngày 13/12 giờ VN)",
+          "note": "Bảng xếp hạng đo trực tiếp của Baidu; mô tả mỗi mục do Baidu tóm tắt."
+        },
+        {
+          "id": "dskb",
+          "name": "都市快报橙柿互动 (qua 163.com)",
+          "title": "“两人一顿饭35元，实惠又不用烧洗”，楼下的老年食堂明年停业",
+          "url": "https://www.163.com/dy/article/LDTIQHUC051492LM.html",
+          "published": "2026-12-12",
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc qua đoạn trích kết quả tìm kiếm. Bài ghi tiền thuê 45 vạn tệ/năm (lời kể của cụ bà, nghe từ chủ quán) và đóng cửa 1/1; mô tả của Baidu ghi 40 vạn và ngày 15/1/2027 — hai nguồn lệch nhau nên không dùng hai con số này."
+        },
+        {
+          "id": "vieasy",
+          "name": "Vieasy Care",
+          "title": "Nấu giúp: nhà em nấu chín món sơ chế rồi giao tận nhà | Cơm nhà giữa phố",
+          "url": "https://vieasycare.com/dat-mon/nau-giup/",
+          "published": null,
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Trang dịch vụ, không ghi ngày; đọc qua đoạn trích ngày 13/12."
+        },
+        {
+          "id": "mooncare",
+          "name": "Mooncare TPHCM",
+          "title": "Thực đơn dinh dưỡng cho người cao tuổi tại nhà",
+          "url": "https://www.mooncare.vn/dich-vu/thuc-don-dinh-duong",
+          "published": null,
+          "accessed": "2026-12-13",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Trang dịch vụ, không ghi ngày; đọc qua đoạn trích ngày 13/12."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người trẻ làm việc ở Hà Nội/TP.HCM có ông bà ở thị xã/khu khác muốn bữa trưa đều đặn và ‘bằng chứng’ ông bà đã ăn. Bếp gia đình trong khu (người quen của ông bà) nấu; mình lo đặt đơn, thu tiền, lịch giao, ảnh xác nhận. Bắt đầu ở một phường có người thân để dễ thử.",
+      "first_steps": [
+        "Ngày 1: hỏi 10 người trẻ sống xa ông bà: ông bà ăn trưa thế nào, có muốn đặt hộ không, sẵn sàng trả bao nhiêu.",
+        "Ngày 2: tìm 1 bếp gia đình trong phường thử, thống nhất thực đơn mềm, ít muối và giá suất [cần xác minh điều kiện an toàn thực phẩm].",
+        "Ngày 3: lập nhóm Zalo đặt suất theo tuần, mẫu ảnh xác nhận.",
+        "Ngày 4–5: chạy thử 5–10 suất/ngày cho 3–5 gia đình, gửi ảnh lúc giao.",
+        "Ngày 6: hỏi ông bà và con cháu cảm nhận, món nào bỏ.",
+        "Ngày 7: tính chi phí mỗi suất, tỷ lệ gia hạn tuần sau; quyết định đi tiếp, chỉnh hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 5,
+        "vnd_max_m": 30,
+        "note": "Ước tính của người soạn: 5–30 triệu đồng cho hộp đựng giữ nhiệt, chi phí giao nhận, vốn ứng nguyên liệu 1–2 tuần và giấy tờ an toàn thực phẩm nếu cần; bếp dùng cơ sở sẵn có.",
+        "usd_min": 192,
+        "usd_max": 1154
+      },
+      "risks": [
+        "An toàn thực phẩm và sức khỏe người già (dị ứng, bệnh nền) — cần hỏi kỹ và có thỏa thuận; giấy phép bếp [cần xác minh].",
+        "Biên lợi nhuận mỏng, giao hàng giờ cố định tốn công.",
+        "Ông bà có thể không muốn ‘được chụp ảnh’ mỗi ngày — cần đồng ý.",
+        "Phụ thuộc một bếp, bếp nghỉ là đứt đơn.",
+        "Đối thủ cơm tháng, giúp việc theo giờ đã có."
+      ],
+      "scores": {
+        "ease": 5,
+        "demand": 6,
+        "novelty": 5,
+        "lowcap": 6,
+        "signal": 4,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-13",
+        "confidence": "trung bình",
+        "wow": "12 giờ trưa, điện thoại con cháu rung: ảnh ông bà cầm hộp cơm còn nóng.",
+        "tools": [
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận đơn theo tuần, gửi ảnh xác nhận giao cho con cháu",
+            "why": "Cả người trẻ và người già đều dùng Zalo",
+            "alt_ids": [
+              "zalo_zns"
+            ]
+          },
+          {
+            "tool_id": "payos",
+            "role": "Tạo link/QR thu tiền theo tuần từ con cháu ở xa",
+            "why": "Cổng thanh toán miễn phí theo trang chủ, tự đối soát",
+            "alt_ids": [
+              "vietqr"
+            ]
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Tự động tạo danh sách giao hằng ngày và nhắc gia hạn tuần",
+            "why": "Ghép đơn, lịch giao, tin nhắn theo lịch",
+            "alt_ids": [
+              "zapier"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Thực đơn tuần và tờ giới thiệu dán ở khu",
+            "why": "Mẫu thiết kế sẵn, dễ in",
+            "alt_ids": [
+              "capcut"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "zalo_oa",
+            "vietqr",
+            "canva"
+          ],
+          "monthly_cost_note": "Zalo OA cơ bản và VietQR chèn ảnh miễn phí; giá Canva chưa xác minh (có thể dùng bản miễn phí).",
+          "tradeoff": "Đối soát chuyển khoản và lịch giao làm tay."
+        },
+        "premium": {
+          "tool_ids": [
+            "zalo_oa",
+            "zalo_zns",
+            "payos",
+            "n8n",
+            "canva"
+          ],
+          "monthly_cost_note": "payOS miễn phí theo trang chủ; ZNS từ 200đ/tin; n8n Starter €20/tháng (trả năm, theo registry kiểm 9/12); giá Canva/Zalo OA nâng cao chưa xác minh.",
+          "tradeoff": "Tự động thu tiền và nhắc gia hạn, nhưng phải đăng ký mẫu tin và có phí cố định."
+        }
+      },
+      "from_keywords": [
+        "kw-cn-04"
+      ],
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Cơm cháu đặt” — con cháu ở xa đặt bữa trưa hằng ngày cho ông bà từ bếp gia đình trong khu, nhận ảnh xác nhận qua Zalo — Con cháu đi làm xa trả theo tuần/tháng; bếp gia đình trong cùng phường nấu suất mềm, ít muối cho ông bà, giao tận cửa giờ cố định và gửi ảnh ‘ông bà đã nhận’ qua Zalo\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Cơm cháu đặt” — con cháu ở xa đặt bữa trưa hằng ngày cho ông bà từ bếp gia đình trong khu, nhận ảnh xác nhận qua Zalo\nMô tả: Con cháu đi làm xa trả theo tuần/tháng; bếp gia đình trong cùng phường nấu suất mềm, ít muối cho ông bà, giao tận cửa giờ cố định và gửi ảnh ‘ông bà đã nhận’ qua Zalo. Bản đầu chỉ một phường, một bếp, 10–20 suất.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nTrung Quốc: sáng 13/12 (07:10 giờ VN) ‘杭州两人一顿35元的老年食堂将停业’ đứng hạng 8 Baidu 热搜 — nhà ăn cho người già ở khu Tân Châu Hoa Uyển (Tân Giang, Hàng Châu) sắp đóng cửa vì tiền thuê cao và khách giảm. 都市快报 (12/12) thuật lời cụ bà 83 tuổi: hai vợ chồng ăn trưa 35 tệ, ‘không phải nấu, không phải rửa’; con gái không sống cùng.\n\nCác dữ kiện đã ghi nguồn:\n- Baidu 热搜 lúc 07:10 ngày 13/12/2026 (giờ VN): ‘杭州两人一顿35元的老年食堂将停业’ hạng 8; Baidu mô tả nhà ăn đóng cửa vì tiền thuê cao và khách giảm, người già lo khó tìm chỗ ăn. [1 nguồn gốc]\n- 都市快报 (12/12/2026): cụ bà 83 tuổi ở khu Tân Châu Hoa Uyển kể hai vợ chồng ăn trưa 35 tệ ở nhà hàng tự chọn trước cửa, ‘không phải nấu, không phải rửa’; nhà hàng sắp đóng vì không trả nổi tiền thuê. [2+ nguồn độc lập]\n- Ở TP.HCM đã có dịch vụ nấu chín và giao món gia đình (Vieasy Care, đặt trước 22h giao hôm sau) và thực đơn dinh dưỡng cho người cao tuổi tại nhà (Mooncare). [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: ở Hàng Châu (Trung Quốc) một nhà ăn cho người già giá rẻ (hai người 35 tệ một bữa) sắp đóng cửa vì tiền thuê, đứng hạng 8 Baidu sáng 13/12; báo 都市快报 thuật lời cụ bà 83 tuổi lo không có chỗ ăn. Hai nguồn lệch nhau về tiền thuê và ngày đóng cửa nên không dùng các con số đó. Ở Việt Nam đã có dịch vụ nấu/giao món gia đình (Vieasy Care ở TP.HCM) và thực đơn dinh dưỡng cho người cao tuổi (Mooncare). Mô hình ‘con cháu ở xa đặt + ảnh xác nhận’ là giả thuyết; an toàn thực phẩm và giấy phép bếp là ‘cần xác minh’.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nZalo là một trong ba nền tảng phổ biến nhất (mxh-top) nên ảnh xác nhận gửi qua Zalo hợp thói quen; 30–36 triệu ví điện tử (vi-dien-tu) giúp trả tiền từ xa. Chưa có dữ kiện về số người trẻ sống xa ông bà và sẵn sàng trả cho bữa ăn hằng ngày.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người trẻ làm việc ở Hà Nội/TP.HCM có ông bà ở thị xã/khu khác muốn bữa trưa đều đặn và ‘bằng chứng’ ông bà đã ăn. Bếp gia đình trong khu (người quen của ông bà) nấu; mình lo đặt đơn, thu tiền, lịch giao, ảnh xác nhận. Bắt đầu ở một phường có người thân để dễ thử.\n\n## 4. Ràng buộc\n- Vốn: 5–30 triệu đồng (khoảng 192–1154 USD). Ước tính của người soạn: 5–30 triệu đồng cho hộp đựng giữ nhiệt, chi phí giao nhận, vốn ứng nguyên liệu 1–2 tuần và giấy tờ an toàn thực phẩm nếu cần; bếp dùng cơ sở sẵn có.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Zalo Official Account (OA): Nhận đơn theo tuần, gửi ảnh xác nhận giao cho con cháu\n  - payOS (Casso): Tạo link/QR thu tiền theo tuần từ con cháu ở xa\n  - n8n: Tự động tạo danh sách giao hằng ngày và nhắc gia hạn tuần\n  - Canva: Thực đơn tuần và tờ giới thiệu dán ở khu\n- Rủi ro đã biết:\n  - An toàn thực phẩm và sức khỏe người già (dị ứng, bệnh nền) — cần hỏi kỹ và có thỏa thuận; giấy phép bếp [cần xác minh].\n  - Biên lợi nhuận mỏng, giao hàng giờ cố định tốn công.\n  - Ông bà có thể không muốn ‘được chụp ảnh’ mỗi ngày — cần đồng ý.\n  - Phụ thuộc một bếp, bếp nghỉ là đứt đơn.\n  - Đối thủ cơm tháng, giúp việc theo giờ đã có.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: hỏi 10 người trẻ sống xa ông bà: ông bà ăn trưa thế nào, có muốn đặt hộ không, sẵn sàng trả bao nhiêu.\n- Ngày 2: tìm 1 bếp gia đình trong phường thử, thống nhất thực đơn mềm, ít muối và giá suất [cần xác minh điều kiện an toàn thực phẩm].\n- Ngày 3: lập nhóm Zalo đặt suất theo tuần, mẫu ảnh xác nhận.\n- Ngày 4–5: chạy thử 5–10 suất/ngày cho 3–5 gia đình, gửi ảnh lúc giao.\n- Ngày 6: hỏi ông bà và con cháu cảm nhận, món nào bỏ.\n- Ngày 7: tính chi phí mỗi suất, tỷ lệ gia hạn tuần sau; quyết định đi tiếp, chỉnh hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Bảng câu hỏi 8 câu phỏng vấn con cháu và 5 câu hỏi ông bà (chế độ ăn, giờ ăn, dị ứng); (b) thực đơn mẫu 2 tuần ‘mềm, ít muối’ với cột giá vốn [cần điền]; (c) bảng giá vốn–giá bán theo suất và gói tuần; (d) mẫu tin nhắn Zalo: nhận đơn, ảnh xác nhận, nhắc gia hạn, xin đồng ý chụp ảnh; (e) danh sách việc cần xác minh về an toàn thực phẩm/giấy phép.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.24,
+      "rank": 8
+    }
+  ],
+  "keywords": [
+    {
+      "id": "kw-cn-01",
+      "region": "CN",
+      "rank": 3,
+      "keyword": "坐飞机带充电宝要求再升级",
+      "gloss": "Mang sạc dự phòng lên máy bay: yêu cầu lại siết thêm (dự thảo CAAC 11/12)",
+      "theme": "travel",
+      "source_id": "ks-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 7.713.807",
+      "note": "Dự thảo lấy ý kiến đến 24/12.",
+      "idea_ids": [
+        "20261213-02-sac-du-phong-bay-dung-luat"
+      ]
+    },
+    {
+      "id": "kw-cn-02",
+      "region": "CN",
+      "rank": 4,
+      "keyword": "追雪航线火了",
+      "gloss": "‘Đường bay đi tuyết’ hút khách giữa mùa thấp điểm",
+      "theme": "travel",
+      "source_id": "ks-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 7.615.978",
+      "note": "Baidu mô tả hãng bay tăng chuyến tới vùng tuyết.",
+      "idea_ids": [
+        "20261213-02-sac-du-phong-bay-dung-luat"
+      ]
+    },
+    {
+      "id": "kw-cn-03",
+      "region": "CN",
+      "rank": 5,
+      "keyword": "风靡全球的千元“丑鞋”遇到麻烦",
+      "gloss": "Giày ‘xấu’ nghìn tệ (Birkenstock) gặp khó: phụ thuộc một mẫu bán chạy",
+      "theme": "fashion",
+      "source_id": "ks-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 7.522.403",
+      "note": "Theo cuộc gọi kết quả kinh doanh ngày 10/12 (giờ Bắc Kinh) của Birkenstock.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-cn-04",
+      "region": "CN",
+      "rank": 8,
+      "keyword": "杭州两人一顿35元的老年食堂将停业",
+      "gloss": "Nhà ăn cho người già ở Hàng Châu (hai người 35 tệ một bữa) sắp đóng cửa",
+      "theme": "food",
+      "source_id": "ks-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 7.233.793",
+      "note": "Lý do: tiền thuê cao, khách giảm.",
+      "idea_ids": [
+        "20261213-04-com-chau-dat-cho-ong-ba"
+      ]
+    },
+    {
+      "id": "kw-cn-05",
+      "region": "CN",
+      "rank": 12,
+      "keyword": "铁路畅行积分不会12月31日统一清零",
+      "gloss": "Điểm thành viên đường sắt không bị xóa đồng loạt ngày 31/12 (bác tin đồn)",
+      "theme": "money",
+      "source_id": "ks-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 6.849.942",
+      "note": "Điểm có hạn 12 tháng cuốn chiếu.",
+      "idea_ids": [
+        "20261213-03-nhac-diem-thuong-sap-het-han"
+      ]
+    },
+    {
+      "id": "kw-cn-06",
+      "region": "CN",
+      "rank": 25,
+      "keyword": "国补还在 但变了",
+      "gloss": "Trợ giá đổi cũ lấy mới 2027 vẫn còn nhưng chuyển sang hỗ trợ có định hướng",
+      "theme": "money",
+      "source_id": "ks-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 5.612.720",
+      "note": "Theo mô tả của Baidu: tập trung vào sản phẩm hiệu suất năng lượng cấp 1.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-cn-07",
+      "region": "CN",
+      "rank": 26,
+      "keyword": "国际金价或创十多年来最大跌幅",
+      "gloss": "Giá vàng thế giới có thể giảm mạnh nhất hơn 10 năm",
+      "theme": "money",
+      "source_id": "ks-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 5.519.810",
+      "note": "Baidu: đến cuối tháng 11 vàng giảm khoảng 16% từ đầu năm.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-01",
+      "region": "JP",
+      "rank": 3,
+      "keyword": "ぬいぐるみ5体以上は要注意",
+      "gloss": "‘Nhà có từ 5 thú bông trở lên cần chú ý’ (ABEMA, nói vui)",
+      "theme": "collect",
+      "source_id": "ks-yahoo",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Hạng 3 bảng まとめ",
+      "note": "Tiêu đề do AI của Yahoo tóm tắt.",
+      "idea_ids": [
+        "20261213-01-benh-vien-thu-bong"
+      ]
+    },
+    {
+      "id": "kw-jp-02",
+      "region": "JP",
+      "rank": 6,
+      "keyword": "丸源ラーメン ジョブチューン 満場一致合格",
+      "gloss": "Mì 丸源 được ‘đậu đồng loạt’ trong chương trình chấm món ジョブチューン",
+      "theme": "food",
+      "source_id": "ks-yahoo",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Hạng 6; 289 bài đăng",
+      "note": "",
+      "idea_ids": [
+        "20261213-08-hoi-dong-cham-mon-moi"
+      ]
+    },
+    {
+      "id": "kw-jp-03",
+      "region": "JP",
+      "rank": 5,
+      "keyword": "ヤマト運輸 配達遅延",
+      "gloss": "Yamato Transport: khách phàn nàn giao chậm, thất lạc hàng",
+      "theme": "society",
+      "source_id": "ks-yahoo",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Hạng 5 bảng まとめ",
+      "note": "Mùa cao điểm cuối năm.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-04",
+      "region": "JP",
+      "rank": 10,
+      "keyword": "パンチ 市川市動物園",
+      "gloss": "Khỉ Punch (gắn bó với thú bông đười ươi) qua đời ở vườn thú Ichikawa",
+      "theme": "collect",
+      "source_id": "ks-yahoo",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Hạng 10 bảng まとめ",
+      "note": "",
+      "idea_ids": [
+        "20261213-01-benh-vien-thu-bong"
+      ]
+    },
+    {
+      "id": "kw-jp-05",
+      "region": "JP",
+      "rank": 9,
+      "keyword": "大雨警報",
+      "gloss": "Cảnh báo mưa lớn (Kyushu)",
+      "theme": "society",
+      "source_id": "ks-gt-jp",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200.000+ lượt",
+      "note": "Google Trends Nhật, 13/12.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-01",
+      "region": "KR",
+      "rank": 3,
+      "keyword": "날씨",
+      "gloss": "Thời tiết (mưa, tuyết; tuyết lớn vùng núi Gangwon)",
+      "theme": "society",
+      "source_id": "ks-gt-kr",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200.000+ lượt",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-02",
+      "region": "KR",
+      "rank": 5,
+      "keyword": "홍역",
+      "gloss": "Bệnh sởi (lo ngại dịch trên thế giới)",
+      "theme": "beauty",
+      "source_id": "ks-gt-kr",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-03",
+      "region": "KR",
+      "rank": 9,
+      "keyword": "나는 solo, 그 후 사랑은 계속된다",
+      "gloss": "Chương trình hẹn hò ‘Tôi là Solo’ phần ngoại truyện",
+      "theme": "ent",
+      "source_id": "ks-gt-kr",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "1.000+ lượt",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-04",
+      "region": "KR",
+      "rank": null,
+      "keyword": "건설 AI 원년",
+      "gloss": "‘Năm đầu AI xây dựng’ — Bộ Đất đai Hàn Quốc gọi năm 2027",
+      "theme": "work",
+      "source_id": "ks-kr-1",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Hơn 650 tỷ won đến 2030",
+      "note": "Một nguồn (ArchiFi, 12/12); không có hạng.",
+      "idea_ids": [
+        "20261213-07-anh-cong-truong-ra-bien-ban-an-toan",
+        "20261213-05-boc-khoi-luong-48-gio-cho-thau-phu"
+      ]
+    },
+    {
+      "id": "kw-us-01",
+      "region": "US",
+      "rank": 2,
+      "keyword": "alexandra daddario",
+      "gloss": "Diễn viên Alexandra Daddario nói không tập luyện khắc nghiệt ở tuổi 40",
+      "theme": "beauty",
+      "source_id": "ks-gt-us",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-us-02",
+      "region": "US",
+      "rank": 9,
+      "keyword": "bad day cameron diaz",
+      "gloss": "Phim ‘Bad Day’ của Cameron Diaz",
+      "theme": "ent",
+      "source_id": "ks-gt-us",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-us-03",
+      "region": "US",
+      "rank": null,
+      "keyword": "Skanska Metriks",
+      "gloss": "Bộ công cụ AI của Skanska dùng dữ liệu hơn 7.400 thầu phụ",
+      "theme": "work",
+      "source_id": "ks-us-1",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Hơn 350 dự án đã hoàn thành",
+      "note": "Một nguồn (ENR, 10/12); không có hạng.",
+      "idea_ids": [
+        "20261213-06-so-diem-thau-phu"
+      ]
+    },
+    {
+      "id": "kw-vn-01",
+      "region": "VN",
+      "rank": 1,
+      "keyword": "13 tháng 12",
+      "gloss": "Ngày 13/12 (tin kèm: tử vi hằng ngày)",
+      "theme": "society",
+      "source_id": "ks-gt-vn",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-vn-02",
+      "region": "VN",
+      "rank": 3,
+      "keyword": "lịch cúp điện cần thơ",
+      "gloss": "Lịch cắt điện Cần Thơ ngày 13/12",
+      "theme": "home",
+      "source_id": "ks-gt-vn",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-vn-03",
+      "region": "VN",
+      "rank": 4,
+      "keyword": "quảng trị",
+      "gloss": "Quảng Trị mở ‘luồng xanh’ mời doanh nghiệp Khánh Hòa đầu tư",
+      "theme": "money",
+      "source_id": "ks-gt-vn",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-vn-04",
+      "region": "VN",
+      "rank": 8,
+      "keyword": "tin tức 24h",
+      "gloss": "Tin tức 24h (tin kèm: Triển lãm Quốc phòng Việt Nam)",
+      "theme": "society",
+      "source_id": "ks-gt-vn",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "1.000+ lượt",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-global-01",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "AI vào dự toán, chọn thầu phụ và an toàn công trường",
+      "gloss": "AI làm việc lặp lại của phòng dự toán, mua sắm và an toàn",
+      "theme": "work",
+      "derived_from": [
+        "kw-kr-04",
+        "kw-us-03"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Suy ra từ 2 từ khóa",
+      "note": "Suy ra từ chính sách Hàn Quốc và công cụ Skanska ở Mỹ; không phải số đo.",
+      "idea_ids": [
+        "20261213-05-boc-khoi-luong-48-gio-cho-thau-phu",
+        "20261213-06-so-diem-thau-phu",
+        "20261213-07-anh-cong-truong-ra-bien-ban-an-toan"
+      ]
+    },
+    {
+      "id": "kw-global-02",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "Thú bông & đồ vật cảm xúc",
+      "gloss": "Thú bông, đồ chơi gắn cảm xúc được bàn luận nhiều",
+      "theme": "collect",
+      "derived_from": [
+        "kw-jp-01",
+        "kw-jp-04",
+        "kw-cn-03"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Suy ra từ 3 từ khóa",
+      "note": "Suy ra từ hai chủ đề thú bông ở Nhật và chủ đề sản phẩm ‘cảm xúc’ ở Trung Quốc; không phải số đo.",
+      "idea_ids": [
+        "20261213-01-benh-vien-thu-bong"
+      ]
+    }
+  ],
+  "keyword_sources": [
+    {
+      "id": "ks-gt-vn",
+      "name": "Google Trends (RSS, Việt Nam)",
+      "title": "Trending searches – geo=VN",
+      "url": "https://trends.google.com/trending/rss?geo=VN",
+      "published": "2026-12-13",
+      "accessed": "2026-12-13",
+      "captured_at": "2026-12-13T07:10:00+07:00",
+      "how_read": "mở trang (curl RSS, HTTP 200, lúc 07:10 ngày 13/12 giờ VN)",
+      "region": "VN",
+      "note": "Bảng 10 mục; pubDate theo giờ -0800 đã đổi sang UTC+7."
+    },
+    {
+      "id": "ks-gt-kr",
+      "name": "Google Trends (RSS, Hàn Quốc)",
+      "title": "Trending searches – geo=KR",
+      "url": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "2026-12-13",
+      "accessed": "2026-12-13",
+      "captured_at": "2026-12-13T07:10:00+07:00",
+      "how_read": "mở trang (curl RSS, HTTP 200, lúc 07:10 ngày 13/12 giờ VN)",
+      "region": "KR",
+      "note": "Bảng 10 mục; pubDate theo giờ -0800 đã đổi sang UTC+7."
+    },
+    {
+      "id": "ks-gt-jp",
+      "name": "Google Trends (RSS, Nhật Bản)",
+      "title": "Trending searches – geo=JP",
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "published": "2026-12-13",
+      "accessed": "2026-12-13",
+      "captured_at": "2026-12-13T07:10:00+07:00",
+      "how_read": "mở trang (curl RSS, HTTP 200, lúc 07:10 ngày 13/12 giờ VN)",
+      "region": "JP",
+      "note": "Bảng 10 mục; pubDate theo giờ -0800 đã đổi sang UTC+7."
+    },
+    {
+      "id": "ks-gt-us",
+      "name": "Google Trends (RSS, Mỹ)",
+      "title": "Trending searches – geo=US",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "published": "2026-12-13",
+      "accessed": "2026-12-13",
+      "captured_at": "2026-12-13T07:10:00+07:00",
+      "how_read": "mở trang (curl RSS, HTTP 200, lúc 07:10 ngày 13/12 giờ VN)",
+      "region": "US",
+      "note": "Bảng 10 mục; pubDate theo giờ -0800 đã đổi sang UTC+7."
+    },
+    {
+      "id": "ks-baidu",
+      "name": "Baidu 热搜 (bảng thời gian thực)",
+      "title": "百度热搜 – 实时榜",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "published": "2026-12-13",
+      "accessed": "2026-12-13",
+      "captured_at": "2026-12-13T07:10:00+07:00",
+      "how_read": "mở trang (curl, HTTP 200, đọc khối s-data)",
+      "region": "CN",
+      "note": "Bảng đo trực tiếp của Baidu; hotScore là chỉ số của Baidu."
+    },
+    {
+      "id": "ks-yahoo",
+      "name": "Yahoo! JAPAN リアルタイム検索 (まとめ)",
+      "title": "SNSのバズまとめ ランキング",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome",
+      "published": "2026-12-13",
+      "accessed": "2026-12-13",
+      "captured_at": "2026-12-13T07:10:00+07:00",
+      "how_read": "mở trang (curl, HTTP 200, đọc JSON __NEXT_DATA__ → matomeRanking)",
+      "region": "JP",
+      "note": "Bảng xếp hạng chủ đề lan truyền trên mạng xã hội; tiêu đề do AI của Yahoo tóm tắt."
+    },
+    {
+      "id": "ks-kr-1",
+      "name": "ArchiFi (아키파이)",
+      "title": "국토부 \"2027년은 건설 AI 원년\"…2030년까지 6,500억 원 투입",
+      "url": "https://archifi.kr/article/ai-tech-20261211-3719",
+      "published": "2026-12-12",
+      "accessed": "2026-12-13",
+      "captured_at": "2026-12-13T07:10:00+07:00",
+      "how_read": "mở trang",
+      "region": "KR",
+      "note": "Từ khóa rút từ nội dung bài, không phải bảng tìm kiếm; không có hạng."
+    },
+    {
+      "id": "ks-us-1",
+      "name": "ENR",
+      "title": "Skanska's Project Data Fuels Metriks AI Benchmarking Tool",
+      "url": "https://www.enr.com/articles/64522-skanskas-project-data-fuels-metriks-ai-benchmarking-tool",
+      "published": "2026-12-10",
+      "accessed": "2026-12-13",
+      "captured_at": "2026-12-13T07:10:00+07:00",
+      "how_read": "mở trang",
+      "region": "US",
+      "note": "Từ khóa rút từ nội dung bài, không có hạng."
+    }
+  ],
+  "keyword_unreachable": [
+    {
+      "region": "CN",
+      "source": "Weibo/Douyin/Xiaohongshu",
+      "reason": "Cần đăng nhập/JS (trạng thái từ các ngày trước); không thử lại 13/12/2026. Baidu 热搜 đọc được lúc 07:10 ngày 13/12."
+    },
+    {
+      "region": "SEA",
+      "source": "Shopee/Lazada/TikTok Shop VN trending, TikTok Creative Center",
+      "reason": "JS shell/cần đăng nhập (trạng thái từ các ngày trước); không thử lại ngày 13/12/2026."
+    },
+    {
+      "region": "US",
+      "source": "Z Media TikTok Shop Index",
+      "reason": "Chưa thử ngày 13/12/2026; Google Trends US đọc được lúc 07:10."
+    },
+    {
+      "region": "KR",
+      "source": "Naver DataLab/Daum",
+      "reason": "Không có bảng realtime công khai (trạng thái từ các ngày trước); dùng Google Trends KR đọc được lúc 07:10 ngày 13/12."
+    }
+  ]
+}

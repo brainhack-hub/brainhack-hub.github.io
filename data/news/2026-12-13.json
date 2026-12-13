@@ -1,0 +1,740 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T08:40:00+07:00",
+  "headline": "Hàn Quốc gọi 2027 là ‘năm đầu AI xây dựng’; Skanska, Savvy Build, Cubit đưa AI vào dự toán và chọn thầu phụ; Maryland khẩn cấp vì tấn công mạng dùng AI, PostHog lộ 329 khóa API; Huawei Ascend vượt 1 triệu; Hà Nội thu hồi 32 dự án chậm, Thủ Thiêm đấu giá thành công 18.313 tỷ",
+  "digest": [
+    {
+      "title": "AI xây dựng: Hàn Quốc gọi 2027 là ‘năm đầu’, hơn 650 tỷ won đến 2030",
+      "text": "Bộ Đất đai Hàn Quốc dự kiến 56,5 tỷ won ngân sách mới năm 2027; Daejeon phát miễn phí app chụp ảnh ra biên bản an toàn; Busan dùng drone + AI đo đá với độ chính xác trên 90%.",
+      "item_ids": [
+        "n-20261213-01-han-quoc-2027-nam-dau-ai-xay-dung",
+        "n-20261213-04-daejeon-app-tro-ly-an-toan-ai-mien-phi",
+        "n-20261213-02-busan-drone-ai-do-kich-thuoc-da-no-min"
+      ]
+    },
+    {
+      "title": "AI vào dự toán và chọn thầu phụ: Skanska, Savvy Build, Cubit",
+      "text": "Skanska dùng dữ liệu hơn 7.400 thầu phụ để đối chuẩn chi phí; Savvy Build giao dự toán Excel trong 2 ngày có QS kiểm; Cubit cho AI tự lập job. Số liệu hiệu quả đều do hãng nêu.",
+      "item_ids": [
+        "n-20261213-08-skanska-metriks-ai-cham-diem-thau-phu",
+        "n-20261213-07-savvy-build-du-toan-ao-cho-thau-phu",
+        "n-20261213-10-cubit-estimating-thang-12-ai-lap-job"
+      ]
+    },
+    {
+      "title": "AI toàn cầu: tấn công mạng dùng AI và săn khóa API",
+      "text": "Maryland ban bố tình trạng khẩn cấp, hệ thống BEACON tạm ngừng; PostHog mất 329 khóa API AI của khách. Bài học: tách khóa, đặt hạn mức chi, xoay vòng khóa.",
+      "item_ids": [
+        "n-20261213-11-maryland-khan-cap-tan-cong-mang-dung-ai",
+        "n-20261213-12-posthog-mat-329-khoa-api-ai"
+      ]
+    },
+    {
+      "title": "Chip AI Trung Quốc: Huawei Ascend vượt 1 triệu sản phẩm năm 2026",
+      "text": "Eric Xu dự kiến tăng 10 lần trong 5 năm, nguồn cung là nút thắt (TNW, Global Times). Cùng lúc Mỹ–Trung dự kiến gia hạn đình chiến thương mại sau 10/1 (SCMR dẫn AP).",
+      "item_ids": [
+        "n-20261213-15-huawei-ascend-vuot-1-trieu",
+        "n-20261213-18-my-trung-gia-han-dinh-chien-thuong-mai"
+      ]
+    },
+    {
+      "title": "Việt Nam: Hà Nội thu hồi 32 dự án chậm; Thủ Thiêm đấu giá thành công; thép giảm nhẹ",
+      "text": "Thông báo 2130/TB-UBND gồm Monaco Garden khoảng 130 ha; 3.790 căn Thủ Thiêm bán hơn 18.313 tỷ cho doanh nghiệp 38 ngày tuổi; thép xây dựng 13.840–15.150 đ/kg ngày 12/12.",
+      "item_ids": [
+        "n-20261213-21-ha-noi-thu-hoi-dat-32-du-an",
+        "n-20261213-22-thu-thiem-3790-can-dau-gia-thanh-cong",
+        "n-20261213-20-gia-thep-12-12-giam"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "n-20261213-01-han-quoc-2027-nam-dau-ai-xay-dung",
+      "title": "MOLIT: \"2027 is the first year of construction AI\" — over ₩650bn to 2030",
+      "title_vi": "Hàn Quốc gọi 2027 là ‘năm đầu AI xây dựng’, dự kiến hơn 650 tỷ won đến 2030",
+      "source": {
+        "name": "ArchiFi (아키파이)",
+        "kind": "báo chuyên ngành kiến trúc – xây dựng"
+      },
+      "url": "https://archifi.kr/article/ai-tech-20261211-3719",
+      "published": "2026-12-11T21:00:00+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 2026-12-11T21:00Z (12/12 giờ Hàn Quốc)",
+      "topic": "ai_xd",
+      "region": "KR",
+      "summary_vi": "Tại một diễn đàn ngày 8/12, Thứ trưởng thứ nhất Bộ Đất đai, Hạ tầng và Giao thông Hàn Quốc gọi năm 2027 là ‘năm đầu AI xây dựng’. Bộ dự kiến 56,5 tỷ won ngân sách mới năm 2027 và tổng hơn 650 tỷ won đến 2030 cho AI và robot xây dựng. Bài cũng nêu Hyundai E&C đã thử 7 loại robot, Samsung C&T có robot siết bu lông và GS E&C lập trung tâm thử nghiệm PoC.",
+      "why_it_matters": "Chính sách cấp quốc gia kèm ngân sách cụ thể cho thấy AI/robot công trường đang được thương mại hóa ở Hàn Quốc — nguồn tham khảo cho tổng thầu khi chọn công nghệ và đối tác.",
+      "tags": [
+        "Hàn Quốc",
+        "chính sách",
+        "AI xây dựng",
+        "robot"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13",
+      "idea_ids": [
+        "20261213-07-anh-cong-truong-ra-bien-ban-an-toan",
+        "20261213-05-boc-khoi-luong-48-gio-cho-thau-phu"
+      ],
+      "note": "Tường thuật phát biểu; chưa đối chiếu văn bản gốc của Bộ."
+    },
+    {
+      "id": "n-20261213-02-busan-drone-ai-do-kich-thuoc-da-no-min",
+      "title": "Busan Port Authority verifies drone + AI analysis of blasted rock size",
+      "title_vi": "Cảng vụ Busan thử thành công drone LiDAR + AI đo kích thước đá nổ mìn, chính xác trên 90%",
+      "source": {
+        "name": "대한경제 (dnews)",
+        "kind": "báo kinh tế – xây dựng"
+      },
+      "url": "https://www.dnews.co.kr/m_home/view.jsp?idxno=202612101919210560874",
+      "published": "2026-12-11T09:21:53+09:00",
+      "time_known": true,
+      "date_basis": "Metadata bài (giờ Hàn Quốc)",
+      "topic": "ai_xd",
+      "region": "KR",
+      "summary_vi": "Cảng vụ Busan cho biết ngày 10/12 đã hoàn thành thử nghiệm công nghệ phân tích kích thước đá sau nổ mìn: drone tự bay gắn LiDAR 3D chụp đống đá, AI học sâu tách từng viên và tính kích thước. So với số đo kiểm đếm toàn bộ tại công trường khu hậu cần cảng Busan New Port, độ chính xác trên 90%. Nhà thầu DL E&C, NSB Nau E&C và Đại học Hàng hải Quốc gia Hàn Quốc tham gia phát triển.",
+      "why_it_matters": "Đo khối lượng/quy cách vật liệu rời bằng drone + AI giúp giảm tranh chấp nghiệm thu và việc gia công lại — áp dụng được cho đá, cát, đất đắp ở công trình hạ tầng.",
+      "tags": [
+        "drone",
+        "LiDAR",
+        "nghiệm thu vật liệu",
+        "Hàn Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": "n-20261213-03-meissa-du-lieu-hien-truong-260-cong-truong",
+      "title": "Meissa smart construction forum: construction AI bottleneck is site-state data",
+      "title_vi": "Meissa: nút thắt của AI xây dựng là dữ liệu ‘trạng thái hiện trường’; số liệu từ khoảng 260 công trường",
+      "source": {
+        "name": "Construction News Korea (cnews)",
+        "kind": "báo xây dựng"
+      },
+      "url": "https://m.cnews.co.kr/m_home/view.jsp?idxno=202612110840129570890",
+      "published": "2026-12-11T08:46:46+09:00",
+      "time_known": true,
+      "date_basis": "Metadata bài (giờ Hàn Quốc)",
+      "topic": "ai_xd",
+      "region": "KR",
+      "summary_vi": "Tại diễn đàn ngày 10/12, hãng drone khảo sát Meissa nói AI xây dựng đang thiếu dữ liệu hiện trường cập nhật đều, dẫn số liệu nền tảng khoảng 260 công trường, trung bình 4,1 lần bay drone mỗi tháng. Theo hãng, công trường cập nhật hằng tuần chiếm 56% so với 28% trước đây; hãng giới thiệu truy vấn kế hoạch thi công bằng mô hình ngôn ngữ lớn. Số liệu do Meissa tự nêu.",
+      "why_it_matters": "Trước khi mua công cụ AI, nhà thầu cần nhịp thu thập dữ liệu công trường đều đặn — ảnh, drone, nhật ký — nếu không AI không có gì để phân tích.",
+      "tags": [
+        "drone",
+        "dữ liệu hiện trường",
+        "LLM",
+        "Hàn Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13",
+      "idea_ids": [
+        "20261213-07-anh-cong-truong-ra-bien-ban-an-toan"
+      ]
+    },
+    {
+      "id": "n-20261213-04-daejeon-app-tro-ly-an-toan-ai-mien-phi",
+      "title": "Daejeon Urban Corporation's free 'AI safety assistant' app wins public innovation award",
+      "title_vi": "Công ty Đô thị Daejeon phát miễn phí app ‘trợ lý an toàn AI’ cho công trường, đoạt giải đổi mới",
+      "source": {
+        "name": "뉴데일리 (NewDaily) Chungcheong",
+        "kind": "báo điện tử"
+      },
+      "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/11/2026121150268.html",
+      "published": "2026-12-11T17:03:37+09:00",
+      "time_known": true,
+      "date_basis": "Metadata bài (giờ Hàn Quốc)",
+      "topic": "ai_xd",
+      "region": "KR",
+      "summary_vi": "Công ty Đô thị Daejeon nhận giải xuất sắc về thành quả đổi mới khu vực công ngày 10/12 nhờ app ‘trợ lý an toàn AI’. App cho phép chụp ảnh công trường, AI chỉ ra nguy cơ và lập biên bản kiểm tra có chữ ký điện tử; công ty phát miễn phí cho các công trường nhỏ. Bài không nêu số liệu hiệu quả đo lường độc lập.",
+      "why_it_matters": "Mô hình ‘chụp ảnh → biên bản an toàn’ chi phí thấp phù hợp nhà thầu nhỏ ở Việt Nam, nơi biên bản an toàn thường làm tay.",
+      "tags": [
+        "an toàn lao động",
+        "app",
+        "AI",
+        "Hàn Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13",
+      "idea_ids": [
+        "20261213-07-anh-cong-truong-ra-bien-ban-an-toan"
+      ]
+    },
+    {
+      "id": "n-20261213-05-slz-build-ar-2-routi-ar",
+      "title": "SLZ unveils spatial-intelligence construction software at COMEUP 2026",
+      "title_vi": "SLZ ra Build AR 2.0 và ROUTi-AR: thiết kế đường ống nhà máy từ một tháng xuống một ngày (theo hãng)",
+      "source": {
+        "name": "디지틀조선일보 (Digital Chosun)",
+        "kind": "báo điện tử"
+      },
+      "url": "https://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180140.html",
+      "published": "2026-12-11T15:54:15+09:00",
+      "time_known": true,
+      "date_basis": "Metadata bài (giờ Hàn Quốc)",
+      "topic": "ai_xd",
+      "region": "KR",
+      "summary_vi": "Startup SLZ giới thiệu tại COMEUP 2026 phần mềm Build AR 2.0 (đối chiếu mô hình với hiện trường, sai số khoảng ±10 mm) và ROUTi-AR tự vạch tuyến ống, liên kết Revit. Hãng nói thời gian dựng mô hình giảm 88% và việc thiết kế đường ống nhà máy rút từ một tháng xuống một ngày. Đây đều là số liệu của hãng.",
+      "why_it_matters": "MEP và đường ống là chỗ va chạm thiết kế tốn kém; công cụ AR/AI kiểm tra lắp đặt so với mô hình đáng thử ở dự án có BIM.",
+      "tags": [
+        "AR",
+        "MEP",
+        "Revit",
+        "startup"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": "n-20261213-06-te-nam-ai-bim-cong-trinh-cong",
+      "title": "Jinan pushes AI and BIM in design; BIM required for public buildings over 30,000 m²",
+      "title_vi": "Tế Nam (Trung Quốc) yêu cầu BIM cho công trình công trên 30.000 m², khuyến khích AI thẩm tra bản vẽ",
+      "source": {
+        "name": "央广网 (CNR)",
+        "kind": "đài phát thanh quốc gia (trang địa phương)"
+      },
+      "url": "https://www.cnr.cn/sd/zt/jnzfgb2/gdxw/20261207/t20261207_527895996.shtml",
+      "published": "2026-12-07T16:40:12+08:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang (giờ Bắc Kinh)",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Chính quyền TP Tế Nam ban hành kế hoạch đưa AI và BIM vào thiết kế: từ 2026 thúc đẩy thiết kế có AI hỗ trợ, các công trình công vốn nhà nước mới trên 30.000 m² (giáo dục, y tế, văn hóa, thể thao) phải nộp tệp BIM ở các bước thẩm tra. Kế hoạch khuyến khích AI thẩm tra bản vẽ thi công và lập kho lưu trữ BIM đến cuối năm 2030.",
+      "why_it_matters": "Trung Quốc đang đưa BIM + AI vào khâu thẩm tra của nhà nước — tín hiệu để nhà cung cấp và tư vấn Việt Nam chuẩn bị năng lực BIM khi Việt Nam cũng lộ trình áp dụng BIM.",
+      "tags": [
+        "Trung Quốc",
+        "BIM",
+        "thẩm tra",
+        "chính sách"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "WebFetch trang bài ngày 13/12/2026 (curl từ máy chủ không kết nối được, HTTP 000); ngày giờ lấy từ dòng đăng",
+      "accessed": "2026-12-13",
+      "note": "Máy chủ kiểm tra liên kết không kết nối được cnr.cn (RemoteDisconnected) ngày 13/12; bài đã đọc qua WebFetch."
+    },
+    {
+      "id": "n-20261213-07-savvy-build-du-toan-ao-cho-thau-phu",
+      "title": "Savvy Build launches virtual estimator for subbies",
+      "title_vi": "Savvy Build (Anh) bán ‘dự toán ảo’ cho thầu phụ: AI bóc khối lượng, QS kiểm, giao Excel trong hai ngày",
+      "source": {
+        "name": "Construction Management (CIOB)",
+        "kind": "tạp chí ngành"
+      },
+      "url": "https://constructionmanagement.co.uk/savvy-build-launches-virtual-estimator-for-subbies/",
+      "published": "2026-12-10T15:57:06+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Thầu phụ gửi bản vẽ PDF hoặc ảnh quét qua web, email hay WhatsApp; AI đọc bản vẽ và bóc khối lượng từng hạng mục, rồi một QS người Anh kiểm khối lượng và giá. Trong hai ngày khách nhận file Excel dự toán sửa được. Hệ thống đo được phát triển với 20.000 giờ GPU trên siêu máy tính Dawn của Đại học Cambridge.",
+      "why_it_matters": "Mô hình ‘AI làm nháp, chuyên gia ký’ hợp với thầu phụ nhỏ không nuôi nổi dự toán viên — có thể làm tương tự ở Việt Nam với kỹ sư QS.",
+      "tags": [
+        "dự toán",
+        "bóc khối lượng",
+        "thầu phụ",
+        "Anh"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13",
+      "idea_ids": [
+        "20261213-05-boc-khoi-luong-48-gio-cho-thau-phu"
+      ],
+      "note": "Region ghi EU theo danh mục của site (Anh)."
+    },
+    {
+      "id": "n-20261213-08-skanska-metriks-ai-cham-diem-thau-phu",
+      "title": "Skanska's Project Data Fuels Metriks AI Benchmarking Tool",
+      "title_vi": "Skanska ra Metriks: AI so sánh chi phí và chấm thầu phụ dựa trên dữ liệu hơn 7.400 thầu phụ",
+      "source": {
+        "name": "ENR (Engineering News-Record)",
+        "kind": "tạp chí ngành"
+      },
+      "url": "https://www.enr.com/articles/64522-skanskas-project-data-fuels-metriks-ai-benchmarking-tool",
+      "published": "2026-12-10T16:15:00-05:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang (giờ miền Đông Mỹ)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Skanska USA giới thiệu bộ công cụ Metriks dùng dữ liệu dự án của chính hãng để đối chuẩn chi phí và đánh giá thầu phụ. Theo ENR, dữ liệu gồm hiệu suất của hơn 7.400 thầu phụ trên hơn 350 dự án đã hoàn thành. Mức chính xác và cách tính điểm do Skanska mô tả, chưa có đánh giá độc lập.",
+      "why_it_matters": "Tổng thầu có lợi thế dữ liệu lịch sử thầu phụ; chủ đầu tư/tổng thầu Việt Nam có thể bắt đầu số hóa điểm thầu phụ ngay từ biên bản nghiệm thu.",
+      "tags": [
+        "Skanska",
+        "thầu phụ",
+        "đối chuẩn chi phí",
+        "Mỹ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13",
+      "idea_ids": [
+        "20261213-06-so-diem-thau-phu"
+      ]
+    },
+    {
+      "id": "n-20261213-09-kroo-context-studio",
+      "title": "Kroo Launches Context Studio, Enabling Contractors to Own Context-Rich Data and Build Agentic Tooling",
+      "title_vi": "Kroo ra Context Studio giúp nhà thầu tự dựng AI agent trên dữ liệu của mình",
+      "source": {
+        "name": "Informed Infrastructure (đăng thông cáo của Kroo)",
+        "kind": "thông cáo"
+      },
+      "url": "https://informedinfrastructure.com/post/kroo-launches-context-studio-enabling-contractors-to-own-context-rich-data-and-build-agentic-tooling",
+      "published": "2026-12-11",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang 11/12/2026; dateline New York 10/12/2026; không có giờ",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Kroo (nền tảng dữ liệu xây dựng) công bố Context Studio ngày 10/12: agent của Kroo gom dữ liệu rời rạc của nhà thầu thành nền dữ liệu có cấu trúc kèm phân quyền, để nhà thầu tự dựng agent. Thông cáo nêu Barton Malow là khách hàng, tỷ lệ giữ chân doanh thu ròng 130% và doanh thu tăng 23 lần từ 2025. Đây là số liệu do hãng tự công bố.",
+      "why_it_matters": "Xu hướng ‘dữ liệu trước, agent sau’: nhà thầu muốn sở hữu dữ liệu thay vì bị khóa trong phần mềm.",
+      "tags": [
+        "Kroo",
+        "AI agent",
+        "dữ liệu",
+        "nhà thầu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": "n-20261213-10-cubit-estimating-thang-12-ai-lap-job",
+      "title": "Cubit Estimating 2026 December Release",
+      "title_vi": "Cubit Estimating (Úc) bản tháng 12: AI tự lập job, nhận diện phòng 99% trong thử nghiệm của hãng",
+      "source": {
+        "name": "Buildsoft (blog sản phẩm)",
+        "kind": "blog nhà cung cấp"
+      },
+      "url": "https://buildsoft.com.au/blog/cubit-estimating-2026-december-release/",
+      "published": "2026-12-10T04:36:42+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài",
+      "topic": "ai_xd",
+      "region": "AU",
+      "summary_vi": "Bản phát hành tháng 12 của Cubit Estimating cải tiến Auto Area: AI tìm và vẽ phòng trên mặt bằng, đạt 99% trong thử nghiệm của hãng. Tính năng Create Job nhập bản vẽ, gợi ý đầu mục và hạng mục kèm mã màu theo độ tin cậy để dự toán viên duyệt. Bản này cũng thêm Reference Checker và thông báo trong ứng dụng.",
+      "why_it_matters": "Phần mềm dự toán truyền thống đang gắn AI vào khâu bóc tách — thước đo đáng hỏi là sai số trên bản vẽ thật của mình, không phải con số của hãng.",
+      "tags": [
+        "Cubit",
+        "dự toán",
+        "AI",
+        "Úc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13",
+      "idea_ids": [
+        "20261213-05-boc-khoi-luong-48-gio-cho-thau-phu"
+      ]
+    },
+    {
+      "id": "n-20261213-11-maryland-khan-cap-tan-cong-mang-dung-ai",
+      "title": "Governor Moore Declares State of Emergency to Protect Marylanders Against Recent AI-Driven Cyber Incidents",
+      "title_vi": "Bang Maryland (Mỹ) ban bố tình trạng khẩn cấp vì làn sóng tấn công mạng dùng AI",
+      "source": {
+        "name": "Văn phòng Thống đốc Maryland",
+        "kind": "thông cáo chính quyền"
+      },
+      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+      "published": "2026-12-11T14:53:24-05:00",
+      "time_known": true,
+      "date_basis": "Metadata trang (giờ miền Đông Mỹ)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Thống đốc Wes Moore ban bố tình trạng khẩn cấp ngày 11/12 sau các sự cố an ninh mạng do AI gây ra nhắm vào hệ thống của bang. Hệ thống bảo hiểm thất nghiệp BEACON phải tạm ngừng, Vệ binh Quốc gia Maryland được huy động hỗ trợ ứng phó. Thông cáo không nêu tác nhân hay quy mô dữ liệu bị ảnh hưởng.",
+      "why_it_matters": "Lần đầu một bang Mỹ dùng tình trạng khẩn cấp cho tấn công mạng gắn nhãn ‘do AI’ — cơ quan và doanh nghiệp cần coi tấn công tự động hóa bằng AI là rủi ro vận hành.",
+      "tags": [
+        "an ninh mạng",
+        "Maryland",
+        "AI",
+        "chính quyền"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": "n-20261213-12-posthog-mat-329-khoa-api-ai",
+      "title": "PostHog got attacked. Here's what we're doing about it",
+      "title_vi": "PostHog bị tấn công: lộ 329 khóa API của nhà cung cấp AI mà khách dán vào hệ thống",
+      "source": {
+        "name": "PostHog (blog hãng)",
+        "kind": "blog nhà cung cấp"
+      },
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "published": "2026-12-11",
+      "time_known": false,
+      "date_basis": "Ngày trên bài 11/12/2026; không có giờ",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Nền tảng phân tích sản phẩm PostHog cho biết kẻ tấn công nối nhiều lỗi để vào hệ thống nội bộ từ 6 đến 8/12, lấy 329 khóa API của nhà cung cấp AI bên thứ ba và xem tên, email của 321 khách hàng. Hãng nói dưới 0,5% tổ chức bị ảnh hưởng và chưa thấy bằng chứng dữ liệu analytics bị tải về; mục tiêu có vẻ là dùng trộm khóa để chạy mô hình AI.",
+      "why_it_matters": "Khóa API AI là tài sản có giá — nên tách khóa theo dự án, đặt hạn mức chi và xoay vòng khóa khi dùng qua công cụ bên thứ ba.",
+      "tags": [
+        "an ninh mạng",
+        "khóa API",
+        "PostHog"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": "n-20261213-13-google-kinh-thong-minh-len-ke",
+      "title": "Google intelligent eyewear goes on sale at Gentle Monster and Warby Parker",
+      "title_vi": "Kính thông minh của Google (làm cùng Samsung) chính thức lên kệ ở Gentle Monster và Warby Parker",
+      "source": {
+        "name": "Google (blog The Keyword)",
+        "kind": "blog nhà cung cấp"
+      },
+      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+      "published": "2026-12-10T14:00:00+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Google bắt đầu bán kính thông minh online và tại cửa hàng Gentle Monster, Warby Parker từ ngày 10/12; kính làm cùng Samsung và có Gemini tích hợp. Tính năng nêu gồm dịch trực tiếp hơn 70 ngôn ngữ, chỉ đường từng bước và đọc thông báo. Bài không nêu giá trong phần đã đọc.",
+      "why_it_matters": "Kính AI rảnh tay mở ra ứng dụng cho thợ và giám sát công trường (ghi hình, hỏi đáp), nhưng còn vấn đề quyền riêng tư và độ bền.",
+      "tags": [
+        "Google",
+        "kính thông minh",
+        "Gemini",
+        "Samsung"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": "n-20261213-14-black-forest-labs-mua-mimic-robotics",
+      "title": "A note from the team: Black Forest Labs acquires mimic robotics",
+      "title_vi": "Black Forest Labs (Đức, mô hình ảnh FLUX) mua startup robot mimic (Zurich)",
+      "source": {
+        "name": "Black Forest Labs (blog hãng)",
+        "kind": "blog nhà cung cấp"
+      },
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "published": "2026-12-10T08:00:00+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài",
+      "topic": "ai_toan_cau",
+      "region": "EU",
+      "summary_vi": "Black Forest Labs mua mimic robotics, startup Zurich thành lập năm 2024 với hơn 60 người; nhóm sẽ thành BFL Robotics và đội ngũ chung vượt 175 người. Theo bài, robot chạy mô hình FLUX-mimic đã được thử và triển khai tại Audi; bài không nêu giá trị thương vụ.",
+      "why_it_matters": "Các phòng lab mô hình hình ảnh/video đang chuyển sang robot — ‘AI vật lý’ là cuộc đua tiếp theo, kể cả cho tự động hóa công trường và nhà máy.",
+      "tags": [
+        "Black Forest Labs",
+        "robot",
+        "thâu tóm",
+        "Đức"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": "n-20261213-15-huawei-ascend-vuot-1-trieu",
+      "title": "Huawei says it shipped more than 1 million Ascend AI products in 2026",
+      "title_vi": "Huawei: xuất xưởng hơn 1 triệu sản phẩm AI Ascend năm 2026, nguồn cung là giới hạn chính",
+      "source": {
+        "name": "The Next Web",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
+      "published": "2026-12-12T10:27:39+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài",
+      "topic": "ai_toan_cau",
+      "region": "CN",
+      "summary_vi": "Chủ tịch luân phiên Eric Xu nói Huawei đã xuất xưởng hơn 1 triệu sản phẩm điện toán AI Ascend năm 2026, vượt kỳ vọng. Ông dự kiến doanh số Ascend tăng khoảng 10 lần trong 5 năm và cho rằng nguồn cung là nút thắt chính. Global Times cũng đưa tin cùng nội dung ngày 12/12.",
+      "why_it_matters": "Trung Quốc tự chủ chip AI nhanh hơn dự kiến — ảnh hưởng giá và nguồn cung hạ tầng AI ở châu Á, gồm trung tâm dữ liệu ở Việt Nam.",
+      "tags": [
+        "Huawei",
+        "Ascend",
+        "chip AI",
+        "Trung Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13",
+      "note": "Nguồn thứ hai: Global Times https://www.globaltimes.cn/page/202612/1376100.shtml (12/12, mở được)."
+    },
+    {
+      "id": "n-20261213-16-openai-12-ban-thao-toan-hoc-chua-kiem-chung",
+      "title": "OpenAI claims proofs of the extended Riemann hypothesis and abc, still unverified",
+      "title_vi": "OpenAI đăng 12 bản thảo tự nhận chứng minh giả thuyết abc, Riemann mở rộng — chưa được kiểm chứng độc lập",
+      "source": {
+        "name": "Pasquale Pillitteri (blog phân tích) + kho GitHub openai/math",
+        "kind": "blog/ý kiến"
+      },
+      "url": "https://pasqualepillitteri.it/en/news/42273/openai-12-manuscripts-extended-riemann-abc-schanuel-claims",
+      "published": "2026-12-12T23:31:00+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Ngày 12/12 OpenAI thêm 12 bản thảo vào kho GitHub openai/math, nói một mô hình nội bộ chưa phát hành đã tạo ra chứng minh cho giả thuyết abc, giả thuyết Riemann mở rộng (hàm Dedekind) và giả thuyết Schanuel. Theo README, khoảng 42% đã được hình thức hóa bằng Lean; chưa có giới toán học kiểm chứng độc lập.",
+      "why_it_matters": "Nếu đúng đây là bước nhảy lớn của AI suy luận; hiện chỉ nên coi là tuyên bố chưa kiểm chứng.",
+      "tags": [
+        "OpenAI",
+        "toán học",
+        "Lean",
+        "chưa kiểm chứng"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "ý kiến",
+      "how_read": "curl bài phân tích (HTTP 200) và đọc một phần history.md/CONTENTS.md của kho openai/math ngày 13/12/2026",
+      "accessed": "2026-12-13",
+      "note": "GIẢ THUYẾT: tuyên bố chứng minh chưa được bình duyệt."
+    },
+    {
+      "id": "n-20261213-17-amazon-business-zip-superagents",
+      "title": "Icertis, Amazon Business, Zip: Top Five Procurement Stories",
+      "title_vi": "Mua sắm doanh nghiệp: Amazon Business công bố số liệu 2026, Zip ra ‘Superagents’ kết nối MCP",
+      "source": {
+        "name": "Procurement Magazine",
+        "kind": "tạp chí ngành"
+      },
+      "url": "https://procurementmag.com/procurement-strategy/articles/icertis-amazon-business-zip-top-five-procurement-stories",
+      "published": "2026-12-12T09:00:00+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Bản tổng hợp tuần của Procurement Magazine nêu Amazon Business (báo cáo Reshape 2026) phục vụ 11 triệu tổ chức ở 11 quốc gia, doanh số quy năm khoảng 60 tỷ USD. Zip ra ‘Superagents’ cho mua sắm, kết nối MCP, nói nền tảng đã xử lý 1,4 nghìn tỷ USD chi tiêu và tiết kiệm 12 tỷ USD cho khách. Các số liệu do doanh nghiệp tự nêu.",
+      "why_it_matters": "Agent AI trong mua sắm đang chuyển từ thử nghiệm sang sản phẩm — phòng mua hàng nên chuẩn hóa dữ liệu nhà cung cấp, hợp đồng để dùng được.",
+      "tags": [
+        "mua sắm",
+        "AI agent",
+        "Amazon Business",
+        "Zip"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13"
+    },
+    {
+      "id": "n-20261213-18-my-trung-gia-han-dinh-chien-thuong-mai",
+      "title": "First Shift: Trade relief meets new cyber and logistics pressure",
+      "title_vi": "Mỹ–Trung dự kiến gia hạn thỏa thuận đình chiến thương mại sau 10/1; Australia Post lộ 5,3 triệu bản ghi",
+      "source": {
+        "name": "Supply Chain Management Review",
+        "kind": "tạp chí ngành"
+      },
+      "url": "https://www.scmr.com/article/first-shift-trade-relief-meets-new-cyber-and-logistics-pressure",
+      "published": "2026-12-11T09:46:00-05:00",
+      "time_known": true,
+      "date_basis": "Metadata bài (giờ miền Đông Mỹ)",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Bản tin First Shift dẫn AP cho biết Mỹ và Trung Quốc dự kiến gia hạn thỏa thuận đình chiến thương mại vượt mốc 10/1. Bản tin cũng nêu phán quyết 396 triệu USD đối với môi giới vận tải TQL và vụ Australia Post rò rỉ 5,3 triệu bản ghi.",
+      "why_it_matters": "Đình chiến kéo dài giảm rủi ro thuế đột biến với hàng Trung Quốc — liên quan kế hoạch nhập vật tư MEP, thiết bị từ Trung Quốc quý 1/2027.",
+      "tags": [
+        "Mỹ–Trung",
+        "thuế quan",
+        "logistics",
+        "an ninh mạng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13",
+      "note": "Chi tiết gia hạn là tin dẫn lại AP; chưa có văn bản chính thức."
+    },
+    {
+      "id": "n-20261213-19-caac-du-thao-sac-du-phong",
+      "title": "CAAC seeks comments on draft rules for passengers carrying power banks",
+      "title_vi": "Trung Quốc lấy ý kiến dự thảo quy định mang sạc dự phòng lên máy bay: tối đa 2 cái, bắt buộc dấu CCC",
+      "source": {
+        "name": "Cục Hàng không dân dụng Trung Quốc (CAAC)",
+        "kind": "văn bản cơ quan nhà nước"
+      },
+      "url": "https://www.caac.gov.cn/HDJL/YJZJ/202612/t20261211_232202.html",
+      "published": "2026-12-11",
+      "time_known": false,
+      "date_basis": "Ngày trong URL và trang 11/12/2026; không có giờ",
+      "topic": "cong_nghe",
+      "region": "CN",
+      "summary_vi": "CAAC công bố dự thảo ngày 11/12: sạc dự phòng chỉ được xách tay, tối đa 2 cái, loại ≤100 Wh không cần duyệt, 100–160 Wh cần hãng bay chấp thuận, trên 160 Wh bị cấm. Sạc mua trong nước thuộc diện 3C phải có dấu CCC và không được dùng trên máy bay; góp ý đến 24/12. Chủ đề lên hạng 3 Baidu sáng 13/12.",
+      "why_it_matters": "Quy định sạc dự phòng đang siết ở cả Trung Quốc và Việt Nam — liên quan người bay dịp Tết 2027 và người bán phụ kiện.",
+      "tags": [
+        "sạc dự phòng",
+        "hàng không",
+        "Trung Quốc",
+        "quy định"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "curl trang CAAC và bài 每日经济新闻 (nbd.com.cn, 11/12) ngày 13/12/2026; chi tiết đối chiếu hai trang",
+      "accessed": "2026-12-13",
+      "idea_ids": [
+        "20261213-02-sac-du-phong-bay-dung-luat"
+      ]
+    },
+    {
+      "id": "n-20261213-20-gia-thep-12-12-giam",
+      "title": "Giá thép hôm nay 12/12/2026: Thép thanh và quặng sắt đồng loạt giảm",
+      "title_vi": "Giá thép 12/12: thép xây dựng trong nước 13.840–15.150 đ/kg; thép thanh Thượng Hải và quặng sắt giảm",
+      "source": {
+        "name": "Doanh nghiệp & Hội nhập",
+        "kind": "báo điện tử"
+      },
+      "url": "https://doanhnghiephoinhap.vn/gia-thep-hom-nay-12122026-thep-thanh-va-quang-sat-dong-loat-giam-156451.html",
+      "published": "2026-12-12T09:00:46+07:00",
+      "time_known": true,
+      "date_basis": "Metadata bài",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Theo bảng tổng hợp ngày 12/12, giá thép xây dựng trong nước dao động 13.840–15.150 đ/kg; Hòa Phát CB240 khoảng 14.920 đ/kg, D10 CB300 khoảng 14.210 đ/kg. Trên thị trường quốc tế, thép thanh Thượng Hải và quặng sắt cùng giảm.",
+      "why_it_matters": "Giá thép đi ngang/giảm nhẹ là dữ liệu để theo dõi ngưỡng điều chỉnh giá hợp đồng và thời điểm mua trước.",
+      "tags": [
+        "giá thép",
+        "Hòa Phát",
+        "vật liệu",
+        "quặng sắt"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "bảng giá tổng hợp",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13",
+      "note": "Bảng giá tổng hợp của báo, không phải báo giá nhà máy."
+    },
+    {
+      "id": "n-20261213-21-ha-noi-thu-hoi-dat-32-du-an",
+      "title": "Thu hồi đất, chấm dứt hoạt động 32 dự án vốn ngoài ngân sách chậm triển khai",
+      "title_vi": "Hà Nội thu hồi đất, chấm dứt 32 dự án vốn ngoài ngân sách chậm triển khai (Thông báo 2130/TB-UBND)",
+      "source": {
+        "name": "Người Xây dựng",
+        "kind": "báo ngành xây dựng"
+      },
+      "url": "https://nguoixaydung.com.vn/thu-hoi-dat-cham-dut-hoat-dong-32-du-an-von-ngoai-ngan-sach-cham-trien-khai-tai-ha-noi-73591.html",
+      "published": "2026-12-12T18:18:00+07:00",
+      "time_known": true,
+      "date_basis": "Metadata bài",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "UBND TP Hà Nội ban hành Thông báo 2130/TB-UBND yêu cầu thu hồi đất, chấm dứt hoạt động 32 dự án sử dụng vốn ngoài ngân sách chậm triển khai. Danh sách có dự án Monaco Garden quy mô khoảng 130 ha. Hà Nội Online đưa tin cùng nội dung ngày 12/12.",
+      "why_it_matters": "Siết dự án chậm triển khai làm thay đổi nguồn cung và danh sách chủ đầu tư/nhà thầu tiềm năng tại Hà Nội.",
+      "tags": [
+        "Hà Nội",
+        "thu hồi đất",
+        "dự án chậm",
+        "bất động sản"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13",
+      "note": "Nguồn thứ hai: hanoionline.vn (12/12, 18:22)."
+    },
+    {
+      "id": "n-20261213-22-thu-thiem-3790-can-dau-gia-thanh-cong",
+      "title": "Đấu giá thành công 3.790 căn hộ Thủ Thiêm, được hơn 18.313 tỉ đồng",
+      "title_vi": "Đấu giá thành công 3.790 căn hộ Thủ Thiêm hơn 18.313 tỷ đồng; người thắng là doanh nghiệp 38 ngày tuổi",
+      "source": {
+        "name": "Thanh Niên",
+        "kind": "báo điện tử"
+      },
+      "url": "https://thanhnien.vn/dau-gia-thanh-cong-3790-can-ho-thu-thiem-duoc-hon-18313-ti-dong-185261211103648822.htm",
+      "published": "2026-12-11T10:46:00+07:00",
+      "time_known": true,
+      "date_basis": "Metadata bài",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Sau 5 lần tổ chức, phiên đấu giá 3.790 căn hộ tái định cư ở Thủ Thiêm thành công với giá hơn 18.313 tỷ đồng, cao hơn giá khởi điểm 18.253 tỷ khoảng 60 tỷ, có 2 người tham gia. Theo VietTimes, đơn vị trúng là Công ty Solistia thành lập ngày 3/11/2026 (38 ngày tuổi) với vốn điều lệ 8.600 tỷ đồng.",
+      "why_it_matters": "Lô căn hộ lớn sắp vào tay chủ mới có thể kéo theo nhu cầu cải tạo, hoàn thiện, thiết bị — đáng theo dõi với nhà cung cấp nội thất, vật liệu hoàn thiện.",
+      "tags": [
+        "Thủ Thiêm",
+        "đấu giá",
+        "TP.HCM",
+        "căn hộ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13",
+      "note": "Nguồn thứ hai: viettimes.vn (12/12, 20:59)."
+    },
+    {
+      "id": "n-20261213-23-nguoi-tre-tphcm-san-noxh",
+      "title": "Người trẻ TPHCM đỏ mắt săn nhà ở xã hội vì nguồn cung mở bán nhỏ giọt",
+      "title_vi": "Người trẻ TP.HCM khó mua nhà ở xã hội vì nguồn cung nhỏ giọt",
+      "source": {
+        "name": "Dân trí",
+        "kind": "báo điện tử"
+      },
+      "url": "https://dantri.com.vn/bat-dong-san/nguoi-tre-tphcm-do-mat-san-nha-o-xa-hoi-vi-nguon-cung-mo-ban-nho-giot-20261212092741874.htm",
+      "published": "2026-12-12T12:06:51+07:00",
+      "time_known": true,
+      "date_basis": "Metadata bài",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Dân trí ghi nhận người trẻ TP.HCM chật vật mua nhà ở xã hội vì dự án mở bán ít, trong khi trần thu nhập xét duyệt là 25 triệu đồng/tháng (độc thân) và 50 triệu (vợ chồng). Bài nêu suất mua có lúc được rao bán lại gấp 2–3 lần.",
+      "why_it_matters": "Nhu cầu NOXH lớn nhưng cung chậm — cơ hội cho nhà thầu/nhà cung cấp chi phí thấp khi nguồn cung NOXH được đẩy nhanh.",
+      "tags": [
+        "nhà ở xã hội",
+        "TP.HCM",
+        "người trẻ",
+        "bất động sản"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl HTML thô của trang bài (HTTP 200) ngày 13/12/2026; ngày giờ lấy từ metadata/dòng đăng của bài",
+      "accessed": "2026-12-13"
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "flightdeckreport.com (tin hàng không)",
+      "status": "curl HTTP 403 (trang kiểm tra bot) ngày 13/12/2026",
+      "impact": "Không đưa vào"
+    },
+    {
+      "source": "constructiondive.com",
+      "status": "curl HTTP 403 ngày 13/12/2026",
+      "impact": "Không quét được tin AI xây dựng mới của Construction Dive; dùng ENR, CM, báo Hàn Quốc thay thế"
+    },
+    {
+      "source": "cnr.cn, zfcjj.suzhou.gov.cn (trang chính quyền Trung Quốc)",
+      "status": "curl HTTP 000 (không kết nối được)",
+      "impact": "Bài cnr.cn về Tế Nam đọc qua WebFetch; thông báo của Tô Châu không đọc nên không đưa vào"
+    },
+    {
+      "source": "Bloomberg, SCMP (tin Huawei Ascend)",
+      "status": "Paywall",
+      "impact": "Dùng The Next Web và Global Times thay thế"
+    },
+    {
+      "source": "steelmarketupdate.com (Section 232)",
+      "status": "Chỉ đọc được phần đầu (paywall một phần)",
+      "impact": "Không đưa vào"
+    },
+    {
+      "source": "Một số tin AI xây dựng (Track3D gọi vốn 10 triệu USD, WakeCap 28 triệu USD)",
+      "status": "Bản tin 'mới' thực ra đăng lại tin cũ (Track3D là tháng 9/2025)",
+      "impact": "Loại để tránh đưa tin cũ như tin mới"
+    },
+    {
+      "source": "Tin ARTEX/VAPOR PANDA, Coupa, Nscale, cước Á–Âu (Drewry)",
+      "status": "Đã đăng các ngày trước (25/11–12/12)",
+      "impact": "Không đưa lại để tránh lặp"
+    }
+  ]
+}
