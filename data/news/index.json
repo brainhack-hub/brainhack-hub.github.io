@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "latest": "2026-12-15",
+  "updated": "2026-12-16",
+  "latest": "2026-12-16",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2026-12-16",
+      "file": "2026-12-16.json",
+      "headline": "AI xây dựng chỉ được tin khi có người duyệt (PlanRadar: +43 so với +20), Trimble bán mảng vận tải–logistics 2,2 tỷ USD để dồn vào công nghệ xây dựng và AI; DeepSeek ra mô hình huấn luyện trên chip Huawei và Nvidia trước bữa tối Trump–Xi, Hàn Quốc mở AI công miễn phí, Anh ra bản thảo chuẩn an toàn AI; gói thầu Vành đai 2 TP.HCM chỉ còn một nhà thầu, cước Viễn Đông–Bắc Âu 4.043 USD/FEU",
+      "item_count": 20,
+      "topics": {
+        "ai_xd": 8,
+        "chuoi_cung_ung": 2,
+        "cong_nghe": 1,
+        "ai_toan_cau": 7,
+        "vn": 2
+      }
+    },
     {
       "date": "2026-12-15",
       "file": "2026-12-15.json",

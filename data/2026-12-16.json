@@ -1,0 +1,2227 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T07:00:00+07:00",
+  "headline": "AI gọi tổng đài bị Hàn Quốc chặn và Mỹ đòi 'người thật'; Trung Quốc: bất động sản −22,1%, DeepSeek dùng chip Huawei; Việt Nam: Tết 2027 đến sớm, người mua thận trọng; AI xây dựng: tin cậy +43 khi có người duyệt nhưng chỉ +20 khi AI tự quyết",
+  "summary": "Hôm nay 7 xu hướng và 8 ý tưởng: bảng chấm ‘gặp người thật’ ở các dịch vụ, bot Zalo có nút gặp người cho shop nhỏ, gói quà Tết 3 mức cho công ty nhỏ, cây Tết mini cho căn hộ, hộp cơm Tết một người, phụ lục BIM cho hồ sơ mời thầu, sổ lỗi AI công trường và watchlist chip AI Trung Quốc. Lưu ý: các bảng xếp hạng từ khóa (Google Trends, Baidu, Yahoo Japan) không đọc được do bị từ chối quyền khi chạy tự động nên phần từ khóa chỉ gồm chủ đề rút từ bài báo, không có hạng; các ý tưởng đều là giả thuyết, độ mới lạ thấp vì đã có người làm ở nhiều chỗ.",
+  "trends": [
+    {
+      "id": "20261216-t1-ai-agent-goi-tong-dai-han-quoc",
+      "title": "Hàn Quốc: cơ quan người tiêu dùng chặn AI agent gọi hộ, 27,3% khiếu nại AI là về chatbot; California sắp bắt chatbot chuyển sang người thật",
+      "summary": "Hàn Quốc đang xảy ra hai chiều: doanh nghiệp dùng AI trả lời khách, còn khách bắt đầu dùng 'AI agent' gọi hộ để hỏi về hồ sơ hay hoàn tiền. Cơ quan người tiêu dùng Hàn Quốc (KCA) quyết định không cung cấp thông tin hồ sơ cho AI agent, ba nhà mạng hạn chế một agent tên Pickle, còn chính phủ định ra hướng dẫn cho AI agent trước cuối năm 2026.",
+      "why_it_matters": "Cho thấy khách hàng ngày càng khó 'gặp người thật' khi cả hai phía đều dùng AI, và quy định đang đi theo hướng đòi có đường chuyển sang người. Với doanh nghiệp nhỏ ở Việt Nam, nút 'gặp người' và đo thời gian phản hồi sớm trở thành một điểm khác biệt về dịch vụ; chưa có bằng chứng quy định tương tự ở Việt Nam.",
+      "tags": [
+        "AI agent",
+        "chăm sóc khách hàng",
+        "Hàn Quốc",
+        "chatbot",
+        "quy định"
+      ],
+      "regions": [
+        "KR",
+        "US",
+        "VN"
+      ],
+      "key_facts": [
+        {
+          "text": "The Korea Times (9/12): KCA quyết định không cung cấp thông tin hồ sơ cho AI agent kể cả khi agent nói được người dùng ủy quyền, sau khi các agent gọi điện hỏi tiến độ hồ sơ thay người nộp; SK Telecom, KT và LG Uplus đã hạn chế agent Pickle khỏi tổng đài vì lo trách nhiệm; chính phủ dự kiến ban hành hướng dẫn cho AI agent trước cuối năm 2026.",
+          "source_ids": [
+            "kt-agents",
+            "khan-agents",
+            "hb-agents"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Kyunghyang Shinmun (8/12) và The Herald Business (11/12) cũng nêu việc KCA hạn chế AI agent; ba báo đưa tin cùng một quyết định của cơ quan, mỗi báo có phóng viên riêng."
+        },
+        {
+          "text": "The Herald Business (11/12): theo một báo cáo của Remember (tháng 9), 74% trong 180 doanh nghiệp Hàn khảo sát dùng AI trong chăm sóc khách hàng; Diễn đàn Niềm tin người tiêu dùng và Đổi mới AI (6 nhóm người tiêu dùng) thấy 553 trong 2.025 yêu cầu tư vấn liên quan AI nửa đầu năm, tức 27,3%, là khiếu nại về trả lời tự động của chatbot.",
+          "source_ids": [
+            "hb-agents"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Hai khảo sát do bài dẫn lại, chưa mở báo cáo gốc."
+        },
+        {
+          "text": "Kyunghyang Shinmun (8/12): bài dẫn Ars Technica nói luật chatbot dịch vụ khách hàng của California, có hiệu lực năm tới, yêu cầu doanh nghiệp phản hồi trong 15 phút hoặc hẹn tư vấn trong một ngày làm việc khi khách đòi gặp người; New York cũng đang quản lý các trường hợp khách không liên hệ được người vì chatbot.",
+          "source_ids": [
+            "khan-agents"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Thông tin về California/New York là dẫn lại, chưa mở Ars Technica gốc."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kt-agents",
+          "name": "The Korea Times",
+          "title": "Rise of AI agents pits consumer convenience against business, gov't concerns",
+          "url": "https://koreatimes.co.kr/business/companies/20261209/rise-of-ai-agents-pits-consumer-convenience-against-business-govt-concerns",
+          "published": "2026-12-09",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "khan-agents",
+          "name": "Kyunghyang Shinmun (bản tiếng Anh)",
+          "title": "“Not AI, get me a human” — khi cả hai phía hỏi đáp/hỗ trợ bằng AI, giao tiếp khó hơn (tiêu đề in có lỗi cách chữ)",
+          "url": "https://www.khan.co.kr/en/article/202612080630007",
+          "published": "2026-12-08",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Trang ghi bản dịch bằng công cụ AI; thông tin luật California do bài dẫn lại từ Ars Technica, chưa mở bài gốc. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "hb-agents",
+          "name": "The Herald Business",
+          "title": "'Companies use AI for customer service — why can't we?' Consumers fume as AI phone agents get blocked",
+          "url": "https://mbiz.heraldcorp.com/article/10965977",
+          "published": "2026-12-11",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Trang ghi bản dịch có hỗ trợ AI. Các con số khảo sát (Remember, diễn đàn 6 nhóm người tiêu dùng) do bài dẫn lại. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261216-t2-trung-quoc-11-thang-bds-dau-tu",
+      "title": "Trung Quốc 11 tháng: bán lẻ hàng tiêu dùng +1,0%, dịch vụ +4,9%; đầu tư bất động sản −22,1%, đầu tư tài sản cố định −8,9%",
+      "summary": "Số liệu Cục Thống kê Quốc gia Trung Quốc công bố 15/12 (qua Global Times) cho 11 tháng đầu 2026: bán lẻ hàng hóa và dịch vụ +2,5%, trong đó dịch vụ +4,9%, hàng hóa +0,8%. Tháng 11 riêng bán lẻ hàng tiêu dùng đạt 4,41 nghìn tỷ nhân dân tệ, +0,5%. Đầu tư phát triển bất động sản giảm 22,1%, đầu tư tài sản cố định giảm 8,9%.",
+      "why_it_matters": "Cầu hàng nội địa Trung Quốc vẫn yếu và đầu tư bất động sản tiếp tục co hẹp, cùng bức tranh dư cung thép/xi măng đã theo dõi các ngày trước. Với người mua vật tư ở Việt Nam, đây là bối cảnh để đánh giá khả năng hàng Trung Quốc chảy sang thị trường ngoài; chưa có số liệu nào ở đây về giá vật tư Việt Nam.",
+      "tags": [
+        "Trung Quốc",
+        "NBS",
+        "bán lẻ",
+        "bất động sản",
+        "đầu tư"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "key_facts": [
+        {
+          "text": "Global Times (15/12, dẫn NBS): 11 tháng đầu 2026 bán lẻ hàng hóa và dịch vụ +2,5% so với cùng kỳ; bán lẻ dịch vụ +4,9%, bán lẻ hàng hóa +0,8%; tổng bán lẻ hàng tiêu dùng 46,06 nghìn tỷ nhân dân tệ (+1,0%); riêng tháng 11 là 4,41 nghìn tỷ (+0,5%, tháng 10 là +0,4%).",
+          "source_ids": [
+            "gt-nbs"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số liệu của Cục Thống kê qua truyền thông nhà nước; chưa mở trang NBS gốc."
+        },
+        {
+          "text": "Global Times (15/12, dẫn NBS): 11 tháng đầu 2026 đầu tư tài sản cố định (không gồm hộ nông thôn) 39,51 nghìn tỷ nhân dân tệ, −8,9% (10 tháng: −8,1%); đầu tư phát triển bất động sản −22,1%; đầu tư không gồm bất động sản −6,0%; đầu tư sản xuất −3,7%; giá trị gia tăng công nghiệp +5,2%.",
+          "source_ids": [
+            "gt-nbs"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "SCMP (12/11): dịch vụ là điểm tăng của dịp Lễ độc thân 2026; bán lẻ dịch vụ tăng 5% trong ba quý đầu so với mức tăng 1,1% của tổng bán lẻ hàng hóa theo số liệu NBS.",
+          "source_ids": [
+            "scmp-sd"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Bài cũ hơn 7 ngày, dùng đối chiếu hướng dịch vụ nhanh hơn hàng hóa; kỳ số liệu khác kỳ trên."
+        }
+      ],
+      "sources": [
+        {
+          "id": "gt-nbs",
+          "name": "Global Times (dẫn số liệu NBS)",
+          "title": "China's retail sales of goods, services tick up 2.5%, industrial output expands 5.2% in first 11 months of 2026: NBS",
+          "url": "https://www.globaltimes.cn/page/202612/1376277.shtml",
+          "published": "2026-12-15",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Truyền thông nhà nước đưa lại số liệu Cục Thống kê; chưa mở trang NBS gốc. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "scmp-sd",
+          "name": "South China Morning Post",
+          "title": "China's Singles' Day buyers spend more on services, from AI to house cleaning to travel",
+          "url": "https://www.scmp.com/economy/article/3374208/chinas-singles-day-buyers-spend-more-services-ai-house-cleaning-travel",
+          "published": "2026-11-12",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Bài cũ hơn 7 ngày, chỉ dùng làm bối cảnh đối chiếu xu hướng dịch vụ. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261216-t3-ai-trung-quoc-chip-noi-dia",
+      "title": "AI Trung Quốc–Mỹ: DeepSeek công bố mô hình mở huấn luyện trên chip Huawei và Nvidia; Hygon được cho là ra GPU DCU-4G trong tháng 12; đối thoại an toàn AI Mỹ–Trung đình trệ",
+      "summary": "SCMP cho biết DeepSeek công bố mô hình trọng số mở mới huấn luyện trên chip của cả Huawei lẫn Nvidia, lần đầu nói hướng tới AI tự cải thiện đệ quy, vài giờ trước cuộc gặp Tập–Trump ở Miami. Cùng lúc, TrendForce đưa tin 'được cho là' Hygon sắp ra GPU DCU-4G, còn AP và Nikkei cho thấy vụ Nvidia–Megaspeed làm quan hệ chip Mỹ–Trung căng thêm và đối thoại an toàn AI chưa có tiến triển.",
+      "why_it_matters": "Hướng giảm phụ thuộc chip Mỹ của các hãng Trung Quốc là bối cảnh cho giá và nguồn cung phần cứng AI, nhưng tin hôm nay thiếu số liệu kỹ thuật. Chỉ nên xem là tín hiệu để theo dõi (watchlist), không phải căn cứ khuyến nghị đầu tư.",
+      "tags": [
+        "DeepSeek",
+        "Huawei",
+        "Nvidia",
+        "Hygon",
+        "chip AI",
+        "Mỹ–Trung"
+      ],
+      "regions": [
+        "CN",
+        "US",
+        "SEA"
+      ],
+      "key_facts": [
+        {
+          "text": "SCMP (14/12): DeepSeek công bố mô hình trọng số mở mới huấn luyện trên chip tiên tiến của cả Huawei và Nvidia và lần đầu nói đang hướng tới AI tự cải thiện đệ quy; thông báo đưa ra vài giờ trước hội nghị G20 ở Miami; bài không nêu tên mô hình, số tham số hay điểm chuẩn.",
+          "source_ids": [
+            "scmp-deepseek"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Chưa tìm được bài thứ hai cùng ngày; tên mô hình chưa rõ."
+        },
+        {
+          "text": "TrendForce (10/12): Hygon được cho là sẽ ra mắt GPU DCU-4G và các cụm 'supernode' trong tháng 12/2026 với hiệu năng được cho là tương đương hệ thống hàng đầu quốc tế; thông tin lấy từ SCMP dẫn Cailian Press và Stockstar; Hygon chưa xác nhận, chưa có thông số hay điểm chuẩn.",
+          "source_ids": [
+            "tf-hygon"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Tin 'reportedly', thứ cấp."
+        },
+        {
+          "text": "The Korea Times/AP (13/12): ông Trump và ông Tập gặp lần thứ tư trong chưa đầy bảy tháng; Bộ Tư pháp Mỹ truy tố một doanh nhân Trung Quốc bị cáo buộc buôn lậu chip tiên tiến cho Megaspeed (đám mây Singapore, khách hàng Nvidia); thỏa thuận đình chiến thương mại hết hạn ngày 10/1 và ông Trump nói sẽ gia hạn nhưng phía Trung Quốc chưa xác nhận.",
+          "source_ids": [
+            "kt-trumpxi"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Kết quả bữa tối chưa có trong bài."
+        }
+      ],
+      "sources": [
+        {
+          "id": "scmp-deepseek",
+          "name": "South China Morning Post",
+          "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+          "published": "2026-12-14",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Bài không nêu tên mô hình, số tham số hay điểm chuẩn. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "tf-hygon",
+          "name": "TrendForce News",
+          "title": "Hygon Reportedly Readies DCU-4G GPU, Supernodes for December, Performance Said to Match Global Flagships",
+          "url": "https://www.trendforce.com/news/2026/12/10/news-hygon-reportedly-readies-dcu-4g-gpu-supernodes-for-december-performance-said-to-match-global-flagships/",
+          "published": "2026-12-10",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Tin 'được cho là' (reportedly) dẫn SCMP/Cailian Press/Stockstar; Hygon chưa xác nhận trong bài. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "kt-trumpxi",
+          "name": "The Korea Times (bài của AP)",
+          "title": "Trump, Xi prepare to meet again as Nvidia fallout leaves rockier path for US-China relations",
+          "url": "https://www.koreatimes.co.kr/world/20261213/trump-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-rockier-path-for-us-china-relations",
+          "published": "2026-12-13",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Bài AP đăng lại; kết quả bữa tối Trump–Xi chưa có trong bài. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261216-t4-ai-for-all-han-quoc-anh-aisi",
+      "title": "Hàn Quốc ra 'AI for All' — trợ lý AI miễn phí do chính phủ hậu thuẫn, thử công khai 15–30/12; Anh công bố cẩm nang an toàn AI đầu tiên",
+      "summary": "Bộ Khoa học Hàn Quốc cùng SK Telecom, KT và Kakao ra mắt 'AI for All', trợ lý AI miễn phí chạy trên mô hình nội địa, hỗ trợ việc như đặt chỗ và nộp hồ sơ phúc lợi; ngân sách khoảng 189 triệu USD cho năm 2027. Ở châu Âu, cơ quan an toàn AI của Anh công bố cẩm nang đầu tiên cho mô hình tiên phong.",
+      "why_it_matters": "Nhà nước bắt đầu vừa cung cấp trợ lý AI công vừa đặt luật chơi cho AI agent (xem xu hướng đầu ngày). Với người làm sản phẩm AI nhỏ, đây là tín hiệu cạnh tranh từ dịch vụ miễn phí do nhà nước hậu thuẫn và nhu cầu tuân thủ ngày càng rõ.",
+      "tags": [
+        "Hàn Quốc",
+        "AI for All",
+        "AI công",
+        "AISI",
+        "an toàn AI"
+      ],
+      "regions": [
+        "KR",
+        "EU",
+        "CN"
+      ],
+      "key_facts": [
+        {
+          "text": "The Decoder (14/12, dẫn Reuters): Bộ Khoa học Hàn Quốc cùng SK Telecom, KT và Kakao ra mắt 'AI for All', trợ lý AI miễn phí chạy hoàn toàn trên mô hình nội địa; bộ trưởng nói hiệu năng gần 90% dịch vụ trả phí nước ngoài nhưng không giải thích cách đo, còn Artificial Analysis chấm các mô hình nền ở mức 8–11 trên Intelligence Index so với 65 của mô hình hàng đầu của Anthropic; ngân sách khoảng 189 triệu USD cho 2027; thử công khai 15–30/12.",
+          "source_ids": [
+            "dec-korea-aifa"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Con số 90% là lời bộ trưởng; chưa mở bài Reuters gốc."
+        },
+        {
+          "text": "The Decoder (12/12, dẫn blog AISI): cơ quan giám sát an toàn AI của Anh công bố cẩm nang thực hành tốt đầu tiên cho mô hình tiên phong.",
+          "source_ids": [
+            "dec-uk-aisi"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Bài thứ cấp, chưa mở blog gốc."
+        }
+      ],
+      "sources": [
+        {
+          "id": "dec-korea-aifa",
+          "name": "The Decoder",
+          "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+          "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+          "published": "2026-12-14",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Bài dẫn Reuters (14/12), chưa mở bài Reuters gốc; con số 90% là lời bộ trưởng. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "dec-uk-aisi",
+          "name": "The Decoder (dẫn blog của AISI Anh)",
+          "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+          "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+          "published": "2026-12-12",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Bài thứ cấp dẫn blog của cơ quan; chưa mở blog gốc. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261216-t5-tet-2027-som-than-trong",
+      "title": "Việt Nam: Tết 2027 đến sớm, người mua thận trọng nhưng vẫn chi — 62% hào hứng (so với 74% năm trước), 79% định chi nhiều hơn",
+      "summary": "Hai khảo sát cho thấy tâm lý đan xen: NIQ ghi 62% người tiêu dùng 'hào hứng hơn' với Tết 2027 so với 74% một năm trước và 45% coi chi phí thực phẩm là gánh nặng, trong khi Kantar (qua VnExpress) ghi 79% dự định chi nhiều hơn. TikTok Shop và các hãng bánh kẹo bắt đầu bán hàng Tết từ tháng 11; TP.HCM tung chuỗi khuyến mãi và giỏ quà giá 100.000–200.000 đồng.",
+      "why_it_matters": "Mùa Tết dịch sớm và người mua 'chi có chọn lọc' nghĩa là cửa sổ bán hàng nhỏ lẻ sớm hơn và ưu tiên sản phẩm thiết thực. Hai khảo sát khác phương pháp nên không so thẳng với nhau; chưa có cỡ mẫu của NIQ.",
+      "tags": [
+        "Tết 2027",
+        "tiêu dùng",
+        "giỏ quà",
+        "TikTok Shop",
+        "Việt Nam"
+      ],
+      "regions": [
+        "VN",
+        "SEA"
+      ],
+      "key_facts": [
+        {
+          "text": "NIQ (17/11): 62% người tiêu dùng 'hào hứng hơn' với Tết 2027 (năm trước 74%); 45% coi chi phí thực phẩm/tạp hóa là gánh nặng tài chính lớn, 57% lo giá nhiên liệu; khoảng 27% doanh số FMCG cả năm diễn ra trong mùa Tết; 36% định mua đồ ăn làm sẵn, 19% định đặt catering; 75% người thành thị định mua qua thương mại điện tử.",
+          "source_ids": [
+            "niq-tet"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Trang không nêu cỡ mẫu; số liệu H1/2026 (GDP +8,2%...) không dùng."
+        },
+        {
+          "text": "VnExpress (30/11): Mùng 1 Tết Đinh Mùi rơi vào 6/2/2027, người lao động nghỉ 4–10/2; Kantar (gần 3.000 người) cho biết 79% định chi nhiều hơn cho Tết 2027; Mondelez Kinh Đô nói Tết năm nay sớm khoảng hai tuần so với thường lệ và đã mở bán giỏ quà từ tháng 11.",
+          "source_ids": [
+            "vne-tet"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Khảo sát và phát biểu do bài dẫn lại."
+        },
+        {
+          "text": "VietnamPlus (12/12): giỏ quà Tết 100.000–200.000 đồng gồm dầu ăn, nước mắm, đường…; 300.000–600.000 đồng thêm hạt, trái cây sấy, trà, cà phê; theo khảo sát Numerator Tết 2026 do bài dẫn, 92% hộ gia đình tặng quà Tết, trung bình 3–4 người nhận; thống kê TP.HCM: 11 tháng bán lẻ hàng hóa và dịch vụ tiêu dùng hơn 1,87 triệu tỷ đồng (+15,5%).",
+          "source_ids": [
+            "vp-tet"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Brands Vietnam (28/11, số liệu do TikTok Shop công bố 26/11): mùa Tết 2026 có khoảng 2,8 triệu đơn áo dài và hơn 200.000 đơn hoa/cây cảnh trên nền tảng, gấp đôi mục tiêu ban đầu; Kantar: ý định cắt giảm chi tiêu Tết giảm từ 14% xuống 6%.",
+          "source_ids": [
+            "bv-tiktok-tet"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số liệu nền tảng tự công bố tại sự kiện do TikTok tổ chức."
+        }
+      ],
+      "sources": [
+        {
+          "id": "niq-tet",
+          "name": "NIQ (NielsenIQ)",
+          "title": "Vietnam Tet holiday 2027: The hidden shift behind Vietnam's biggest selling season",
+          "url": "https://nielseniq.com/global/en/insights/report/2026/vietnam-tet-holiday-2027-the-hidden-shift-behind-vietnams-biggest-selling-season/",
+          "published": "2026-11-17",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Báo cáo của hãng nghiên cứu; trang không nêu cỡ mẫu khảo sát. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "vne-tet",
+          "name": "VnExpress",
+          "title": "Rục rịch sắm Tết sớm",
+          "url": "https://vnexpress.net/ruc-rich-sam-tet-som-5149569.html",
+          "published": "2026-11-30",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Khảo sát Kantar do bài dẫn lại, 'gần 3.000' người trả lời; số liệu GMV Q4 là ước tính của Sở Công Thương TP.HCM do bài nêu. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "vp-tet",
+          "name": "VietnamPlus (VNA)",
+          "title": "Ho Chi Minh City's Tet gift sales race starts early",
+          "url": "https://en.vietnamplus.vn/ho-chi-minh-citys-tet-gift-sales-race-starts-early-post357041.vnp",
+          "published": "2026-12-12",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Khảo sát Numerator (Tết 2026) do bài dẫn lại, không nêu cỡ mẫu. Bài in doanh thu du lịch '330,416 trillion VND' có vẻ là lỗi đánh máy nên không dùng. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "bv-tiktok-tet",
+          "name": "Brands Vietnam",
+          "title": "Cuộc đua mùa Tết 2027 cùng TikTok Shop: Thương hiệu đang chuẩn bị gì?",
+          "url": "https://www.brandsvietnam.com/congdong/topic/mua-tet-2027-cung-tiktok-shop",
+          "published": "2026-11-28",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Số liệu do TikTok Shop tự công bố (26/11) tại một buổi thảo luận do TikTok tổ chức nên chưa được kiểm độc lập. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261216-t6-ai-xay-dung-niem-tin-trimble",
+      "title": "AI xây dựng: tin cậy +43 khi có người duyệt nhưng chỉ +20 khi AI tự quyết (PlanRadar); AIA dự báo tranh chấp 2027 xoay quanh trách nhiệm khi AI sai; Trimble bán mảng logistics 2,2 tỷ USD để dồn vào công nghệ xây dựng",
+      "summary": "Khảo sát của PlanRadar cho điểm tin cậy +43 khi AI chuẩn bị việc hoặc tư vấn, chỉ +20 khi AI tự quyết định; 70% lo ngại độ chính xác. Bài về AIA liệt kê AI là xu hướng đầu tiên có thể gây tranh chấp xây dựng năm 2027. Trimble đồng ý bán toàn bộ mảng Vận tải & Logistics cho hai nhóm đầu tư với tổng 2,2 tỷ USD tiền mặt và nói sẽ tập trung vào công nghệ xây dựng và AI.",
+      "why_it_matters": "Ngành xây dựng đang chấp nhận AI có người duyệt, chưa chấp nhận AI tự quyết, và câu hỏi 'ai chịu trách nhiệm khi AI sai' sẽ đi vào hợp đồng. Hai nguồn đầu là khảo sát do hãng thực hiện và bài thứ cấp; Trimble là thông cáo của hãng.",
+      "tags": [
+        "AI xây dựng",
+        "PlanRadar",
+        "AIA",
+        "Trimble",
+        "tranh chấp"
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "JP"
+      ],
+      "key_facts": [
+        {
+          "text": "ForConstructionPros (15/12, nội dung PlanRadar): 'Construction AI Confidence Index' ghi mức tin cậy trung bình +43 khi AI chuẩn bị công việc hoặc tư vấn quyết định và +20 khi AI tự quyết định; 70% nêu lo ngại về độ chính xác; chỉ một trên năm tổ chức đã đưa AI vào quy trình qua tự động hóa hoặc tác tử AI.",
+          "source_ids": [
+            "fcp-planradar"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Khảo sát do PlanRadar thực hiện; trang không nêu cỡ mẫu."
+        },
+        {
+          "text": "ForConstructionPros (12/12): bài nêu 8 xu hướng có thể gây tranh chấp xây dựng 2027, xu hướng đầu là AI trong dự toán, lập tiến độ và dự báo rủi ro đặt ra câu hỏi về quyền sở hữu thiết kế, trách nhiệm và lỗi; bài dẫn dự báo của AIA là khối lượng xây dựng 2027 có thể tăng 5,8%, chủ yếu nhờ trung tâm dữ liệu.",
+          "source_ids": [
+            "fcp-aia"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Con số 5,8% là dự báo của AIA do bài dẫn lại."
+        },
+        {
+          "text": "Trimble (thông cáo 15/12, Form 8-K): đồng ý bán toàn bộ mảng Vận tải & Logistics trong hai thương vụ với tổng 2,2 tỷ USD tiền mặt; dự kiến đóng thương vụ trong nửa đầu 2027; hãng nói sẽ thành công ty công nghệ xây dựng tập trung hơn và hướng tới 'AI hiểu ngành' trên nền Trimble Connect.",
+          "source_ids": [
+            "trimble-sec"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Thông cáo của hãng, chưa có bài độc lập."
+        }
+      ],
+      "sources": [
+        {
+          "id": "fcp-planradar",
+          "name": "ForConstructionPros (nội dung của PlanRadar)",
+          "title": "Study Finds Construction Pros Prefer Human Oversight of AI Decisions",
+          "url": "https://www.forconstructionpros.com/business/business-services/business-management/article/22979404/planradar-construction-workers-trust-aibut-only-with-oversight",
+          "published": "2026-12-15",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Khảo sát do PlanRadar thực hiện, trang không nêu cỡ mẫu; kết luận là của hãng. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "fcp-aia",
+          "name": "ForConstructionPros (bài gắn với AIA)",
+          "title": "8 Trends Expected to Drive Construction Disputes in 2027",
+          "url": "https://www.forconstructionpros.com/construction-technology/automation-and-ai/article/22979341/american-institute-of-architects-8-construction-disputes-trends-to-watch-in-2027",
+          "published": "2026-12-12",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Trang không hiển thị tên tác giả; số liệu 5,8% là dự báo của AIA do bài dẫn lại. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "trimble-sec",
+          "name": "Trimble Inc. (hồ sơ SEC, Form 8-K, Exhibit 99.1)",
+          "title": "Trimble to divest Transportation & Logistics segment for $2.2 billion (tiêu đề ghi theo mô tả)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm",
+          "published": "2026-12-15",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Thông cáo của hãng, mọi tuyên bố chiến lược là của Trimble; chưa tìm được bài báo độc lập. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ]
+    },
+    {
+      "id": "20261216-t7-dau-thau-vanh-dai-mot-nha-thau",
+      "title": "Việt Nam: gói thầu XL02 Vành đai 2 TP.HCM (1.822 tỷ đồng) chỉ còn một nhà thầu sau làm rõ; Vành đai 4 mặt bằng chưa đồng bộ, cát san lấp hạn chế",
+      "summary": "Báo Đấu thầu cho biết gói XL02 (nút giao Bình Thái) còn một liên danh dự thầu, chào 1.822,031 tỷ đồng, thấp hơn dự toán khoảng 0,046%; bài nêu hồ sơ mời thầu ghi thép kết cấu 'G7 hoặc tương đương' còn phần kỹ thuật ưu tiên G7 và bảng tiên lượng thiếu khối lượng một số hạng mục. Một bài khác (15/12) nêu Vành đai 4 TP.HCM có tiến độ bàn giao mặt bằng khác nhau giữa các địa phương và nguồn cát san lấp hạn chế.",
+      "why_it_matters": "Tính cạnh tranh của đấu thầu phụ thuộc nhiều vào chất lượng hồ sơ mời thầu (tiêu chuẩn vật liệu, tiên lượng). Đây là bối cảnh thực tế cho người làm mua sắm; lý do chỉ có một nhà thầu là nhận định của bài, chưa có kết luận chính thức.",
+      "tags": [
+        "đấu thầu",
+        "Vành đai 2",
+        "Vành đai 4",
+        "tiên lượng",
+        "vật liệu"
+      ],
+      "regions": [
+        "VN"
+      ],
+      "key_facts": [
+        {
+          "text": "Báo Đấu thầu (11/12): gói XL02 (nút giao Bình Thái, dự án thành phần 1 Vành đai 2 TP.HCM, giá gói khoảng 1.822 tỷ đồng) chỉ còn một liên danh do Tổng công ty Cơ khí xây dựng Thăng Long đứng đầu dự thầu, chào 1.822,031 tỷ đồng so với dự toán 1.822,876 tỷ đồng; hồ sơ mời thầu ghi thép kết cấu 'G7 hoặc tương đương', phần kỹ thuật ưu tiên G7; bảng tiên lượng thiếu khối lượng một số hạng mục so với hồ sơ thiết kế.",
+          "source_ids": [
+            "bdt-xl02"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Bài nói rõ không nêu lý do chính thức vì sao chỉ có một nhà thầu."
+        },
+        {
+          "text": "Báo Đấu thầu (15/12): dự án Vành đai 4 TP.HCM dài hơn 207 km, vốn hơn 120.400 tỷ đồng cho phần khoảng 160 km còn lại; xã Nhuận Đức đã bàn giao 78,79% mặt bằng, phường Vĩnh Tân 68,1%; nguồn cát san lấp hạn chế (bài không nêu khối lượng).",
+          "source_ids": [
+            "bdt-vd4"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "bdt-xl02",
+          "name": "Báo Đấu thầu",
+          "title": "Gói thầu 1.822 tỷ đồng tại Vành đai 2 TP.HCM: Sau làm rõ chỉ có 1 nhà thầu dự",
+          "url": "https://baodauthau.vn/goi-thau-1822-ty-dong-tai-vanh-dai-2-tphcm-sau-lam-ro-chi-co-1-nha-thau-du-post215279.html",
+          "published": "2026-12-11",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Phần lý do vì sao chỉ có một nhà thầu là nhận định của bài, không phải thông báo chính thức. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "bdt-vd4",
+          "name": "Báo Đấu thầu",
+          "title": "Dự án Vành đai 4 TP.HCM: Nhiều mối lo từ mặt bằng đến vật liệu xây dựng",
+          "url": "https://baodauthau.vn/du-an-vanh-dai-4-tphcm-nhieu-moi-lo-tu-mat-bang-den-vat-lieu-xay-dung-post215539.html",
+          "published": "2026-12-15",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "id": "20261216-01-bang-cham-gap-nguoi-that",
+      "date": "2026-12-16",
+      "title": "“Bảng chấm ‘gặp người thật’” — đo mất bao lâu để chạm được người thật ở 20 dịch vụ quen thuộc của giới trẻ (nhà mạng, ngân hàng số, sàn, ví)",
+      "pitch": "Tự gọi/nhắn thử đến 20 dịch vụ vào ba khung giờ, bấm giờ đến khi có người thật trả lời, ghi số bước bị bot hỏi lại, rồi công bố bảng chấm một trang mỗi tháng dạng ảnh và video ngắn. Bản đầu miễn phí; kiếm tiền sau bằng tài trợ hoặc tư vấn dịch vụ khách hàng.",
+      "type": "startup",
+      "category": [
+        "content",
+        "service"
+      ],
+      "tags": [
+        "chăm sóc khách hàng",
+        "tổng đài",
+        "bot",
+        "đo lường",
+        "nội dung"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Hàn Quốc — KCA không đưa thông tin hồ sơ cho AI agent, 27,3% khiếu nại AI là về chatbot (Herald 11/12), California đòi chuyển sang người trong 15 phút hoặc một ngày làm việc (qua Khan 8/12); Việt Nam — khảo sát SOI.pro (24hMoney 25/11) 38,6% từng chờ lâu. Chưa có: dữ liệu thời gian chờ thực tế của từng dịch vụ ở Việt Nam, nhu cầu xem bảng chấm, ai đã làm (tìm nhanh 16/12 chỉ thấy khảo sát chung của SOI.pro/VCCI/KPMG, chưa thấy bảng đo trực tiếp định kỳ nhưng chưa khảo sát kỹ), rủi ro khi nêu tên doanh nghiệp.",
+      "confidence": "thấp",
+      "image_alt": "Điện thoại có bong bóng thoại, đồng hồ bấm giờ và hình người nhỏ ở cuối một chuỗi các ô bot trên nền nhạt",
+      "regions": [
+        "KR",
+        "US",
+        "VN"
+      ],
+      "signal_text": "Hàn Quốc/Mỹ: Korea Times (9/12) — KCA không cung cấp thông tin hồ sơ cho AI agent, SK Telecom/KT/LG Uplus hạn chế agent Pickle; Herald Business (11/12) — 27,3% (553/2.025) tư vấn AI nửa đầu năm là khiếu nại chatbot, 74% trong 180 doanh nghiệp dùng AI chăm sóc khách hàng; Khan (8/12, dẫn Ars Technica) — luật California đòi phản hồi trong 15 phút hoặc hẹn trong một ngày làm việc khi khách đòi người thật. Việt Nam: SOI.pro (24hMoney 25/11) — 38,6% từng chờ lâu. Tín hiệu Hàn có ba báo đưa cùng một quyết định.",
+      "vn_youth_fit": "81% người dùng Việt tương tác với công cụ AI hằng ngày (ai, e-Conomy SEA 2025, 1 nguồn gốc) nên chủ đề 'bot trả lời thay người' gần gũi; Facebook, Zalo, YouTube phủ rộng nhất (mxh-top, 2+ nguồn) nên bảng chấm dạng ảnh và video ngắn có kênh phân phối. Chưa có dữ kiện về việc giới trẻ có quan tâm xếp hạng dịch vụ khách hàng hay không.",
+      "vn_fit_refs": [
+        "ai",
+        "mxh-top"
+      ],
+      "from_keywords": [
+        "kw-kr-01",
+        "kw-us-01"
+      ],
+      "key_facts": [
+        {
+          "text": "The Korea Times (9/12): KCA quyết định không cung cấp thông tin hồ sơ cho AI agent kể cả khi agent nói được người dùng ủy quyền, sau khi các agent gọi điện hỏi tiến độ hồ sơ thay người nộp; SK Telecom, KT và LG Uplus đã hạn chế agent Pickle khỏi tổng đài vì lo trách nhiệm; chính phủ dự kiến ban hành hướng dẫn cho AI agent trước cuối năm 2026.",
+          "source_ids": [
+            "kt-agents",
+            "khan-agents",
+            "hb-agents"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Kyunghyang Shinmun (8/12) và The Herald Business (11/12) cũng nêu việc KCA hạn chế AI agent; ba báo đưa tin cùng một quyết định của cơ quan, mỗi báo có phóng viên riêng."
+        },
+        {
+          "text": "The Herald Business (11/12): theo một báo cáo của Remember (tháng 9), 74% trong 180 doanh nghiệp Hàn khảo sát dùng AI trong chăm sóc khách hàng; Diễn đàn Niềm tin người tiêu dùng và Đổi mới AI (6 nhóm người tiêu dùng) thấy 553 trong 2.025 yêu cầu tư vấn liên quan AI nửa đầu năm, tức 27,3%, là khiếu nại về trả lời tự động của chatbot.",
+          "source_ids": [
+            "hb-agents"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Hai khảo sát do bài dẫn lại, chưa mở báo cáo gốc."
+        },
+        {
+          "text": "Kyunghyang Shinmun (8/12): bài dẫn Ars Technica nói luật chatbot dịch vụ khách hàng của California, có hiệu lực năm tới, yêu cầu doanh nghiệp phản hồi trong 15 phút hoặc hẹn tư vấn trong một ngày làm việc khi khách đòi gặp người; New York cũng đang quản lý các trường hợp khách không liên hệ được người vì chatbot.",
+          "source_ids": [
+            "khan-agents"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Thông tin về California/New York là dẫn lại, chưa mở Ars Technica gốc."
+        },
+        {
+          "text": "24hMoney (25/11, dẫn báo cáo SOI.pro): khảo sát gần 1.400 người dùng (tháng 7–10) cho thấy 38,6% từng phải chờ lâu hoặc nhận trả lời chậm khi dùng dịch vụ gọi xe, ngân hàng, bán lẻ, F&B; 56% coi tốc độ phản hồi là yếu tố quan trọng; 19% phải khai lại thông tin, 17% bị chuyển qua lại giữa người hoặc bộ phận, 10% nói doanh nghiệp thiếu đầu mối liên hệ riêng.",
+          "source_ids": [
+            "soi-wait"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Khảo sát của một đơn vị tư vấn do bài dẫn lại; chưa mở báo cáo gốc."
+        }
+      ],
+      "sources": [
+        {
+          "id": "kt-agents",
+          "name": "The Korea Times",
+          "title": "Rise of AI agents pits consumer convenience against business, gov't concerns",
+          "url": "https://koreatimes.co.kr/business/companies/20261209/rise-of-ai-agents-pits-consumer-convenience-against-business-govt-concerns",
+          "published": "2026-12-09",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "khan-agents",
+          "name": "Kyunghyang Shinmun (bản tiếng Anh)",
+          "title": "“Not AI, get me a human” — khi cả hai phía hỏi đáp/hỗ trợ bằng AI, giao tiếp khó hơn (tiêu đề in có lỗi cách chữ)",
+          "url": "https://www.khan.co.kr/en/article/202612080630007",
+          "published": "2026-12-08",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Trang ghi bản dịch bằng công cụ AI; thông tin luật California do bài dẫn lại từ Ars Technica, chưa mở bài gốc. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "hb-agents",
+          "name": "The Herald Business",
+          "title": "'Companies use AI for customer service — why can't we?' Consumers fume as AI phone agents get blocked",
+          "url": "https://mbiz.heraldcorp.com/article/10965977",
+          "published": "2026-12-11",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Trang ghi bản dịch có hỗ trợ AI. Các con số khảo sát (Remember, diễn đàn 6 nhóm người tiêu dùng) do bài dẫn lại. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "soi-wait",
+          "name": "24hMoney (dẫn báo cáo SOI.pro)",
+          "title": "Người dùng Việt ngày càng 'ngại chờ lâu' khi dùng dịch vụ",
+          "url": "https://24hmoney.vn/news/nguoi-dung-viet-ngay-cang-ngai-cho-lau-khi-dung-dich-vu-c2a2862797.html",
+          "published": "2026-11-25",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Khảo sát của SOI.pro do bài dẫn lại; chưa mở báo cáo gốc; trang không nêu năm khảo sát (tháng 7–10). WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người dùng Việt cũng gặp cảnh bot hỏi vòng vo trước khi có người. Bạn tự thử đo 20 dịch vụ trong một tuần (gọi tổng đài, nhắn ứng dụng, Zalo OA), dùng cùng một kịch bản câu hỏi, ghi thời gian đến người thật. Chỉ công bố điều đo được kèm ngày giờ và cách đo; không kết luận chất lượng chung; cần rà soát cách nêu tên doanh nghiệp.",
+      "first_steps": [
+        "Ngày 1: chọn 20 dịch vụ (ưu tiên loại giới trẻ hay dùng) và viết 1 kịch bản câu hỏi chuẩn cho mỗi nhóm.",
+        "Ngày 2: thiết kế bảng ghi: thời điểm, kênh, số bước bot, thời gian đến người thật, kết quả có giải quyết hay không.",
+        "Ngày 3: đo vòng 1 ở khung sáng; làm đủ 20 dịch vụ hoặc ghi rõ dịch vụ nào không đo được.",
+        "Ngày 4: đo vòng 2 ở khung tối và vòng 3 ở cuối tuần.",
+        "Ngày 5: tổng hợp bảng chấm 1 trang, soạn câu chú thích cách đo và giới hạn.",
+        "Ngày 6: đăng ảnh bảng chấm và 1 video ngắn lên Facebook/Zalo/YouTube Shorts; ghi lượt xem, lưu, chia sẻ.",
+        "Ngày 7: đọc phản hồi, đếm số người xin đo thêm dịch vụ; quyết định đi tiếp hàng tháng, đổi chủ đề hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0.3,
+        "vnd_max_m": 1,
+        "usd_min": 12,
+        "usd_max": 38,
+        "note": "Ước tính của người soạn: 0,3–1 triệu đồng cho cước gọi/nhắn thử và đồ họa; không tính công sức."
+      },
+      "risks": [
+        "Nêu tên doanh nghiệp có thể gây tranh chấp nếu cách đo không minh bạch.",
+        "Mẫu nhỏ (một lượt đo mỗi khung giờ) dễ bị cho là không đại diện.",
+        "Dịch vụ thay đổi quy trình khiến bảng nhanh lỗi thời.",
+        "Khó kiếm tiền trực tiếp từ nội dung đo lường.",
+        "Cuộc gọi thử có thể tốn thời gian và cước hơn dự kiến."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 5,
+        "novelty": 5,
+        "lowcap": 9,
+        "signal": 6,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-16",
+        "confidence": "trung bình",
+        "wow": "Một bảng một trang cho biết dịch vụ nào cho bạn gặp người thật nhanh nhất, kèm cách đo minh bạch.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn kịch bản đo, bảng ghi và câu chú thích cách đo",
+            "why": "Viết tiếng Việt gọn; bạn tự đo và ghi số thật",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm ảnh bảng chấm một trang và ảnh bìa video",
+            "why": "Mẫu sẵn, xuất ảnh/PDF",
+            "alt_ids": [
+              "capcut"
+            ]
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Dựng video ngắn có phụ đề tổng hợp kết quả",
+            "why": "Phụ đề tự động, mẫu sẵn",
+            "alt_ids": [
+              "canva"
+            ]
+          },
+          {
+            "tool_id": "cloudflare_pages",
+            "role": "Đăng bảng chấm dạng trang tĩnh để chia sẻ",
+            "why": "Host trang tĩnh, không phải trang giao dịch",
+            "alt_ids": [
+              "github_pages"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "capcut"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Canva Free US$0 hoặc Pro US$144/năm (trang giá đọc ngày 9/12/2026, chưa kiểm lại 16/12); CapCut Free $0 hoặc Pro $19.99/tháng (giá USD hiển thị, đọc 16/12/2026).",
+          "tradeoff": "Tự đo, tự làm ảnh; chưa có trang riêng."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "capcut",
+            "cloudflare_pages"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Canva Free US$0 hoặc Pro US$144/năm (trang giá đọc ngày 9/12/2026, chưa kiểm lại 16/12); CapCut Free $0 hoặc Pro $19.99/tháng (giá USD hiển thị, đọc 16/12/2026); Cloudflare Pages gói Free $0, giới hạn 500 lượt build/tháng (trang giới hạn, bản lưu 15/12/2026).",
+          "tradeoff": "Có trang tĩnh để người xem tra cứu nhưng không thay đổi giá trị cốt lõi là số đo thật."
+        }
+      },
+      "image": "assets/ideas/20261216-01-bang-cham-gap-nguoi-that.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Bảng chấm ‘gặp người thật’” — đo mất bao lâu để chạm được người thật ở 20 dịch vụ quen thuộc của giới trẻ (nhà mạng, ngân hàng số, sàn, ví) — Tự gọi/nhắn thử đến 20 dịch vụ vào ba khung giờ, bấm giờ đến khi có người thật trả lời, ghi số bước bị bot hỏi lại, rồi công bố bảng chấm một trang mỗi tháng dạng ảnh và video ngắn. Bản đầu miễn phí; kiếm tiền sau bằng tài trợ hoặc tư vấn dịch vụ khách hàng.\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Bảng chấm ‘gặp người thật’” — đo mất bao lâu để chạm được người thật ở 20 dịch vụ quen thuộc của giới trẻ (nhà mạng, ngân hàng số, sàn, ví)\nMô tả: Tự gọi/nhắn thử đến 20 dịch vụ vào ba khung giờ, bấm giờ đến khi có người thật trả lời, ghi số bước bị bot hỏi lại, rồi công bố bảng chấm một trang mỗi tháng dạng ảnh và video ngắn. Bản đầu miễn phí; kiếm tiền sau bằng tài trợ hoặc tư vấn dịch vụ khách hàng.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nHàn Quốc/Mỹ: Korea Times (9/12) — KCA không cung cấp thông tin hồ sơ cho AI agent, SK Telecom/KT/LG Uplus hạn chế agent Pickle; Herald Business (11/12) — 27,3% (553/2.025) tư vấn AI nửa đầu năm là khiếu nại chatbot, 74% trong 180 doanh nghiệp dùng AI chăm sóc khách hàng; Khan (8/12, dẫn Ars Technica) — luật California đòi phản hồi trong 15 phút hoặc hẹn trong một ngày làm việc khi khách đòi người thật. Việt Nam: SOI.pro (24hMoney 25/11) — 38,6% từng chờ lâu. Tín hiệu Hàn có ba báo đưa cùng một quyết định.\n\nCác dữ kiện đã ghi nguồn:\n- The Korea Times (9/12): KCA quyết định không cung cấp thông tin hồ sơ cho AI agent kể cả khi agent nói được người dùng ủy quyền, sau khi các agent gọi điện hỏi tiến độ hồ sơ thay người nộp; SK Telecom, KT và LG Uplus đã hạn chế agent Pickle khỏi tổng đài vì lo trách nhiệm; chính phủ dự kiến ban hành hướng dẫn cho AI agent trước cuối năm 2026. [2+ nguồn độc lập]\n- The Herald Business (11/12): theo một báo cáo của Remember (tháng 9), 74% trong 180 doanh nghiệp Hàn khảo sát dùng AI trong chăm sóc khách hàng; Diễn đàn Niềm tin người tiêu dùng và Đổi mới AI (6 nhóm người tiêu dùng) thấy 553 trong 2.025 yêu cầu tư vấn liên quan AI nửa đầu năm, tức 27,3%, là khiếu nại về trả lời tự động của chatbot. [1 nguồn gốc]\n- Kyunghyang Shinmun (8/12): bài dẫn Ars Technica nói luật chatbot dịch vụ khách hàng của California, có hiệu lực năm tới, yêu cầu doanh nghiệp phản hồi trong 15 phút hoặc hẹn tư vấn trong một ngày làm việc khi khách đòi gặp người; New York cũng đang quản lý các trường hợp khách không liên hệ được người vì chatbot. [1 nguồn gốc]\n- 24hMoney (25/11, dẫn báo cáo SOI.pro): khảo sát gần 1.400 người dùng (tháng 7–10) cho thấy 38,6% từng phải chờ lâu hoặc nhận trả lời chậm khi dùng dịch vụ gọi xe, ngân hàng, bán lẻ, F&B; 56% coi tốc độ phản hồi là yếu tố quan trọng; 19% phải khai lại thông tin, 17% bị chuyển qua lại giữa người hoặc bộ phận, 10% nói doanh nghiệp thiếu đầu mối liên hệ riêng. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Hàn Quốc — KCA không đưa thông tin hồ sơ cho AI agent, 27,3% khiếu nại AI là về chatbot (Herald 11/12), California đòi chuyển sang người trong 15 phút hoặc một ngày làm việc (qua Khan 8/12); Việt Nam — khảo sát SOI.pro (24hMoney 25/11) 38,6% từng chờ lâu. Chưa có: dữ liệu thời gian chờ thực tế của từng dịch vụ ở Việt Nam, nhu cầu xem bảng chấm, ai đã làm (tìm nhanh 16/12 chỉ thấy khảo sát chung của SOI.pro/VCCI/KPMG, chưa thấy bảng đo trực tiếp định kỳ nhưng chưa khảo sát kỹ), rủi ro khi nêu tên doanh nghiệp.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\n81% người dùng Việt tương tác với công cụ AI hằng ngày (ai, e-Conomy SEA 2025, 1 nguồn gốc) nên chủ đề 'bot trả lời thay người' gần gũi; Facebook, Zalo, YouTube phủ rộng nhất (mxh-top, 2+ nguồn) nên bảng chấm dạng ảnh và video ngắn có kênh phân phối. Chưa có dữ kiện về việc giới trẻ có quan tâm xếp hạng dịch vụ khách hàng hay không.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người dùng Việt cũng gặp cảnh bot hỏi vòng vo trước khi có người. Bạn tự thử đo 20 dịch vụ trong một tuần (gọi tổng đài, nhắn ứng dụng, Zalo OA), dùng cùng một kịch bản câu hỏi, ghi thời gian đến người thật. Chỉ công bố điều đo được kèm ngày giờ và cách đo; không kết luận chất lượng chung; cần rà soát cách nêu tên doanh nghiệp.\n\n## 4. Ràng buộc\n- Vốn: 0.3–1 triệu đồng (khoảng 12–38 USD). Ước tính của người soạn: 0,3–1 triệu đồng cho cước gọi/nhắn thử và đồ họa; không tính công sức.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Soạn kịch bản đo, bảng ghi và câu chú thích cách đo\n  - Canva: Làm ảnh bảng chấm một trang và ảnh bìa video\n  - CapCut: Dựng video ngắn có phụ đề tổng hợp kết quả\n  - Cloudflare Pages / Workers: Đăng bảng chấm dạng trang tĩnh để chia sẻ\n- Rủi ro đã biết:\n  - Nêu tên doanh nghiệp có thể gây tranh chấp nếu cách đo không minh bạch.\n  - Mẫu nhỏ (một lượt đo mỗi khung giờ) dễ bị cho là không đại diện.\n  - Dịch vụ thay đổi quy trình khiến bảng nhanh lỗi thời.\n  - Khó kiếm tiền trực tiếp từ nội dung đo lường.\n  - Cuộc gọi thử có thể tốn thời gian và cước hơn dự kiến.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: chọn 20 dịch vụ (ưu tiên loại giới trẻ hay dùng) và viết 1 kịch bản câu hỏi chuẩn cho mỗi nhóm.\n- Ngày 2: thiết kế bảng ghi: thời điểm, kênh, số bước bot, thời gian đến người thật, kết quả có giải quyết hay không.\n- Ngày 3: đo vòng 1 ở khung sáng; làm đủ 20 dịch vụ hoặc ghi rõ dịch vụ nào không đo được.\n- Ngày 4: đo vòng 2 ở khung tối và vòng 3 ở cuối tuần.\n- Ngày 5: tổng hợp bảng chấm 1 trang, soạn câu chú thích cách đo và giới hạn.\n- Ngày 6: đăng ảnh bảng chấm và 1 video ngắn lên Facebook/Zalo/YouTube Shorts; ghi lượt xem, lưu, chia sẻ.\n- Ngày 7: đọc phản hồi, đếm số người xin đo thêm dịch vụ; quyết định đi tiếp hàng tháng, đổi chủ đề hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Kịch bản đo chuẩn cho 3 nhóm dịch vụ (nhà mạng, ngân hàng/ví, sàn thương mại) và cách bấm giờ; (b) bảng ghi kết quả có sẵn cột để tôi tự điền; (c) mẫu bảng chấm một trang và câu chú thích cách đo, giới hạn; (d) kịch bản một video ngắn kèm lịch đăng một tuần; (e) chỉ số theo dõi (lượt xem, lưu, yêu cầu đo thêm) và ngưỡng quyết định đi tiếp/dừng; (f) danh sách điều cần kiểm tra về cách nêu tên doanh nghiệp [cần xác minh].\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 6.14,
+      "rank": 1
+    },
+    {
+      "id": "20261216-08-watchlist-chip-ai-trung-quoc",
+      "date": "2026-12-16",
+      "title": "Watchlist “Chip AI nội địa Trung Quốc” — bảng theo dõi bốn mốc tin xác nhận trong tháng 12 và đầu tháng 1, không phải khuyến nghị đầu tư",
+      "pitch": "Bảng theo dõi một trang, cập nhật hằng tuần, ghi bốn mốc có thể xác nhận bằng nguồn: Hygon có ra DCU-4G trong tháng 12 không, DeepSeek có công bố tên mô hình/điểm chuẩn không, đình chiến thương mại Mỹ–Trung (hết hạn 10/1) có được gia hạn không, và cuộc gặp Trump–Xi có kết quả gì. Mỗi mốc ghi nguồn xác nhận hoặc 'chưa có'. Không đưa ra khuyến nghị mua bán.",
+      "type": "invest",
+      "category": [
+        "invest",
+        "ai"
+      ],
+      "tags": [
+        "watchlist",
+        "chip AI",
+        "Hygon",
+        "DeepSeek",
+        "Mỹ–Trung"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: SCMP (14/12) DeepSeek huấn luyện trên chip Huawei và Nvidia (bài không nêu tên mô hình); TrendForce (10/12) Hygon 'được cho là' ra DCU-4G trong tháng 12, Hygon chưa xác nhận; AP/Korea Times (13/12) đình chiến thương mại hết hạn 10/1, ông Trump nói sẽ gia hạn nhưng phía Trung Quốc chưa xác nhận. Chưa có: tên mô hình DeepSeek, thông số chip, kết quả bữa tối Trump–Xi, quan điểm trái chiều của giới phân tích. Đây là danh sách theo dõi, không phải khuyến nghị đầu tư; chưa nêu mã cổ phiếu hay giá.",
+      "confidence": "thấp",
+      "image_alt": "Con chip vuông có đường mạch, hai mũi tên ngược chiều và biểu đồ cột nhỏ cạnh kính lúp, nền xanh ngọc nhạt",
+      "regions": [
+        "CN",
+        "US"
+      ],
+      "signal_text": "Trung Quốc/Mỹ: SCMP (14/12) — DeepSeek công bố mô hình mở huấn luyện trên chip Huawei và Nvidia; TrendForce (10/12) — Hygon được cho là ra GPU DCU-4G trong tháng 12; AP/Korea Times (13/12) — đình chiến thương mại hết hạn 10/1, vụ Nvidia–Megaspeed làm quan hệ chip căng thêm. Mỗi mốc chỉ một nguồn, hai trong ba là tin thứ cấp 'được cho là'.",
+      "vn_youth_fit": "Ý tưởng là watchlist theo dõi tin, không phải sản phẩm cho giới trẻ đại chúng; 81% người dùng Việt dùng công cụ AI hằng ngày (ai, 1 nguồn gốc) cho thấy quan tâm đến AI nói chung nhưng chưa có dữ kiện về quan tâm đến chip hay đầu tư.",
+      "vn_fit_refs": [
+        "ai"
+      ],
+      "from_keywords": [
+        "kw-cn-02"
+      ],
+      "key_facts": [
+        {
+          "text": "SCMP (14/12): DeepSeek công bố mô hình trọng số mở mới huấn luyện trên chip tiên tiến của cả Huawei và Nvidia và lần đầu nói đang hướng tới AI tự cải thiện đệ quy; thông báo đưa ra vài giờ trước hội nghị G20 ở Miami; bài không nêu tên mô hình, số tham số hay điểm chuẩn.",
+          "source_ids": [
+            "scmp-deepseek"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Chưa tìm được bài thứ hai cùng ngày; tên mô hình chưa rõ."
+        },
+        {
+          "text": "TrendForce (10/12): Hygon được cho là sẽ ra mắt GPU DCU-4G và các cụm 'supernode' trong tháng 12/2026 với hiệu năng được cho là tương đương hệ thống hàng đầu quốc tế; thông tin lấy từ SCMP dẫn Cailian Press và Stockstar; Hygon chưa xác nhận, chưa có thông số hay điểm chuẩn.",
+          "source_ids": [
+            "tf-hygon"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Tin 'reportedly', thứ cấp."
+        },
+        {
+          "text": "The Korea Times/AP (13/12): ông Trump và ông Tập gặp lần thứ tư trong chưa đầy bảy tháng; Bộ Tư pháp Mỹ truy tố một doanh nhân Trung Quốc bị cáo buộc buôn lậu chip tiên tiến cho Megaspeed (đám mây Singapore, khách hàng Nvidia); thỏa thuận đình chiến thương mại hết hạn ngày 10/1 và ông Trump nói sẽ gia hạn nhưng phía Trung Quốc chưa xác nhận.",
+          "source_ids": [
+            "kt-trumpxi"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Kết quả bữa tối chưa có trong bài."
+        }
+      ],
+      "sources": [
+        {
+          "id": "scmp-deepseek",
+          "name": "South China Morning Post",
+          "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+          "published": "2026-12-14",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Bài không nêu tên mô hình, số tham số hay điểm chuẩn. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "tf-hygon",
+          "name": "TrendForce News",
+          "title": "Hygon Reportedly Readies DCU-4G GPU, Supernodes for December, Performance Said to Match Global Flagships",
+          "url": "https://www.trendforce.com/news/2026/12/10/news-hygon-reportedly-readies-dcu-4g-gpu-supernodes-for-december-performance-said-to-match-global-flagships/",
+          "published": "2026-12-10",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Tin 'được cho là' (reportedly) dẫn SCMP/Cailian Press/Stockstar; Hygon chưa xác nhận trong bài. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "kt-trumpxi",
+          "name": "The Korea Times (bài của AP)",
+          "title": "Trump, Xi prepare to meet again as Nvidia fallout leaves rockier path for US-China relations",
+          "url": "https://www.koreatimes.co.kr/world/20261213/trump-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-rockier-path-for-us-china-relations",
+          "published": "2026-12-13",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Bài AP đăng lại; kết quả bữa tối Trump–Xi chưa có trong bài. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người Việt quan tâm AI và đầu tư muốn một bảng theo dõi tin sạch, ghi rõ mốc nào đã xác nhận. Bạn lập bảng bốn mốc, mỗi tuần mở lại nguồn gốc để cập nhật ‘đã xác nhận/chưa có’, ghi ngày và nguồn. Không đưa khuyến nghị mua bán; đây chỉ là khung theo dõi thông tin.",
+      "first_steps": [
+        "Ngày 1: lập bảng 4 mốc (Hygon DCU-4G, tên mô hình/điểm chuẩn DeepSeek, gia hạn đình chiến 10/1, kết quả Trump–Xi) với cột nguồn xác nhận, ngày mở, ghi chú.",
+        "Ngày 2: tìm nguồn gốc cho từng mốc (thông cáo hãng, cơ quan, hãng tin lớn) và ghi ‘chưa có’ nếu chưa thấy.",
+        "Ngày 3: tìm quan điểm trái chiều hoặc nghi ngờ về từng mốc, ghi vào cột riêng.",
+        "Ngày 4: dựng bản một trang và bài đăng giới thiệu.",
+        "Ngày 5: đăng cho 10 người quen quan tâm AI/đầu tư, hỏi họ thấy cột nào hữu ích.",
+        "Ngày 6: cập nhật bảng khi có tin mới, ghi ngày.",
+        "Ngày 7: đếm số người quay lại xem/xin cập nhật; quyết định đi tiếp, đổi chủ đề hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 0.5,
+        "usd_min": 0,
+        "usd_max": 19,
+        "note": "Ước tính của người soạn: dưới 0,5 triệu đồng cho tên miền/đồ họa; không tính công sức."
+      },
+      "risks": [
+        "Tin ‘được cho là’ có thể sai hoặc bị rút lại.",
+        "Dễ bị hiểu nhầm là khuyến nghị đầu tư.",
+        "Các mốc phụ thuộc diễn biến chính trị khó đoán.",
+        "Nguồn gốc nhiều khi chặn truy cập hoặc không công bố số liệu.",
+        "Người dùng cần kiến thức nền để đọc."
+      ],
+      "scores": {
+        "ease": 8,
+        "demand": 4,
+        "novelty": 4,
+        "lowcap": 10,
+        "signal": 5,
+        "vnfit": 3
+      },
+      "toolstack": {
+        "checked": "2026-12-16",
+        "confidence": "trung bình",
+        "wow": "Một bảng một trang cho biết tin nào về chip AI Trung Quốc đã được xác nhận bằng nguồn gốc và tin nào chưa.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn khung bảng, câu hỏi kiểm nguồn và bản tóm tắt tuần",
+            "why": "Viết gọn tiếng Việt; không thêm dữ kiện ngoài nguồn bạn đưa",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Nhắc lịch mỗi tuần và ghi ngày cập nhật vào bảng",
+            "why": "Tự động hóa nhẹ",
+            "alt_ids": [
+              "zapier"
+            ]
+          },
+          {
+            "tool_id": "cloudflare_pages",
+            "role": "Đăng bảng dạng trang tĩnh",
+            "why": "Host trang tĩnh, không phải trang giao dịch",
+            "alt_ids": [
+              "github_pages"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "cloudflare_pages"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Cloudflare Pages gói Free $0, giới hạn 500 lượt build/tháng (trang giới hạn, bản lưu 15/12/2026).",
+          "tradeoff": "Cập nhật tay hằng tuần."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "n8n",
+            "cloudflare_pages"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); n8n Starter €20/tháng khi trả theo năm (kiểm 16/12/2026); Cloudflare Pages gói Free $0, giới hạn 500 lượt build/tháng (trang giới hạn, bản lưu 15/12/2026).",
+          "tradeoff": "Có nhắc lịch tự động nhưng thêm công cài đặt."
+        }
+      },
+      "image": "assets/ideas/20261216-08-watchlist-chip-ai-trung-quoc.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: Watchlist “Chip AI nội địa Trung Quốc” — bảng theo dõi bốn mốc tin xác nhận trong tháng 12 và đầu tháng 1, không phải khuyến nghị đầu tư — Bảng theo dõi một trang, cập nhật hằng tuần, ghi bốn mốc có thể xác nhận bằng nguồn: Hygon có ra DCU-4G trong tháng 12 không, DeepSeek có công bố tên mô hình/điểm chuẩn không, đình chiến thương mại Mỹ–Trung (hết hạn 10/1) có được gia hạn không, và cuộc gặp Trump–Xi có kết quả gì. Mỗi mốc ghi nguồn xác nhận hoặc 'chưa có'. Không đưa ra khuyến nghị mua bán.\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: Watchlist “Chip AI nội địa Trung Quốc” — bảng theo dõi bốn mốc tin xác nhận trong tháng 12 và đầu tháng 1, không phải khuyến nghị đầu tư\nMô tả: Bảng theo dõi một trang, cập nhật hằng tuần, ghi bốn mốc có thể xác nhận bằng nguồn: Hygon có ra DCU-4G trong tháng 12 không, DeepSeek có công bố tên mô hình/điểm chuẩn không, đình chiến thương mại Mỹ–Trung (hết hạn 10/1) có được gia hạn không, và cuộc gặp Trump–Xi có kết quả gì. Mỗi mốc ghi nguồn xác nhận hoặc 'chưa có'. Không đưa ra khuyến nghị mua bán.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nTrung Quốc/Mỹ: SCMP (14/12) — DeepSeek công bố mô hình mở huấn luyện trên chip Huawei và Nvidia; TrendForce (10/12) — Hygon được cho là ra GPU DCU-4G trong tháng 12; AP/Korea Times (13/12) — đình chiến thương mại hết hạn 10/1, vụ Nvidia–Megaspeed làm quan hệ chip căng thêm. Mỗi mốc chỉ một nguồn, hai trong ba là tin thứ cấp 'được cho là'.\n\nCác dữ kiện đã ghi nguồn:\n- SCMP (14/12): DeepSeek công bố mô hình trọng số mở mới huấn luyện trên chip tiên tiến của cả Huawei và Nvidia và lần đầu nói đang hướng tới AI tự cải thiện đệ quy; thông báo đưa ra vài giờ trước hội nghị G20 ở Miami; bài không nêu tên mô hình, số tham số hay điểm chuẩn. [1 nguồn gốc]\n- TrendForce (10/12): Hygon được cho là sẽ ra mắt GPU DCU-4G và các cụm 'supernode' trong tháng 12/2026 với hiệu năng được cho là tương đương hệ thống hàng đầu quốc tế; thông tin lấy từ SCMP dẫn Cailian Press và Stockstar; Hygon chưa xác nhận, chưa có thông số hay điểm chuẩn. [1 nguồn gốc]\n- The Korea Times/AP (13/12): ông Trump và ông Tập gặp lần thứ tư trong chưa đầy bảy tháng; Bộ Tư pháp Mỹ truy tố một doanh nhân Trung Quốc bị cáo buộc buôn lậu chip tiên tiến cho Megaspeed (đám mây Singapore, khách hàng Nvidia); thỏa thuận đình chiến thương mại hết hạn ngày 10/1 và ông Trump nói sẽ gia hạn nhưng phía Trung Quốc chưa xác nhận. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: SCMP (14/12) DeepSeek huấn luyện trên chip Huawei và Nvidia (bài không nêu tên mô hình); TrendForce (10/12) Hygon 'được cho là' ra DCU-4G trong tháng 12, Hygon chưa xác nhận; AP/Korea Times (13/12) đình chiến thương mại hết hạn 10/1, ông Trump nói sẽ gia hạn nhưng phía Trung Quốc chưa xác nhận. Chưa có: tên mô hình DeepSeek, thông số chip, kết quả bữa tối Trump–Xi, quan điểm trái chiều của giới phân tích. Đây là danh sách theo dõi, không phải khuyến nghị đầu tư; chưa nêu mã cổ phiếu hay giá.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nÝ tưởng là watchlist theo dõi tin, không phải sản phẩm cho giới trẻ đại chúng; 81% người dùng Việt dùng công cụ AI hằng ngày (ai, 1 nguồn gốc) cho thấy quan tâm đến AI nói chung nhưng chưa có dữ kiện về quan tâm đến chip hay đầu tư.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người Việt quan tâm AI và đầu tư muốn một bảng theo dõi tin sạch, ghi rõ mốc nào đã xác nhận. Bạn lập bảng bốn mốc, mỗi tuần mở lại nguồn gốc để cập nhật ‘đã xác nhận/chưa có’, ghi ngày và nguồn. Không đưa khuyến nghị mua bán; đây chỉ là khung theo dõi thông tin.\n\n## 4. Ràng buộc\n- Vốn: 0–0.5 triệu đồng (khoảng 0–19 USD). Ước tính của người soạn: dưới 0,5 triệu đồng cho tên miền/đồ họa; không tính công sức.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Soạn khung bảng, câu hỏi kiểm nguồn và bản tóm tắt tuần\n  - n8n: Nhắc lịch mỗi tuần và ghi ngày cập nhật vào bảng\n  - Cloudflare Pages / Workers: Đăng bảng dạng trang tĩnh\n- Rủi ro đã biết:\n  - Tin ‘được cho là’ có thể sai hoặc bị rút lại.\n  - Dễ bị hiểu nhầm là khuyến nghị đầu tư.\n  - Các mốc phụ thuộc diễn biến chính trị khó đoán.\n  - Nguồn gốc nhiều khi chặn truy cập hoặc không công bố số liệu.\n  - Người dùng cần kiến thức nền để đọc.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: lập bảng 4 mốc (Hygon DCU-4G, tên mô hình/điểm chuẩn DeepSeek, gia hạn đình chiến 10/1, kết quả Trump–Xi) với cột nguồn xác nhận, ngày mở, ghi chú.\n- Ngày 2: tìm nguồn gốc cho từng mốc (thông cáo hãng, cơ quan, hãng tin lớn) và ghi ‘chưa có’ nếu chưa thấy.\n- Ngày 3: tìm quan điểm trái chiều hoặc nghi ngờ về từng mốc, ghi vào cột riêng.\n- Ngày 4: dựng bản một trang và bài đăng giới thiệu.\n- Ngày 5: đăng cho 10 người quen quan tâm AI/đầu tư, hỏi họ thấy cột nào hữu ích.\n- Ngày 6: cập nhật bảng khi có tin mới, ghi ngày.\n- Ngày 7: đếm số người quay lại xem/xin cập nhật; quyết định đi tiếp, đổi chủ đề hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Bảng theo dõi 4 mốc có cột nguồn xác nhận, ngày mở, trạng thái ‘đã xác nhận/chưa có’ và quan điểm trái chiều; (b) câu hỏi kiểm nguồn cho mỗi mốc để tôi tự mở lại nguồn gốc; (c) mẫu bản tóm tắt tuần 5 dòng KHÔNG chứa khuyến nghị mua bán; (d) bài đăng giới thiệu ghi rõ đây là watchlist không phải khuyến nghị đầu tư; (e) chỉ số theo dõi (lượt xem lại, số người xin cập nhật) và ngưỡng quyết định đi tiếp/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.64,
+      "rank": 2
+    },
+    {
+      "id": "20261216-03-goi-qua-tet-3-muc-cho-cong-ty-nho",
+      "date": "2026-12-16",
+      "title": "“Gói quà Tết 3 mức ngân sách” cho công ty nhỏ — nhận danh sách người nhận qua bảng tính, giao theo đợt, rõ ràng về hóa đơn và hạn chốt",
+      "pitch": "Dịch vụ trung gian đặt trước cho công ty nhỏ muốn tặng quà Tết cho nhân viên và đối tác: ba mức ngân sách, danh sách người nhận gửi qua bảng tính, giao theo đợt, báo giá ghi rõ đã gồm VAT hay chưa và ai xuất hóa đơn. Bạn gom đơn từ nhà cung cấp có sẵn, không giữ tồn kho.",
+      "type": "startup",
+      "category": [
+        "b2b",
+        "service",
+        "product"
+      ],
+      "tags": [
+        "Tết 2027",
+        "quà Tết",
+        "doanh nghiệp nhỏ",
+        "đặt trước",
+        "giỏ quà"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: NIQ (17/11) 62% hào hứng với Tết 2027, 45% coi chi phí thực phẩm là gánh nặng; VietnamPlus (12/12) giỏ quà 100.000–200.000 đồng và khảo sát Numerator 92% hộ tặng quà Tết; Việt Báo (8/12) lời khuyên doanh nghiệp về ngân sách, VAT, giao số lượng lớn (bài có tính quảng bá một thương hiệu). Chưa có: số công ty nhỏ cần dịch vụ trung gian, biên lợi nhuận thật, khả năng xuất hóa đơn của bạn, đối thủ (siêu thị và nhiều nhà bán quà đã có chương trình sớm — độ mới lạ rất thấp).",
+      "confidence": "thấp",
+      "image_alt": "Giỏ quà có nơ cam, hộp quà xếp cạnh bảng danh sách người nhận và lịch nhỏ, nền xanh ngọc nhạt",
+      "regions": [
+        "VN",
+        "SEA"
+      ],
+      "signal_text": "Việt Nam: NIQ (17/11) — 62% hào hứng hơn với Tết 2027 (năm trước 74%), 45% coi chi phí thực phẩm là gánh nặng, 27% doanh số FMCG năm diễn ra mùa Tết; VnExpress (30/11) — Kantar gần 3.000 người, 79% định chi nhiều hơn, Mondelez Kinh Đô mở bán giỏ quà từ tháng 11 vì Tết sớm khoảng hai tuần; VietnamPlus (12/12) — giỏ quà 100.000–200.000 đồng, 92% hộ tặng quà (Numerator). Chỉ là tín hiệu nội địa, không có tín hiệu nước ngoài; hai khảo sát khác phương pháp.",
+      "vn_youth_fit": "Giới trẻ đi làm là người thường được giao việc gom quà cho phòng ban/công ty; thu nhập bình quân lao động 9,1 triệu đồng/tháng (thu-nhap, 1 nguồn gốc) và 84% có ngân sách chi ăn uống (ngan-sach, 1 nguồn gốc) cho thấy nhu cầu quà đúng ngân sách. Chưa có dữ kiện về việc người trẻ trực tiếp đặt quà cho công ty.",
+      "vn_fit_refs": [
+        "thu-nhap",
+        "ngan-sach"
+      ],
+      "from_keywords": [
+        "kw-vn-01"
+      ],
+      "key_facts": [
+        {
+          "text": "NIQ (17/11): 62% người tiêu dùng 'hào hứng hơn' với Tết 2027 (năm trước 74%); 45% coi chi phí thực phẩm/tạp hóa là gánh nặng tài chính lớn, 57% lo giá nhiên liệu; khoảng 27% doanh số FMCG cả năm diễn ra trong mùa Tết; 36% định mua đồ ăn làm sẵn, 19% định đặt catering; 75% người thành thị định mua qua thương mại điện tử.",
+          "source_ids": [
+            "niq-tet"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Trang không nêu cỡ mẫu; số liệu H1/2026 (GDP +8,2%...) không dùng."
+        },
+        {
+          "text": "VnExpress (30/11): Mùng 1 Tết Đinh Mùi rơi vào 6/2/2027, người lao động nghỉ 4–10/2; Kantar (gần 3.000 người) cho biết 79% định chi nhiều hơn cho Tết 2027; Mondelez Kinh Đô nói Tết năm nay sớm khoảng hai tuần so với thường lệ và đã mở bán giỏ quà từ tháng 11.",
+          "source_ids": [
+            "vne-tet"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Khảo sát và phát biểu do bài dẫn lại."
+        },
+        {
+          "text": "VietnamPlus (12/12): giỏ quà Tết 100.000–200.000 đồng gồm dầu ăn, nước mắm, đường…; 300.000–600.000 đồng thêm hạt, trái cây sấy, trà, cà phê; theo khảo sát Numerator Tết 2026 do bài dẫn, 92% hộ gia đình tặng quà Tết, trung bình 3–4 người nhận; thống kê TP.HCM: 11 tháng bán lẻ hàng hóa và dịch vụ tiêu dùng hơn 1,87 triệu tỷ đồng (+15,5%).",
+          "source_ids": [
+            "vp-tet"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Việt Báo (8/12): bài khuyên doanh nghiệp đặt quà Tết 2027 nên lập ngân sách theo nhóm người nhận (nhân viên, khách hàng, đối tác), tính cả hộp, in logo, đóng gói, vận chuyển và dự phòng thay đổi số người; hỏi rõ báo giá đã gồm VAT chưa, bên bán có xuất hóa đơn đỏ không và khi nào; với đơn nhiều người cần lập danh sách số lượng, người nhận, số điện thoại, địa chỉ, tách theo chi nhánh hoặc đợt giao và thống nhất lịch trước khi đóng gói.",
+          "source_ids": [
+            "vietbao-quatet"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Bài có tính quảng bá một thương hiệu, không có số liệu thị trường; chỉ dùng phần lời khuyên chung."
+        }
+      ],
+      "sources": [
+        {
+          "id": "niq-tet",
+          "name": "NIQ (NielsenIQ)",
+          "title": "Vietnam Tet holiday 2027: The hidden shift behind Vietnam's biggest selling season",
+          "url": "https://nielseniq.com/global/en/insights/report/2026/vietnam-tet-holiday-2027-the-hidden-shift-behind-vietnams-biggest-selling-season/",
+          "published": "2026-11-17",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Báo cáo của hãng nghiên cứu; trang không nêu cỡ mẫu khảo sát. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "vne-tet",
+          "name": "VnExpress",
+          "title": "Rục rịch sắm Tết sớm",
+          "url": "https://vnexpress.net/ruc-rich-sam-tet-som-5149569.html",
+          "published": "2026-11-30",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Khảo sát Kantar do bài dẫn lại, 'gần 3.000' người trả lời; số liệu GMV Q4 là ước tính của Sở Công Thương TP.HCM do bài nêu. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "vp-tet",
+          "name": "VietnamPlus (VNA)",
+          "title": "Ho Chi Minh City's Tet gift sales race starts early",
+          "url": "https://en.vietnamplus.vn/ho-chi-minh-citys-tet-gift-sales-race-starts-early-post357041.vnp",
+          "published": "2026-12-12",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Khảo sát Numerator (Tết 2026) do bài dẫn lại, không nêu cỡ mẫu. Bài in doanh thu du lịch '330,416 trillion VND' có vẻ là lỗi đánh máy nên không dùng. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "vietbao-quatet",
+          "name": "Việt Báo",
+          "title": "Doanh nghiệp chuẩn bị quà Tết 2027: ngân sách, hóa đơn VAT, giao hàng số lượng lớn",
+          "url": "https://vietbao.vn/doanh-nghiep-chuan-bi-qua-tet-2027-ngan-sach-hoa-don-vat-giao-hang-so-luong-lon-618417.html",
+          "published": "2026-12-08",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Bài có tính quảng bá một thương hiệu rượu/quà; không có số liệu thị trường; chỉ dùng phần lời khuyên chung (ngân sách, VAT, giao số lượng lớn). WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: công ty nhỏ (dưới 50 người) ngại tự gom danh sách và đối chiếu hóa đơn nên chấp nhận một đầu mối. Bạn báo giá ba mức từ nhà cung cấp có sẵn, nhận danh sách qua bảng tính, giao theo đợt. Chỉ cam kết điều nhà cung cấp xác nhận bằng văn bản; cần kiểm khả năng xuất hóa đơn và quy định thuế/quà tặng với kế toán [cần xác minh].",
+      "first_steps": [
+        "Ngày 1: liên hệ 3 nhà cung cấp giỏ quà, hỏi giá theo 3 mức, hạn chốt đơn, xuất hóa đơn và chính sách giao số lượng lớn.",
+        "Ngày 2: dựng bảng báo giá 3 mức và bảng tính nhận danh sách người nhận (tên, điện thoại, địa chỉ, đợt giao).",
+        "Ngày 3: làm 1 trang giới thiệu có hạn chốt đơn và điều khoản hóa đơn, đưa lên Zalo/Facebook.",
+        "Ngày 4: gửi chào cho 15 công ty quen (nhờ người thân giới thiệu), ghi số người trả lời.",
+        "Ngày 5: nhận đơn thử 1–2 công ty, kiểm lại hóa đơn và lịch giao với nhà cung cấp.",
+        "Ngày 6: điều chỉnh bảng giá theo phản hồi và hạn chốt của nhà cung cấp.",
+        "Ngày 7: đếm số đơn, biên lợi nhuận thật; quyết định đi tiếp, đổi phân khúc hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 3,
+        "vnd_max_m": 15,
+        "usd_min": 115,
+        "usd_max": 577,
+        "note": "Ước tính của người soạn: 3–15 triệu đồng cho đặt cọc nhà cung cấp, đồ họa và quảng cáo thử; chủ yếu đặt trước, không giữ tồn kho."
+      },
+      "risks": [
+        "Siêu thị và nhà bán quà lớn đã có chương trình sớm và giá cạnh tranh.",
+        "Biên lợi nhuận mỏng nếu nhà cung cấp không chiết khấu.",
+        "Rủi ro giao trễ vào cao điểm Tết.",
+        "Vướng hóa đơn/thuế nếu không rõ bên nào xuất.",
+        "Số công ty nhỏ cần dịch vụ có thể ít hơn kỳ vọng."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 7,
+        "novelty": 2,
+        "lowcap": 7,
+        "signal": 4,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-16",
+        "confidence": "trung bình",
+        "wow": "Một bảng báo giá ba mức ghi rõ VAT, hóa đơn và hạn chốt đơn mà công ty nhỏ đọc là hiểu.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn bảng báo giá 3 mức, thư chào và câu hỏi đối chiếu nhà cung cấp",
+            "why": "Viết văn bản thương mại tiếng Việt gọn",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm trang giới thiệu và bảng giá một trang",
+            "why": "Mẫu sẵn, xuất PDF/ảnh",
+            "alt_ids": [
+              "capcut"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận danh sách người nhận và trả lời công ty",
+            "why": "Kênh liên hệ quen thuộc ở Việt Nam",
+            "alt_ids": [
+              "zalo_zns"
+            ]
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Tạo mã QR chuyển khoản đặt cọc",
+            "why": "Mã QR theo chuẩn VietQR cho ngân hàng Việt",
+            "alt_ids": [
+              "payos"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Canva Free US$0 hoặc Pro US$144/năm (trang giá đọc ngày 9/12/2026, chưa kiểm lại 16/12); VietQR Kit: trang không nêu giá nên giá chưa xác minh.",
+          "tradeoff": "Nhận danh sách qua Google Form/bảng tính, chat tay."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Canva Free US$0 hoặc Pro US$144/năm (trang giá đọc ngày 9/12/2026, chưa kiểm lại 16/12); Zalo OA có bốn gói từ 1/6/2026, biểu phí là ảnh nên giá chưa xác minh; VietQR Kit: trang không nêu giá nên giá chưa xác minh.",
+          "tradeoff": "Có kênh Zalo OA nhưng thêm chi phí gói và công cài đặt."
+        }
+      },
+      "image": "assets/ideas/20261216-03-goi-qua-tet-3-muc-cho-cong-ty-nho.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Gói quà Tết 3 mức ngân sách” cho công ty nhỏ — nhận danh sách người nhận qua bảng tính, giao theo đợt, rõ ràng về hóa đơn và hạn chốt — Dịch vụ trung gian đặt trước cho công ty nhỏ muốn tặng quà Tết cho nhân viên và đối tác: ba mức ngân sách, danh sách người nhận gửi qua bảng tính, giao theo đợt, báo giá ghi rõ đã gồm VAT hay chưa và ai xuất hóa đơn. Bạn gom đơn từ nhà cung cấp có sẵn, không giữ tồn kho.\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Gói quà Tết 3 mức ngân sách” cho công ty nhỏ — nhận danh sách người nhận qua bảng tính, giao theo đợt, rõ ràng về hóa đơn và hạn chốt\nMô tả: Dịch vụ trung gian đặt trước cho công ty nhỏ muốn tặng quà Tết cho nhân viên và đối tác: ba mức ngân sách, danh sách người nhận gửi qua bảng tính, giao theo đợt, báo giá ghi rõ đã gồm VAT hay chưa và ai xuất hóa đơn. Bạn gom đơn từ nhà cung cấp có sẵn, không giữ tồn kho.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nViệt Nam: NIQ (17/11) — 62% hào hứng hơn với Tết 2027 (năm trước 74%), 45% coi chi phí thực phẩm là gánh nặng, 27% doanh số FMCG năm diễn ra mùa Tết; VnExpress (30/11) — Kantar gần 3.000 người, 79% định chi nhiều hơn, Mondelez Kinh Đô mở bán giỏ quà từ tháng 11 vì Tết sớm khoảng hai tuần; VietnamPlus (12/12) — giỏ quà 100.000–200.000 đồng, 92% hộ tặng quà (Numerator). Chỉ là tín hiệu nội địa, không có tín hiệu nước ngoài; hai khảo sát khác phương pháp.\n\nCác dữ kiện đã ghi nguồn:\n- NIQ (17/11): 62% người tiêu dùng 'hào hứng hơn' với Tết 2027 (năm trước 74%); 45% coi chi phí thực phẩm/tạp hóa là gánh nặng tài chính lớn, 57% lo giá nhiên liệu; khoảng 27% doanh số FMCG cả năm diễn ra trong mùa Tết; 36% định mua đồ ăn làm sẵn, 19% định đặt catering; 75% người thành thị định mua qua thương mại điện tử. [1 nguồn gốc]\n- VnExpress (30/11): Mùng 1 Tết Đinh Mùi rơi vào 6/2/2027, người lao động nghỉ 4–10/2; Kantar (gần 3.000 người) cho biết 79% định chi nhiều hơn cho Tết 2027; Mondelez Kinh Đô nói Tết năm nay sớm khoảng hai tuần so với thường lệ và đã mở bán giỏ quà từ tháng 11. [1 nguồn gốc]\n- VietnamPlus (12/12): giỏ quà Tết 100.000–200.000 đồng gồm dầu ăn, nước mắm, đường…; 300.000–600.000 đồng thêm hạt, trái cây sấy, trà, cà phê; theo khảo sát Numerator Tết 2026 do bài dẫn, 92% hộ gia đình tặng quà Tết, trung bình 3–4 người nhận; thống kê TP.HCM: 11 tháng bán lẻ hàng hóa và dịch vụ tiêu dùng hơn 1,87 triệu tỷ đồng (+15,5%). [1 nguồn gốc]\n- Việt Báo (8/12): bài khuyên doanh nghiệp đặt quà Tết 2027 nên lập ngân sách theo nhóm người nhận (nhân viên, khách hàng, đối tác), tính cả hộp, in logo, đóng gói, vận chuyển và dự phòng thay đổi số người; hỏi rõ báo giá đã gồm VAT chưa, bên bán có xuất hóa đơn đỏ không và khi nào; với đơn nhiều người cần lập danh sách số lượng, người nhận, số điện thoại, địa chỉ, tách theo chi nhánh hoặc đợt giao và thống nhất lịch trước khi đóng gói. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: NIQ (17/11) 62% hào hứng với Tết 2027, 45% coi chi phí thực phẩm là gánh nặng; VietnamPlus (12/12) giỏ quà 100.000–200.000 đồng và khảo sát Numerator 92% hộ tặng quà Tết; Việt Báo (8/12) lời khuyên doanh nghiệp về ngân sách, VAT, giao số lượng lớn (bài có tính quảng bá một thương hiệu). Chưa có: số công ty nhỏ cần dịch vụ trung gian, biên lợi nhuận thật, khả năng xuất hóa đơn của bạn, đối thủ (siêu thị và nhiều nhà bán quà đã có chương trình sớm — độ mới lạ rất thấp).\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nGiới trẻ đi làm là người thường được giao việc gom quà cho phòng ban/công ty; thu nhập bình quân lao động 9,1 triệu đồng/tháng (thu-nhap, 1 nguồn gốc) và 84% có ngân sách chi ăn uống (ngan-sach, 1 nguồn gốc) cho thấy nhu cầu quà đúng ngân sách. Chưa có dữ kiện về việc người trẻ trực tiếp đặt quà cho công ty.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: công ty nhỏ (dưới 50 người) ngại tự gom danh sách và đối chiếu hóa đơn nên chấp nhận một đầu mối. Bạn báo giá ba mức từ nhà cung cấp có sẵn, nhận danh sách qua bảng tính, giao theo đợt. Chỉ cam kết điều nhà cung cấp xác nhận bằng văn bản; cần kiểm khả năng xuất hóa đơn và quy định thuế/quà tặng với kế toán [cần xác minh].\n\n## 4. Ràng buộc\n- Vốn: 3–15 triệu đồng (khoảng 115–577 USD). Ước tính của người soạn: 3–15 triệu đồng cho đặt cọc nhà cung cấp, đồ họa và quảng cáo thử; chủ yếu đặt trước, không giữ tồn kho.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Soạn bảng báo giá 3 mức, thư chào và câu hỏi đối chiếu nhà cung cấp\n  - Canva: Làm trang giới thiệu và bảng giá một trang\n  - Zalo Official Account (OA): Nhận danh sách người nhận và trả lời công ty\n  - VietQR Kit (Casso): Tạo mã QR chuyển khoản đặt cọc\n- Rủi ro đã biết:\n  - Siêu thị và nhà bán quà lớn đã có chương trình sớm và giá cạnh tranh.\n  - Biên lợi nhuận mỏng nếu nhà cung cấp không chiết khấu.\n  - Rủi ro giao trễ vào cao điểm Tết.\n  - Vướng hóa đơn/thuế nếu không rõ bên nào xuất.\n  - Số công ty nhỏ cần dịch vụ có thể ít hơn kỳ vọng.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: liên hệ 3 nhà cung cấp giỏ quà, hỏi giá theo 3 mức, hạn chốt đơn, xuất hóa đơn và chính sách giao số lượng lớn.\n- Ngày 2: dựng bảng báo giá 3 mức và bảng tính nhận danh sách người nhận (tên, điện thoại, địa chỉ, đợt giao).\n- Ngày 3: làm 1 trang giới thiệu có hạn chốt đơn và điều khoản hóa đơn, đưa lên Zalo/Facebook.\n- Ngày 4: gửi chào cho 15 công ty quen (nhờ người thân giới thiệu), ghi số người trả lời.\n- Ngày 5: nhận đơn thử 1–2 công ty, kiểm lại hóa đơn và lịch giao với nhà cung cấp.\n- Ngày 6: điều chỉnh bảng giá theo phản hồi và hạn chốt của nhà cung cấp.\n- Ngày 7: đếm số đơn, biên lợi nhuận thật; quyết định đi tiếp, đổi phân khúc hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Bảng báo giá 3 mức ngân sách (để tôi điền giá từ nhà cung cấp [cần điền]) kèm điều khoản VAT/hóa đơn/hạn chốt đơn; (b) mẫu bảng tính danh sách người nhận và đợt giao; (c) thư chào và tin Zalo gửi công ty quen; (d) danh sách câu hỏi đối chiếu 3 nhà cung cấp (giao số lượng lớn, đổi trả khi vỡ, xuất hóa đơn); (e) lịch chốt đơn ngược từ ngày nghỉ Tết [cần xác minh theo lịch công ty]; (f) chỉ số theo dõi (số công ty trả lời, số đơn, biên lợi nhuận) và ngưỡng quyết định đi tiếp/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.44,
+      "rank": 3
+    },
+    {
+      "id": "20261216-02-bot-faq-nut-gap-nguoi",
+      "date": "2026-12-16",
+      "title": "“Bot câu hỏi thường gặp có nút ‘Gặp người’” cho shop nhỏ — trả lời mười câu hay hỏi trên Zalo và luôn có cách chuyển sang người thật trong giờ hẹn",
+      "pitch": "Bộ cài đặt một lần cho shop nhỏ dùng Zalo OA: mười câu trả lời mẫu, một nút ‘Gặp người’ ở mọi tin, hẹn giờ phản hồi rõ ràng và bảng ghi số lần khách đòi gặp người. Thu phí cài đặt một lần; không bán phần mềm riêng.",
+      "type": "startup",
+      "category": [
+        "b2b",
+        "ai",
+        "service"
+      ],
+      "tags": [
+        "Zalo OA",
+        "chatbot",
+        "chăm sóc khách hàng",
+        "shop nhỏ",
+        "chuyển người"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Hàn Quốc — 74% doanh nghiệp khảo sát dùng AI chăm sóc khách hàng nhưng 27,3% khiếu nại liên quan AI là về chatbot (Herald 11/12); Việt Nam — SOI.pro: 19% phải khai lại thông tin, 17% bị chuyển qua lại, 10% thiếu đầu mối (24hMoney 25/11). Chưa có: nhu cầu trả tiền của shop nhỏ Việt Nam, giới hạn kỹ thuật của gói Zalo OA hiện hành (biểu phí là ảnh, chưa đọc được), đối thủ — tìm nhanh cho thấy nhiều phần mềm chatbot Zalo/đa kênh đã có (Sapo và các nhà cung cấp khác), nên độ mới lạ thấp.",
+      "confidence": "thấp",
+      "image_alt": "Cửa sổ chat có bong bóng bot, nút cam 'gặp người' và hình đại diện người ở góc, trên nền xanh ngọc nhạt",
+      "regions": [
+        "KR",
+        "US",
+        "VN"
+      ],
+      "signal_text": "Hàn Quốc/Mỹ: Herald Business (11/12) — 74% trong 180 doanh nghiệp Hàn khảo sát dùng AI chăm sóc khách hàng, 553/2.025 (27,3%) tư vấn AI nửa đầu năm là khiếu nại về chatbot; Khan (8/12, dẫn Ars Technica) — luật chatbot của California đòi chuyển sang người trong 15 phút hoặc hẹn trong một ngày làm việc. Việt Nam: SOI.pro (24hMoney 25/11) — 19% phải khai lại thông tin, 17% bị chuyển qua lại. Tín hiệu quốc tế mới có hai nguồn thứ cấp.",
+      "vn_youth_fit": "Zalo nằm trong ba nền tảng phổ biến nhất (mxh-top, 2+ nguồn) và 81% người dùng Việt dùng công cụ AI hằng ngày (ai, 1 nguồn gốc), nên khách trẻ sẵn quen nhắn với shop; nhưng chưa có dữ kiện về việc chủ shop nhỏ sẵn trả tiền cho cài đặt bot.",
+      "vn_fit_refs": [
+        "ai",
+        "mxh-top"
+      ],
+      "from_keywords": [
+        "kw-kr-01",
+        "kw-gl-01"
+      ],
+      "key_facts": [
+        {
+          "text": "The Herald Business (11/12): theo một báo cáo của Remember (tháng 9), 74% trong 180 doanh nghiệp Hàn khảo sát dùng AI trong chăm sóc khách hàng; Diễn đàn Niềm tin người tiêu dùng và Đổi mới AI (6 nhóm người tiêu dùng) thấy 553 trong 2.025 yêu cầu tư vấn liên quan AI nửa đầu năm, tức 27,3%, là khiếu nại về trả lời tự động của chatbot.",
+          "source_ids": [
+            "hb-agents"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Hai khảo sát do bài dẫn lại, chưa mở báo cáo gốc."
+        },
+        {
+          "text": "Kyunghyang Shinmun (8/12): bài dẫn Ars Technica nói luật chatbot dịch vụ khách hàng của California, có hiệu lực năm tới, yêu cầu doanh nghiệp phản hồi trong 15 phút hoặc hẹn tư vấn trong một ngày làm việc khi khách đòi gặp người; New York cũng đang quản lý các trường hợp khách không liên hệ được người vì chatbot.",
+          "source_ids": [
+            "khan-agents"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Thông tin về California/New York là dẫn lại, chưa mở Ars Technica gốc."
+        },
+        {
+          "text": "24hMoney (25/11, dẫn báo cáo SOI.pro): khảo sát gần 1.400 người dùng (tháng 7–10) cho thấy 38,6% từng phải chờ lâu hoặc nhận trả lời chậm khi dùng dịch vụ gọi xe, ngân hàng, bán lẻ, F&B; 56% coi tốc độ phản hồi là yếu tố quan trọng; 19% phải khai lại thông tin, 17% bị chuyển qua lại giữa người hoặc bộ phận, 10% nói doanh nghiệp thiếu đầu mối liên hệ riêng.",
+          "source_ids": [
+            "soi-wait"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Khảo sát của một đơn vị tư vấn do bài dẫn lại; chưa mở báo cáo gốc."
+        }
+      ],
+      "sources": [
+        {
+          "id": "hb-agents",
+          "name": "The Herald Business",
+          "title": "'Companies use AI for customer service — why can't we?' Consumers fume as AI phone agents get blocked",
+          "url": "https://mbiz.heraldcorp.com/article/10965977",
+          "published": "2026-12-11",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Trang ghi bản dịch có hỗ trợ AI. Các con số khảo sát (Remember, diễn đàn 6 nhóm người tiêu dùng) do bài dẫn lại. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "khan-agents",
+          "name": "Kyunghyang Shinmun (bản tiếng Anh)",
+          "title": "“Not AI, get me a human” — khi cả hai phía hỏi đáp/hỗ trợ bằng AI, giao tiếp khó hơn (tiêu đề in có lỗi cách chữ)",
+          "url": "https://www.khan.co.kr/en/article/202612080630007",
+          "published": "2026-12-08",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Trang ghi bản dịch bằng công cụ AI; thông tin luật California do bài dẫn lại từ Ars Technica, chưa mở bài gốc. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "soi-wait",
+          "name": "24hMoney (dẫn báo cáo SOI.pro)",
+          "title": "Người dùng Việt ngày càng 'ngại chờ lâu' khi dùng dịch vụ",
+          "url": "https://24hmoney.vn/news/nguoi-dung-viet-ngay-cang-ngai-cho-lau-khi-dung-dich-vu-c2a2862797.html",
+          "published": "2026-11-25",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Khảo sát của SOI.pro do bài dẫn lại; chưa mở báo cáo gốc; trang không nêu năm khảo sát (tháng 7–10). WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: shop nhỏ nhận nhiều tin lặp lại (giá, phí ship, đổi trả) nên cần bot, nhưng sợ mất khách khi bot trả lời sai. Bạn làm thử bộ mẫu cho 3 shop quen: viết 10 câu trả lời, gắn nút ‘Gặp người’ và hẹn giờ trả lời, đo số lần khách bấm nút. Chỉ khẳng định điều đo được; cần kiểm giới hạn của gói Zalo OA đang dùng và quy định nhắn tin quảng cáo [cần xác minh].",
+      "first_steps": [
+        "Ngày 1: gặp 3 shop quen, thu 20 tin nhắn khách hay hỏi nhất (ẩn thông tin cá nhân).",
+        "Ngày 2: gom thành 10 nhóm câu hỏi và soạn câu trả lời mẫu có chỗ điền.",
+        "Ngày 3: thiết lập menu/tin trả lời tự động trên Zalo OA thử và nút ‘Gặp người’ kèm lời hẹn giờ trả lời.",
+        "Ngày 4: tạo bảng ghi mỗi lần khách bấm ‘Gặp người’ và thời gian trả lời thực tế.",
+        "Ngày 5: cho 3 shop chạy thử, ghi lỗi bot trả lời sai.",
+        "Ngày 6: sửa câu trả lời, đo lại số lần chuyển người.",
+        "Ngày 7: hỏi 3 shop có sẵn sàng trả phí cài đặt không; quyết định đi tiếp, điều chỉnh gói hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0.5,
+        "vnd_max_m": 2,
+        "usd_min": 19,
+        "usd_max": 77,
+        "note": "Ước tính của người soạn: 0,5–2 triệu đồng cho gói dịch vụ thử và đồ họa; chưa tính phí gói Zalo OA vì biểu phí là ảnh chưa đọc được."
+      },
+      "risks": [
+        "Nhiều phần mềm chatbot Zalo đã có nên khó cạnh tranh về giá.",
+        "Bot trả lời sai có thể làm shop mất khách.",
+        "Giới hạn gói Zalo OA có thể làm không gắn được nút như mong muốn.",
+        "Shop nhỏ ít sẵn sàng trả tiền cho cài đặt.",
+        "Quy định về nhắn tin quảng cáo cần kiểm tra [cần xác minh]."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 5,
+        "novelty": 3,
+        "lowcap": 8,
+        "signal": 5,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-16",
+        "confidence": "trung bình",
+        "wow": "Mọi tin trả lời tự động đều có đường thoát sang người thật, kèm bảng đo bao nhiêu khách cần đến nó.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn mười câu trả lời mẫu và kịch bản chuyển người",
+            "why": "Viết tiếng Việt tự nhiên, dễ sửa",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Kênh nhận tin và hiển thị menu/nút ‘Gặp người’",
+            "why": "Kênh khách Việt đã quen; cần kiểm giới hạn gói",
+            "alt_ids": [
+              "zalo_zns"
+            ]
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Ghi mỗi lần khách đòi gặp người vào bảng theo dõi",
+            "why": "Tự động hóa không cần mã nhiều",
+            "alt_ids": [
+              "zapier"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Zalo OA có bốn gói từ 1/6/2026, biểu phí là ảnh nên giá chưa xác minh.",
+          "tradeoff": "Nhập tay vào bảng tính, không tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "zalo_oa",
+            "n8n"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Zalo OA có bốn gói từ 1/6/2026, biểu phí là ảnh nên giá chưa xác minh; n8n Starter €20/tháng khi trả theo năm (kiểm 16/12/2026).",
+          "tradeoff": "Tự động ghi số lần chuyển người nhưng thêm chi phí và công cài đặt."
+        }
+      },
+      "image": "assets/ideas/20261216-02-bot-faq-nut-gap-nguoi.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Bot câu hỏi thường gặp có nút ‘Gặp người’” cho shop nhỏ — trả lời mười câu hay hỏi trên Zalo và luôn có cách chuyển sang người thật trong giờ hẹn — Bộ cài đặt một lần cho shop nhỏ dùng Zalo OA: mười câu trả lời mẫu, một nút ‘Gặp người’ ở mọi tin, hẹn giờ phản hồi rõ ràng và bảng ghi số lần khách đòi gặp người. Thu phí cài đặt một lần; không bán phần mềm riêng.\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Bot câu hỏi thường gặp có nút ‘Gặp người’” cho shop nhỏ — trả lời mười câu hay hỏi trên Zalo và luôn có cách chuyển sang người thật trong giờ hẹn\nMô tả: Bộ cài đặt một lần cho shop nhỏ dùng Zalo OA: mười câu trả lời mẫu, một nút ‘Gặp người’ ở mọi tin, hẹn giờ phản hồi rõ ràng và bảng ghi số lần khách đòi gặp người. Thu phí cài đặt một lần; không bán phần mềm riêng.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nHàn Quốc/Mỹ: Herald Business (11/12) — 74% trong 180 doanh nghiệp Hàn khảo sát dùng AI chăm sóc khách hàng, 553/2.025 (27,3%) tư vấn AI nửa đầu năm là khiếu nại về chatbot; Khan (8/12, dẫn Ars Technica) — luật chatbot của California đòi chuyển sang người trong 15 phút hoặc hẹn trong một ngày làm việc. Việt Nam: SOI.pro (24hMoney 25/11) — 19% phải khai lại thông tin, 17% bị chuyển qua lại. Tín hiệu quốc tế mới có hai nguồn thứ cấp.\n\nCác dữ kiện đã ghi nguồn:\n- The Herald Business (11/12): theo một báo cáo của Remember (tháng 9), 74% trong 180 doanh nghiệp Hàn khảo sát dùng AI trong chăm sóc khách hàng; Diễn đàn Niềm tin người tiêu dùng và Đổi mới AI (6 nhóm người tiêu dùng) thấy 553 trong 2.025 yêu cầu tư vấn liên quan AI nửa đầu năm, tức 27,3%, là khiếu nại về trả lời tự động của chatbot. [1 nguồn gốc]\n- Kyunghyang Shinmun (8/12): bài dẫn Ars Technica nói luật chatbot dịch vụ khách hàng của California, có hiệu lực năm tới, yêu cầu doanh nghiệp phản hồi trong 15 phút hoặc hẹn tư vấn trong một ngày làm việc khi khách đòi gặp người; New York cũng đang quản lý các trường hợp khách không liên hệ được người vì chatbot. [1 nguồn gốc]\n- 24hMoney (25/11, dẫn báo cáo SOI.pro): khảo sát gần 1.400 người dùng (tháng 7–10) cho thấy 38,6% từng phải chờ lâu hoặc nhận trả lời chậm khi dùng dịch vụ gọi xe, ngân hàng, bán lẻ, F&B; 56% coi tốc độ phản hồi là yếu tố quan trọng; 19% phải khai lại thông tin, 17% bị chuyển qua lại giữa người hoặc bộ phận, 10% nói doanh nghiệp thiếu đầu mối liên hệ riêng. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Hàn Quốc — 74% doanh nghiệp khảo sát dùng AI chăm sóc khách hàng nhưng 27,3% khiếu nại liên quan AI là về chatbot (Herald 11/12); Việt Nam — SOI.pro: 19% phải khai lại thông tin, 17% bị chuyển qua lại, 10% thiếu đầu mối (24hMoney 25/11). Chưa có: nhu cầu trả tiền của shop nhỏ Việt Nam, giới hạn kỹ thuật của gói Zalo OA hiện hành (biểu phí là ảnh, chưa đọc được), đối thủ — tìm nhanh cho thấy nhiều phần mềm chatbot Zalo/đa kênh đã có (Sapo và các nhà cung cấp khác), nên độ mới lạ thấp.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nZalo nằm trong ba nền tảng phổ biến nhất (mxh-top, 2+ nguồn) và 81% người dùng Việt dùng công cụ AI hằng ngày (ai, 1 nguồn gốc), nên khách trẻ sẵn quen nhắn với shop; nhưng chưa có dữ kiện về việc chủ shop nhỏ sẵn trả tiền cho cài đặt bot.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: shop nhỏ nhận nhiều tin lặp lại (giá, phí ship, đổi trả) nên cần bot, nhưng sợ mất khách khi bot trả lời sai. Bạn làm thử bộ mẫu cho 3 shop quen: viết 10 câu trả lời, gắn nút ‘Gặp người’ và hẹn giờ trả lời, đo số lần khách bấm nút. Chỉ khẳng định điều đo được; cần kiểm giới hạn của gói Zalo OA đang dùng và quy định nhắn tin quảng cáo [cần xác minh].\n\n## 4. Ràng buộc\n- Vốn: 0.5–2 triệu đồng (khoảng 19–77 USD). Ước tính của người soạn: 0,5–2 triệu đồng cho gói dịch vụ thử và đồ họa; chưa tính phí gói Zalo OA vì biểu phí là ảnh chưa đọc được.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Soạn mười câu trả lời mẫu và kịch bản chuyển người\n  - Zalo Official Account (OA): Kênh nhận tin và hiển thị menu/nút ‘Gặp người’\n  - n8n: Ghi mỗi lần khách đòi gặp người vào bảng theo dõi\n- Rủi ro đã biết:\n  - Nhiều phần mềm chatbot Zalo đã có nên khó cạnh tranh về giá.\n  - Bot trả lời sai có thể làm shop mất khách.\n  - Giới hạn gói Zalo OA có thể làm không gắn được nút như mong muốn.\n  - Shop nhỏ ít sẵn sàng trả tiền cho cài đặt.\n  - Quy định về nhắn tin quảng cáo cần kiểm tra [cần xác minh].\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: gặp 3 shop quen, thu 20 tin nhắn khách hay hỏi nhất (ẩn thông tin cá nhân).\n- Ngày 2: gom thành 10 nhóm câu hỏi và soạn câu trả lời mẫu có chỗ điền.\n- Ngày 3: thiết lập menu/tin trả lời tự động trên Zalo OA thử và nút ‘Gặp người’ kèm lời hẹn giờ trả lời.\n- Ngày 4: tạo bảng ghi mỗi lần khách bấm ‘Gặp người’ và thời gian trả lời thực tế.\n- Ngày 5: cho 3 shop chạy thử, ghi lỗi bot trả lời sai.\n- Ngày 6: sửa câu trả lời, đo lại số lần chuyển người.\n- Ngày 7: hỏi 3 shop có sẵn sàng trả phí cài đặt không; quyết định đi tiếp, điều chỉnh gói hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Bộ 10 câu hỏi thường gặp kèm câu trả lời mẫu có chỗ điền cho shop; (b) sơ đồ luồng một trang: bot trả lời → khách bấm ‘Gặp người’ → hẹn giờ → người trả lời; (c) mẫu tin hẹn giờ phản hồi và tin xin lỗi khi trả lời chậm; (d) bảng theo dõi số lần chuyển người và thời gian phản hồi; (e) kịch bản chào hàng ngắn cho shop và bảng báo giá cài đặt một lần để tôi điền [cần điền]; (f) danh sách điều cần kiểm tra về giới hạn Zalo OA và quy định nhắn tin [cần xác minh].\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.42,
+      "rank": 4
+    },
+    {
+      "id": "20261216-07-so-loi-ai-cong-truong",
+      "date": "2026-12-16",
+      "title": "“Sổ lỗi AI công trường + điều khoản một trang” — ghi lại mọi kết quả do AI tạo (khối lượng, tiến độ, báo cáo), ai duyệt, sai ở đâu, kèm đoạn điều khoản mẫu về người duyệt cuối",
+      "pitch": "Mẫu sổ ghi kết quả do AI tạo ở công trường (khối lượng, tiến độ, nhật ký), người duyệt và điểm sai, kèm đoạn điều khoản mẫu một trang cho hợp đồng thầu phụ về trách nhiệm của người duyệt cuối. Bán dạng mẫu đóng gói hoặc buổi hướng dẫn; nội dung pháp lý phải do luật sư rà soát.",
+      "type": "startup",
+      "category": [
+        "b2b",
+        "ai",
+        "service"
+      ],
+      "tags": [
+        "AI công trường",
+        "trách nhiệm",
+        "thầu phụ",
+        "người duyệt cuối",
+        "hợp đồng"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: ForConstructionPros/PlanRadar (15/12) — tin cậy +43 khi AI chuẩn bị/tư vấn, +20 khi AI tự quyết, 70% lo ngại độ chính xác (khảo sát của hãng, không nêu cỡ mẫu); ForConstructionPros (12/12) — AI đứng đầu danh sách xu hướng gây tranh chấp 2027 về quyền sở hữu thiết kế, trách nhiệm và lỗi. Chưa có: khuôn khổ pháp lý Việt Nam về trách nhiệm khi AI sai, nhu cầu thực tế của thầu phụ nhỏ, đối thủ — tìm nhanh cho thấy các hãng luật nước ngoài đã có bài về phân bổ rủi ro AI trong hợp đồng xây dựng (chưa mở). Mọi điều khoản phải do luật sư Việt Nam soạn/rà soát, không dùng nguyên bản mẫu.",
+      "confidence": "thấp",
+      "image_alt": "Cần cẩu nhỏ cạnh quyển sổ mở có dấu tích và dấu chấm than cam, kính lúp trên nền xanh ngọc nhạt",
+      "regions": [
+        "US",
+        "EU",
+        "VN"
+      ],
+      "signal_text": "Mỹ/quốc tế: ForConstructionPros (15/12) — PlanRadar Construction AI Confidence Index +43 khi AI chuẩn bị hoặc tư vấn so với +20 khi AI tự quyết định, 70% lo ngại độ chính xác, chỉ một trên năm tổ chức đã đưa AI vào quy trình qua tự động hóa hoặc tác tử AI; ForConstructionPros (12/12) — AI đứng đầu 8 xu hướng có thể gây tranh chấp 2027. Cả hai chỉ một nguồn, khảo sát do hãng thực hiện (PlanRadar) và bài thứ cấp.",
+      "vn_youth_fit": "Ý tưởng nhắm ban chỉ huy công trường và thầu phụ, không phải giới trẻ đại chúng; 81% người dùng Việt dùng công cụ AI hằng ngày (ai, 1 nguồn gốc) cho thấy kỹ sư trẻ có thể đã dùng AI trong công việc, nhưng chưa có dữ kiện riêng về ngành xây dựng.",
+      "vn_fit_refs": [
+        "ai"
+      ],
+      "from_keywords": [
+        "kw-gl-01"
+      ],
+      "key_facts": [
+        {
+          "text": "ForConstructionPros (15/12, nội dung PlanRadar): 'Construction AI Confidence Index' ghi mức tin cậy trung bình +43 khi AI chuẩn bị công việc hoặc tư vấn quyết định và +20 khi AI tự quyết định; 70% nêu lo ngại về độ chính xác; chỉ một trên năm tổ chức đã đưa AI vào quy trình qua tự động hóa hoặc tác tử AI.",
+          "source_ids": [
+            "fcp-planradar"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Khảo sát do PlanRadar thực hiện; trang không nêu cỡ mẫu."
+        },
+        {
+          "text": "ForConstructionPros (12/12): bài nêu 8 xu hướng có thể gây tranh chấp xây dựng 2027, xu hướng đầu là AI trong dự toán, lập tiến độ và dự báo rủi ro đặt ra câu hỏi về quyền sở hữu thiết kế, trách nhiệm và lỗi; bài dẫn dự báo của AIA là khối lượng xây dựng 2027 có thể tăng 5,8%, chủ yếu nhờ trung tâm dữ liệu.",
+          "source_ids": [
+            "fcp-aia"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Con số 5,8% là dự báo của AIA do bài dẫn lại."
+        }
+      ],
+      "sources": [
+        {
+          "id": "fcp-planradar",
+          "name": "ForConstructionPros (nội dung của PlanRadar)",
+          "title": "Study Finds Construction Pros Prefer Human Oversight of AI Decisions",
+          "url": "https://www.forconstructionpros.com/business/business-services/business-management/article/22979404/planradar-construction-workers-trust-aibut-only-with-oversight",
+          "published": "2026-12-15",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Khảo sát do PlanRadar thực hiện, trang không nêu cỡ mẫu; kết luận là của hãng. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "fcp-aia",
+          "name": "ForConstructionPros (bài gắn với AIA)",
+          "title": "8 Trends Expected to Drive Construction Disputes in 2027",
+          "url": "https://www.forconstructionpros.com/construction-technology/automation-and-ai/article/22979341/american-institute-of-architects-8-construction-disputes-trends-to-watch-in-2027",
+          "published": "2026-12-12",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Trang không hiển thị tên tác giả; số liệu 5,8% là dự báo của AIA do bài dẫn lại. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: kỹ sư công trường ở Việt Nam dùng AI soạn báo cáo/bóc khối lượng nhưng chưa có quy ước ai duyệt và ghi lại. Bạn soạn mẫu sổ và một trang điều khoản mẫu, thử với 2–3 ban chỉ huy quen, nhờ luật sư rà soát trước khi đưa ra. Không khẳng định điều luật; cần kiểm văn bản hiện hành và nhu cầu thật [cần xác minh].",
+      "first_steps": [
+        "Ngày 1: phỏng vấn 3 kỹ sư/QS quen: dùng AI việc gì, ai duyệt, từng sai ở đâu.",
+        "Ngày 2: soạn mẫu sổ (ngày, việc, công cụ AI, đầu vào, người duyệt, lỗi, cách sửa).",
+        "Ngày 3: soạn đoạn điều khoản mẫu một trang về người duyệt cuối; ghi rõ cần luật sư rà soát.",
+        "Ngày 4: cho 2 ban chỉ huy dùng thử sổ trong 1 ngày; ghi chỗ vướng.",
+        "Ngày 5: sửa mẫu theo phản hồi; hỏi 1 luật sư quen về đoạn điều khoản (có thể trả phí).",
+        "Ngày 6: dựng bản PDF và 1 bài đăng giới thiệu.",
+        "Ngày 7: đếm số người xin bản mẫu hoặc hẹn hướng dẫn; quyết định đi tiếp, đổi hình thức hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0.5,
+        "vnd_max_m": 5,
+        "usd_min": 19,
+        "usd_max": 192,
+        "note": "Ước tính của người soạn: 0,5–5 triệu đồng cho đồ họa và phí hỏi ý kiến luật sư (nếu có); không tính công sức."
+      },
+      "risks": [
+        "Điều khoản sai pháp lý có thể gây hại nếu dùng không qua luật sư.",
+        "Thầu phụ nhỏ có thể không quan tâm vì chưa dùng AI nhiều.",
+        "Tài liệu nước ngoài đã nhiều nên khó khác biệt.",
+        "Nguồn khảo sát là của hãng PlanRadar, không rõ cỡ mẫu.",
+        "Khó đo hiệu quả của mẫu sổ."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 5,
+        "novelty": 4,
+        "lowcap": 9,
+        "signal": 5,
+        "vnfit": 2
+      },
+      "toolstack": {
+        "checked": "2026-12-16",
+        "confidence": "trung bình",
+        "wow": "Một cuốn sổ ghi rõ kết quả nào do AI tạo, ai duyệt cuối và sai ở đâu — trước khi tranh chấp xảy ra.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn mẫu sổ và bản nháp đoạn điều khoản để luật sư rà soát",
+            "why": "Viết văn bản có cấu trúc bằng tiếng Việt; không thay luật sư",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Dựng bản PDF mẫu sổ gọn, in được",
+            "why": "Mẫu sẵn, xuất PDF",
+            "alt_ids": [
+              "capcut"
+            ]
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Tự động ghi mục mới vào bảng theo dõi khi dùng thử",
+            "why": "Tự động hóa không cần mã nhiều",
+            "alt_ids": [
+              "zapier"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Canva Free US$0 hoặc Pro US$144/năm (trang giá đọc ngày 9/12/2026, chưa kiểm lại 16/12).",
+          "tradeoff": "Dùng bản PDF/bảng tính nhập tay."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "n8n"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Canva Free US$0 hoặc Pro US$144/năm (trang giá đọc ngày 9/12/2026, chưa kiểm lại 16/12); n8n Starter €20/tháng khi trả theo năm (kiểm 16/12/2026).",
+          "tradeoff": "Tự động ghi mục mới nhưng thêm chi phí và công cài đặt."
+        }
+      },
+      "image": "assets/ideas/20261216-07-so-loi-ai-cong-truong.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Sổ lỗi AI công trường + điều khoản một trang” — ghi lại mọi kết quả do AI tạo (khối lượng, tiến độ, báo cáo), ai duyệt, sai ở đâu, kèm đoạn điều khoản mẫu về người duyệt cuối — Mẫu sổ ghi kết quả do AI tạo ở công trường (khối lượng, tiến độ, nhật ký), người duyệt và điểm sai, kèm đoạn điều khoản mẫu một trang cho hợp đồng thầu phụ về trách nhiệm của người duyệt cuối. Bán dạng mẫu đóng gói hoặc buổi hướng dẫn; nội dung pháp lý phải do luật sư rà soát.\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Sổ lỗi AI công trường + điều khoản một trang” — ghi lại mọi kết quả do AI tạo (khối lượng, tiến độ, báo cáo), ai duyệt, sai ở đâu, kèm đoạn điều khoản mẫu về người duyệt cuối\nMô tả: Mẫu sổ ghi kết quả do AI tạo ở công trường (khối lượng, tiến độ, nhật ký), người duyệt và điểm sai, kèm đoạn điều khoản mẫu một trang cho hợp đồng thầu phụ về trách nhiệm của người duyệt cuối. Bán dạng mẫu đóng gói hoặc buổi hướng dẫn; nội dung pháp lý phải do luật sư rà soát.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nMỹ/quốc tế: ForConstructionPros (15/12) — PlanRadar Construction AI Confidence Index +43 khi AI chuẩn bị hoặc tư vấn so với +20 khi AI tự quyết định, 70% lo ngại độ chính xác, chỉ một trên năm tổ chức đã đưa AI vào quy trình qua tự động hóa hoặc tác tử AI; ForConstructionPros (12/12) — AI đứng đầu 8 xu hướng có thể gây tranh chấp 2027. Cả hai chỉ một nguồn, khảo sát do hãng thực hiện (PlanRadar) và bài thứ cấp.\n\nCác dữ kiện đã ghi nguồn:\n- ForConstructionPros (15/12, nội dung PlanRadar): 'Construction AI Confidence Index' ghi mức tin cậy trung bình +43 khi AI chuẩn bị công việc hoặc tư vấn quyết định và +20 khi AI tự quyết định; 70% nêu lo ngại về độ chính xác; chỉ một trên năm tổ chức đã đưa AI vào quy trình qua tự động hóa hoặc tác tử AI. [1 nguồn gốc]\n- ForConstructionPros (12/12): bài nêu 8 xu hướng có thể gây tranh chấp xây dựng 2027, xu hướng đầu là AI trong dự toán, lập tiến độ và dự báo rủi ro đặt ra câu hỏi về quyền sở hữu thiết kế, trách nhiệm và lỗi; bài dẫn dự báo của AIA là khối lượng xây dựng 2027 có thể tăng 5,8%, chủ yếu nhờ trung tâm dữ liệu. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: ForConstructionPros/PlanRadar (15/12) — tin cậy +43 khi AI chuẩn bị/tư vấn, +20 khi AI tự quyết, 70% lo ngại độ chính xác (khảo sát của hãng, không nêu cỡ mẫu); ForConstructionPros (12/12) — AI đứng đầu danh sách xu hướng gây tranh chấp 2027 về quyền sở hữu thiết kế, trách nhiệm và lỗi. Chưa có: khuôn khổ pháp lý Việt Nam về trách nhiệm khi AI sai, nhu cầu thực tế của thầu phụ nhỏ, đối thủ — tìm nhanh cho thấy các hãng luật nước ngoài đã có bài về phân bổ rủi ro AI trong hợp đồng xây dựng (chưa mở). Mọi điều khoản phải do luật sư Việt Nam soạn/rà soát, không dùng nguyên bản mẫu.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nÝ tưởng nhắm ban chỉ huy công trường và thầu phụ, không phải giới trẻ đại chúng; 81% người dùng Việt dùng công cụ AI hằng ngày (ai, 1 nguồn gốc) cho thấy kỹ sư trẻ có thể đã dùng AI trong công việc, nhưng chưa có dữ kiện riêng về ngành xây dựng.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: kỹ sư công trường ở Việt Nam dùng AI soạn báo cáo/bóc khối lượng nhưng chưa có quy ước ai duyệt và ghi lại. Bạn soạn mẫu sổ và một trang điều khoản mẫu, thử với 2–3 ban chỉ huy quen, nhờ luật sư rà soát trước khi đưa ra. Không khẳng định điều luật; cần kiểm văn bản hiện hành và nhu cầu thật [cần xác minh].\n\n## 4. Ràng buộc\n- Vốn: 0.5–5 triệu đồng (khoảng 19–192 USD). Ước tính của người soạn: 0,5–5 triệu đồng cho đồ họa và phí hỏi ý kiến luật sư (nếu có); không tính công sức.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Soạn mẫu sổ và bản nháp đoạn điều khoản để luật sư rà soát\n  - Canva: Dựng bản PDF mẫu sổ gọn, in được\n  - n8n: Tự động ghi mục mới vào bảng theo dõi khi dùng thử\n- Rủi ro đã biết:\n  - Điều khoản sai pháp lý có thể gây hại nếu dùng không qua luật sư.\n  - Thầu phụ nhỏ có thể không quan tâm vì chưa dùng AI nhiều.\n  - Tài liệu nước ngoài đã nhiều nên khó khác biệt.\n  - Nguồn khảo sát là của hãng PlanRadar, không rõ cỡ mẫu.\n  - Khó đo hiệu quả của mẫu sổ.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: phỏng vấn 3 kỹ sư/QS quen: dùng AI việc gì, ai duyệt, từng sai ở đâu.\n- Ngày 2: soạn mẫu sổ (ngày, việc, công cụ AI, đầu vào, người duyệt, lỗi, cách sửa).\n- Ngày 3: soạn đoạn điều khoản mẫu một trang về người duyệt cuối; ghi rõ cần luật sư rà soát.\n- Ngày 4: cho 2 ban chỉ huy dùng thử sổ trong 1 ngày; ghi chỗ vướng.\n- Ngày 5: sửa mẫu theo phản hồi; hỏi 1 luật sư quen về đoạn điều khoản (có thể trả phí).\n- Ngày 6: dựng bản PDF và 1 bài đăng giới thiệu.\n- Ngày 7: đếm số người xin bản mẫu hoặc hẹn hướng dẫn; quyết định đi tiếp, đổi hình thức hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Mẫu sổ ghi kết quả do AI tạo ở công trường (cột và hướng dẫn điền); (b) bản nháp đoạn điều khoản mẫu một trang về người duyệt cuối, đánh dấu rõ 'chỉ để luật sư rà soát' [cần xác minh]; (c) bảng câu hỏi phỏng vấn 3 kỹ sư/QS; (d) bài đăng giới thiệu và thư chào ban chỉ huy; (e) danh sách câu hỏi cần hỏi luật sư; (f) chỉ số theo dõi (số người xin mẫu, số lượt dùng thử) và ngưỡng quyết định đi tiếp/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 5.16,
+      "rank": 5
+    },
+    {
+      "id": "20261216-04-cay-tet-mini-cho-can-ho",
+      "date": "2026-12-16",
+      "title": "“Cây Tết mini cho căn hộ” — chậu quất/phú quý/kim ngân nhỏ kèm thẻ QR hướng dẫn chăm, đặt trước và giao theo tòa nhà",
+      "pitch": "Bán trước chậu cây mini (quất mini, phú quý, kim ngân) kèm thẻ QR hướng dẫn chăm đơn giản cho người sống ở căn hộ; gom đơn theo tòa nhà để giao một chuyến. Lấy hàng từ vườn có sẵn, đặt trước để không tồn kho.",
+      "type": "startup",
+      "category": [
+        "product",
+        "ecom"
+      ],
+      "tags": [
+        "Tết 2027",
+        "cây cảnh mini",
+        "căn hộ",
+        "quất mini",
+        "đặt trước"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Brands Vietnam (28/11) — TikTok Shop nói mùa Tết 2026 có hơn 200.000 đơn hoa/cây cảnh, gấp đôi mục tiêu (số liệu nền tảng tự công bố); Báo Lào Cai (8/2/2026, cũ) — quất mini là xu hướng decor, giá phổ biến 100.000–500.000 đồng theo người bán; CafeF (13/12) — danh sách 6 loại cây hợp năm Đinh Mùi do một nhà bán cây ở Singapore cung cấp. Chưa có: giá nhập thật, tỉ lệ cây chết khi vận chuyển, nhu cầu theo tòa nhà, đối thủ (nhiều vườn và người bán đã làm; độ mới lạ rất thấp), tín hiệu nước ngoài.",
+      "confidence": "thấp",
+      "image_alt": "Ba chậu quất mini quả cam trên giá cạnh cửa sổ căn hộ, kèm thẻ có mã QR, nền xanh ngọc nhạt",
+      "regions": [
+        "VN"
+      ],
+      "signal_text": "Việt Nam: Brands Vietnam (28/11, số liệu do TikTok Shop công bố 26/11) — hơn 200.000 đơn hoa/cây cảnh mùa Tết 2026, gấp đôi mục tiêu; Báo Lào Cai (8/2/2026) — quất mini là xu hướng decor Tết, giá 100.000–500.000 đồng (lời người bán); VnExpress (30/11) — Tết Đinh Mùi rơi vào 6/2/2027. Không có tín hiệu nước ngoài; tất cả số liệu đều là nội địa và hoặc do nền tảng tự công bố hoặc là lời người bán.",
+      "vn_youth_fit": "Video ngắn và livestream bán hàng đang tăng rất nhanh (video-commerce, e-Conomy SEA 2025, 1 nguồn gốc: 1,3 tỷ giao dịch, +60%), TikTok Shop chiếm 41,31% GMV 4 sàn năm 2025 (san-tmdt, 2+ nguồn) nên có kênh bán; 55% Gen Z coi ngân sách là yếu tố quyết định khi đi du lịch (du-lich) cho thấy tâm lý chi tiêu có kế hoạch, nhưng chưa có dữ kiện riêng về mua cây cảnh của người trẻ.",
+      "vn_fit_refs": [
+        "video-commerce",
+        "san-tmdt",
+        "du-lich"
+      ],
+      "from_keywords": [
+        "kw-vn-02",
+        "kw-vn-01"
+      ],
+      "key_facts": [
+        {
+          "text": "Brands Vietnam (28/11, số liệu do TikTok Shop công bố 26/11): mùa Tết 2026 có khoảng 2,8 triệu đơn áo dài và hơn 200.000 đơn hoa/cây cảnh trên nền tảng, gấp đôi mục tiêu ban đầu; Kantar: ý định cắt giảm chi tiêu Tết giảm từ 14% xuống 6%.",
+          "source_ids": [
+            "bv-tiktok-tet"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Số liệu nền tảng tự công bố tại sự kiện do TikTok tổ chức."
+        },
+        {
+          "text": "Báo Lào Cai (8/2/2026): quất mini kiểu bonsai là món decor Tết được ưa vì hợp không gian nhỏ; giá phổ biến 100.000–500.000 đồng, loại bonsai trên 1 triệu đồng; một cửa hàng ở phường Yên Bái nói bán gần hết lượng quất mini mới nhập trong một tuần.",
+          "source_ids": [
+            "blc-quat"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Bài về Tết 2026, cũ hơn 7 ngày; số liệu là lời người bán, không có khảo sát."
+        },
+        {
+          "text": "CafeF (13/12): bài giới thiệu 6 loại cây cảnh hợp năm Đinh Mùi 2027 (kim ngân, quất, phú quý, trầu bà, cỏ gương, ngọc bích bonsai); phú quý chịu được ánh sáng yếu hơn nên hợp căn hộ; quất cần vài giờ nắng mỗi ngày nên đặt ở ban công hoặc cửa sổ.",
+          "source_ids": [
+            "cafef-cay"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Danh sách do một nhà bán cây ở Singapore (Noi Gardens) cung cấp; không có giá hay khảo sát."
+        }
+      ],
+      "sources": [
+        {
+          "id": "bv-tiktok-tet",
+          "name": "Brands Vietnam",
+          "title": "Cuộc đua mùa Tết 2027 cùng TikTok Shop: Thương hiệu đang chuẩn bị gì?",
+          "url": "https://www.brandsvietnam.com/congdong/topic/mua-tet-2027-cung-tiktok-shop",
+          "published": "2026-11-28",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Số liệu do TikTok Shop tự công bố (26/11) tại một buổi thảo luận do TikTok tổ chức nên chưa được kiểm độc lập. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "blc-quat",
+          "name": "Báo Lào Cai",
+          "title": "Quất mini - Xu hướng decor Tết 'lên ngôi'",
+          "url": "https://baolaocai.vn/quat-mini-xu-huong-decor-tet-len-ngoi-post893244.html",
+          "published": "2026-02-08",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Bài về Tết 2026 (cũ hơn 7 ngày), số liệu là lời người bán; không có khảo sát. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "cafef-cay",
+          "name": "CafeF",
+          "title": "6 loại cây cảnh rất hợp trồng trong nhà năm Đinh Mùi 2027",
+          "url": "https://cafef.vn/6-loai-cay-canh-rat-hop-trong-trong-nha-nam-dinh-mui-2027-188261212200116662.chn",
+          "published": "2026-12-13",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Danh sách do một nhà bán cây ở Singapore (Noi Gardens) cung cấp; không có giá hay khảo sát. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người sống căn hộ muốn chậu cây Tết nhỏ, dễ chăm, không phải mang vác. Bạn nhận đặt trước theo tòa nhà, lấy từ vườn quen, giao một chuyến. Chỉ cam kết điều vườn xác nhận (giống, kích cỡ, bảo hành cây); cần kiểm tỉ lệ hao hụt và quy định vận chuyển cây vào tòa nhà [cần xác minh].",
+      "first_steps": [
+        "Ngày 1: hỏi giá và kích cỡ từ 3 vườn/nhà bán quen cho quất mini, phú quý, kim ngân; hỏi chính sách cây chết.",
+        "Ngày 2: chụp mẫu và làm thẻ QR hướng dẫn chăm 1 trang (tưới, ánh sáng, tránh gió điều hòa).",
+        "Ngày 3: mở đặt trước qua biểu mẫu; đăng ở 3 nhóm chung cư quen.",
+        "Ngày 4: đăng 2 video ngắn trước-sau (chậu mini trên bàn/cửa sổ); ghi lượt xem, lượt đặt.",
+        "Ngày 5: gom đơn theo tòa nhà, hỏi ban quản lý về quy định giao hàng.",
+        "Ngày 6: chốt số lượng với vườn, dựng lịch giao.",
+        "Ngày 7: đếm số đơn đặt trước và biên lợi nhuận; quyết định đi tiếp, đổi sản phẩm hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 3,
+        "vnd_max_m": 15,
+        "usd_min": 115,
+        "usd_max": 577,
+        "note": "Ước tính của người soạn: 3–15 triệu đồng cho đặt cọc vườn, thẻ QR, đồ họa và quảng cáo thử; đặt trước nên không giữ tồn kho."
+      },
+      "risks": [
+        "Nhiều vườn và người bán đã làm; cạnh tranh giá rất mạnh.",
+        "Cây chết hoặc rụng quả khi vận chuyển gây khiếu nại.",
+        "Phụ thuộc mùa cao điểm ngắn trước Tết.",
+        "Số liệu nhu cầu chủ yếu do nền tảng hoặc người bán nêu.",
+        "Quy định giao hàng vào tòa nhà có thể hạn chế."
+      ],
+      "scores": {
+        "ease": 5,
+        "demand": 6,
+        "novelty": 2,
+        "lowcap": 7,
+        "signal": 3,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-16",
+        "confidence": "trung bình",
+        "wow": "Một chậu quất mini kèm thẻ QR chỉ cách chăm trong ba bước cho người sống căn hộ.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn thẻ hướng dẫn chăm cây, kịch bản video và bảng giá",
+            "why": "Viết nội dung hướng dẫn ngắn bằng tiếng Việt",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm thẻ QR và ảnh sản phẩm",
+            "why": "Mẫu sẵn, xuất ảnh/PDF",
+            "alt_ids": [
+              "capcut"
+            ]
+          },
+          {
+            "tool_id": "tiktok_shop",
+            "role": "Kênh bán và livestream chậu cây mini",
+            "why": "Sàn có sẵn video và livestream; cần kiểm phí và điều kiện cây sống",
+            "alt_ids": [
+              "shopee_seller"
+            ]
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Dựng video ngắn trước-sau có phụ đề",
+            "why": "Phụ đề tự động",
+            "alt_ids": [
+              "canva"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "capcut"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Canva Free US$0 hoặc Pro US$144/năm (trang giá đọc ngày 9/12/2026, chưa kiểm lại 16/12); CapCut Free $0 hoặc Pro $19.99/tháng (giá USD hiển thị, đọc 16/12/2026).",
+          "tradeoff": "Bán qua nhóm chung cư và nhắn tin tay, không qua sàn."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "capcut",
+            "tiktok_shop"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Canva Free US$0 hoặc Pro US$144/năm (trang giá đọc ngày 9/12/2026, chưa kiểm lại 16/12); CapCut Free $0 hoặc Pro $19.99/tháng (giá USD hiển thị, đọc 16/12/2026); TikTok Shop: phí hoa hồng mặc định 14% (Tiêu chuẩn; Mall 16% từ 3/8/2026), chưa gồm các phí khác.",
+          "tradeoff": "Thêm kênh sàn nhưng chịu phí hoa hồng và điều kiện giao cây sống."
+        }
+      },
+      "image": "assets/ideas/20261216-04-cay-tet-mini-cho-can-ho.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Cây Tết mini cho căn hộ” — chậu quất/phú quý/kim ngân nhỏ kèm thẻ QR hướng dẫn chăm, đặt trước và giao theo tòa nhà — Bán trước chậu cây mini (quất mini, phú quý, kim ngân) kèm thẻ QR hướng dẫn chăm đơn giản cho người sống ở căn hộ; gom đơn theo tòa nhà để giao một chuyến. Lấy hàng từ vườn có sẵn, đặt trước để không tồn kho.\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Cây Tết mini cho căn hộ” — chậu quất/phú quý/kim ngân nhỏ kèm thẻ QR hướng dẫn chăm, đặt trước và giao theo tòa nhà\nMô tả: Bán trước chậu cây mini (quất mini, phú quý, kim ngân) kèm thẻ QR hướng dẫn chăm đơn giản cho người sống ở căn hộ; gom đơn theo tòa nhà để giao một chuyến. Lấy hàng từ vườn có sẵn, đặt trước để không tồn kho.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nViệt Nam: Brands Vietnam (28/11, số liệu do TikTok Shop công bố 26/11) — hơn 200.000 đơn hoa/cây cảnh mùa Tết 2026, gấp đôi mục tiêu; Báo Lào Cai (8/2/2026) — quất mini là xu hướng decor Tết, giá 100.000–500.000 đồng (lời người bán); VnExpress (30/11) — Tết Đinh Mùi rơi vào 6/2/2027. Không có tín hiệu nước ngoài; tất cả số liệu đều là nội địa và hoặc do nền tảng tự công bố hoặc là lời người bán.\n\nCác dữ kiện đã ghi nguồn:\n- Brands Vietnam (28/11, số liệu do TikTok Shop công bố 26/11): mùa Tết 2026 có khoảng 2,8 triệu đơn áo dài và hơn 200.000 đơn hoa/cây cảnh trên nền tảng, gấp đôi mục tiêu ban đầu; Kantar: ý định cắt giảm chi tiêu Tết giảm từ 14% xuống 6%. [1 nguồn gốc]\n- Báo Lào Cai (8/2/2026): quất mini kiểu bonsai là món decor Tết được ưa vì hợp không gian nhỏ; giá phổ biến 100.000–500.000 đồng, loại bonsai trên 1 triệu đồng; một cửa hàng ở phường Yên Bái nói bán gần hết lượng quất mini mới nhập trong một tuần. [1 nguồn gốc]\n- CafeF (13/12): bài giới thiệu 6 loại cây cảnh hợp năm Đinh Mùi 2027 (kim ngân, quất, phú quý, trầu bà, cỏ gương, ngọc bích bonsai); phú quý chịu được ánh sáng yếu hơn nên hợp căn hộ; quất cần vài giờ nắng mỗi ngày nên đặt ở ban công hoặc cửa sổ. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Brands Vietnam (28/11) — TikTok Shop nói mùa Tết 2026 có hơn 200.000 đơn hoa/cây cảnh, gấp đôi mục tiêu (số liệu nền tảng tự công bố); Báo Lào Cai (8/2/2026, cũ) — quất mini là xu hướng decor, giá phổ biến 100.000–500.000 đồng theo người bán; CafeF (13/12) — danh sách 6 loại cây hợp năm Đinh Mùi do một nhà bán cây ở Singapore cung cấp. Chưa có: giá nhập thật, tỉ lệ cây chết khi vận chuyển, nhu cầu theo tòa nhà, đối thủ (nhiều vườn và người bán đã làm; độ mới lạ rất thấp), tín hiệu nước ngoài.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nVideo ngắn và livestream bán hàng đang tăng rất nhanh (video-commerce, e-Conomy SEA 2025, 1 nguồn gốc: 1,3 tỷ giao dịch, +60%), TikTok Shop chiếm 41,31% GMV 4 sàn năm 2025 (san-tmdt, 2+ nguồn) nên có kênh bán; 55% Gen Z coi ngân sách là yếu tố quyết định khi đi du lịch (du-lich) cho thấy tâm lý chi tiêu có kế hoạch, nhưng chưa có dữ kiện riêng về mua cây cảnh của người trẻ.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người sống căn hộ muốn chậu cây Tết nhỏ, dễ chăm, không phải mang vác. Bạn nhận đặt trước theo tòa nhà, lấy từ vườn quen, giao một chuyến. Chỉ cam kết điều vườn xác nhận (giống, kích cỡ, bảo hành cây); cần kiểm tỉ lệ hao hụt và quy định vận chuyển cây vào tòa nhà [cần xác minh].\n\n## 4. Ràng buộc\n- Vốn: 3–15 triệu đồng (khoảng 115–577 USD). Ước tính của người soạn: 3–15 triệu đồng cho đặt cọc vườn, thẻ QR, đồ họa và quảng cáo thử; đặt trước nên không giữ tồn kho.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Soạn thẻ hướng dẫn chăm cây, kịch bản video và bảng giá\n  - Canva: Làm thẻ QR và ảnh sản phẩm\n  - TikTok Shop Việt Nam (Seller Center): Kênh bán và livestream chậu cây mini\n  - CapCut: Dựng video ngắn trước-sau có phụ đề\n- Rủi ro đã biết:\n  - Nhiều vườn và người bán đã làm; cạnh tranh giá rất mạnh.\n  - Cây chết hoặc rụng quả khi vận chuyển gây khiếu nại.\n  - Phụ thuộc mùa cao điểm ngắn trước Tết.\n  - Số liệu nhu cầu chủ yếu do nền tảng hoặc người bán nêu.\n  - Quy định giao hàng vào tòa nhà có thể hạn chế.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: hỏi giá và kích cỡ từ 3 vườn/nhà bán quen cho quất mini, phú quý, kim ngân; hỏi chính sách cây chết.\n- Ngày 2: chụp mẫu và làm thẻ QR hướng dẫn chăm 1 trang (tưới, ánh sáng, tránh gió điều hòa).\n- Ngày 3: mở đặt trước qua biểu mẫu; đăng ở 3 nhóm chung cư quen.\n- Ngày 4: đăng 2 video ngắn trước-sau (chậu mini trên bàn/cửa sổ); ghi lượt xem, lượt đặt.\n- Ngày 5: gom đơn theo tòa nhà, hỏi ban quản lý về quy định giao hàng.\n- Ngày 6: chốt số lượng với vườn, dựng lịch giao.\n- Ngày 7: đếm số đơn đặt trước và biên lợi nhuận; quyết định đi tiếp, đổi sản phẩm hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Bảng báo giá và kịch bản hỏi 3 nhà cung cấp cây (kích cỡ, giống, bảo hành cây chết) để tôi điền [cần điền]; (b) thẻ hướng dẫn chăm cây 1 trang có mã QR (nội dung văn bản); (c) bài đăng đặt trước cho nhóm chung cư và kịch bản 2 video ngắn; (d) mẫu biểu mẫu đặt trước theo tòa nhà và lịch giao; (e) bảng tính biên lợi nhuận mỗi chậu có chỗ nhập giá nhập thật [cần điền]; (f) chỉ số theo dõi (lượt xem, đơn đặt trước) và ngưỡng quyết định đi tiếp/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 4.9,
+      "rank": 6
+    },
+    {
+      "id": "20261216-06-phu-luc-bim-ho-so-moi-thau",
+      "date": "2026-12-16",
+      "title": "“Phụ lục BIM một trang cho hồ sơ mời thầu” — checklist và mẫu yêu cầu dữ liệu BIM để chủ đầu tư và tư vấn đấu thầu nhỏ đưa vào Chương V thay vì chỉ chấm nhân sự",
+      "pitch": "Một trang checklist + mẫu đoạn yêu cầu (định dạng dữ liệu mở, môi trường dữ liệu chung, cấp độ thông tin cần giao nộp, ai kiểm tra và khi nào) để người lập hồ sơ mời thầu đưa vào phần yêu cầu kỹ thuật. Bán dạng mẫu đã đóng gói hoặc buổi rà soát hồ sơ.",
+      "type": "startup",
+      "category": [
+        "b2b",
+        "service"
+      ],
+      "tags": [
+        "BIM",
+        "hồ sơ mời thầu",
+        "đấu thầu",
+        "TCVN 14177",
+        "chủ đầu tư"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Báo Đấu thầu (26/11) — theo dữ liệu đấu thầu đến 9/11/2026 có 825 gói thầu BIM thuộc 739 dự án với hơn 38 nghìn tỷ đồng, trong một mẫu 49,82% gói chỉ chấm điểm nhân sự hoặc thiết bị ở Chương III; bài khuyến nghị siết yêu cầu ở Chương V (EIR) và nộp CDE theo TCVN 14177-1:2024. Chưa có: mẫu EIR thực tế đang dùng, quy định bắt buộc cụ thể, nhu cầu trả tiền của chủ đầu tư nhỏ, đối thủ (đã có tài liệu hướng dẫn BIM và bộ TCVN 14177 của cơ quan nhà nước; độ mới lạ thấp). Mọi nội dung pháp lý/kỹ thuật cần chuyên gia BIM và pháp chế rà soát.",
+      "confidence": "thấp",
+      "image_alt": "Khối công trình dạng lưới BIM bên cạnh tờ checklist có dấu tích và biểu tượng thư mục dữ liệu, nền xanh ngọc nhạt",
+      "regions": [
+        "VN",
+        "US"
+      ],
+      "signal_text": "Việt Nam: Báo Đấu thầu (26/11/2026) — 825 gói thầu BIM thuộc 739 dự án (dữ liệu đến 9/11), tổng hơn 38 nghìn tỷ đồng; nghiên cứu thí điểm trên 27 dự án cho thấy tất cả giảm chi phí và 89,5% rút ngắn tiến độ (bài không nêu nguồn gốc số liệu). Quốc tế: ForConstructionPros (15/12) — PlanRadar ghi 70% lo ngại về độ chính xác của AI nên người duyệt vẫn cần dữ liệu đầy đủ. Một nguồn Việt Nam cũ hơn 7 ngày, một nguồn khảo sát của hãng.",
+      "vn_youth_fit": "Ý tưởng này nhắm người làm đấu thầu và chủ đầu tư, không phải giới trẻ đại chúng. 81% người dùng Việt dùng công cụ AI hằng ngày (ai, 1 nguồn gốc) có thể giúp kỹ sư trẻ soạn nhanh; ngoài ra chưa có dữ kiện về hành vi giới trẻ trong ngành xây dựng nên điểm hợp giới trẻ thấp.",
+      "vn_fit_refs": [
+        "ai"
+      ],
+      "key_facts": [
+        {
+          "text": "Báo Đấu thầu (26/11): theo nghiên cứu thí điểm theo Quyết định 2500/QĐ-TTg trên 27 dự án, tất cả giảm chi phí xây dựng, 89,5% rút ngắn tiến độ, 100% giảm yêu cầu sửa thiết kế do lỗi; dữ liệu đấu thầu đến 9/11/2026 có 825 gói thầu BIM thuộc 739 dự án, tổng hơn 38 nghìn tỷ đồng; trong một mẫu, 49,82% gói chỉ chấm điểm nhân sự hoặc thiết bị ở Chương III; bài khuyến nghị siết yêu cầu ở Chương V (EIR) và nộp CDE theo TCVN 14177-1:2024.",
+          "source_ids": [
+            "bdt-bim"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Bài cũ hơn 7 ngày nhưng là nguồn chính; bài không nói rõ nguồn gốc số liệu thí điểm; BIM ở đây là công nghệ số hỗ trợ dự toán và đấu thầu, không riêng AI."
+        },
+        {
+          "text": "ForConstructionPros (15/12, nội dung PlanRadar): 'Construction AI Confidence Index' ghi mức tin cậy trung bình +43 khi AI chuẩn bị công việc hoặc tư vấn quyết định và +20 khi AI tự quyết định; 70% nêu lo ngại về độ chính xác; chỉ một trên năm tổ chức đã đưa AI vào quy trình qua tự động hóa hoặc tác tử AI.",
+          "source_ids": [
+            "fcp-planradar"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Khảo sát do PlanRadar thực hiện; trang không nêu cỡ mẫu."
+        }
+      ],
+      "sources": [
+        {
+          "id": "bdt-bim",
+          "name": "Báo Đấu thầu",
+          "title": "Ứng dụng BIM trong đầu tư xây dựng: Gỡ điểm nghẽn về dữ liệu, nhân lực, cơ chế",
+          "url": "https://baodauthau.vn/ung-dung-bim-trong-dau-tu-xay-dung-go-diem-nghen-ve-du-lieu-nhan-luc-co-che-post213748.html",
+          "published": "2026-11-26",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Bài cũ hơn 7 ngày nhưng là nguồn chính về BIM trong đấu thầu; bài không nói rõ nguồn gốc các số liệu thí điểm. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "fcp-planradar",
+          "name": "ForConstructionPros (nội dung của PlanRadar)",
+          "title": "Study Finds Construction Pros Prefer Human Oversight of AI Decisions",
+          "url": "https://www.forconstructionpros.com/business/business-services/business-management/article/22979404/planradar-construction-workers-trust-aibut-only-with-oversight",
+          "published": "2026-12-15",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Khảo sát do PlanRadar thực hiện, trang không nêu cỡ mẫu; kết luận là của hãng. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người lập hồ sơ mời thầu ở chủ đầu tư nhỏ cần một mẫu ngắn để nêu yêu cầu BIM đủ rõ. Bạn soạn checklist một trang và 3 đoạn mẫu cho Chương V, đưa 3 kỹ sư/QS quen đọc và sửa. Chỉ cam kết nội dung đã được chuyên gia BIM rà soát; không khẳng định điều luật, cần kiểm văn bản hiện hành [cần xác minh].",
+      "first_steps": [
+        "Ngày 1: đọc lại bài Báo Đấu thầu và tải TCVN 14177-1:2024 từ nguồn chính thức; liệt kê các điểm yêu cầu cần có trong Chương V.",
+        "Ngày 2: soạn checklist một trang (định dạng dữ liệu, môi trường dữ liệu chung, cấp độ thông tin, người kiểm tra, thời điểm giao nộp).",
+        "Ngày 3: viết 3 đoạn mẫu cho hồ sơ mời thầu (thiết kế, thi công, bàn giao).",
+        "Ngày 4: gửi 3 kỹ sư/QS quen đọc, ghi chỗ sai và chỗ khó áp dụng.",
+        "Ngày 5: sửa theo phản hồi và dựng bản PDF.",
+        "Ngày 6: gửi cho 10 chủ đầu tư/tư vấn đấu thầu quen, ghi số người xin bản đầy đủ.",
+        "Ngày 7: đếm yêu cầu rà soát trả phí; quyết định đi tiếp, đổi hình thức hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0.3,
+        "vnd_max_m": 2,
+        "usd_min": 12,
+        "usd_max": 77,
+        "note": "Ước tính của người soạn: 0,3–2 triệu đồng cho đồ họa PDF và tên miền thử; không tính công sức chuyên môn."
+      },
+      "risks": [
+        "Nội dung kỹ thuật/pháp lý sai có thể gây hậu quả cho người dùng mẫu.",
+        "Đã có tài liệu hướng dẫn BIM của cơ quan nhà nước nên khó bán mẫu.",
+        "Chủ đầu tư nhỏ có thể chưa có nhu cầu BIM bắt buộc.",
+        "Văn bản quy định có thể thay đổi nhanh.",
+        "Cần chuyên gia rà soát nên tốn thời gian."
+      ],
+      "scores": {
+        "ease": 5,
+        "demand": 5,
+        "novelty": 3,
+        "lowcap": 9,
+        "signal": 3,
+        "vnfit": 2
+      },
+      "toolstack": {
+        "checked": "2026-12-16",
+        "confidence": "trung bình",
+        "wow": "Một trang checklist giúp hồ sơ mời thầu yêu cầu dữ liệu BIM rõ ràng thay vì chỉ chấm điểm nhân sự.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn checklist và đoạn mẫu yêu cầu từ tài liệu chính thức bạn cung cấp",
+            "why": "Đọc tài liệu dài và viết tiếng Việt kỹ thuật; luôn cần người rà soát",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Dựng bản PDF một trang gọn, in được",
+            "why": "Mẫu sẵn, xuất PDF",
+            "alt_ids": [
+              "capcut"
+            ]
+          },
+          {
+            "tool_id": "cloudflare_pages",
+            "role": "Đăng bản mẫu cho người xin tải",
+            "why": "Host trang tĩnh",
+            "alt_ids": [
+              "github_pages"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Canva Free US$0 hoặc Pro US$144/năm (trang giá đọc ngày 9/12/2026, chưa kiểm lại 16/12).",
+          "tradeoff": "Gửi PDF qua email/Zalo."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "cloudflare_pages"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Canva Free US$0 hoặc Pro US$144/năm (trang giá đọc ngày 9/12/2026, chưa kiểm lại 16/12); Cloudflare Pages gói Free $0, giới hạn 500 lượt build/tháng (trang giới hạn, bản lưu 15/12/2026).",
+          "tradeoff": "Có trang tải mẫu nhưng không đổi giá trị cốt lõi."
+        }
+      },
+      "image": "assets/ideas/20261216-06-phu-luc-bim-ho-so-moi-thau.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Phụ lục BIM một trang cho hồ sơ mời thầu” — checklist và mẫu yêu cầu dữ liệu BIM để chủ đầu tư và tư vấn đấu thầu nhỏ đưa vào Chương V thay vì chỉ chấm nhân sự — Một trang checklist + mẫu đoạn yêu cầu (định dạng dữ liệu mở, môi trường dữ liệu chung, cấp độ thông tin cần giao nộp, ai kiểm tra và khi nào) để người lập hồ sơ mời thầu đưa vào phần yêu cầu kỹ thuật. Bán dạng mẫu đã đóng gói hoặc buổi rà soát hồ sơ.\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Phụ lục BIM một trang cho hồ sơ mời thầu” — checklist và mẫu yêu cầu dữ liệu BIM để chủ đầu tư và tư vấn đấu thầu nhỏ đưa vào Chương V thay vì chỉ chấm nhân sự\nMô tả: Một trang checklist + mẫu đoạn yêu cầu (định dạng dữ liệu mở, môi trường dữ liệu chung, cấp độ thông tin cần giao nộp, ai kiểm tra và khi nào) để người lập hồ sơ mời thầu đưa vào phần yêu cầu kỹ thuật. Bán dạng mẫu đã đóng gói hoặc buổi rà soát hồ sơ.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nViệt Nam: Báo Đấu thầu (26/11/2026) — 825 gói thầu BIM thuộc 739 dự án (dữ liệu đến 9/11), tổng hơn 38 nghìn tỷ đồng; nghiên cứu thí điểm trên 27 dự án cho thấy tất cả giảm chi phí và 89,5% rút ngắn tiến độ (bài không nêu nguồn gốc số liệu). Quốc tế: ForConstructionPros (15/12) — PlanRadar ghi 70% lo ngại về độ chính xác của AI nên người duyệt vẫn cần dữ liệu đầy đủ. Một nguồn Việt Nam cũ hơn 7 ngày, một nguồn khảo sát của hãng.\n\nCác dữ kiện đã ghi nguồn:\n- Báo Đấu thầu (26/11): theo nghiên cứu thí điểm theo Quyết định 2500/QĐ-TTg trên 27 dự án, tất cả giảm chi phí xây dựng, 89,5% rút ngắn tiến độ, 100% giảm yêu cầu sửa thiết kế do lỗi; dữ liệu đấu thầu đến 9/11/2026 có 825 gói thầu BIM thuộc 739 dự án, tổng hơn 38 nghìn tỷ đồng; trong một mẫu, 49,82% gói chỉ chấm điểm nhân sự hoặc thiết bị ở Chương III; bài khuyến nghị siết yêu cầu ở Chương V (EIR) và nộp CDE theo TCVN 14177-1:2024. [1 nguồn gốc]\n- ForConstructionPros (15/12, nội dung PlanRadar): 'Construction AI Confidence Index' ghi mức tin cậy trung bình +43 khi AI chuẩn bị công việc hoặc tư vấn quyết định và +20 khi AI tự quyết định; 70% nêu lo ngại về độ chính xác; chỉ một trên năm tổ chức đã đưa AI vào quy trình qua tự động hóa hoặc tác tử AI. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Báo Đấu thầu (26/11) — theo dữ liệu đấu thầu đến 9/11/2026 có 825 gói thầu BIM thuộc 739 dự án với hơn 38 nghìn tỷ đồng, trong một mẫu 49,82% gói chỉ chấm điểm nhân sự hoặc thiết bị ở Chương III; bài khuyến nghị siết yêu cầu ở Chương V (EIR) và nộp CDE theo TCVN 14177-1:2024. Chưa có: mẫu EIR thực tế đang dùng, quy định bắt buộc cụ thể, nhu cầu trả tiền của chủ đầu tư nhỏ, đối thủ (đã có tài liệu hướng dẫn BIM và bộ TCVN 14177 của cơ quan nhà nước; độ mới lạ thấp). Mọi nội dung pháp lý/kỹ thuật cần chuyên gia BIM và pháp chế rà soát.\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nÝ tưởng này nhắm người làm đấu thầu và chủ đầu tư, không phải giới trẻ đại chúng. 81% người dùng Việt dùng công cụ AI hằng ngày (ai, 1 nguồn gốc) có thể giúp kỹ sư trẻ soạn nhanh; ngoài ra chưa có dữ kiện về hành vi giới trẻ trong ngành xây dựng nên điểm hợp giới trẻ thấp.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người lập hồ sơ mời thầu ở chủ đầu tư nhỏ cần một mẫu ngắn để nêu yêu cầu BIM đủ rõ. Bạn soạn checklist một trang và 3 đoạn mẫu cho Chương V, đưa 3 kỹ sư/QS quen đọc và sửa. Chỉ cam kết nội dung đã được chuyên gia BIM rà soát; không khẳng định điều luật, cần kiểm văn bản hiện hành [cần xác minh].\n\n## 4. Ràng buộc\n- Vốn: 0.3–2 triệu đồng (khoảng 12–77 USD). Ước tính của người soạn: 0,3–2 triệu đồng cho đồ họa PDF và tên miền thử; không tính công sức chuyên môn.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Soạn checklist và đoạn mẫu yêu cầu từ tài liệu chính thức bạn cung cấp\n  - Canva: Dựng bản PDF một trang gọn, in được\n  - Cloudflare Pages / Workers: Đăng bản mẫu cho người xin tải\n- Rủi ro đã biết:\n  - Nội dung kỹ thuật/pháp lý sai có thể gây hậu quả cho người dùng mẫu.\n  - Đã có tài liệu hướng dẫn BIM của cơ quan nhà nước nên khó bán mẫu.\n  - Chủ đầu tư nhỏ có thể chưa có nhu cầu BIM bắt buộc.\n  - Văn bản quy định có thể thay đổi nhanh.\n  - Cần chuyên gia rà soát nên tốn thời gian.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: đọc lại bài Báo Đấu thầu và tải TCVN 14177-1:2024 từ nguồn chính thức; liệt kê các điểm yêu cầu cần có trong Chương V.\n- Ngày 2: soạn checklist một trang (định dạng dữ liệu, môi trường dữ liệu chung, cấp độ thông tin, người kiểm tra, thời điểm giao nộp).\n- Ngày 3: viết 3 đoạn mẫu cho hồ sơ mời thầu (thiết kế, thi công, bàn giao).\n- Ngày 4: gửi 3 kỹ sư/QS quen đọc, ghi chỗ sai và chỗ khó áp dụng.\n- Ngày 5: sửa theo phản hồi và dựng bản PDF.\n- Ngày 6: gửi cho 10 chủ đầu tư/tư vấn đấu thầu quen, ghi số người xin bản đầy đủ.\n- Ngày 7: đếm yêu cầu rà soát trả phí; quyết định đi tiếp, đổi hình thức hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Checklist một trang các yêu cầu dữ liệu BIM cần có trong hồ sơ mời thầu, viết dựa trên văn bản tôi cung cấp, mỗi dòng ghi rõ nguồn hoặc đánh dấu [cần xác minh]; (b) 3 đoạn mẫu cho Chương V (thiết kế, thi công, bàn giao); (c) bảng câu hỏi để tôi nhờ chuyên gia BIM rà soát; (d) thư chào ngắn gửi chủ đầu tư/tư vấn đấu thầu; (e) chỉ số theo dõi (số người xin bản đầy đủ, yêu cầu rà soát trả phí) và ngưỡng quyết định đi tiếp/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 4.58,
+      "rank": 7
+    },
+    {
+      "id": "20261216-05-hop-com-tet-mot-nguoi",
+      "date": "2026-12-16",
+      "title": "“Hộp cơm Tết một người” — set bữa ăn ngày Tết đủ cho một người ở lại thành phố, đặt trước và giao trong ngày nghỉ",
+      "pitch": "Set bữa ăn Tết một phần ăn (vài món truyền thống đóng hộp) cho người trẻ ở lại thành phố trong kỳ nghỉ Tết; đặt trước qua Zalo, giao theo khung giờ từ bếp đối tác. Bản đầu chỉ bán thử vài chục hộp theo đơn đặt trước.",
+      "type": "startup",
+      "category": [
+        "fnb",
+        "service"
+      ],
+      "tags": [
+        "Tết 2027",
+        "ăn Tết một mình",
+        "hộp cơm",
+        "đặt trước",
+        "bếp đối tác"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Nhật — Yomiuri qua Asia News Network (2/9/2026, cũ hơn 7 ngày) osechi cỡ một người giá 5.980 yên với 21 món, hộ một người chiếm khoảng 40% hộ năm 2020; Việt Nam — NIQ (17/11) 36% định mua đồ ăn làm sẵn, 19% đặt catering; VnExpress (30/11) nghỉ Tết 4–10/2/2027. Chưa có: bao nhiêu người trẻ ở lại thành phố, giá họ chịu chi, quy định an toàn thực phẩm cho bếp đối tác, đối thủ (mâm cỗ đặt online và cỗ cấp đông đã có — độ mới lạ thấp).",
+      "confidence": "thấp",
+      "image_alt": "Hộp cơm nhiều ngăn có món ăn, đôi đũa và hơi nóng cạnh cửa sổ và cành hoa nhỏ, nền xanh ngọc nhạt",
+      "regions": [
+        "JP",
+        "VN"
+      ],
+      "signal_text": "Nhật: Yomiuri/Asia News Network (2/9/2026) — Sogo & Seibu bán osechi dạng bento 21 món giá 5.980 yên gồm thuế, hộ một người khoảng 40% tổng số hộ (2020), doanh số osechi 2026 là 85,8 tỷ yên (+1,3%, Fuji Keizai). Việt Nam: NIQ (17/11) — 36% định mua đồ ăn làm sẵn, 19% đặt catering; VnExpress (30/11) — nghỉ Tết 4–10/2. Bài Nhật cũ hơn 7 ngày; chỉ một nguồn cho mỗi nước.",
+      "vn_youth_fit": "Du lịch ngắn theo sự kiện (du-lich, 2+ nguồn: ~80% ở dưới một tuần) cho thấy người trẻ hay đi/về theo dịp; 84% đặt hạn mức chi ăn uống ngoài (ngan-sach, 1 nguồn gốc). Chưa có dữ kiện về số người trẻ ở lại thành phố dịp Tết hay mức giá họ chịu chi.",
+      "vn_fit_refs": [
+        "du-lich",
+        "ngan-sach"
+      ],
+      "from_keywords": [
+        "kw-jp-01",
+        "kw-vn-01"
+      ],
+      "key_facts": [
+        {
+          "text": "Asia News Network/Yomiuri (2/9/2026): Sogo & Seibu bán 'Bento Osechi' 21 món giá 5.980 yên đã gồm thuế, rẻ hơn bộ osechi thông thường; hộ một người chiếm khoảng 40% tổng số hộ năm 2020 theo Bộ Nội vụ và Truyền thông Nhật; doanh số osechi dịp Tết 2026 là 85,8 tỷ yên (+1,3%) theo Fuji Keizai.",
+          "source_ids": [
+            "an-osechi"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Bài cũ hơn 7 ngày, chỉ làm bối cảnh cho thị trường Nhật."
+        },
+        {
+          "text": "NIQ (17/11): 62% người tiêu dùng 'hào hứng hơn' với Tết 2027 (năm trước 74%); 45% coi chi phí thực phẩm/tạp hóa là gánh nặng tài chính lớn, 57% lo giá nhiên liệu; khoảng 27% doanh số FMCG cả năm diễn ra trong mùa Tết; 36% định mua đồ ăn làm sẵn, 19% định đặt catering; 75% người thành thị định mua qua thương mại điện tử.",
+          "source_ids": [
+            "niq-tet"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Trang không nêu cỡ mẫu; số liệu H1/2026 (GDP +8,2%...) không dùng."
+        },
+        {
+          "text": "VnExpress (30/11): Mùng 1 Tết Đinh Mùi rơi vào 6/2/2027, người lao động nghỉ 4–10/2; Kantar (gần 3.000 người) cho biết 79% định chi nhiều hơn cho Tết 2027; Mondelez Kinh Đô nói Tết năm nay sớm khoảng hai tuần so với thường lệ và đã mở bán giỏ quà từ tháng 11.",
+          "source_ids": [
+            "vne-tet"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Khảo sát và phát biểu do bài dẫn lại."
+        }
+      ],
+      "sources": [
+        {
+          "id": "an-osechi",
+          "name": "Asia News Network (The Yomiuri Shimbun)",
+          "title": "Japan's New Year meal sales battle turns to personal-size offerings",
+          "url": "https://asianews.network/japans-new-year-meal-sales-battle-turns-to-personal-size-offerings/",
+          "published": "2026-09-02",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Bài cũ hơn 7 ngày, chỉ dùng làm bối cảnh cho thị trường Nhật; trang hiển thị ngày hiện tại của site chứ không phải ngày đăng. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "niq-tet",
+          "name": "NIQ (NielsenIQ)",
+          "title": "Vietnam Tet holiday 2027: The hidden shift behind Vietnam's biggest selling season",
+          "url": "https://nielseniq.com/global/en/insights/report/2026/vietnam-tet-holiday-2027-the-hidden-shift-behind-vietnams-biggest-selling-season/",
+          "published": "2026-11-17",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Báo cáo của hãng nghiên cứu; trang không nêu cỡ mẫu khảo sát. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        },
+        {
+          "id": "vne-tet",
+          "name": "VnExpress",
+          "title": "Rục rịch sắm Tết sớm",
+          "url": "https://vnexpress.net/ruc-rich-sam-tet-som-5149569.html",
+          "published": "2026-11-30",
+          "accessed": "2026-12-16",
+          "how_read": "mở trang (WebFetch)",
+          "note": "Khảo sát Kantar do bài dẫn lại, 'gần 3.000' người trả lời; số liệu GMV Q4 là ước tính của Sở Công Thương TP.HCM do bài nêu. WebFetch trả bản lưu/bản trích của trình đọc, không xem HTML gốc; ngày và số liệu lấy từ trang bài."
+        }
+      ],
+      "localize_vn": "Giả thuyết: một phần người trẻ ở lại thành phố dịp Tết và muốn một bữa đủ món truyền thống mà không phải nấu. Bạn ghép với một bếp đối tác, mở đặt trước giới hạn số hộp và giao theo khung giờ. Chỉ bán điều bếp đối tác làm được và có giấy tờ phù hợp; cần kiểm quy định an toàn thực phẩm và giá chịu chi [cần xác minh].",
+      "first_steps": [
+        "Ngày 1: khảo sát nhanh 30 bạn bè/đồng nghiệp: có ở lại thành phố dịp nghỉ Tết không, có muốn đặt hộp cơm không, giá chịu chi.",
+        "Ngày 2: hỏi 3 bếp/quán quen về món, giá theo phần, hộp đóng gói và giấy phép an toàn thực phẩm.",
+        "Ngày 3: chốt thực đơn thử 5–6 món và giá bán dự kiến; làm ảnh minh họa.",
+        "Ngày 4: mở đặt trước giới hạn số hộp qua Zalo/biểu mẫu; đăng ở nhóm khu trọ, văn phòng.",
+        "Ngày 5: đếm đơn đặt trước; nhắn xác nhận khung giờ giao.",
+        "Ngày 6: thử nếm hộp mẫu và chốt nhà cung cấp.",
+        "Ngày 7: quyết định số hộp thật sẽ làm, đi tiếp, đổi thực đơn hoặc dừng nếu đặt trước dưới ngưỡng bạn đặt."
+      ],
+      "capital": {
+        "vnd_min_m": 5,
+        "vnd_max_m": 20,
+        "usd_min": 192,
+        "usd_max": 769,
+        "note": "Ước tính của người soạn: 5–20 triệu đồng cho đặt cọc bếp đối tác, hộp đóng gói, đồ họa và quảng cáo thử; chỉ làm theo đơn đặt trước."
+      },
+      "risks": [
+        "Chưa rõ có đủ người trẻ ở lại thành phố để tạo đơn.",
+        "An toàn thực phẩm và giao hàng trong dịp Tết khó kiểm soát.",
+        "Bếp đối tác thường kín lịch hoặc tăng giá dịp Tết.",
+        "Giá dịp Tết cao làm biên lợi nhuận mỏng.",
+        "Mâm cỗ đặt online và cỗ cấp đông đã có sẵn trên thị trường."
+      ],
+      "scores": {
+        "ease": 4,
+        "demand": 4,
+        "novelty": 4,
+        "lowcap": 6,
+        "signal": 4,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-16",
+        "confidence": "trung bình",
+        "wow": "Một hộp cơm Tết đủ món cho một người, đặt trước và giao đúng khung giờ nghỉ.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn khảo sát nhanh, thực đơn thử và kịch bản trả lời khách",
+            "why": "Viết tiếng Việt gọn",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm ảnh thực đơn và bảng đặt trước",
+            "why": "Mẫu sẵn, xuất ảnh",
+            "alt_ids": [
+              "capcut"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận đặt trước và nhắn xác nhận khung giờ giao",
+            "why": "Kênh quen thuộc ở Việt Nam",
+            "alt_ids": [
+              "zalo_zns"
+            ]
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Mã QR thu tiền đặt cọc",
+            "why": "Chuẩn VietQR cho ngân hàng Việt",
+            "alt_ids": [
+              "payos"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Canva Free US$0 hoặc Pro US$144/năm (trang giá đọc ngày 9/12/2026, chưa kiểm lại 16/12); VietQR Kit: trang không nêu giá nên giá chưa xác minh.",
+          "tradeoff": "Nhận đặt qua biểu mẫu/nhắn tay."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude gói Free $0; Pro $17/tháng khi trả theo năm ($20 theo tháng) (kiểm 16/12/2026); Canva Free US$0 hoặc Pro US$144/năm (trang giá đọc ngày 9/12/2026, chưa kiểm lại 16/12); Zalo OA có bốn gói từ 1/6/2026, biểu phí là ảnh nên giá chưa xác minh; VietQR Kit: trang không nêu giá nên giá chưa xác minh.",
+          "tradeoff": "Có kênh Zalo OA nhưng thêm chi phí và công cài đặt."
+        }
+      },
+      "image": "assets/ideas/20261216-05-hop-com-tet-mot-nguoi.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Hộp cơm Tết một người” — set bữa ăn ngày Tết đủ cho một người ở lại thành phố, đặt trước và giao trong ngày nghỉ — Set bữa ăn Tết một phần ăn (vài món truyền thống đóng hộp) cho người trẻ ở lại thành phố trong kỳ nghỉ Tết; đặt trước qua Zalo, giao theo khung giờ từ bếp đối tác. Bản đầu chỉ bán thử vài chục hộp theo đơn đặt trước.\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Hộp cơm Tết một người” — set bữa ăn ngày Tết đủ cho một người ở lại thành phố, đặt trước và giao trong ngày nghỉ\nMô tả: Set bữa ăn Tết một phần ăn (vài món truyền thống đóng hộp) cho người trẻ ở lại thành phố trong kỳ nghỉ Tết; đặt trước qua Zalo, giao theo khung giờ từ bếp đối tác. Bản đầu chỉ bán thử vài chục hộp theo đơn đặt trước.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tôi tự thu thập (không bằng cảm tính).\n\n## 2. Tín hiệu đã có nguồn\nNhật: Yomiuri/Asia News Network (2/9/2026) — Sogo & Seibu bán osechi dạng bento 21 món giá 5.980 yên gồm thuế, hộ một người khoảng 40% tổng số hộ (2020), doanh số osechi 2026 là 85,8 tỷ yên (+1,3%, Fuji Keizai). Việt Nam: NIQ (17/11) — 36% định mua đồ ăn làm sẵn, 19% đặt catering; VnExpress (30/11) — nghỉ Tết 4–10/2. Bài Nhật cũ hơn 7 ngày; chỉ một nguồn cho mỗi nước.\n\nCác dữ kiện đã ghi nguồn:\n- Asia News Network/Yomiuri (2/9/2026): Sogo & Seibu bán 'Bento Osechi' 21 món giá 5.980 yên đã gồm thuế, rẻ hơn bộ osechi thông thường; hộ một người chiếm khoảng 40% tổng số hộ năm 2020 theo Bộ Nội vụ và Truyền thông Nhật; doanh số osechi dịp Tết 2026 là 85,8 tỷ yên (+1,3%) theo Fuji Keizai. [1 nguồn gốc]\n- NIQ (17/11): 62% người tiêu dùng 'hào hứng hơn' với Tết 2027 (năm trước 74%); 45% coi chi phí thực phẩm/tạp hóa là gánh nặng tài chính lớn, 57% lo giá nhiên liệu; khoảng 27% doanh số FMCG cả năm diễn ra trong mùa Tết; 36% định mua đồ ăn làm sẵn, 19% định đặt catering; 75% người thành thị định mua qua thương mại điện tử. [1 nguồn gốc]\n- VnExpress (30/11): Mùng 1 Tết Đinh Mùi rơi vào 6/2/2027, người lao động nghỉ 4–10/2; Kantar (gần 3.000 người) cho biết 79% định chi nhiều hơn cho Tết 2027; Mondelez Kinh Đô nói Tết năm nay sớm khoảng hai tuần so với thường lệ và đã mở bán giỏ quà từ tháng 11. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Nhật — Yomiuri qua Asia News Network (2/9/2026, cũ hơn 7 ngày) osechi cỡ một người giá 5.980 yên với 21 món, hộ một người chiếm khoảng 40% hộ năm 2020; Việt Nam — NIQ (17/11) 36% định mua đồ ăn làm sẵn, 19% đặt catering; VnExpress (30/11) nghỉ Tết 4–10/2/2027. Chưa có: bao nhiêu người trẻ ở lại thành phố, giá họ chịu chi, quy định an toàn thực phẩm cho bếp đối tác, đối thủ (mâm cỗ đặt online và cỗ cấp đông đã có — độ mới lạ thấp).\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần, ghi ‘[cần xác minh]’ và nói tôi nên kiểm bằng cách nào.\n\n## 3. Khách hàng mục tiêu\nDu lịch ngắn theo sự kiện (du-lich, 2+ nguồn: ~80% ở dưới một tuần) cho thấy người trẻ hay đi/về theo dịp; 84% đặt hạn mức chi ăn uống ngoài (ngan-sach, 1 nguồn gốc). Chưa có dữ kiện về số người trẻ ở lại thành phố dịp Tết hay mức giá họ chịu chi.\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: một phần người trẻ ở lại thành phố dịp Tết và muốn một bữa đủ món truyền thống mà không phải nấu. Bạn ghép với một bếp đối tác, mở đặt trước giới hạn số hộp và giao theo khung giờ. Chỉ bán điều bếp đối tác làm được và có giấy tờ phù hợp; cần kiểm quy định an toàn thực phẩm và giá chịu chi [cần xác minh].\n\n## 4. Ràng buộc\n- Vốn: 5–20 triệu đồng (khoảng 192–769 USD). Ước tính của người soạn: 5–20 triệu đồng cho đặt cọc bếp đối tác, hộp đóng gói, đồ họa và quảng cáo thử; chỉ làm theo đơn đặt trước.\n- Thị trường Việt Nam; thanh toán kiểu Việt (QR ngân hàng, ví điện tử); pháp lý/tuân thủ đặc thù chỉ nêu ‘cần xác minh’, không khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n  - Claude (Anthropic): Soạn khảo sát nhanh, thực đơn thử và kịch bản trả lời khách\n  - Canva: Làm ảnh thực đơn và bảng đặt trước\n  - Zalo Official Account (OA): Nhận đặt trước và nhắn xác nhận khung giờ giao\n  - VietQR Kit (Casso): Mã QR thu tiền đặt cọc\n- Rủi ro đã biết:\n  - Chưa rõ có đủ người trẻ ở lại thành phố để tạo đơn.\n  - An toàn thực phẩm và giao hàng trong dịp Tết khó kiểm soát.\n  - Bếp đối tác thường kín lịch hoặc tăng giá dịp Tết.\n  - Giá dịp Tết cao làm biên lợi nhuận mỏng.\n  - Mâm cỗ đặt online và cỗ cấp đông đã có sẵn trên thị trường.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: khảo sát nhanh 30 bạn bè/đồng nghiệp: có ở lại thành phố dịp nghỉ Tết không, có muốn đặt hộp cơm không, giá chịu chi.\n- Ngày 2: hỏi 3 bếp/quán quen về món, giá theo phần, hộp đóng gói và giấy phép an toàn thực phẩm.\n- Ngày 3: chốt thực đơn thử 5–6 món và giá bán dự kiến; làm ảnh minh họa.\n- Ngày 4: mở đặt trước giới hạn số hộp qua Zalo/biểu mẫu; đăng ở nhóm khu trọ, văn phòng.\n- Ngày 5: đếm đơn đặt trước; nhắn xác nhận khung giờ giao.\n- Ngày 6: thử nếm hộp mẫu và chốt nhà cung cấp.\n- Ngày 7: quyết định số hộp thật sẽ làm, đi tiếp, đổi thực đơn hoặc dừng nếu đặt trước dưới ngưỡng bạn đặt.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Bảng khảo sát nhanh 6 câu và cách đọc kết quả; (b) thực đơn thử 5–6 món có chỗ điền giá vốn từ bếp [cần điền] và giá bán dự kiến; (c) bài đăng đặt trước và kịch bản trả lời khách; (d) bảng đặt trước theo khung giờ giao; (e) danh sách câu hỏi kiểm bếp đối tác về giấy phép an toàn thực phẩm [cần xác minh]; (f) chỉ số theo dõi (số đặt trước, giá chịu chi) và ngưỡng quyết định đi tiếp/dừng.\nMỗi sản phẩm phải dùng được ngay (có nội dung thật, không để trống ngoài chỗ ghi [cần điền]).\n\n## 7. Cách làm việc\n- Chỉ hỏi tối đa 3 câu nếu thật sự cần, còn lại hãy giả định hợp lý và nêu giả định.\n- Không bịa số liệu, nguồn, đối thủ hay quy định; đánh dấu ‘[cần xác minh]’.\n- Luôn phân biệt rõ ba loại: dữ kiện có nguồn / giả định của bạn / việc tôi cần tự kiểm tra.\n\n## 8. Định dạng đầu ra\nTheo thứ tự: (1) tóm tắt và các giả định; (2) bảng kế hoạch 7 ngày; (3) từng sản phẩm ở mục 6; (4) chỉ số theo dõi và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, ngắn gọn, dùng bảng khi so sánh.",
+      "total_score": 4.5,
+      "rank": 8
+    }
+  ],
+  "keywords": [
+    {
+      "id": "kw-kr-01",
+      "region": "KR",
+      "rank": null,
+      "keyword": "AI agent gọi tổng đài (KCA từ chối)",
+      "gloss": "Cơ quan người tiêu dùng Hàn Quốc không cung cấp thông tin hồ sơ cho AI agent gọi thay người dùng",
+      "theme": "tech",
+      "source_id": "ks-kr-kt",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "27,3% (553/2.025) tư vấn AI nửa đầu năm là khiếu nại chatbot; 74% trong 180 doanh nghiệp dùng AI chăm sóc khách hàng",
+      "note": "Không có hạng thật; số liệu từ bài báo (Herald 11/12 dẫn khảo sát).",
+      "idea_ids": [
+        "20261216-01-bang-cham-gap-nguoi-that",
+        "20261216-02-bot-faq-nut-gap-nguoi"
+      ]
+    },
+    {
+      "id": "kw-us-01",
+      "region": "US",
+      "rank": null,
+      "keyword": "Luật chatbot: khách đòi người thật",
+      "gloss": "Luật chatbot dịch vụ khách hàng của California (hiệu lực năm tới) đòi chuyển sang người",
+      "theme": "tech",
+      "source_id": "ks-us-khan",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Phản hồi trong 15 phút hoặc hẹn trong một ngày làm việc (theo bài dẫn Ars Technica)",
+      "note": "Không có hạng thật; chỉ một nguồn thứ cấp.",
+      "idea_ids": [
+        "20261216-01-bang-cham-gap-nguoi-that"
+      ]
+    },
+    {
+      "id": "kw-cn-01",
+      "region": "CN",
+      "rank": null,
+      "keyword": "Đầu tư bất động sản −22,1%",
+      "gloss": "Đầu tư phát triển bất động sản Trung Quốc 11 tháng đầu 2026 giảm 22,1%",
+      "theme": "money",
+      "source_id": "ks-cn-gt",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Đầu tư tài sản cố định −8,9%; bán lẻ hàng tiêu dùng 11 tháng +1,0%",
+      "note": "Không có hạng thật; số liệu NBS qua Global Times.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-cn-02",
+      "region": "CN",
+      "rank": null,
+      "keyword": "DeepSeek huấn luyện trên chip Huawei + Nvidia",
+      "gloss": "DeepSeek công bố mô hình mở huấn luyện trên chip của cả hai hãng, nói hướng tới AI tự cải thiện đệ quy",
+      "theme": "tech",
+      "source_id": "ks-cn-scmp",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Bài không nêu tên mô hình hay thông số",
+      "note": "Không có hạng thật; một nguồn.",
+      "idea_ids": [
+        "20261216-08-watchlist-chip-ai-trung-quoc"
+      ]
+    },
+    {
+      "id": "kw-vn-01",
+      "region": "VN",
+      "rank": null,
+      "keyword": "Tết Đinh Mùi 2027 đến sớm",
+      "gloss": "Mùng 1 Tết là 6/2/2027, nghỉ 4–10/2; hàng Tết mở bán từ tháng 11",
+      "theme": "society",
+      "source_id": "ks-vn-vne",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Kantar: 79% định chi nhiều hơn; Mondelez Kinh Đô nói Tết sớm khoảng hai tuần",
+      "note": "Không có hạng thật (Google Trends VN không đọc được).",
+      "idea_ids": [
+        "20261216-03-goi-qua-tet-3-muc-cho-cong-ty-nho",
+        "20261216-04-cay-tet-mini-cho-can-ho",
+        "20261216-05-hop-com-tet-mot-nguoi"
+      ]
+    },
+    {
+      "id": "kw-vn-02",
+      "region": "VN",
+      "rank": null,
+      "keyword": "Quất mini decor Tết",
+      "gloss": "Chậu quất nhỏ kiểu bonsai làm đồ trang trí Tết cho không gian nhỏ",
+      "theme": "home",
+      "source_id": "ks-vn-blc",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Giá phổ biến 100.000–500.000 đồng (lời người bán, Tết 2026)",
+      "note": "Không có hạng thật; bài cũ hơn 7 ngày.",
+      "idea_ids": [
+        "20261216-04-cay-tet-mini-cho-can-ho"
+      ]
+    },
+    {
+      "id": "kw-jp-01",
+      "region": "JP",
+      "rank": null,
+      "keyword": "Osechi cỡ một người",
+      "gloss": "Bộ đồ ăn Tết nhỏ cho một người ở Nhật",
+      "theme": "food",
+      "source_id": "ks-jp-an",
+      "confidence": "tổng hợp bởi bên thứ ba",
+      "metric": "Bento Osechi 21 món 5.980 yên; hộ một người ~40% (2020)",
+      "note": "Không có hạng thật; bài cũ hơn 7 ngày.",
+      "idea_ids": [
+        "20261216-05-hop-com-tet-mot-nguoi"
+      ]
+    },
+    {
+      "id": "kw-gl-01",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "Người thật vẫn cần ở cuối chuỗi AI",
+      "gloss": "Từ Hàn Quốc và Mỹ: khách đòi gặp người thật, quy định bắt đầu đòi đường chuyển sang người",
+      "theme": "tech",
+      "derived_from": [
+        "kw-kr-01",
+        "kw-us-01"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Hàn: 27,3% khiếu nại AI là về chatbot; Mỹ (California): phản hồi trong 15 phút hoặc một ngày làm việc",
+      "note": "Suy ra từ hai từ khóa ở hai vùng, không phải số đo trực tiếp.",
+      "idea_ids": [
+        "20261216-02-bot-faq-nut-gap-nguoi",
+        "20261216-07-so-loi-ai-cong-truong"
+      ]
+    }
+  ],
+  "keyword_sources": [
+    {
+      "id": "ks-kr-kt",
+      "name": "The Korea Times",
+      "title": "Rise of AI agents pits consumer convenience against business, gov't concerns",
+      "url": "https://koreatimes.co.kr/business/companies/20261209/rise-of-ai-agents-pits-consumer-convenience-against-business-govt-concerns",
+      "published": "2026-12-09",
+      "accessed": "2026-12-16",
+      "captured_at": "2026-12-16T06:30:00+07:00",
+      "how_read": "mở trang (WebFetch)",
+      "region": "KR",
+      "note": "Bài báo/trang số liệu, không phải bảng xếp hạng; không có hạng thật."
+    },
+    {
+      "id": "ks-kr-hb",
+      "name": "The Herald Business",
+      "title": "'Companies use AI for customer service — why can't we?' Consumers fume as AI phone agents get blocked",
+      "url": "https://mbiz.heraldcorp.com/article/10965977",
+      "published": "2026-12-11",
+      "accessed": "2026-12-16",
+      "captured_at": "2026-12-16T06:30:00+07:00",
+      "how_read": "mở trang (WebFetch)",
+      "region": "KR",
+      "note": "Bài báo/trang số liệu, không phải bảng xếp hạng; không có hạng thật."
+    },
+    {
+      "id": "ks-us-khan",
+      "name": "Kyunghyang Shinmun (bản tiếng Anh, dẫn Ars Technica về luật California)",
+      "title": "“Not AI, get me a human” — khi cả hai phía hỏi đáp/hỗ trợ bằng AI, giao tiếp khó hơn (tiêu đề in có lỗi cách chữ)",
+      "url": "https://www.khan.co.kr/en/article/202612080630007",
+      "published": "2026-12-08",
+      "accessed": "2026-12-16",
+      "captured_at": "2026-12-16T06:30:00+07:00",
+      "how_read": "mở trang (WebFetch)",
+      "region": "US",
+      "note": "Bài báo/trang số liệu, không phải bảng xếp hạng; không có hạng thật. Phần California là dẫn lại, chưa mở Ars Technica gốc."
+    },
+    {
+      "id": "ks-cn-gt",
+      "name": "Global Times (dẫn NBS)",
+      "title": "China's retail sales of goods, services tick up 2.5%, industrial output expands 5.2% in first 11 months of 2026: NBS",
+      "url": "https://www.globaltimes.cn/page/202612/1376277.shtml",
+      "published": "2026-12-15",
+      "accessed": "2026-12-16",
+      "captured_at": "2026-12-16T06:30:00+07:00",
+      "how_read": "mở trang (WebFetch)",
+      "region": "CN",
+      "note": "Bài báo/trang số liệu, không phải bảng xếp hạng; không có hạng thật."
+    },
+    {
+      "id": "ks-cn-scmp",
+      "name": "South China Morning Post",
+      "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+      "published": "2026-12-14",
+      "accessed": "2026-12-16",
+      "captured_at": "2026-12-16T06:30:00+07:00",
+      "how_read": "mở trang (WebFetch)",
+      "region": "CN",
+      "note": "Bài báo/trang số liệu, không phải bảng xếp hạng; không có hạng thật."
+    },
+    {
+      "id": "ks-vn-vne",
+      "name": "VnExpress",
+      "title": "Rục rịch sắm Tết sớm",
+      "url": "https://vnexpress.net/ruc-rich-sam-tet-som-5149569.html",
+      "published": "2026-11-30",
+      "accessed": "2026-12-16",
+      "captured_at": "2026-12-16T06:30:00+07:00",
+      "how_read": "mở trang (WebFetch)",
+      "region": "VN",
+      "note": "Bài báo/trang số liệu, không phải bảng xếp hạng; không có hạng thật."
+    },
+    {
+      "id": "ks-vn-blc",
+      "name": "Báo Lào Cai",
+      "title": "Quất mini - Xu hướng decor Tết 'lên ngôi'",
+      "url": "https://baolaocai.vn/quat-mini-xu-huong-decor-tet-len-ngoi-post893244.html",
+      "published": "2026-02-08",
+      "accessed": "2026-12-16",
+      "captured_at": "2026-12-16T06:30:00+07:00",
+      "how_read": "mở trang (WebFetch)",
+      "region": "VN",
+      "note": "Bài báo/trang số liệu, không phải bảng xếp hạng; không có hạng thật. Bài về Tết 2026, cũ hơn 7 ngày."
+    },
+    {
+      "id": "ks-jp-an",
+      "name": "Asia News Network (The Yomiuri Shimbun)",
+      "title": "Japan's New Year meal sales battle turns to personal-size offerings",
+      "url": "https://asianews.network/japans-new-year-meal-sales-battle-turns-to-personal-size-offerings/",
+      "published": "2026-09-02",
+      "accessed": "2026-12-16",
+      "captured_at": "2026-12-16T06:30:00+07:00",
+      "how_read": "mở trang (WebFetch)",
+      "region": "JP",
+      "note": "Bài báo/trang số liệu, không phải bảng xếp hạng; không có hạng thật. Bài cũ hơn 7 ngày, chỉ làm bối cảnh."
+    }
+  ],
+  "keyword_unreachable": [
+    {
+      "region": "VN",
+      "source": "Google Trends RSS (geo=VN)",
+      "reason": "WebFetch trả PROVENANCE_REQUIRED (yêu cầu cấp quyền cho trang không được trả lời kịp khi chạy tự động). Không retry, không dùng cách khác để lách. Ngày thử 16/12/2026."
+    },
+    {
+      "region": "KR",
+      "source": "Google Trends RSS (geo=KR)",
+      "reason": "WebFetch trả PROVENANCE_REQUIRED (yêu cầu cấp quyền cho trang không được trả lời kịp khi chạy tự động). Không retry, không dùng cách khác để lách. Ngày thử 16/12/2026. Từ khóa KR hôm nay chỉ suy từ bài báo, không có hạng."
+    },
+    {
+      "region": "JP",
+      "source": "Google Trends RSS (geo=JP), Yahoo! JAPAN リアルタイム検索 (まとめ)",
+      "reason": "WebFetch trả PROVENANCE_REQUIRED (yêu cầu cấp quyền cho trang không được trả lời kịp khi chạy tự động). Không retry, không dùng cách khác để lách. Ngày thử 16/12/2026."
+    },
+    {
+      "region": "US",
+      "source": "Google Trends RSS (geo=US)",
+      "reason": "WebFetch trả PROVENANCE_REQUIRED (yêu cầu cấp quyền cho trang không được trả lời kịp khi chạy tự động). Không retry, không dùng cách khác để lách. Ngày thử 16/12/2026. Z Media TikTok Shop Index chưa thử vì cùng lỗi quyền ở các nguồn từ khóa khác."
+    },
+    {
+      "region": "CN",
+      "source": "Baidu 热搜 (top.baidu.com/board?tab=realtime)",
+      "reason": "WebFetch trả PROVENANCE_REQUIRED (yêu cầu cấp quyền cho trang không được trả lời kịp khi chạy tự động). Không retry, không dùng cách khác để lách. Ngày thử 16/12/2026. Weibo/Douyin/Xiaohongshu cần đăng nhập/JS (từ các ngày trước), không thử lại."
+    },
+    {
+      "region": "SEA",
+      "source": "Shopee/Lazada/TikTok Shop VN trending, TikTok Creative Center",
+      "reason": "JS shell/cần đăng nhập (trạng thái các ngày trước); không thử lại 16/12/2026."
+    }
+  ]
+}
