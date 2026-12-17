@@ -1,0 +1,726 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T07:05:00+07:00",
+  "headline": "Nvidia được cho là ngừng giao chip 'hợp lệ' cho Trung Quốc; Google ra AI giọng nói song công, OpenAI ra Skydive; AI Clearing gọi 32 triệu USD đo tiến độ thật, Hàn Quốc dự thảo chuẩn thi công thông minh; Việt Nam: luật nhà ở mới từ 1/7/2027, giá nhà một số nơi giảm 5–20%",
+  "digest": [
+    {
+      "title": "Chip AI: Nvidia được cho là ngừng giao chip 'hợp lệ' cho Trung Quốc",
+      "text": "TechCrunch (dẫn Reuters) và Caixin cùng cho biết Nvidia dừng cung cấp L20, RTX Pro 5000, RTX Pro 6000D cho khách Trung Quốc dù luật Mỹ vẫn cho bán; ByteDance, Alibaba, Tencent được nói đã chuẩn bị hơn 35 tỷ USD cho RTX Pro 5500 bị hủy giao tháng 12. Nvidia chưa bình luận; tin dựa trên nguồn giấu tên.",
+      "item_ids": [
+        "n-20261217-02-nvidia-pauses-china-shipments"
+      ]
+    },
+    {
+      "title": "AI giọng nói & tác tử máy tính: Google ra Live Duplex 1, OpenAI ra Skydive",
+      "text": "Google công bố Gemini Live Duplex 1 (vừa nghe, nhìn, nói cùng lúc) và Gemini Live 1 (70+ ngôn ngữ); OpenAI ra Skydive cho ChatGPT trên Mac, nhanh hơn 17–26 lần chế độ cũ nhưng chỉ cho Pro ngoài EU/Anh và Business Premium. Xếp hạng và tốc độ là số do hãng nêu. Nvidia cũng ra mô hình quyết định mở Nemotron 3.5 Decision.",
+      "item_ids": [
+        "n-20261217-01-gemini-live-duplex-1",
+        "n-20261217-03-openai-skydive-mac",
+        "n-20261217-05-nvidia-nemotron-decision"
+      ]
+    },
+    {
+      "title": "AI xây dựng: đo 'thực tế đã xây' và thuê robot theo tháng",
+      "text": "AI Clearing gọi 32 triệu USD cho AI đối chiếu ảnh drone, vệ tinh, LiDAR với bản vẽ và tiến độ; Holman đầu tư vào Dusty Robotics để đưa robot in mặt bằng ra công trường theo phí cố định hằng tháng. Số liệu hiệu quả là của các công ty.",
+      "item_ids": [
+        "n-20261217-07-ai-clearing-series-b",
+        "n-20261217-08-holman-dusty-robotics"
+      ]
+    },
+    {
+      "title": "Hàn Quốc: chuẩn thi công thông minh có con số cụ thể, LH chuyển giao AI-BIM",
+      "text": "Dự thảo của Bộ Đất đai Hàn Quốc yêu cầu định vị công nhân ±3 m (±1 m vùng nguy hiểm), CCTV phát hiện bất thường trong 3 giây, quản lý thi công theo mô hình 3D; Chungbuk xin chuyển giao miễn phí phần mềm AI-BIM của LH. Là dự thảo, chưa mở văn bản gốc.",
+      "item_ids": [
+        "n-20261217-12-korea-smart-construction-standards",
+        "n-20261217-13-chungbuk-lh-ai-bim"
+      ]
+    },
+    {
+      "title": "Việt Nam: luật nhà ở mới từ 1/7/2027, giá nhà một số nơi giảm 5–20%, tín hiệu vật liệu trái chiều",
+      "text": "Bộ Xây dựng cho biết hai luật nhà ở/kinh doanh BĐS sửa đổi có hiệu lực 1/7/2027, 72,8% dự án tồn đọng đã gỡ vướng, giá một số phân khúc giảm 5–20%. Quặng sắt DCE lập đáy mới và thép thanh SHFE giảm, nhưng VnEconomy (chỉ đọc đoạn mở đầu) nói giá bê tông, cát, đá, cốt thép tại công trình vẫn tăng quý 4.",
+      "item_ids": [
+        "n-20261217-20-luat-nha-o-kdbds-dien-dan",
+        "n-20261217-18-steel-iron-ore-1612",
+        "n-20261217-22-vat-lieu-tang-quy-4"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "n-20261217-01-gemini-live-duplex-1",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "title_vi": "Google ra Gemini Live Duplex 1 — mô hình vừa nghe, vừa nhìn, vừa nói cùng lúc — và Gemini Live 1 cho trợ lý giọng nói 70+ ngôn ngữ",
+      "source": {
+        "name": "Google (The Keyword)",
+        "kind": "blog chính thức của hãng"
+      },
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "published": "2026-12-16T20:00:00+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 20:00 UTC ngày 16/12/2026 (03:00 ngày 17/12 giờ Việt Nam)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Google công bố hai mô hình hội thoại thời gian thực. Gemini Live Duplex 1 là mô hình 'song công' đầu tiên của hãng: vừa nghe, vừa xem camera/màn hình, vừa nói, không phải chờ lượt; chủ yếu tối ưu cho tiếng Anh. Gemini Live 1 nâng cấp bản dùng cho sản phẩm, hỗ trợ hơn 70 ngôn ngữ và hơn 2.000 giọng, đã có trong Gemini Live trên app di động. Theo hãng, Duplex 1 đứng #1 và Live 1 đứng #3 trên chỉ số Speech-to-Speech của Artificial Analysis; mọi luồng âm thanh gắn thủy vân SynthID, và cả hai thử được trong Google AI Studio qua Live Interactions API.",
+      "why_it_matters": "Trợ lý giọng nói 'chen ngang được' và nhìn được màn hình mở đường cho các dịch vụ luyện nói, hướng dẫn hiện trường bằng giọng; với đội mua sắm, chi phí tính theo phút giúp ước ngân sách thử nghiệm dễ hơn. Xếp hạng là do hãng tự nêu.",
+      "tags": [
+        "Google",
+        "Gemini Live",
+        "giọng nói",
+        "song công",
+        "mô hình AI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17",
+      "note": "Đối chiếu với 9to5Google (16/12): Live 1 thay Gemini 4 Live công bố 2/12; Duplex 1 #1, Live 1 #3 trên chỉ số Artificial Analysis — khớp. Giá theo phút đọc ở trang giá API (xem data/tools.json, mục gemini).",
+      "idea_ids": [
+        "20261217-04-doi-thu-tranh-bien-ai",
+        "20261217-07-nhat-ky-cong-truong-bang-giong-noi"
+      ]
+    },
+    {
+      "id": "n-20261217-02-nvidia-pauses-china-shipments",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "title_vi": "Nvidia được cho là tạm ngừng giao một số chip AI cho Trung Quốc dù luật xuất khẩu Mỹ vẫn cho phép",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "published": "2026-12-15T15:11:14+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 15:11 UTC ngày 15/12/2026",
+      "topic": "ai_toan_cau",
+      "region": "CN",
+      "summary_vi": "TechCrunch dẫn Reuters (nguồn giấu tên) cho biết Nvidia tạm ngừng bán bốn mẫu chip cho Trung Quốc, trong đó có L20, RTX Pro 5000 và RTX Pro 6000D, dù luật kiểm soát xuất khẩu hiện hành vẫn cho phép. Hãng cũng được cho là hủy kế hoạch giao số ít RTX Pro 5500 trong tháng 12; ByteDance, Alibaba và Tencent được nói đã chuẩn bị tổng cộng hơn 35 tỷ USD cho dòng này. Bài gắn quyết định với các cuộc điều tra nhắm vào CEO Jensen Huang; Nvidia chưa bình luận.",
+      "why_it_matters": "Nếu thật, các đám mây Trung Quốc sẽ phải dựa thêm vào chip nội địa — ảnh hưởng giá thuê GPU và nguồn cung máy chủ AI ở châu Á, gồm cả các dự án trung tâm dữ liệu mà nhà thầu MEP Việt Nam đang chào giá.",
+      "tags": [
+        "Nvidia",
+        "xuất khẩu chip",
+        "Trung Quốc",
+        "L20",
+        "RTX Pro"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17",
+      "note": "Tin gốc của Reuters (curl trả 401, không đọc được). Caixin (16/12, đọc phần mở đầu miễn phí) xác nhận độc lập việc ngừng cung cấp L20, RTX PRO 5000, RTX PRO 6000D và nói giao hàng đã dừng trước quy định ngày 16/11 của BIS."
+    },
+    {
+      "id": "n-20261217-03-openai-skydive-mac",
+      "title": "OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT",
+      "title_vi": "OpenAI ra Skydive: ChatGPT trên Mac điều khiển máy tính theo lời nói, nhanh hơn nhiều lần chế độ cũ",
+      "source": {
+        "name": "MacRumors",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+      "published": "2026-12-15T00:29:52+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 00:29 UTC ngày 15/12/2026 (bài ghi 14/12 giờ Mỹ)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Skydive là chế độ mới trong app ChatGPT cho Mac: AI xem luồng video màn hình trực tiếp, rồi bấm, gõ và mở ứng dụng trong lúc người dùng nói hoặc gõ yêu cầu. OpenAI nói Skydive nhanh hơn 17 lần ở tốc độ mặc định và tới 26 lần ở mức nhanh nhất so với chế độ dùng máy tính cũ; sẽ dừng hỏi lại trước khi gửi tin hay xóa vĩnh viễn tệp. Tính năng dành cho người dùng Pro ngoài Anh, EEA và Thụy Sĩ cùng toàn bộ Business Premium; không có ở gói Free, Go, Plus.",
+      "why_it_matters": "Tác tử 'nhìn màn hình và tự thao tác' làm rẻ các việc nhập liệu lặp lại giữa nhiều phần mềm (cổng nhà thầu chính, kế toán); nhưng giới hạn vùng và gói giá cao cho thấy còn ở giai đoạn đầu.",
+      "tags": [
+        "OpenAI",
+        "Skydive",
+        "ChatGPT",
+        "tác tử máy tính",
+        "Mac"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17",
+      "note": "Đối chiếu 9to5Mac (14/12): Skydive dùng luồng video màn hình, không lưu và không dùng để huấn luyện theo OpenAI; mô hình lúc ra mắt là GPT-6.1 Terra. Một trang tổng hợp (aiweekly) ghi 'Plus trở lên' — mâu thuẫn với MacRumors; giữ theo MacRumors.",
+      "idea_ids": [
+        "20261217-04-doi-thu-tranh-bien-ai"
+      ]
+    },
+    {
+      "id": "n-20261217-04-cma-whatsapp-ai-agents",
+      "title": "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "title_vi": "Cơ quan cạnh tranh Anh buộc Meta tạm thời để AI của đối thủ tiếp tục hoạt động trên WhatsApp",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "published": "2026-12-15T12:41:58+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 12:41 UTC ngày 15/12/2026",
+      "topic": "ai_toan_cau",
+      "region": "EU",
+      "summary_vi": "Sau khi trợ lý Instinct phải ngừng phục vụ người dùng trên WhatsApp từ 14/12 do chính sách cấm chatbot đa dụng qua Business API, CMA của Anh ra biện pháp tạm thời buộc Meta cho trợ lý và tác tử AI của bên khác tiếp tục gửi tin tới người dùng WhatsApp ở Anh trong lúc điều tra. Theo trang vụ việc của CMA, điều kiện và phí không được kém hơn mức áp cho doanh nghiệp khác ngày 8/12. CMA lo Meta ưu tiên trợ lý Muse của chính mình.",
+      "why_it_matters": "Đây là tiền lệ quản lý 'ai được đặt AI vào kênh nhắn tin'; với Việt Nam, doanh nghiệp xây bot trên nền tảng nhắn tin của bên thứ ba nên chuẩn bị phương án dự phòng kênh.",
+      "tags": [
+        "CMA",
+        "Meta",
+        "WhatsApp",
+        "tác tử AI",
+        "cạnh tranh"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang; đối chiếu trang vụ việc CMA trên gov.uk (mở 17/12)",
+      "accessed": "2026-12-17",
+      "note": "Trang gov.uk ghi biện pháp tạm thời ban hành 14/12/2026. Metadata trang vụ việc ghi 9/12/2026 (ngày mở trang/điều tra); tin hôm nay là lệnh tạm thời."
+    },
+    {
+      "id": "n-20261217-05-nvidia-nemotron-decision",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "title_vi": "Nvidia ra Nemotron 3.5 Decision — 'mô hình ra quyết định' 8 tỷ tham số, trọng số mở, cho các bước chọn lựa của tác tử AI",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "published": "2026-12-15T21:34:10+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 21:34 UTC ngày 15/12/2026",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Nvidia phát hành Nemotron 3.5 Decision, mô hình 8 tỷ tham số, trọng số mở, có thể huấn luyện thêm trên dữ liệu riêng, chuyên chấm xác suất cho các lựa chọn định sẵn thay vì viết văn bản. TechCrunch cho biết loại 'mô hình quyết định' nổi lên từ tháng 9 với Jev của startup TypeSafe AI và tới tháng 11 chiếm một phần tư yêu cầu trên cổng AI của Vercel. Amazon, Microsoft, Google, Cloudflare, Perplexity đều đã có sản phẩm tương tự; mô hình của Nvidia có trên Hugging Face, OpenRouter, Baseten và các đám mây lớn.",
+      "why_it_matters": "Các bước 'duyệt/không duyệt' lặp lại (phân loại hồ sơ, kiểm checklist) có thể chạy bằng mô hình nhỏ rẻ hơn nhiều so với LLM lớn — đáng thử cho quy trình kiểm hồ sơ thầu nội bộ.",
+      "tags": [
+        "Nvidia",
+        "Nemotron",
+        "mô hình quyết định",
+        "trọng số mở",
+        "tác tử AI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17",
+      "note": "Đối chiếu blog kỹ thuật Nvidia (15/12) — xác nhận tên mô hình và mục đích; các con số hiệu năng là của hãng."
+    },
+    {
+      "id": "n-20261217-06-anthropic-sydney-lease",
+      "title": "Anthropic signs 15-year lease for Sydney data centre",
+      "title_vi": "Anthropic thuê trọn trung tâm dữ liệu IC3 SuperWest ở Sydney trong 15 năm",
+      "source": {
+        "name": "The Real Estate Source",
+        "kind": "báo bất động sản (Úc)"
+      },
+      "url": "https://www.realestatesource.com.au/anthropic-signs-15-year-lease-for-sydney-data-centre/",
+      "published": "2026-12-15T20:09:00+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 20:09 UTC ngày 15/12/2026",
+      "topic": "ai_toan_cau",
+      "region": "AU",
+      "summary_vi": "Macquarie Technology Group thông báo trên sàn ASX rằng Anthropic là khách thuê duy nhất của trung tâm dữ liệu IC3 SuperWest (Macquarie Park, Sydney), hợp đồng ban đầu 15 năm có quyền gia hạn. Bài ghi cơ sở 55 MW, giao theo ba giai đoạn, giai đoạn cuối 36 MW dự kiến xong trước 30/6/2028; tổng chi phí phát triển khoảng 1,1 tỷ (đô la, bài không ghi rõ loại tiền) và công ty tăng hạn mức vay thêm 450 triệu để tài trợ.",
+      "why_it_matters": "Các hãng AI đang khóa công suất trung tâm dữ liệu dài hạn ở châu Á–Thái Bình Dương; nhu cầu thi công cơ điện, làm mát và điện dự phòng cho loại công trình này còn kéo dài.",
+      "tags": [
+        "Anthropic",
+        "trung tâm dữ liệu",
+        "Sydney",
+        "Macquarie",
+        "hạ tầng AI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17",
+      "note": "Data Centre Magazine (15/12) cũng xác nhận thuê trọn IC3 SuperWest 15 năm nhưng ghi tiền bằng USD và công suất khu từ 65 lên 73 MW — số liệu tiền tệ/công suất giữa hai bài chưa khớp, chưa mở thông báo ASX gốc."
+    },
+    {
+      "id": "n-20261217-07-ai-clearing-series-b",
+      "title": "AI Clearing lands $32M Series B after near-sevenfold US revenue growth",
+      "title_vi": "AI Clearing gọi 32 triệu USD Series B cho AI đối chiếu ảnh drone, vệ tinh, quét laser với bản vẽ để biết thật sự đã xây tới đâu",
+      "source": {
+        "name": "Tech.eu",
+        "kind": "báo startup châu Âu"
+      },
+      "url": "https://tech.eu/2026/12/16/ai-clearing-lands-32m-series-b-after-near-sevenfold-us-revenue-growth/",
+      "published": "2026-12-16T11:30:26+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 11:30 UTC ngày 16/12/2026",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "AI Clearing (Austin–Warsaw) chốt vòng Series B 32 triệu USD (130 triệu PLN) do Future Energy Ventures dẫn, có Prudence Ventures, Movens VC, Vinci (nhóm BGK), ORLEN VC và A&R Investments. Mô hình Theo-3 phân tích dữ liệu drone, vệ tinh, LiDAR và ảnh hiện trường cùng bản vẽ, tiến độ để xác định cái gì đã xây, ở đâu, có khớp kế hoạch không; lớp tác tử Clara biến kết quả thành báo cáo và cảnh báo. Công ty nói doanh thu ở Mỹ tăng gần 7 lần trong hai năm và giữ toàn bộ khách hàng.",
+      "why_it_matters": "Đúng nhu cầu 'nguồn sự thật chung' giữa chủ đầu tư, nhà thầu và bên cho vay khi nghiệm thu khối lượng; mô hình đo tiến độ bằng ảnh có thể áp dụng nhỏ hơn cho dự án nhà ở Việt Nam.",
+      "tags": [
+        "AI Clearing",
+        "đo tiến độ",
+        "drone",
+        "Series B",
+        "hạ tầng năng lượng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17",
+      "note": "Construction Industry AI (16/12) và thông cáo của FEV (đề ngày 8/12, đăng 15/12) xác nhận vòng 32 triệu USD; Dealroom ghi khách hàng gồm Bechtel, PCL — chưa đối chiếu thêm.",
+      "idea_ids": [
+        "20261217-05-bao-cao-tien-do-xay-nha-bang-anh"
+      ]
+    },
+    {
+      "id": "n-20261217-08-holman-dusty-robotics",
+      "title": "Fleet Manager Holman Invests in Dusty Robotics and Will Help Put Its Layout Robot on More Jobsites",
+      "title_vi": "Holman đầu tư vào Dusty Robotics, đưa robot in định vị mặt bằng ra công trường theo hình thức phí cố định hằng tháng",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "trang tin contech (dẫn thông cáo của công ty)"
+      },
+      "url": "https://www.constructionindustry.ai/funding/holman-invests-dusty-robotics-fieldprinter-fleet-partnership/",
+      "published": "2026-12-16",
+      "time_known": false,
+      "date_basis": "Ngày ghi trên trang: 16/12/2026 (không có giờ); thông cáo của Holman ngày 14/12",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Holman — tập đoàn dịch vụ ô tô và quản lý đội xe — đầu tư (không công bố số tiền) và hợp tác với Dusty Robotics để triển khai, vận hành robot FieldPrinter, loại robot in bố trí mặt bằng từ bản vẽ số lên sàn. Mảng robot của Holman thiết kế, tài trợ và quản lý thiết bị tự động cho khách, thường dưới dạng chi phí vận hành cố định hằng tháng thay vì mua đứt. Hai bên tự nêu FieldPrinter giảm 96% làm lại và in hơn 1.500 feet dài mỗi giờ.",
+      "why_it_matters": "Mô hình 'thuê robot theo tháng, có người quản lý' gỡ rào cản vốn cho nhà thầu nhỏ — ý tưởng có thể thử ở quy mô thiết bị đo/định vị cho đội thợ Việt Nam.",
+      "tags": [
+        "Dusty Robotics",
+        "Holman",
+        "robot định vị",
+        "thuê theo tháng",
+        "physical AI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata trang (chỉ có ngày) của trang",
+      "accessed": "2026-12-17",
+      "note": "Số liệu hiệu quả là của công ty, chưa kiểm chứng độc lập.",
+      "idea_ids": [
+        "20261217-06-do-nghe-theo-thang-cho-doi-tho"
+      ]
+    },
+    {
+      "id": "n-20261217-09-planera-pulse",
+      "title": "Planera Names the Engine Under Its Scheduling AI 'Pulse', and Makes Its Schedule Builder Agent Available to Customers",
+      "title_vi": "Planera đặt tên 'Pulse' cho lớp AI dưới phần mềm lập tiến độ CPM và mở tác tử dựng tiến độ tổng từ dự án cũ",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "trang tin contech (dẫn thông cáo của công ty)"
+      },
+      "url": "https://www.constructionindustry.ai/product/planera-pulse-intelligence-layer-schedule-builder-agent/",
+      "published": "2026-12-15",
+      "time_known": false,
+      "date_basis": "Ngày ghi trên trang: 15/12/2026 (không có giờ)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Planera (San Jose) công bố Pulse — lớp kết hợp các mô hình AI với bộ máy lập tiến độ CPM của hãng — làm nền chung cho trợ lý Manny, các tác tử chuyên biệt và kết nối MCP chỉ-đọc cho Claude và ChatGPT. Tác tử Schedule Builder, dựng tiến độ tổng từ một dự án đã làm, chuyển từ 'sắp có' (3/12) sang 'có sẵn'. Hãng nói mọi giao diện AI giờ chạy trên một bộ máy nên trả lời nhất quán.",
+      "why_it_matters": "Tiến độ CPM là nơi AI dễ sai và gây tranh chấp; kiến trúc 'AI đề xuất, bộ máy CPM tính' là hướng đáng đòi hỏi khi chọn phần mềm tiến độ.",
+      "tags": [
+        "Planera",
+        "tiến độ CPM",
+        "tác tử AI",
+        "MCP",
+        "lập kế hoạch"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata trang (chỉ có ngày) của trang",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": "n-20261217-10-agtonomy-mortenson",
+      "title": "Agtonomy-Mortenson tie-up accelerates AI in construction",
+      "title_vi": "Mortenson đầu tư vào Agtonomy để đưa phần mềm tự hành máy móc từ nông nghiệp sang công trường",
+      "source": {
+        "name": "Sustainable Construction Review",
+        "kind": "báo ngành xây dựng"
+      },
+      "url": "https://sustainableconstructionreview.com/posts/agtonomy-mortenson-tie-up-accelerates-ai-in-construction/",
+      "published": "2026-12-16T03:40:05+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 03:40 UTC ngày 16/12/2026",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Agtonomy, công ty phần mềm tự hành cho máy móc địa hình, nhận khoản đầu tư chiến lược từ tổng thầu Mortenson qua Outline Ventures (công bố 15/12). Nền tảng cho phép một người điều phối lập kế hoạch, giao việc và giám sát từ xa nhiều máy. Bài nhấn mạnh đây chưa phải triển khai thương mại trong xây dựng; bài dẫn ước tính của ABC rằng ngành cần 349.000 lao động mới năm 2026 và 456.000 năm 2027.",
+      "why_it_matters": "Tổng thầu tự đầu tư vào công nghệ để định hình sản phẩm — mô hình mà các tổng thầu lớn Việt Nam có thể cân nhắc thay vì chỉ mua phần mềm.",
+      "tags": [
+        "Agtonomy",
+        "Mortenson",
+        "tự hành",
+        "máy thi công",
+        "thiếu lao động"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": "n-20261217-11-wipfli-job-insights",
+      "title": "Wipfli advances AI innovation for construction with Job Insights Agent for Sage Intacct",
+      "title_vi": "Wipfli ra tác tử AI 'Job Insights' trong Sage Intacct, đối chiếu chi phí–thanh toán dự án với Procore",
+      "source": {
+        "name": "PR Newswire (qua Morningstar)",
+        "kind": "thông cáo báo chí của hãng"
+      },
+      "url": "https://www.morningstar.com/news/pr-newswire/20261215cg20186/wipfli-advances-ai-innovation-for-construction-with-job-insights-agent-for-sage-intacct",
+      "published": "2026-12-15T07:03:00-06:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 07:03 giờ miền Trung Mỹ ngày 15/12/2026",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Hãng tư vấn kế toán Wipfli giới thiệu Job Insights Agent chạy trong Sage Intacct qua Sage Copilot. Theo hãng, tác tử gom dữ liệu tài chính và dự án từ Sage Intacct và Procore (nếu có) để trả lời bằng ngôn ngữ tự nhiên về lãi lỗ từng công trình, chi phí để hoàn thành, thanh toán và giá trị thu được; có thể đối chiếu chi phí và thanh toán giữa hai hệ thống ngay cả khi chúng không tích hợp trực tiếp.",
+      "why_it_matters": "Đối chiếu chi phí–thanh toán giữa phần mềm dự án và kế toán là nỗi đau chung của phòng hợp đồng; đây là thông cáo hãng, cần thử thực tế trước khi tin.",
+      "tags": [
+        "Wipfli",
+        "Sage Intacct",
+        "Procore",
+        "tác tử AI",
+        "kế toán dự án"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": "n-20261217-12-korea-smart-construction-standards",
+      "title": "South Korea Sets First Smart Construction Standards With ±1-Meter Tracking",
+      "title_vi": "Hàn Quốc dự thảo chuẩn thi công thông minh đầu tiên: định vị công nhân sai số ±1 m ở vùng nguy hiểm, CCTV phát hiện bất thường trong 3 giây",
+      "source": {
+        "name": "Financial News (Hàn Quốc)",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://en.fnnews.com/news/202612131131558900",
+      "published": "2026-12-13T15:49:16+09:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 15:49 KST ngày 13/12/2026",
+      "topic": "ai_xd",
+      "region": "KR",
+      "summary_vi": "Bộ Đất đai, Hạ tầng và Giao thông Hàn Quốc ngày 13/12 thông báo trước dự thảo sửa 16 tiêu chuẩn thiết kế chung và quy cách thi công. Quy cách mới về 'quản lý thi công thông minh' yêu cầu quản lý theo mô hình 3D, khảo sát 3D công trình hoàn thành để so với thiết kế. Thiết bị an toàn có ngưỡng số: định vị công nhân sai số ±3 m (±1 m quanh xe nâng người và vùng có nguy cơ bị máy kẹp), CCTV phát hiện bất thường trong 3 giây với tỷ lệ thành công tối thiểu 90%, cảm biến IoT chu kỳ ≤5 giây; thiết bị tự động phải chuyển tay và dừng khẩn cấp được.",
+      "why_it_matters": "Tiêu chuẩn có con số cụ thể giúp chủ đầu tư viết yêu cầu kỹ thuật cho gói giám sát an toàn thông minh — mẫu tham khảo tốt cho hồ sơ mời thầu ở Việt Nam.",
+      "tags": [
+        "Hàn Quốc",
+        "tiêu chuẩn",
+        "thi công thông minh",
+        "an toàn",
+        "định vị công nhân"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17",
+      "note": "Bài báo tóm tắt dự thảo; chưa mở văn bản gốc của bộ. Khác tin 13/12 (MOLIT tuyên bố 2027 là năm đầu AI xây dựng) đã đăng trước.",
+      "idea_ids": [
+        "20261217-05-bao-cao-tien-do-xay-nha-bang-anh",
+        "20261217-07-nhat-ky-cong-truong-bang-giong-noi"
+      ]
+    },
+    {
+      "id": "n-20261217-13-chungbuk-lh-ai-bim",
+      "title": "Chungbuk Development Corp. Moves to Adopt LH's AI BIM Technology",
+      "title_vi": "Công ty Phát triển Chungbuk xin chuyển giao miễn phí công nghệ AI hỗ trợ thiết kế BIM do LH tự phát triển",
+      "source": {
+        "name": "Seoul Economic Daily",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://en.sedaily.com/society/2026/12/15/chungbuk-development-corp-moves-to-adopt-lhs-ai-bim",
+      "published": "2026-12-15T13:45:24+09:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 13:45 KST ngày 15/12/2026",
+      "topic": "ai_xd",
+      "region": "KR",
+      "summary_vi": "Ngày 15/12, Chungbuk Development Corporation cho biết đang xin chuyển giao miễn phí phần mềm hỗ trợ thiết kế BIM dựa trên AI do Tổng công ty Đất đai và Nhà ở Hàn Quốc (LH) tự phát triển cho lĩnh vực phát triển khu đô thị. Phần mềm tự động hóa việc lặp lại của người thiết kế, đặc biệt cho hạ tầng phức tạp như thoát nước mưa và nước thải. Buổi giới thiệu sơ bộ diễn ra ngày 10/12; đơn vị dự định mở rộng sang thẩm tra thiết kế khu công nghiệp, khu nhà ở.",
+      "why_it_matters": "Doanh nghiệp nhà nước tự làm công cụ AI-BIM rồi chuyển giao cho địa phương — cách lan tỏa rẻ mà các tổng công ty/ban QLDA ở Việt Nam có thể học.",
+      "tags": [
+        "LH",
+        "BIM",
+        "AI thiết kế",
+        "Hàn Quốc",
+        "chuyển giao công nghệ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17",
+      "note": "Trang ghi bản dịch bằng AI từ tiếng Hàn. Breaknews (15/12, tiếng Hàn) đưa cùng nội dung — có thể cùng thông cáo nên tính một nguồn gốc."
+    },
+    {
+      "id": "n-20261217-14-seu-zhuxin-architecture-llm",
+      "title": "全国首个建筑学学科大模型“筑芯”发布",
+      "title_vi": "Đại học Đông Nam (Trung Quốc) ra 'Trúc Tâm' (筑芯) — mô hình lớn chuyên ngành kiến trúc, mở cho các trường kiến trúc toàn cầu",
+      "source": {
+        "name": "Tín võng (đăng lại Khoa học Kỹ thuật Nhật báo)",
+        "kind": "báo, đăng lại báo trung ương"
+      },
+      "url": "https://www.qdxin.cn/tech/2026/399487.html",
+      "published": "2026-12-16T09:15:54+08:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 09:15 giờ Bắc Kinh ngày 16/12/2026 (bài gốc 科技日报 ngày 15/12)",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Khoa Kiến trúc Đại học Đông Nam (Nam Kinh) công bố '筑芯', được giới thiệu là mô hình lớn đầu tiên của Trung Quốc chuyên cho ngành kiến trúc, kết hợp đồ thị tri thức và tìm kiếm đa phương thức. Kho dữ liệu gồm 173 môn học, 8TB dữ liệu giảng dạy, 7.000 công trình lịch sử và hơn 1,86 triệu ảnh công trình; ba tác tử đầu tiên phục vụ tri thức môn học, lịch sử kiến trúc và hỗ trợ thiết kế (đọc bản vẽ, nhận diện phác thảo tay).",
+      "why_it_matters": "Mô hình chuyên ngành dựa trên kho dữ liệu riêng là hướng mà các trường/viện thiết kế Việt Nam có thể làm với tiêu chuẩn và hồ sơ của mình.",
+      "tags": [
+        "Trung Quốc",
+        "mô hình chuyên ngành",
+        "kiến trúc",
+        "giáo dục",
+        "BIM"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17",
+      "note": "Tuyên bố 'đầu tiên toàn quốc' là của trường, chưa kiểm chứng."
+    },
+    {
+      "id": "n-20261217-15-hercules-series-a",
+      "title": "Latest Construction Technology Funding Rounds – 14th Dec 2026",
+      "title_vi": "Bản tin gọi vốn contech tuần 14/12: Hercules 41 triệu USD cho AI tự dựng ERP/CRM cho doanh nghiệp xây dựng, sản xuất",
+      "source": {
+        "name": "Bricks & Bytes",
+        "kind": "trang tổng hợp tin contech"
+      },
+      "url": "https://bricks-bytes.com/funding-ma/latest-construction-technology-funding-rounds-14th-dec-2026/",
+      "published": "2026-12-15T06:41:13+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 06:41 UTC ngày 15/12/2026",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Bản tin tuần ghi ba vòng công bố cộng lại 291 triệu USD. Mục đáng chú ý: Hercules gọi 41 triệu USD Series A do General Catalyst dẫn, có Andreessen Horowitz, dùng AI tạo CRM, ERP và hệ thống chuỗi cung ứng theo yêu cầu cho doanh nghiệp sản xuất, xây dựng, logistics; một khách được nói đã dựng ERP trong hai tháng thay vì báo giá tám tháng của agency. Gradon (AI làm việc trong Civil 3D, Revit, ETABS) nhận vốn không công bố số tiền.",
+      "why_it_matters": "Phần mềm nội bộ 'tự dựng bằng AI' có thể thay các gói ERP đắt cho nhà thầu vừa — nhưng cần kiểm soát bảo mật và quyền sở hữu dữ liệu.",
+      "tags": [
+        "Hercules",
+        "ERP",
+        "gọi vốn",
+        "contech",
+        "Gradon"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17",
+      "note": "ZaiNar (190 triệu USD) trong cùng bản tin đã được đăng ngày 14/12 nên không tính là tin mới. Số liệu doanh thu Hercules là lời nhà sáng lập."
+    },
+    {
+      "id": "n-20261217-16-cemex-smart-fleet",
+      "title": "Cemex's 237-Truck Smart Fleet Transforms U.S. Concrete Delivery",
+      "title_vi": "Cemex đưa 237 xe bồn bê tông mới có GPS, camera, telematics vào Texas và Florida",
+      "source": {
+        "name": "Sustainable Construction Review",
+        "kind": "báo ngành xây dựng"
+      },
+      "url": "https://sustainableconstructionreview.com/posts/cemex-s-237-truck-smart-fleet-transforms-u-s-concrete-delivery/",
+      "published": "2026-12-16T03:39:51+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 03:39 UTC ngày 16/12/2026",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Cemex triển khai 237 xe bồn bê tông thương phẩm thế hệ mới tại Houston, San Antonio và Florida, mỗi xe chở khoảng 10 yard khối mỗi chuyến. Xe gắn GPS, camera, telematics và công cụ đội xe kết nối để theo dõi vị trí thời gian thực, tối ưu tuyến và lịch giao; khách theo dõi trạng thái và giờ đến qua ứng dụng Cemex Go.",
+      "why_it_matters": "Minh bạch giờ giao bê tông là điểm nghẽn quen thuộc ở công trường Việt Nam; có thể đưa yêu cầu theo dõi xe/ETA vào hợp đồng cung cấp bê tông tươi.",
+      "tags": [
+        "Cemex",
+        "bê tông tươi",
+        "đội xe",
+        "telematics",
+        "giao hàng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17",
+      "note": "Nội dung chủ yếu theo thông tin của Cemex."
+    },
+    {
+      "id": "n-20261217-17-manhattan-supply-chain-survey",
+      "title": "Manhattan Associates Finds Fragmented Supply Chains Are Quietly Capping What AI Can Deliver",
+      "title_vi": "Khảo sát 1.545 lãnh đạo chuỗi cung ứng: 80% nói mô hình vận hành hiện tại khiến khó phản ứng nhanh khi đứt gãy",
+      "source": {
+        "name": "Business Upturn (đăng thông cáo Business Wire)",
+        "kind": "trang tin, đăng thông cáo"
+      },
+      "url": "https://businessupturn.com/brand-post/manhattan-associates-finds-fragmented-supply-chains-are-quietly-capping-what-ai-can-deliver/",
+      "published": "2026-12-16T09:25:05+00:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 09:25 UTC ngày 16/12/2026",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Manhattan Associates công bố báo cáo do Vanson Bourne khảo sát 1.545 lãnh đạo chuỗi cung ứng ở Bắc Mỹ, Mỹ Latinh, châu Âu, châu Á–Thái Bình Dương. 80% nói mô hình vận hành hiện tại khiến khó phản ứng nhanh với gián đoạn (77% ở nhóm tự động hóa cao nhất); 96% kỳ vọng bị đánh giá theo kết quả kinh doanh nhưng chỉ 41% liên kết rõ được hiệu quả chuỗi cung ứng với kết quả đó; 89% cho rằng không hiện đại hóa khâu thực thi sẽ khó cạnh tranh.",
+      "why_it_matters": "Thông điệp cho đội mua sắm: mua thêm AI không bù được quy trình rời rạc — nên đo được liên kết giữa chỉ số mua hàng và lợi nhuận dự án trước. Đây là khảo sát do hãng bán phần mềm tài trợ.",
+      "tags": [
+        "Manhattan Associates",
+        "khảo sát",
+        "chuỗi cung ứng",
+        "AI",
+        "vận hành"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17",
+      "note": "Cỡ mẫu 1.545; khảo sát do nhà cung cấp phần mềm đặt hàng."
+    },
+    {
+      "id": "n-20261217-18-steel-iron-ore-1612",
+      "title": "Giá kim loại hôm nay 16/12: Vàng phục hồi, bạc và thép đồng loạt giảm",
+      "title_vi": "Giá thép thanh SHFE và quặng sắt DCE cùng giảm ngày 15/12; quặng sắt lập đáy mới khi nhà máy Trung Quốc bảo trì lò cao",
+      "source": {
+        "name": "Tạp chí Thương trường",
+        "kind": "tạp chí kinh tế"
+      },
+      "url": "https://thuongtruong.com.vn/news/gia-kim-loai-hom-nay-1612-vang-phuc-hoi-bac-va-thep-dong-loat-giam-173281.html",
+      "published": "2026-12-16T07:34:18+07:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 07:34 ngày 16/12/2026 (UTC+7)",
+      "topic": "chuoi_cung_ung",
+      "region": "CN",
+      "summary_vi": "Phiên 15/12, thép thanh kỳ hạn tháng 1/2027 trên SHFE giảm 17 NDT (0,56%) còn 3.025 NDT/tấn; quặng sắt cùng kỳ hạn trên DCE giảm 1,72% còn 655,5 NDT/tấn, trên SGX giảm 1,78% còn 85,95 USD/tấn. Bài dẫn Reuters: quặng sắt giảm phiên thứ tư liên tiếp do nhu cầu thép xây dựng yếu và nhà máy Trung Quốc vào đợt bảo trì lò cao; SMM dự báo giá dao động hẹp, nghiêng về giảm. Rio Tinto (14/12) dự kiến tăng sản lượng quặng sắt và đồng năm 2027.",
+      "why_it_matters": "Quặng sắt yếu kéo dài là tín hiệu thuận cho điều khoản điều chỉnh giá thép giảm trong hợp đồng tổng thầu; nên theo dõi giá thép trong nước có đi theo không.",
+      "tags": [
+        "thép",
+        "quặng sắt",
+        "SHFE",
+        "DCE",
+        "giá vật liệu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "bảng giá tổng hợp",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": "n-20261217-19-techcombank-one-nexus",
+      "title": "Techcombank chi 300 tỷ cho công ty AI do Phạm Hy Hiếu làm CEO",
+      "title_vi": "Techcombank duyệt hợp đồng hơn 306 tỷ đồng trong 5 năm với One Nexus để triển khai nền tảng dữ liệu liên kết và AI tác nhân",
+      "source": {
+        "name": "VnExpress",
+        "kind": "báo điện tử"
+      },
+      "url": "https://vnexpress.net/techcombank-chi-300-ty-cho-cong-ty-ai-do-pham-hy-hieu-lam-ceo-5156334.html",
+      "published": "2026-12-15T13:37:27+07:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 13:37 ngày 15/12/2026 (UTC+7)",
+      "topic": "cong_nghe",
+      "region": "VN",
+      "summary_vi": "HĐQT Techcombank ngày 14/12 duyệt hợp đồng với CTCP AI Platform One Nexus triển khai Federated Data Platform và Agentic AI Platform, tổng hơn 306 tỷ đồng chi trong 5 năm: phần mềm hơn 165 tỷ, nền tảng kỹ thuật và vận hành 141,5 tỷ. Đây là giao dịch với người có liên quan của người nội bộ ngân hàng. One Nexus thuộc One Mount (góp 99% vốn), vốn điều lệ 30 tỷ đồng; CEO là TS Phạm Hy Hiếu, đồng thời là Giám đốc Khối Chuyển đổi AI của Techcombank từ tháng 5/2026.",
+      "why_it_matters": "Ngân hàng lớn mua 'AI tác nhân' theo hợp đồng nhiều năm cho thấy ngân sách AI doanh nghiệp ở Việt Nam đã lên mức trăm tỷ; nhà thầu, chủ đầu tư nên chuẩn bị dữ liệu để làm việc với ngân hàng dùng AI thẩm định.",
+      "tags": [
+        "Techcombank",
+        "One Nexus",
+        "AI tác nhân",
+        "ngân hàng",
+        "Việt Nam"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17",
+      "note": "Tuổi Trẻ và VietNamNet (15/12) cùng ghi 306,624 tỷ đồng và cơ cấu 165,12/141,504 tỷ — khớp."
+    },
+    {
+      "id": "n-20261217-20-luat-nha-o-kdbds-dien-dan",
+      "title": "Hoàn thiện thể chế, đưa thị trường bất động sản hướng về nhu cầu thực",
+      "title_vi": "Bộ Xây dựng: Luật Nhà ở, Luật Kinh doanh BĐS sửa đổi hiệu lực 1/7/2027; giá chung cư, nhà riêng lẻ, đất nền một số nơi giảm 5–20% từ đầu năm",
+      "source": {
+        "name": "Thể thao & Văn hóa (TTXVN)",
+        "kind": "báo điện tử"
+      },
+      "url": "https://thethaovanhoa.vn/hoan-thien-the-che-dua-thi-truong-bat-dong-san-huong-ve-nhu-cau-thuc-20261216162038712.htm",
+      "published": "2026-12-16T16:28:00+07:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 16:28 ngày 16/12/2026 (UTC+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Tại diễn đàn VCCI sáng 16/12, Thứ trưởng Bộ Xây dựng Nguyễn Văn Sinh cho biết Luật Nhà ở số 56/2026/QH16 và Luật Kinh doanh BĐS số 48/2026/QH16 có hiệu lực từ 1/7/2027; 20/21 thủ tục nhà ở giao về địa phương, thẩm quyền cho chuyển nhượng dự án chuyển về UBND tỉnh. Số liệu Bộ: 11 tháng có 239 dự án được chấp thuận chủ trương; 3.611/4.963 dự án tồn đọng (72,8%) đã gỡ vướng; giá chung cư thương mại, nhà riêng lẻ, đất nền ở một số địa phương giảm khoảng 5–20%, nhà ở xã hội phổ biến 19–24 triệu đồng/m².",
+      "why_it_matters": "Giá bán giảm và thủ tục về tỉnh có thể làm chủ đầu tư siết chi phí xây dựng mạnh hơn trong 2027 — áp lực lên đơn giá thầu và vật tư.",
+      "tags": [
+        "Luật Nhà ở",
+        "Luật Kinh doanh BĐS",
+        "Bộ Xây dựng",
+        "giá nhà",
+        "nhà ở xã hội"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": "n-20261217-21-sieu-thap-ha-noi",
+      "title": "Làn sóng xây tháp trăm tầng có làm nóng bất động sản Hà Nội?",
+      "title_vi": "Hà Nội có 4 đề xuất siêu tháp trong chưa đầy 5 tháng; chuyên gia nói chỉ nóng cục bộ, chưa đủ tạo chu kỳ tăng giá",
+      "source": {
+        "name": "VnExpress",
+        "kind": "báo điện tử"
+      },
+      "url": "https://vnexpress.net/lan-song-xay-thap-tram-tang-co-lam-nong-bat-dong-san-ha-noi-5155639.html",
+      "published": "2026-12-14T05:00:00+07:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 05:00 ngày 14/12/2026 (UTC+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Từ tháng 8 đến tháng 12, Hà Nội có liên tiếp 4 dự án siêu tháp được đề xuất nghiên cứu đầu tư, trong đó 3 tòa dự kiến cao hơn trăm tầng ở phía Bắc thành phố hai bên sông Hồng. Phó chủ tịch VARS Nguyễn Chí Thanh cho rằng ngắn hạn chủ yếu tạo kỳ vọng ở khu lân cận; đại diện CBRE Hà Nội nói giá căn hộ để ở vẫn phụ thuộc tiện ích, giao thông, trường học, bệnh viện hơn là một tòa tháp gần đó.",
+      "why_it_matters": "Nếu triển khai, các tháp siêu cao sẽ cần bê tông mác rất cao, thép cường độ cao và nhà thầu có năng lực đặc biệt — nhóm vật tư nên theo dõi sớm.",
+      "tags": [
+        "Hà Nội",
+        "siêu tháp",
+        "bất động sản",
+        "CBRE",
+        "VARS"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026 (HTML gốc), đọc toàn văn; ngày đăng lấy từ metadata article:published_time của trang",
+      "accessed": "2026-12-17"
+    },
+    {
+      "id": "n-20261217-22-vat-lieu-tang-quy-4",
+      "title": "Nhà thầu thêm áp lực khi giá vật liệu xây dựng gia tăng",
+      "title_vi": "VnEconomy: giá bê tông, xi măng, cát, đá, cốt thép tiếp tục tăng trong quý 4/2026 theo báo giá của nhà cung cấp",
+      "source": {
+        "name": "VnEconomy",
+        "kind": "tạp chí kinh tế"
+      },
+      "url": "https://vneconomy.vn/nha-thau-them-ap-luc-khi-gia-vat-lieu-xay-dung-gia-tang.htm",
+      "published": "2026-12-15T16:45:52+07:00",
+      "time_known": true,
+      "date_basis": "Metadata bài: 16:45 ngày 15/12/2026 (UTC+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Trang chỉ hiển thị đoạn mở đầu: theo báo giá của một số đơn vị cung cấp vật liệu cho các dự án đang thi công, giá bê tông, xi măng, cát, đá và cốt thép tiếp tục tăng trong quý 4/2026, có xu hướng tăng cao. Toàn văn đăng trên Tạp chí Kinh tế Việt Nam số 50-2026 (phát hành 14/12).",
+      "why_it_matters": "Trái chiều với tin quặng sắt giảm cùng ngày: giá vật liệu tại công trình (gồm cát, đá) vẫn có thể tăng — cần đối chiếu báo giá thực tế trước khi kích hoạt điều chỉnh giá.",
+      "tags": [
+        "giá vật liệu",
+        "bê tông",
+        "cát",
+        "cốt thép",
+        "nhà thầu"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "tin độc lập",
+      "how_read": "curl trang bài ngày 17/12/2026; trang chỉ có đoạn mở đầu (toàn văn ở bản in); ngày đăng lấy từ metadata",
+      "accessed": "2026-12-17",
+      "note": "Không có số liệu cụ thể trong phần đọc được; không suy diễn thêm."
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "Reuters (bài gốc Nvidia ngừng giao chip 15/12; BoJ 15/12)",
+      "status": "curl trả HTTP 401",
+      "impact": "Dùng TechCrunch và Caixin cho tin Nvidia; tin BoJ dùng Nikkei (đoạn mở đầu) và FinChiefs ở phần ý tưởng."
+    },
+    {
+      "source": "Construction Dive (chuyên mục Technology), Supply Chain Dive (chuyên mục Logistics)",
+      "status": "curl trả HTTP 403",
+      "impact": "Không quét được tin mới của hai trang; tin AI xây dựng lấy từ Construction Industry AI, Tech.eu, Sustainable Construction Review và báo Hàn/Trung."
+    },
+    {
+      "source": "The Japan Times (BoJ 11/12), VnExpress chuyên mục Bất động sản",
+      "status": "HTTP 403 / 503",
+      "impact": "Không dùng; đọc bài VnExpress riêng lẻ qua URL bài."
+    },
+    {
+      "source": "Lao Động (không khí lạnh 16/12)",
+      "status": "curl trả trang rỗng",
+      "impact": "Dùng Dân trí cho thông tin rét."
+    },
+    {
+      "source": "Caixin Global (Nvidia 16/12)",
+      "status": "Paywall — chỉ đọc đoạn mở đầu miễn phí",
+      "impact": "Chỉ dùng để đối chiếu tên chip và việc ngừng cung cấp."
+    }
+  ]
+}

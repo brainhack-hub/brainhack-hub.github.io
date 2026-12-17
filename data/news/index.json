@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16",
-  "latest": "2026-12-16",
+  "updated": "2026-12-17",
+  "latest": "2026-12-17",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2026-12-17",
+      "file": "2026-12-17.json",
+      "headline": "Nvidia được cho là ngừng giao chip 'hợp lệ' cho Trung Quốc; Google ra AI giọng nói song công, OpenAI ra Skydive; AI Clearing gọi 32 triệu USD đo tiến độ thật, Hàn Quốc dự thảo chuẩn thi công thông minh; Việt Nam: luật nhà ở mới từ 1/7/2027, giá nhà một số nơi giảm 5–20%",
+      "item_count": 22,
+      "topics": {
+        "ai_xd": 9,
+        "chuoi_cung_ung": 3,
+        "cong_nghe": 1,
+        "ai_toan_cau": 6,
+        "vn": 3
+      }
+    },
     {
       "date": "2026-12-16",
       "file": "2026-12-16.json",

@@ -1,0 +1,2932 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T07:40:00+07:00",
+  "headline": "Rét về ở cả Trung Quốc lẫn miền Bắc: áo len co rút và teen không chịu mặc ấm lên Baidu 热搜; Google ra AI giọng nói song công; AI xây dựng đo 'thực tế đã xây' và robot thuê theo tháng; BoJ dự kiến nâng lãi suất 18/12",
+  "summary": "Ngày 17/12/2026: 6 tín hiệu xu hướng (Trung Quốc là trọng tâm, thêm Mỹ, châu Âu, Hàn, Nhật, Việt Nam) và 8 ý tưởng mới. Bảng từ khóa lấy trực tiếp từ Google Trends (VN, KR, JP, US), Baidu 热搜 và Yahoo! JAPAN lúc ~07:07 (UTC+7). Hầu hết ý tưởng có độ mới thấp vì đã tìm thấy đối thủ ở Việt Nam hoặc quốc tế — ghi rõ trong từng ý tưởng; mọi phần áp dụng cho Việt Nam là giả thuyết.",
+  "trends": [
+    {
+      "id": "20261217-t1-ai-giong-noi-song-cong",
+      "title": "AI giọng nói 'vừa nghe vừa nói': Google ra Gemini Live Duplex 1 và Live 1, OpenAI ra Skydive điều khiển Mac bằng lời — tin lên Baidu 热搜",
+      "summary": "Trong 48 giờ, Google công bố mô hình hội thoại song công Gemini Live Duplex 1 (nghe, nhìn, nói cùng lúc, chủ yếu tiếng Anh) và Gemini Live 1 (hơn 70 ngôn ngữ, hơn 2.000 giọng, đã có trong app Gemini di động); OpenAI ra Skydive cho ChatGPT trên Mac, AI xem màn hình trực tiếp và thao tác theo lời nói. Tin Google ra hai mô hình giọng nói thời gian thực xuất hiện ở hạng 23 Baidu 热搜 sáng 17/12.",
+      "why_it_matters": "Trò chuyện giọng nói gần như tự nhiên làm rẻ các dịch vụ 'luyện nói/được hỏi vặn' và ghi chép rảnh tay. Giá API theo phút giúp người làm nhỏ ở Việt Nam ước chi phí thử nghiệm; tiếng Việt của Duplex 1 chưa được nêu, phải tự thử.",
+      "tags": [
+        "AI giọng nói",
+        "song công",
+        "Gemini Live",
+        "Skydive",
+        "tác tử máy tính"
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "key_facts": [
+        {
+          "text": "Google (16/12): Gemini Live Duplex 1 là mô hình song công đầu tiên của hãng — nghe, xem camera/màn hình và nói cùng lúc; Gemini Live 1 hỗ trợ hơn 70 ngôn ngữ, hơn 2.000 giọng, có trong Gemini Live trên app di động; theo hãng, Duplex 1 hạng 1 và Live 1 hạng 3 trên chỉ số Speech-to-Speech của Artificial Analysis.",
+          "source_ids": [
+            "gl-blog",
+            "gl-9to5"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "9to5Google đưa cùng thông tin và nói Live 1 ra đời 14 ngày sau mô hình âm thanh trước; xếp hạng do Google tự nêu."
+        },
+        {
+          "text": "MacRumors (15/12): Skydive cho ChatGPT trên Mac nhanh hơn 17 lần (mặc định) đến 26 lần (nhanh nhất) so với chế độ dùng máy tính cũ, dừng hỏi trước khi gửi tin hoặc xóa tệp; chỉ cho Pro ngoài Anh/EEA/Thụy Sĩ và Business Premium.",
+          "source_ids": [
+            "mr-skydive",
+            "m9-skydive"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "9to5Mac xác nhận luồng video màn hình không lưu, không dùng huấn luyện; con số tốc độ do OpenAI nêu."
+        },
+        {
+          "text": "Baidu 热搜 sáng 17/12 (~07:07 UTC+7): mục '谷歌推出两款实时语音模型' (Google ra hai mô hình giọng nói thời gian thực) ở hạng 23, điểm nóng 5.808.799.",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "gl-blog",
+          "name": "Google (The Keyword)",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "gl-9to5",
+          "name": "9to5Google",
+          "title": "Google launches ‘Gemini Live 1’ just 14 days after last audio model",
+          "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "mr-skydive",
+          "name": "MacRumors",
+          "title": "OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT",
+          "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+          "published": "2026-12-15",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "m9-skydive",
+          "name": "9to5Mac",
+          "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+          "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+          "published": "2026-12-14",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 — 实时热点",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Bảng xếp hạng thay đổi liên tục; ảnh chụp lúc ~07:07 ngày 17/12/2026 (UTC+7). Đọc HTML gốc bằng curl ngày 17/12/2026."
+        }
+      ]
+    },
+    {
+      "id": "20261217-t2-ret-ao-len-tre-khong-mac-am",
+      "title": "Rét về: Trung Quốc bàn tán áo len 'giặt một lần thành áo trẻ con' và teen không chịu mặc ấm; miền Bắc Việt Nam sắp đợt rét nhất từ đầu mùa",
+      "summary": "Baidu 热搜 sáng 17/12 có hai chủ đề đời thường về mùa lạnh: áo len vài trăm tệ giặt một lần co thành cỡ trẻ em (hạng 9) và 'đừng thương trẻ bị lạnh, đáng thương là phụ huynh' (hạng 8), cùng Vũ Hán tuyết rơi tiếp (hạng 13). Ở Việt Nam, 'thời tiết' là từ khóa có lượt tìm cao nhất bảng Google Trends sáng 17/12; Dân trí dẫn cơ quan khí tượng: từ đêm 19 đến 22/12 Bắc Bộ có thể rét đậm, rét hại diện rộng.",
+      "why_it_matters": "Hai nỗi đau cụ thể (áo len hỏng vì giặt sai; teen chê đồ lót giữ nhiệt bí, dính mồ hôi) là đề bài sản phẩm/nội dung nhỏ, làm được trước đợt rét cuối tuần ở Hà Nội. Chưa có dữ liệu Việt Nam về mức độ phổ biến của hai nỗi đau này.",
+      "tags": [
+        "mùa lạnh",
+        "áo len",
+        "đồ giữ nhiệt",
+        "phụ huynh",
+        "thời tiết"
+      ],
+      "regions": [
+        "CN",
+        "VN"
+      ],
+      "key_facts": [
+        {
+          "text": "科普中国 (16/12): áo len co rút do vảy sợi len móc vào nhau khi bị khuấy, chà và do liên kết hydro bị phá rồi tái tổ hợp trong nước (nhất là nước nóng); dầu xả chỉ 'cứu tạm', không đưa áo về như cũ; nên giặt khô hoặc giặt nước lạnh, lực nhẹ, phơi phẳng giữ form.",
+          "source_ids": [
+            "kp-wool"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Baidu 热搜 ~07:07 ngày 17/12: '好几百块的羊毛衫 洗一次就成了童装' hạng 9 (điểm 7.138.543); '不要可怜孩子冷 可怜的是家长' hạng 8 (điểm 7.236.916); '武汉暴雪后又有暴雪' hạng 13.",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "都市快报 (16/12): ở Hàng Châu sáng 2–3°C, nhiều học sinh vẫn mặc quần đơn, áo đồng phục mỏng; một phụ huynh kể con chê áo lót lót nỉ và quần đồng phục lót nỉ vì vận động xong 'dính dính khó chịu' nên không mặc.",
+          "source_ids": [
+            "ds-kids"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Dân trí (15/12): từ 16/12 không khí lạnh tăng cường; cơ quan khí tượng nhận định từ đêm 19 đến 22/12 Bắc Bộ có khả năng rét đậm, rét hại diện rộng, có thể là đợt rét nhất từ đầu mùa.",
+          "source_ids": [
+            "dt-cold"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Google Trends VN (RSS, ~07:07 ngày 17/12): 'thời tiết' hạng 6 với hơn 50.000 lượt tìm, cao nhất bảng; tin đi kèm là bản tin VTV về rét đậm, rét hại ở Bắc Bộ.",
+          "source_ids": [
+            "gt-vn"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "kp-wool",
+          "name": "科普中国 (Tencent News)",
+          "title": "好几百块的羊毛衫，洗一次就成了童装！到底还有救吗？",
+          "url": "https://news.qq.com/rain/a/20261216A0DO8600",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Bài của tài khoản chính thức Hiệp hội Khoa học Kỹ thuật Trung Quốc, nguồn Bảo tàng Tự nhiên Thượng Hải; tác giả TS Hóa Thanh Hoa. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 — 实时热点",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Bảng xếp hạng thay đổi liên tục; ảnh chụp lúc ~07:07 ngày 17/12/2026 (UTC+7). Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "ds-kids",
+          "name": "都市快报 (NetEase)",
+          "title": "据说最近全国很多家长的心情是一样的？有妈妈吐槽，不要可怜孩子冷不冷，最可怜的是家长",
+          "url": "https://www.163.com/dy/article/LEA589KI051492LM.html",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "dt-cold",
+          "name": "Dân trí",
+          "title": "Miền Bắc sắp rét nhất từ đầu mùa",
+          "url": "https://dantri.com.vn/thoi-tiet/mien-bac-sap-ret-nhat-tu-dau-mua-20261215214906641.htm",
+          "published": "2026-12-15",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "gt-vn",
+          "name": "Google Trends (RSS, geo=VN)",
+          "title": "Daily Search Trends — Vietnam",
+          "url": "https://trends.google.com/trending/rss?geo=VN",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "RSS 10 mục; pubDate theo giờ Thái Bình Dương (-0800), đã đổi sang UTC+7. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        }
+      ]
+    },
+    {
+      "id": "20261217-t3-cong-vien-bang-tuyet-chu-de",
+      "title": "Harbin khai trương Thế giới Băng tuyết lần thứ 28 với khu chủ đề hoạt hình 2 vạn m², du khách hóa trang công chúa băng đổ về",
+      "summary": "Ngày 16/12, Thế giới Băng tuyết Harbin mở cửa mùa thứ 28 trên diện tích 125 vạn m², dùng 40 vạn m³ băng tuyết, có máng trượt băng mới dài 400 m. Lần đầu có khu chủ đề hợp tác với một hãng hoạt hình Mỹ rộng gần 2 vạn m² với tượng băng nhân vật và cửa hàng pop-up; tin 'Harbin đón hàng loạt công chúa băng' ở hạng 19 Baidu 热搜.",
+      "why_it_matters": "Trải nghiệm 'mùa đông có tuyết' vẫn là thứ người ở xứ nóng thèm; ở Việt Nam đã có quán cà phê tuyết và dịch vụ máy tạo tuyết, nên cơ hội nằm ở dạng nhỏ, tại nhà, không dùng nhân vật có bản quyền.",
+      "tags": [
+        "băng tuyết",
+        "trải nghiệm",
+        "Giáng sinh",
+        "tiệc tại nhà",
+        "du lịch"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "key_facts": [
+        {
+          "text": "中国新闻网 (16/12): Thế giới Băng tuyết Harbin hợp tác với Walt Disney (China) làm khu chủ đề gần 2 vạn m², nhân vật hoạt hình dưới dạng tượng băng, tượng tuyết, có cửa hàng pop-up; mở cửa 16/12.",
+          "source_ids": [
+            "sina-harbin",
+            "hlj-harbin"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Trang chính quyền Hắc Long Giang cùng ngày xác nhận khai trương 16/12, diện tích 125 vạn m², 40 vạn m³ băng tuyết, máng trượt băng 400 m."
+        },
+        {
+          "text": "Baidu 热搜 ~07:07 ngày 17/12: '哈尔滨冰雪奇缘来了海量艾莎公主' hạng 19 (điểm 6.188.284).",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sina-harbin",
+          "name": "中国新闻网 (qua Sina Finance)",
+          "title": "哈尔滨冰雪大世界开园 各国“艾莎公主”打卡“冰雪奇缘”",
+          "url": "https://finance.sina.com.cn/roll/2026-12-16/doc-inkeivwn1253417.shtml",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "hlj-harbin",
+          "name": "Chính quyền tỉnh Hắc Long Giang",
+          "title": "第二十八届哈尔滨冰雪大世界开园迎客",
+          "url": "https://www.hlj.gov.cn/hlj/c111005qsg/202612/c00_32005177.shtml",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Trang không có metadata ngày; ngày suy từ đường dẫn (202612) và nội dung (khai trương 16/12). Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 — 实时热点",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Bảng xếp hạng thay đổi liên tục; ảnh chụp lúc ~07:07 ngày 17/12/2026 (UTC+7). Đọc HTML gốc bằng curl ngày 17/12/2026."
+        }
+      ]
+    },
+    {
+      "id": "20261217-t4-ai-xay-dung-do-thuc-te-thue-robot",
+      "title": "AI xây dựng: đo 'thực tế đã xây' bằng ảnh, robot thuê theo tháng, Hàn Quốc đặt chuẩn số cho giám sát thông minh, Trung Quốc ra mô hình lớn ngành kiến trúc",
+      "summary": "AI Clearing gọi 32 triệu USD cho AI đối chiếu ảnh drone/vệ tinh/LiDAR với bản vẽ và tiến độ; Holman đầu tư vào Dusty Robotics để đưa robot in mặt bằng ra công trường theo phí cố định hằng tháng; dự thảo chuẩn của Hàn Quốc yêu cầu quản lý thi công theo mô hình 3D và đặt ngưỡng định vị công nhân, phát hiện bất thường bằng CCTV; Đại học Đông Nam công bố mô hình lớn '筑芯' cho ngành kiến trúc.",
+      "why_it_matters": "Hướng chung: bằng chứng hình ảnh có cấu trúc thay cho báo cáo miệng, và thiết bị theo thuê bao thay vì mua đứt — hai mô hình có thể thu nhỏ cho chủ nhà tự xây và đội thợ ở Việt Nam.",
+      "tags": [
+        "AI xây dựng",
+        "đo tiến độ",
+        "robot",
+        "tiêu chuẩn",
+        "thuê theo tháng"
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "KR",
+        "CN"
+      ],
+      "key_facts": [
+        {
+          "text": "Tech.eu (16/12): AI Clearing gọi 32 triệu USD Series B do Future Energy Ventures dẫn; mô hình Theo-3 phân tích drone, vệ tinh, LiDAR, ảnh hiện trường cùng bản vẽ và tiến độ để xác định đã xây gì, ở đâu, có khớp kế hoạch không; công ty nói doanh thu ở Mỹ tăng gần 7 lần trong hai năm.",
+          "source_ids": [
+            "te-aic",
+            "cia-aic"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Construction Industry AI (16/12) xác nhận vòng gọi vốn; số tăng trưởng doanh thu là của công ty."
+        },
+        {
+          "text": "Construction Industry AI (16/12): Holman đầu tư (không công bố số tiền) vào Dusty Robotics; mảng robot của Holman cung cấp thiết bị tự động thường dưới dạng chi phí vận hành cố định hằng tháng thay vì mua đứt.",
+          "source_ids": [
+            "cia-holman"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Financial News (13/12): dự thảo của Bộ Đất đai Hàn Quốc yêu cầu quản lý thi công theo mô hình 3D, khảo sát 3D công trình hoàn thành; định vị công nhân sai số ±3 m (±1 m ở vùng nguy hiểm), CCTV phát hiện bất thường trong 3 giây, tỷ lệ thành công tối thiểu 90%.",
+          "source_ids": [
+            "fn-kr"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "信网/科技日报 (16/12): Đại học Đông Nam công bố '筑芯', giới thiệu là mô hình lớn đầu tiên của Trung Quốc cho ngành kiến trúc, dữ liệu gồm 173 môn học, 8TB tài liệu giảng dạy, hơn 1,86 triệu ảnh công trình.",
+          "source_ids": [
+            "qd-zhuxin"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "te-aic",
+          "name": "Tech.eu",
+          "title": "AI Clearing lands $32M Series B after near-sevenfold US revenue growth",
+          "url": "https://tech.eu/2026/12/16/ai-clearing-lands-32m-series-b-after-near-sevenfold-us-revenue-growth/",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "cia-aic",
+          "name": "Construction Industry AI",
+          "title": "AI Clearing Raises $32M Series B to Measure What Has Actually Been Built on Solar Farms, Pipelines and Grid Projects",
+          "url": "https://www.constructionindustry.ai/funding/ai-clearing-32m-series-b-future-energy-ventures-infrastructure-progress/",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "cia-holman",
+          "name": "Construction Industry AI",
+          "title": "Fleet Manager Holman Invests in Dusty Robotics and Will Help Put Its Layout Robot on More Jobsites",
+          "url": "https://www.constructionindustry.ai/funding/holman-invests-dusty-robotics-fieldprinter-fleet-partnership/",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "fn-kr",
+          "name": "Financial News (Hàn Quốc)",
+          "title": "South Korea Sets First Smart Construction Standards With ±1-Meter Tracking",
+          "url": "https://en.fnnews.com/news/202612131131558900",
+          "published": "2026-12-13",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "qd-zhuxin",
+          "name": "信网 (đăng lại 科技日报)",
+          "title": "全国首个建筑学学科大模型“筑芯”发布",
+          "url": "https://www.qdxin.cn/tech/2026/399487.html",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        }
+      ]
+    },
+    {
+      "id": "20261217-t5-nvidia-dung-chip-trung-quoc",
+      "title": "Nvidia được cho là ngừng giao các chip AI 'hợp lệ' cho Trung Quốc (L20, RTX Pro 5000, RTX Pro 6000D)",
+      "summary": "TechCrunch (dẫn Reuters, nguồn giấu tên) và Caixin cho biết Nvidia đã dừng cung cấp một số chip vốn được phép bán cho Trung Quốc; các hãng ByteDance, Alibaba, Tencent được nói đã chuẩn bị hơn 35 tỷ USD cho các đơn hàng. Nvidia chưa bình luận.",
+      "why_it_matters": "Nguồn cung GPU cho các đám mây Trung Quốc thu hẹp có thể đẩy nhu cầu chip nội địa và thay đổi giá thuê GPU ở châu Á; với Việt Nam, đây là biến số cho các dự án trung tâm dữ liệu và cho dịch vụ AI giá rẻ từ Trung Quốc.",
+      "tags": [
+        "Nvidia",
+        "chip AI",
+        "Trung Quốc",
+        "xuất khẩu",
+        "hạ tầng AI"
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "key_facts": [
+        {
+          "text": "TechCrunch (15/12, dẫn Reuters): Nvidia tạm ngừng bán bốn mẫu chip cho Trung Quốc, gồm L20, RTX Pro 5000, RTX Pro 6000D, dù luật xuất khẩu hiện hành cho phép; ByteDance, Alibaba, Tencent được nói đã chuẩn bị hơn 35 tỷ USD.",
+          "source_ids": [
+            "tc-nvidia",
+            "cx-nvidia"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Caixin (16/12, phần mở đầu miễn phí) xác nhận ngừng cung cấp L20, RTX PRO 5000, RTX PRO 6000D. Cả hai đều dựa trên nguồn không nêu tên; bài gốc Reuters không mở được (401)."
+        }
+      ],
+      "sources": [
+        {
+          "id": "tc-nvidia",
+          "name": "TechCrunch",
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "published": "2026-12-15",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "cx-nvidia",
+          "name": "Caixin Global",
+          "title": "Nvidia Suspends Supplies of Several AI Chips to China",
+          "url": "https://www.caixinglobal.com/2026-12-16/nvidia-suspends-supplies-of-several-ai-chips-to-china-102516235.html",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Paywall: chỉ đọc phần mở đầu miễn phí. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        }
+      ]
+    },
+    {
+      "id": "20261217-t6-boj-tang-lai-suat-1-5",
+      "title": "Nhật Bản: Ngân hàng Trung ương dự kiến nâng lãi suất từ 1,25% lên 1,5% trong cuộc họp 17–18/12 — từ khóa hạng 5 Google Trends Nhật",
+      "summary": "Nikkei (17/12) viết BoJ được dự báo nâng lãi suất chính sách từ 1,25% lên 1,5% tại cuộc họp 17–18/12, Thống đốc Ueda họp báo chiều 18/12; nếu nâng, đây là lần thứ ba trong năm, nhịp nhanh nhất 37 năm. Trang tổng hợp FinChiefs đếm 29 đơn vị nghiên cứu cùng dự báo nâng 25 điểm cơ bản, USD/JPY quanh 161–162.",
+      "why_it_matters": "Người Việt đang trả học phí, đặt tour hay mua hàng Nhật quan tâm tỷ giá yên; đây là sự kiện có ngày giờ rõ để theo dõi, không phải căn cứ dự đoán tỷ giá.",
+      "tags": [
+        "BoJ",
+        "lãi suất",
+        "yên Nhật",
+        "tỷ giá",
+        "Nhật Bản"
+      ],
+      "regions": [
+        "JP"
+      ],
+      "key_facts": [
+        {
+          "text": "Nikkei (17/12, đoạn mở đầu): BoJ dự kiến nâng lãi suất chính sách từ 1,25% lên 1,5% tại cuộc họp 17–18/12; Thống đốc Ueda họp báo chiều 18/12; ba lần nâng trong một năm sẽ là nhịp nhanh nhất trong 37 năm.",
+          "source_ids": [
+            "nk-boj",
+            "fc-boj"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "FinChiefs (16/12) tổng hợp 29 đơn vị nghiên cứu cùng kỳ vọng nâng 25 điểm cơ bản lên 1,50%; đều là dự báo, chưa phải quyết định."
+        },
+        {
+          "text": "Google Trends JP (RSS, ~07:07 ngày 17/12): '日銀政策決定会合' (cuộc họp chính sách BoJ) hạng 5.",
+          "source_ids": [
+            "gt-jp"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "nk-boj",
+          "name": "日本経済新聞 (Nikkei)",
+          "title": "27年も利上げ継続、いつまで続くか　18日の日銀総裁会見ここに注目",
+          "url": "https://www.nikkei.com/article/DGXZQOUB11CEW0R11C26A2000000/",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Paywall: chỉ đọc đoạn mở đầu. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "fc-boj",
+          "name": "FinChiefs",
+          "title": "Bank of Japan — meeting 18 December 2026 (trang tổng hợp dự báo)",
+          "url": "https://finchiefs.com/central-banks/bank-of-japan/meetings/2026-12-18",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Trang tổng hợp dự báo của bên thứ ba (đếm 29 đơn vị nghiên cứu); không phải nguồn chính thức. Tiêu đề diễn đạt lại. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "gt-jp",
+          "name": "Google Trends (RSS, geo=JP)",
+          "title": "Daily Search Trends — Japan",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "id": "20261217-08-watchlist-yen-truoc-hop-boj",
+      "type": "invest",
+      "category": [
+        "invest"
+      ],
+      "title": "“Sổ theo dõi yên Nhật 18/12” — khung watchlist cho người Việt sắp trả học phí, đặt tour hay mua hàng Nhật: ghi tỷ giá trước–sau họp BoJ, không dự đoán, không khuyến nghị",
+      "pitch": "BoJ được dự báo nâng lãi suất lên 1,5% ngày 18/12. Thay vì đoán tỷ giá, làm một trang sổ theo dõi: ghi tỷ giá yên tại ngân hàng mình dùng trước và sau cuộc họp, các mốc cần xem, kịch bản 'nếu–thì' cho khoản cần trả (học phí, tour), và nhật ký quyết định của chính mình. Có thể chia sẻ mẫu miễn phí để xây cộng đồng.",
+      "tags": [
+        "yên Nhật",
+        "tỷ giá",
+        "BoJ",
+        "du học Nhật",
+        "du lịch"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Nikkei (17/12, đoạn mở đầu) và FinChiefs (16/12, tổng hợp 29 đơn vị) cùng dự báo BoJ nâng từ 1,25% lên 1,5%; từ khóa cuộc họp BoJ hạng 5 Google Trends Nhật. Chưa có: số người Việt cần đổi yên trong tháng này; ảnh hưởng thật tới tỷ giá VND/JPY (không dự đoán). Đây KHÔNG phải khuyến nghị đầu tư hay đổi ngoại tệ.",
+      "confidence": "thấp",
+      "image_alt": "Đồng xu lớn màu cam có hình bông hoa cách điệu, cạnh lịch đánh dấu ngày và biểu đồ đường teal lên xuống trên nền sáng",
+      "regions": [
+        "JP",
+        "VN"
+      ],
+      "signal_text": "Nhật Bản: Nikkei (17/12) — BoJ dự kiến nâng lãi suất từ 1,25% lên 1,5% tại cuộc họp 17–18/12, Thống đốc Ueda họp báo chiều 18/12, ba lần nâng một năm sẽ là nhịp nhanh nhất 37 năm; FinChiefs (16/12) đếm 29 đơn vị nghiên cứu cùng kỳ vọng, USD/JPY quanh 161–162; '日銀政策決定会合' hạng 5 Google Trends JP sáng 17/12. Việt Nam: chưa có tín hiệu riêng.",
+      "vn_youth_fit": "Gen Z Việt đi du lịch nhiều và 55% coi ngân sách là yếu tố quyết định (du-lich, 2+ nguồn) — hợp với công cụ theo dõi chi phí chuyến đi; 49% Gen Z tuân thủ nghiêm hạn mức chi tiêu (ngan-sach, 1 nguồn gốc). Chưa có số liệu riêng về người Việt đi/học ở Nhật trong dữ liệu giới trẻ.",
+      "vn_fit_refs": [
+        "du-lich",
+        "ngan-sach"
+      ],
+      "from_keywords": [
+        "kw-jp-05"
+      ],
+      "key_facts": [
+        {
+          "text": "Nikkei (17/12, đoạn mở đầu): BoJ dự kiến nâng lãi suất chính sách từ 1,25% lên 1,5% tại cuộc họp 17–18/12; Thống đốc Ueda họp báo chiều 18/12; nếu nâng ba lần trong năm sẽ là nhịp nhanh nhất trong 37 năm.",
+          "source_ids": [
+            "nk-boj",
+            "fc-boj"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "FinChiefs tổng hợp 29 đơn vị nghiên cứu cùng kỳ vọng nâng 25 điểm cơ bản lên 1,50%; đây là dự báo, kết quả họp chưa có lúc soạn."
+        },
+        {
+          "text": "FinChiefs (16/12): USD/JPY quanh 161–162; dự báo điểm dừng của chu kỳ từ 1,75% đến 2%.",
+          "source_ids": [
+            "fc-boj"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Trang tổng hợp bên thứ ba, không phải nguồn chính thức."
+        },
+        {
+          "text": "Google Trends JP (RSS, ~07:07 ngày 17/12): '日銀政策決定会合' hạng 5.",
+          "source_ids": [
+            "gt-jp"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "nk-boj",
+          "name": "日本経済新聞 (Nikkei)",
+          "title": "27年も利上げ継続、いつまで続くか　18日の日銀総裁会見ここに注目",
+          "url": "https://www.nikkei.com/article/DGXZQOUB11CEW0R11C26A2000000/",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Paywall: chỉ đọc đoạn mở đầu. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "fc-boj",
+          "name": "FinChiefs",
+          "title": "Bank of Japan — meeting 18 December 2026 (trang tổng hợp dự báo)",
+          "url": "https://finchiefs.com/central-banks/bank-of-japan/meetings/2026-12-18",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Trang tổng hợp dự báo của bên thứ ba (đếm 29 đơn vị nghiên cứu); không phải nguồn chính thức. Tiêu đề diễn đạt lại. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "gt-jp",
+          "name": "Google Trends (RSS, geo=JP)",
+          "title": "Daily Search Trends — Japan",
+          "url": "https://trends.google.com/trending/rss?geo=JP",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người Việt chuẩn bị đóng học phí, đặt tour Nhật dịp Tết hoặc mua hàng Nhật muốn biết nên đổi tiền lúc nào. Không trả lời câu đó — chỉ cung cấp sổ ghi tỷ giá thật của ngân hàng họ dùng, các mốc tin, và kịch bản tự đặt ngưỡng. Ghi rõ 'không phải tư vấn tài chính'; không thu tiền cho lời khuyên đổi ngoại tệ.",
+      "first_steps": [
+        "Ngày 1: dựng bảng ghi tỷ giá mua/bán yên của 2–3 ngân hàng phổ biến, ghi giờ lấy số và đường dẫn.",
+        "Ngày 2: viết khung watchlist: mốc họp 18/12, giờ họp báo, các câu hỏi cần xem (có biểu quyết phản đối không, tín hiệu cho năm 2027).",
+        "Ngày 3: soạn 3 kịch bản 'nếu–thì' mẫu cho người cần trả một khoản yên cố định (không có khuyến nghị mua/bán).",
+        "Ngày 4: ghi tỷ giá sau cuộc họp, viết tóm tắt 5 dòng chỉ nêu điều đã xảy ra.",
+        "Ngày 5: chia sẻ mẫu sổ miễn phí trong 2 nhóm du học/du lịch Nhật, hỏi người đọc thấy hữu ích không.",
+        "Ngày 6: đếm lượt tải, câu hỏi; ghi những câu hỏi đòi 'dự đoán' để biết ranh giới.",
+        "Ngày 7: quyết định duy trì hằng tháng (có thể quanh các kỳ họp), mở rộng sang won/đô, hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0,
+        "vnd_max_m": 0.5,
+        "usd_min": 0,
+        "usd_max": 19,
+        "note": "Ước tính của người soạn: 0–0,5 triệu đồng; chủ yếu là thời gian."
+      },
+      "risks": [
+        "Người đọc có thể hiểu nhầm thành khuyến nghị đổi tiền — phải ghi rõ miễn trừ.",
+        "Tỷ giá ngân hàng thay đổi trong ngày, số ghi có thể lệch.",
+        "BoJ có thể không nâng như dự báo; khung vẫn phải trung lập.",
+        "Khó kiếm tiền trực tiếp mà không trở thành tư vấn tài chính (pháp lý cần xác minh).",
+        "Nguồn Nikkei bị paywall, chỉ đọc được phần mở đầu."
+      ],
+      "scores": {
+        "ease": 8,
+        "demand": 4,
+        "novelty": 4,
+        "lowcap": 10,
+        "signal": 6,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-17",
+        "confidence": "trung bình",
+        "wow": "Một trang ghi tỷ giá yên thật trước–sau họp BoJ cạnh kịch bản 'nếu–thì' của riêng bạn — không đoán, không khuyên.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn khung watchlist, kịch bản 'nếu–thì' trung lập và tóm tắt sau họp",
+            "why": "Giữ giọng trung lập, đánh dấu cần xác minh",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "gemini",
+            "role": "Tóm lược tin tiếng Nhật/Anh về cuộc họp (đối chiếu lại nguồn gốc)",
+            "why": "Đọc đa ngôn ngữ",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm mẫu sổ theo dõi 1 trang để chia sẻ",
+            "why": "Mẫu bảng sẵn",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "github_pages",
+            "role": "Đăng mẫu sổ và nhật ký công khai, không thương mại",
+            "why": "Miễn phí, hợp trang phi thương mại",
+            "alt_ids": [
+              "cloudflare_pages"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "gemini",
+            "canva",
+            "github_pages"
+          ],
+          "monthly_cost_note": "Claude Free $0 + Gemini Free 0đ + Canva Free US$0 (đọc 9/12) + GitHub Pages (không ghi phí, không dùng cho thương mại) ≈ 0đ/tháng.",
+          "tradeoff": "Đủ cho một người ghi chép; giới hạn lượt gói Free."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "gemini",
+            "canva",
+            "cloudflare_pages"
+          ],
+          "monthly_cost_note": "Claude Pro $17/tháng (trả năm) + Google AI Plus 132.000đ/tháng (bản VN) + Canva Pro US$144/năm (≈ US$12/tháng, đọc 9/12) + Cloudflare Pages Free ≈ US$29 + 132.000đ/tháng.",
+          "tradeoff": "Tóm lược nhanh hơn, mẫu đẹp hơn; không cần thiết nếu chỉ dùng cá nhân."
+        }
+      },
+      "date": "2026-12-17",
+      "image": "assets/ideas/20261217-08-watchlist-yen-truoc-hop-boj.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Sổ theo dõi yên Nhật 18/12” — khung watchlist cho người Việt sắp trả học phí, đặt tour hay mua hàng Nhật: ghi tỷ giá trước–sau họp BoJ, không dự đoán, không khuyến nghị\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Sổ theo dõi yên Nhật 18/12” — khung watchlist cho người Việt sắp trả học phí, đặt tour hay mua hàng Nhật: ghi tỷ giá trước–sau họp BoJ, không dự đoán, không khuyến nghị\nMô tả: BoJ được dự báo nâng lãi suất lên 1,5% ngày 18/12. Thay vì đoán tỷ giá, làm một trang sổ theo dõi: ghi tỷ giá yên tại ngân hàng mình dùng trước và sau cuộc họp, các mốc cần xem, kịch bản 'nếu–thì' cho khoản cần trả (học phí, tour), và nhật ký quyết định của chính mình. Có thể chia sẻ mẫu miễn phí để xây cộng đồng.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tự thu thập (không dựa vào cảm giác).\n\n## 2. Tín hiệu đã có nguồn\nNhật Bản: Nikkei (17/12) — BoJ dự kiến nâng lãi suất từ 1,25% lên 1,5% tại cuộc họp 17–18/12, Thống đốc Ueda họp báo chiều 18/12, ba lần nâng một năm sẽ là nhịp nhanh nhất 37 năm; FinChiefs (16/12) đếm 29 đơn vị nghiên cứu cùng kỳ vọng, USD/JPY quanh 161–162; '日銀政策決定会合' hạng 5 Google Trends JP sáng 17/12. Việt Nam: chưa có tín hiệu riêng.\n\nCác dữ kiện đã ghi nguồn:\n- Nikkei (17/12, đoạn mở đầu): BoJ dự kiến nâng lãi suất chính sách từ 1,25% lên 1,5% tại cuộc họp 17–18/12; Thống đốc Ueda họp báo chiều 18/12; nếu nâng ba lần trong năm sẽ là nhịp nhanh nhất trong 37 năm. [2+ nguồn độc lập]\n- FinChiefs (16/12): USD/JPY quanh 161–162; dự báo điểm dừng của chu kỳ từ 1,75% đến 2%. [1 nguồn gốc]\n- Google Trends JP (RSS, ~07:07 ngày 17/12): '日銀政策決定会合' hạng 5. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Nikkei (17/12, đoạn mở đầu) và FinChiefs (16/12, tổng hợp 29 đơn vị) cùng dự báo BoJ nâng từ 1,25% lên 1,5%; từ khóa cuộc họp BoJ hạng 5 Google Trends Nhật. Chưa có: số người Việt cần đổi yên trong tháng này; ảnh hưởng thật tới tỷ giá VND/JPY (không dự đoán). Đây KHÔNG phải khuyến nghị đầu tư hay đổi ngoại tệ.\n\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần một con số chưa có ở trên, ghi ‘[cần xác minh]’ và nói tôi cách tự kiểm tra.\n\n## 3. Khách hàng mục tiêu\nGen Z Việt đi du lịch nhiều và 55% coi ngân sách là yếu tố quyết định (du-lich, 2+ nguồn) — hợp với công cụ theo dõi chi phí chuyến đi; 49% Gen Z tuân thủ nghiêm hạn mức chi tiêu (ngan-sach, 1 nguồn gốc). Chưa có số liệu riêng về người Việt đi/học ở Nhật trong dữ liệu giới trẻ.\n\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người Việt chuẩn bị đóng học phí, đặt tour Nhật dịp Tết hoặc mua hàng Nhật muốn biết nên đổi tiền lúc nào. Không trả lời câu đó — chỉ cung cấp sổ ghi tỷ giá thật của ngân hàng họ dùng, các mốc tin, và kịch bản tự đặt ngưỡng. Ghi rõ 'không phải tư vấn tài chính'; không thu tiền cho lời khuyên đổi ngoại tệ.\n\n## 4. Ràng buộc\n- Vốn: 0–0,5 triệu đồng (khoảng 0–19 USD). Ước tính của người soạn: 0–0,5 triệu đồng; chủ yếu là thời gian.\n- Thị trường Việt Nam; thanh toán kiểu Việt (chuyển khoản QR, ví điện tử); mọi vấn đề pháp lý, thuế, giấy phép ghi ‘cần xác minh’ thay vì khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n- Claude (Anthropic): Soạn khung watchlist, kịch bản 'nếu–thì' trung lập và tóm tắt sau họp\n- Gemini (Google): Tóm lược tin tiếng Nhật/Anh về cuộc họp (đối chiếu lại nguồn gốc)\n- Canva: Làm mẫu sổ theo dõi 1 trang để chia sẻ\n- GitHub Pages: Đăng mẫu sổ và nhật ký công khai, không thương mại\n- Rủi ro đã biết:\n  - Người đọc có thể hiểu nhầm thành khuyến nghị đổi tiền — phải ghi rõ miễn trừ.\n  - Tỷ giá ngân hàng thay đổi trong ngày, số ghi có thể lệch.\n  - BoJ có thể không nâng như dự báo; khung vẫn phải trung lập.\n  - Khó kiếm tiền trực tiếp mà không trở thành tư vấn tài chính (pháp lý cần xác minh).\n  - Nguồn Nikkei bị paywall, chỉ đọc được phần mở đầu.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: dựng bảng ghi tỷ giá mua/bán yên của 2–3 ngân hàng phổ biến, ghi giờ lấy số và đường dẫn.\n- Ngày 2: viết khung watchlist: mốc họp 18/12, giờ họp báo, các câu hỏi cần xem (có biểu quyết phản đối không, tín hiệu cho năm 2027).\n- Ngày 3: soạn 3 kịch bản 'nếu–thì' mẫu cho người cần trả một khoản yên cố định (không có khuyến nghị mua/bán).\n- Ngày 4: ghi tỷ giá sau cuộc họp, viết tóm tắt 5 dòng chỉ nêu điều đã xảy ra.\n- Ngày 5: chia sẻ mẫu sổ miễn phí trong 2 nhóm du học/du lịch Nhật, hỏi người đọc thấy hữu ích không.\n- Ngày 6: đếm lượt tải, câu hỏi; ghi những câu hỏi đòi 'dự đoán' để biết ranh giới.\n- Ngày 7: quyết định duy trì hằng tháng (có thể quanh các kỳ họp), mở rộng sang won/đô, hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Khung watchlist 1 trang cho cuộc họp BoJ 18/12 (mốc thời gian, câu hỏi cần xem); (b) bảng ghi tỷ giá yên của ngân hàng tôi dùng trước–sau họp; (c) 3 kịch bản 'nếu–thì' trung lập cho người cần trả một khoản yên cố định — KHÔNG khuyến nghị mua/bán/đổi; (d) mẫu tóm tắt 5 dòng sau họp chỉ nêu điều đã xảy ra; (e) câu miễn trừ trách nhiệm; (f) bài chia sẻ mẫu sổ trong nhóm du học/du lịch.\nMỗi sản phẩm phải dùng được ngay (chép ra là dùng), viết bằng tiếng Việt, ghi rõ chỗ nào là giả định.\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu nếu thật sự cần để làm đúng; nếu không, cứ làm với giả định ghi rõ.\n- Không bịa số liệu, tên đối thủ, giá hay điều luật; chỗ chưa chắc ghi ‘[cần xác minh]’.\n- Luôn phân biệt 3 loại: dữ kiện có nguồn (ở mục 2) / giả định của bạn / việc tôi cần tự kiểm tra ngoài thực tế.\n\n## 8. Định dạng đầu ra\n(1) Tóm tắt ý tưởng và các giả định chính; (2) bảng kế hoạch 7 ngày (ngày, việc, đầu ra, chỉ số cần ghi); (3) từng sản phẩm ở mục 6, đầy đủ; (4) chỉ số và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, gọn, dùng tiêu đề và gạch đầu dòng.\n",
+      "total_score": 6.14,
+      "rank": 1
+    },
+    {
+      "id": "20261217-05-bao-cao-tien-do-xay-nha-bang-anh",
+      "type": "startup",
+      "category": [
+        "service",
+        "ai"
+      ],
+      "title": "“Nhà mình xây tới đâu rồi?” — báo cáo tiến độ hằng tuần bằng ảnh có đối chiếu bản vẽ cho chủ nhà phố ở xa công trình, gửi qua Zalo",
+      "pitch": "Nhiều gia đình xây nhà phố trước Tết nhưng không có thời gian ra công trình. Mỗi tuần một người chụp ảnh theo checklist cố định (cùng vị trí, cùng góc), AI giúp so với tuần trước và bản vẽ, xuất báo cáo 1 trang: đã làm gì, khác bản vẽ chỗ nào, việc tuần tới, câu hỏi cần hỏi nhà thầu. Thu phí theo tháng.",
+      "tags": [
+        "xây nhà",
+        "giám sát",
+        "báo cáo ảnh",
+        "chủ nhà",
+        "Zalo"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: AI Clearing gọi 32 triệu USD cho AI đối chiếu ảnh hiện trường với bản vẽ/tiến độ (Tech.eu, Construction Industry AI 16/12); dự thảo Hàn Quốc yêu cầu khảo sát 3D để so với thiết kế (Financial News 13/12); Dân trí (10/12) — chi phí xây nhà phố TP.HCM 2026 tăng 7–10%, nhiều nhà phát sinh. Chưa có: nhu cầu trả tiền cho báo cáo ảnh ở Việt Nam; AI đọc ảnh có đủ chính xác không. Tìm nhanh 17/12 thấy một số công ty thiết kế–thi công Việt Nam quảng cáo 'giám sát từ xa' (kết quả tìm kiếm, chưa mở trang) — độ mới thấp; khác biệt là bên thứ ba độc lập, báo cáo chuẩn hóa.",
+      "confidence": "thấp",
+      "image_alt": "Khung nhà phố đang xây màu teal với giàn giáo, bên cạnh là điện thoại hiển thị ô ảnh và dấu tích màu cam",
+      "regions": [
+        "US",
+        "EU",
+        "KR",
+        "VN"
+      ],
+      "signal_text": "Mỹ/EU: AI Clearing (Tech.eu, Construction Industry AI, 16/12) gọi 32 triệu USD cho AI xác định 'đã xây gì, ở đâu, có khớp kế hoạch không' từ drone, vệ tinh, LiDAR, ảnh hiện trường. Hàn Quốc: dự thảo chuẩn thi công thông minh yêu cầu khảo sát 3D công trình hoàn thành để so với thiết kế (Financial News 13/12). Việt Nam: Dân trí (10/12) — chi phí xây nhà phố TP.HCM 2026 tăng 7–10%, căn 2–3 tầng dự toán 1,5–2 tỷ đồng dễ phát sinh thêm.",
+      "vn_youth_fit": "Zalo nằm trong top 3 nền tảng phổ biến nhất (mxh-top, 2+ nguồn) nên gửi báo cáo qua Zalo là kênh quen; 99,7 triệu 'danh tính' mạng xã hội và 138 triệu kết nối di động (ket-noi, 1 nguồn gốc). Khách chính là chủ nhà 30–45 tuổi hơn là Gen Z — độ hợp giới trẻ chỉ trung bình.",
+      "vn_fit_refs": [
+        "mxh-top",
+        "ket-noi"
+      ],
+      "key_facts": [
+        {
+          "text": "Tech.eu (16/12): AI Clearing gọi 32 triệu USD Series B; mô hình Theo-3 phân tích drone, vệ tinh, LiDAR và ảnh hiện trường cùng bản vẽ, tiến độ để xác định đã xây gì, ở đâu và có khớp kế hoạch không.",
+          "source_ids": [
+            "te-aic",
+            "cia-aic"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Financial News (13/12): dự thảo của Bộ Đất đai Hàn Quốc yêu cầu quản lý thi công theo mô hình 3D và khảo sát 3D công trình hoàn thành để so với thiết kế.",
+          "source_ids": [
+            "fn-kr"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Dân trí (10/12): chi phí xây nhà phố ở TP.HCM năm 2026 tăng 7–10% so với 2025; công trình 1,5 tỷ đồng nay khoảng 1,6–1,65 tỷ; căn 2–3 tầng dự toán 1,5–2 tỷ dễ phát sinh từ vài chục đến hàng trăm triệu đồng.",
+          "source_ids": [
+            "dt-build"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "te-aic",
+          "name": "Tech.eu",
+          "title": "AI Clearing lands $32M Series B after near-sevenfold US revenue growth",
+          "url": "https://tech.eu/2026/12/16/ai-clearing-lands-32m-series-b-after-near-sevenfold-us-revenue-growth/",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "cia-aic",
+          "name": "Construction Industry AI",
+          "title": "AI Clearing Raises $32M Series B to Measure What Has Actually Been Built on Solar Farms, Pipelines and Grid Projects",
+          "url": "https://www.constructionindustry.ai/funding/ai-clearing-32m-series-b-future-energy-ventures-infrastructure-progress/",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "fn-kr",
+          "name": "Financial News (Hàn Quốc)",
+          "title": "South Korea Sets First Smart Construction Standards With ±1-Meter Tracking",
+          "url": "https://en.fnnews.com/news/202612131131558900",
+          "published": "2026-12-13",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "dt-build",
+          "name": "Dân trí",
+          "title": "Thợ chính 700.000 đồng/ngày vẫn khó thuê, nhiều người dân vỡ kế hoạch xây nhà đón Tết",
+          "url": "https://dantri.com.vn/bat-dong-san/tho-chinh-700000-dongngay-van-kho-thue-nhieu-nguoi-dan-vo-ke-hoach-xay-nha-don-tet-20261209193014738.htm",
+          "published": "2026-12-10",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Hơn 7 ngày nhưng vẫn là bối cảnh trực tiếp cho xây nhà trước Tết. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        }
+      ],
+      "localize_vn": "Giả thuyết: chủ nhà đi làm, ở xa công trình (hoặc ở nước ngoài) muốn biết tiến độ thật mà không phải tin lời nhà thầu. Bản đầu: 1 người chụp theo checklist 20 điểm, AI tóm tắt, người làm dịch vụ đọc lại trước khi gửi. Không đưa ra kết luận kỹ thuật/kết cấu — chỉ ghi nhận hình ảnh và câu hỏi cần hỏi nhà thầu; vai trò giám sát có chứng chỉ là việc khác (cần xác minh quy định).",
+      "first_steps": [
+        "Ngày 1: viết checklist chụp ảnh 20 điểm cố định cho nhà phố đang xây thô (vị trí, góc, thước đo trong khung).",
+        "Ngày 2: xin phép 1 công trình người quen, chụp vòng 1, thử cho AI mô tả và so với bản vẽ mặt bằng.",
+        "Ngày 3: thiết kế mẫu báo cáo 1 trang: đã làm, khác bản vẽ, việc tuần tới, câu hỏi cho nhà thầu.",
+        "Ngày 4: chụp vòng 2 (hoặc dùng ảnh cũ của tuần trước), làm báo cáo so sánh, gửi chủ nhà qua Zalo.",
+        "Ngày 5: hỏi chủ nhà: báo cáo có giúp gì, sẵn sàng trả bao nhiêu mỗi tháng.",
+        "Ngày 6: đăng bài giới thiệu ở 3 nhóm xây nhà, mở đăng ký thử miễn phí 1 tuần.",
+        "Ngày 7: đếm số đăng ký, quyết định đi tiếp, thu hẹp hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0.5,
+        "vnd_max_m": 2,
+        "usd_min": 19,
+        "usd_max": 77,
+        "note": "Ước tính của người soạn: 0,5–2 triệu đồng cho đi lại và thuê bao AI tháng đầu; không tính công."
+      },
+      "risks": [
+        "AI có thể mô tả sai ảnh công trình — luôn cần người đọc lại.",
+        "Nhà thầu có thể không hợp tác hoặc phản đối việc chụp ảnh.",
+        "Ranh giới với dịch vụ giám sát thi công có chứng chỉ (pháp lý cần xác minh).",
+        "Chủ nhà có thể không trả tiền khi nhà thầu đã gửi ảnh miễn phí.",
+        "Đi lại nhiều công trình tốn thời gian, khó mở rộng."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 6,
+        "novelty": 4,
+        "lowcap": 8,
+        "signal": 6,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-17",
+        "confidence": "trung bình",
+        "wow": "Mỗi thứ Hai, chủ nhà nhận một trang: ảnh tuần này cạnh tuần trước, chỗ khác bản vẽ được khoanh, ba câu cần hỏi nhà thầu.",
+        "tools": [
+          {
+            "tool_id": "gemini",
+            "role": "Đọc ảnh công trình, mô tả thay đổi so với tuần trước và bản vẽ",
+            "why": "Đọc ảnh tốt, có app di động",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "claude",
+            "role": "Soạn checklist chụp, mẫu báo cáo và câu hỏi cho nhà thầu",
+            "why": "Văn bản rõ, trung lập",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Dàn trang báo cáo 1 trang dạng PDF",
+            "why": "Mẫu sẵn",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Gửi báo cáo và nhận phản hồi của chủ nhà",
+            "why": "Kênh quen của người Việt",
+            "alt_ids": [
+              "zalo_zns"
+            ]
+          },
+          {
+            "tool_id": "payos",
+            "role": "Thu phí tháng qua link/QR",
+            "why": "Miễn phí theo trang chủ",
+            "alt_ids": [
+              "vietqr"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "gemini",
+            "claude",
+            "canva",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Gemini Free 0đ + Claude Free $0 + Canva Free US$0 (đọc 9/12) + VietQR qua URL ≈ 0đ/tháng; gửi qua Zalo cá nhân.",
+          "tradeoff": "Giới hạn lượt của gói miễn phí; làm thủ công nhiều."
+        },
+        "premium": {
+          "tool_ids": [
+            "gemini",
+            "claude",
+            "canva",
+            "zalo_oa",
+            "payos"
+          ],
+          "monthly_cost_note": "Google AI Pro 489.000đ/tháng (bản VN) + Claude Pro $17/tháng (trả năm) + Canva Pro US$144/năm (≈ US$12/tháng, đọc 9/12) ≈ 489.000đ + US$29/tháng; payOS ghi miễn phí; giá gói Zalo OA chưa xác minh.",
+          "tradeoff": "Xử lý nhiều công trình hơn, trông chuyên nghiệp; chi phí cố định cao khi chưa có khách."
+        }
+      },
+      "date": "2026-12-17",
+      "image": "assets/ideas/20261217-05-bao-cao-tien-do-xay-nha-bang-anh.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Nhà mình xây tới đâu rồi?” — báo cáo tiến độ hằng tuần bằng ảnh có đối chiếu bản vẽ cho chủ nhà phố ở xa công trình, gửi qua Zalo\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Nhà mình xây tới đâu rồi?” — báo cáo tiến độ hằng tuần bằng ảnh có đối chiếu bản vẽ cho chủ nhà phố ở xa công trình, gửi qua Zalo\nMô tả: Nhiều gia đình xây nhà phố trước Tết nhưng không có thời gian ra công trình. Mỗi tuần một người chụp ảnh theo checklist cố định (cùng vị trí, cùng góc), AI giúp so với tuần trước và bản vẽ, xuất báo cáo 1 trang: đã làm gì, khác bản vẽ chỗ nào, việc tuần tới, câu hỏi cần hỏi nhà thầu. Thu phí theo tháng.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tự thu thập (không dựa vào cảm giác).\n\n## 2. Tín hiệu đã có nguồn\nMỹ/EU: AI Clearing (Tech.eu, Construction Industry AI, 16/12) gọi 32 triệu USD cho AI xác định 'đã xây gì, ở đâu, có khớp kế hoạch không' từ drone, vệ tinh, LiDAR, ảnh hiện trường. Hàn Quốc: dự thảo chuẩn thi công thông minh yêu cầu khảo sát 3D công trình hoàn thành để so với thiết kế (Financial News 13/12). Việt Nam: Dân trí (10/12) — chi phí xây nhà phố TP.HCM 2026 tăng 7–10%, căn 2–3 tầng dự toán 1,5–2 tỷ đồng dễ phát sinh thêm.\n\nCác dữ kiện đã ghi nguồn:\n- Tech.eu (16/12): AI Clearing gọi 32 triệu USD Series B; mô hình Theo-3 phân tích drone, vệ tinh, LiDAR và ảnh hiện trường cùng bản vẽ, tiến độ để xác định đã xây gì, ở đâu và có khớp kế hoạch không. [2+ nguồn độc lập]\n- Financial News (13/12): dự thảo của Bộ Đất đai Hàn Quốc yêu cầu quản lý thi công theo mô hình 3D và khảo sát 3D công trình hoàn thành để so với thiết kế. [1 nguồn gốc]\n- Dân trí (10/12): chi phí xây nhà phố ở TP.HCM năm 2026 tăng 7–10% so với 2025; công trình 1,5 tỷ đồng nay khoảng 1,6–1,65 tỷ; căn 2–3 tầng dự toán 1,5–2 tỷ dễ phát sinh từ vài chục đến hàng trăm triệu đồng. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: AI Clearing gọi 32 triệu USD cho AI đối chiếu ảnh hiện trường với bản vẽ/tiến độ (Tech.eu, Construction Industry AI 16/12); dự thảo Hàn Quốc yêu cầu khảo sát 3D để so với thiết kế (Financial News 13/12); Dân trí (10/12) — chi phí xây nhà phố TP.HCM 2026 tăng 7–10%, nhiều nhà phát sinh. Chưa có: nhu cầu trả tiền cho báo cáo ảnh ở Việt Nam; AI đọc ảnh có đủ chính xác không. Tìm nhanh 17/12 thấy một số công ty thiết kế–thi công Việt Nam quảng cáo 'giám sát từ xa' (kết quả tìm kiếm, chưa mở trang) — độ mới thấp; khác biệt là bên thứ ba độc lập, báo cáo chuẩn hóa.\n\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần một con số chưa có ở trên, ghi ‘[cần xác minh]’ và nói tôi cách tự kiểm tra.\n\n## 3. Khách hàng mục tiêu\nZalo nằm trong top 3 nền tảng phổ biến nhất (mxh-top, 2+ nguồn) nên gửi báo cáo qua Zalo là kênh quen; 99,7 triệu 'danh tính' mạng xã hội và 138 triệu kết nối di động (ket-noi, 1 nguồn gốc). Khách chính là chủ nhà 30–45 tuổi hơn là Gen Z — độ hợp giới trẻ chỉ trung bình.\n\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: chủ nhà đi làm, ở xa công trình (hoặc ở nước ngoài) muốn biết tiến độ thật mà không phải tin lời nhà thầu. Bản đầu: 1 người chụp theo checklist 20 điểm, AI tóm tắt, người làm dịch vụ đọc lại trước khi gửi. Không đưa ra kết luận kỹ thuật/kết cấu — chỉ ghi nhận hình ảnh và câu hỏi cần hỏi nhà thầu; vai trò giám sát có chứng chỉ là việc khác (cần xác minh quy định).\n\n## 4. Ràng buộc\n- Vốn: 0,5–2 triệu đồng (khoảng 19–77 USD). Ước tính của người soạn: 0,5–2 triệu đồng cho đi lại và thuê bao AI tháng đầu; không tính công.\n- Thị trường Việt Nam; thanh toán kiểu Việt (chuyển khoản QR, ví điện tử); mọi vấn đề pháp lý, thuế, giấy phép ghi ‘cần xác minh’ thay vì khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n- Gemini (Google): Đọc ảnh công trình, mô tả thay đổi so với tuần trước và bản vẽ\n- Claude (Anthropic): Soạn checklist chụp, mẫu báo cáo và câu hỏi cho nhà thầu\n- Canva: Dàn trang báo cáo 1 trang dạng PDF\n- Zalo Official Account (OA): Gửi báo cáo và nhận phản hồi của chủ nhà\n- payOS (Casso): Thu phí tháng qua link/QR\n- Rủi ro đã biết:\n  - AI có thể mô tả sai ảnh công trình — luôn cần người đọc lại.\n  - Nhà thầu có thể không hợp tác hoặc phản đối việc chụp ảnh.\n  - Ranh giới với dịch vụ giám sát thi công có chứng chỉ (pháp lý cần xác minh).\n  - Chủ nhà có thể không trả tiền khi nhà thầu đã gửi ảnh miễn phí.\n  - Đi lại nhiều công trình tốn thời gian, khó mở rộng.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: viết checklist chụp ảnh 20 điểm cố định cho nhà phố đang xây thô (vị trí, góc, thước đo trong khung).\n- Ngày 2: xin phép 1 công trình người quen, chụp vòng 1, thử cho AI mô tả và so với bản vẽ mặt bằng.\n- Ngày 3: thiết kế mẫu báo cáo 1 trang: đã làm, khác bản vẽ, việc tuần tới, câu hỏi cho nhà thầu.\n- Ngày 4: chụp vòng 2 (hoặc dùng ảnh cũ của tuần trước), làm báo cáo so sánh, gửi chủ nhà qua Zalo.\n- Ngày 5: hỏi chủ nhà: báo cáo có giúp gì, sẵn sàng trả bao nhiêu mỗi tháng.\n- Ngày 6: đăng bài giới thiệu ở 3 nhóm xây nhà, mở đăng ký thử miễn phí 1 tuần.\n- Ngày 7: đếm số đăng ký, quyết định đi tiếp, thu hẹp hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Checklist chụp ảnh 20 điểm cho nhà phố đang xây thô; (b) mẫu báo cáo tuần 1 trang; (c) prompt cho AI đọc ảnh tuần này–tuần trước và chỉ mô tả điều nhìn thấy (không kết luận kết cấu); (d) tin nhắn xin phép nhà thầu và chủ nhà; (e) bài giới thiệu dịch vụ cho nhóm xây nhà; (f) câu hỏi phỏng vấn mức sẵn sàng trả tiền.\nMỗi sản phẩm phải dùng được ngay (chép ra là dùng), viết bằng tiếng Việt, ghi rõ chỗ nào là giả định.\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu nếu thật sự cần để làm đúng; nếu không, cứ làm với giả định ghi rõ.\n- Không bịa số liệu, tên đối thủ, giá hay điều luật; chỗ chưa chắc ghi ‘[cần xác minh]’.\n- Luôn phân biệt 3 loại: dữ kiện có nguồn (ở mục 2) / giả định của bạn / việc tôi cần tự kiểm tra ngoài thực tế.\n\n## 8. Định dạng đầu ra\n(1) Tóm tắt ý tưởng và các giả định chính; (2) bảng kế hoạch 7 ngày (ngày, việc, đầu ra, chỉ số cần ghi); (3) từng sản phẩm ở mục 6, đầy đủ; (4) chỉ số và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, gọn, dùng tiêu đề và gạch đầu dòng.\n",
+      "total_score": 6.08,
+      "rank": 2
+    },
+    {
+      "id": "20261217-04-doi-thu-tranh-bien-ai",
+      "type": "startup",
+      "category": [
+        "ai",
+        "service"
+      ],
+      "title": "“Đối thủ tranh biện 5 phút” — web luyện phản biện tiếng Anh bằng giọng nói với AI biết ngắt lời, chấm theo rubric, cho học sinh thi IELTS/câu lạc bộ debate",
+      "pitch": "Mô hình giọng nói mới của Google có thể vừa nghe vừa nói, chen ngang như người thật. Làm trang web nhỏ: chọn đề, AI đóng vai đối thủ phản bác trong 5 phút, sau đó chấm lập luận theo rubric và gửi bảng điểm. Thu phí theo gói lượt cho học sinh luyện nói.",
+      "tags": [
+        "AI giọng nói",
+        "tiếng Anh",
+        "tranh biện",
+        "giáo dục",
+        "IELTS"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Google công bố Gemini Live Duplex 1 và Live 1 (blog 16/12, 9to5Google), giá API theo phút đọc 17/12; tin lên Baidu 热搜 hạng 23. Chưa có: dữ liệu nhu cầu luyện tranh biện bằng AI ở Việt Nam; Duplex 1 tối ưu chủ yếu cho tiếng Anh và đang ở bản v1beta. Tìm nhanh 17/12 thấy đã có 'phòng tranh luận tiếng Anh cùng AI' của một trung tâm Việt Nam và nhiều app debate AI quốc tế (kết quả tìm kiếm, chưa mở trang) — độ mới thấp–trung bình; khác biệt là AI ngắt lời thời gian thực.",
+      "confidence": "thấp",
+      "image_alt": "Hai bong bóng thoại màu teal và cam đối diện nhau, giữa là sóng âm và đồng hồ cát nhỏ trên nền sáng",
+      "regions": [
+        "US",
+        "CN",
+        "VN"
+      ],
+      "signal_text": "Mỹ: Google (16/12) ra Gemini Live Duplex 1 — song công, nghe/nhìn/nói cùng lúc — và Gemini Live 1 (hơn 70 ngôn ngữ, hơn 2.000 giọng); 9to5Google xác nhận; trang giá API (17/12) ghi Live 1 tính theo phút âm thanh, Duplex 1 $0.09/phút. OpenAI ra Skydive (MacRumors, 9to5Mac). Trung Quốc: '谷歌推出两款实时语音模型' hạng 23 Baidu 热搜 sáng 17/12. Việt Nam: chưa có tín hiệu riêng.",
+      "vn_youth_fit": "81% người dùng Việt tương tác với công cụ AI hằng ngày và 83% tham gia học/nâng kỹ năng AI (ai, e-Conomy SEA 2025, 1 nguồn gốc) — hợp sản phẩm học có AI. Thất nghiệp thanh niên thành thị 12,49% quý III/2026 (viec-lam-tre, 1 nguồn gốc) cho thấy áp lực kỹ năng; liên hệ với nhu cầu tiếng Anh là giả thuyết.",
+      "vn_fit_refs": [
+        "ai",
+        "viec-lam-tre"
+      ],
+      "from_keywords": [
+        "kw-cn-23"
+      ],
+      "key_facts": [
+        {
+          "text": "Google (16/12): Gemini Live Duplex 1 nghe, xem và nói cùng lúc, không chờ lượt, chủ yếu tối ưu cho tiếng Anh; Live 1 hỗ trợ hơn 70 ngôn ngữ; cả hai thử được trong Google AI Studio qua Live Interactions API.",
+          "source_ids": [
+            "gl-blog",
+            "gl-9to5"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Trang giá Gemini API (đọc 17/12, ghi trong data/tools.json): Live Duplex 1 $0.09/phút âm thanh; Live 1 Paid đầu vào $0.005/phút, đầu ra $0.018/phút.",
+          "source_ids": [
+            "gem-pricing"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Baidu 热搜 ~07:07 ngày 17/12: '谷歌推出两款实时语音模型' hạng 23.",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "gl-blog",
+          "name": "Google (The Keyword)",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "gl-9to5",
+          "name": "9to5Google",
+          "title": "Google launches ‘Gemini Live 1’ just 14 days after last audio model",
+          "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "gem-pricing",
+          "name": "Google AI for Developers",
+          "title": "Gemini Developer API pricing",
+          "url": "https://ai.google.dev/gemini-api/docs/pricing",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Trang giá (không có ngày đăng); đọc 17/12/2026 khi kiểm lại registry công cụ. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "mr-skydive",
+          "name": "MacRumors",
+          "title": "OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT",
+          "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+          "published": "2026-12-15",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 — 实时热点",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Bảng xếp hạng thay đổi liên tục; ảnh chụp lúc ~07:07 ngày 17/12/2026 (UTC+7). Đọc HTML gốc bằng curl ngày 17/12/2026."
+        }
+      ],
+      "localize_vn": "Giả thuyết: học sinh luyện IELTS Speaking và thành viên câu lạc bộ debate ở Hà Nội/TP.HCM thiếu người luyện phản biện. Bản đầu chỉ tiếng Anh (vì Duplex 1 tối ưu tiếng Anh), 10 đề mẫu, phiên 5 phút. Thu tiền theo gói lượt qua QR; nói rõ AI có thể sai, không thay giáo viên; lưu ghi âm chỉ khi người học đồng ý.",
+      "first_steps": [
+        "Ngày 1: thử Gemini Live Duplex 1 và Live 1 trong AI Studio với 3 đề debate, ghi độ trễ, lỗi nghe, có ngắt lời tự nhiên không.",
+        "Ngày 2: viết rubric chấm 4 tiêu chí và 10 đề mẫu; nhờ 1 giáo viên tiếng Anh duyệt.",
+        "Ngày 3: dựng trang web 1 nút 'bắt đầu tranh biện' gọi Live API, hiện bảng điểm cuối phiên.",
+        "Ngày 4: cho 5 học sinh thử, ghi thời gian dùng và cảm nhận theo thang 1–5.",
+        "Ngày 5: tính chi phí API thực tế mỗi phiên từ hóa đơn thử, đặt giá gói lượt.",
+        "Ngày 6: đăng video demo, mở đặt gói qua QR, đếm số người đăng ký.",
+        "Ngày 7: quyết định đi tiếp (thêm đề, thêm tiếng Việt nếu Live 1 đủ tốt), đổi hướng, hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0.5,
+        "vnd_max_m": 2,
+        "usd_min": 19,
+        "usd_max": 77,
+        "note": "Ước tính của người soạn: 0,5–2 triệu đồng cho phí API thử nghiệm và tên miền; không tính công lập trình."
+      },
+      "risks": [
+        "Duplex 1 đang ở bản v1beta, có thể đổi giá/hành vi.",
+        "Chi phí theo phút có thể vượt giá bán nếu người học dùng lâu.",
+        "AI chấm sai làm mất uy tín — cần rubric và nhắc rõ giới hạn.",
+        "Ghi âm giọng nói học sinh liên quan dữ liệu cá nhân, cần sự đồng ý (pháp lý cần xác minh).",
+        "Đối thủ trung tâm tiếng Anh đã có sản phẩm tương tự."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 5,
+        "novelty": 4,
+        "lowcap": 8,
+        "signal": 7,
+        "vnfit": 6
+      },
+      "toolstack": {
+        "checked": "2026-12-17",
+        "confidence": "trung bình",
+        "wow": "AI ngắt lời bạn giữa câu như đối thủ thật, rồi trả bảng điểm lập luận sau 5 phút.",
+        "tools": [
+          {
+            "tool_id": "gemini",
+            "role": "Gemini Live Duplex 1/Live 1 làm đối thủ tranh biện bằng giọng nói qua Live API",
+            "why": "Song công, tính theo phút; Duplex cần API key trả phí",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "claude",
+            "role": "Viết rubric, đề mẫu, phần chấm điểm từ bản ghi và mã nguồn web",
+            "why": "Mạnh về viết và lập trình",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "vercel",
+            "role": "Triển khai web Next.js gọi Live API",
+            "why": "Gói Hobby miễn phí để thử",
+            "alt_ids": [
+              "cloudflare_pages"
+            ]
+          },
+          {
+            "tool_id": "supabase",
+            "role": "Lưu tài khoản, số lượt còn lại và bảng điểm",
+            "why": "Gói Free đủ thử nghiệm",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "payos",
+            "role": "Thu tiền gói lượt qua QR",
+            "why": "Miễn phí theo trang chủ",
+            "alt_ids": [
+              "vietqr"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "gemini",
+            "claude",
+            "cloudflare_pages",
+            "supabase",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Gemini Live 1 Paid ≈ $0.023/phút (vào $0.005 + ra $0.018, đọc 17/12) × số phút thật; Claude Free $0; Cloudflare Pages Free $0; Supabase Free $0; VietQR qua URL ≈ chỉ phí theo phút dùng.",
+          "tradeoff": "Dùng Live 1 (rẻ hơn) thay Duplex 1, chuyển khoản thủ công; trải nghiệm ngắt lời kém tự nhiên hơn."
+        },
+        "premium": {
+          "tool_ids": [
+            "gemini",
+            "claude",
+            "vercel",
+            "supabase",
+            "payos"
+          ],
+          "monthly_cost_note": "Gemini Live Duplex 1 $0.09/phút âm thanh (đọc 17/12) + Claude Pro $17/tháng (trả năm) + Vercel Pro $20/tháng + Supabase Pro $25/tháng ≈ US$62/tháng + phí theo phút; payOS ghi miễn phí.",
+          "tradeoff": "Trải nghiệm song công tốt nhất, nhưng phí theo phút cao gấp vài lần."
+        }
+      },
+      "date": "2026-12-17",
+      "image": "assets/ideas/20261217-04-doi-thu-tranh-bien-ai.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Đối thủ tranh biện 5 phút” — web luyện phản biện tiếng Anh bằng giọng nói với AI biết ngắt lời, chấm theo rubric, cho học sinh thi IELTS/câu lạc bộ debate\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Đối thủ tranh biện 5 phút” — web luyện phản biện tiếng Anh bằng giọng nói với AI biết ngắt lời, chấm theo rubric, cho học sinh thi IELTS/câu lạc bộ debate\nMô tả: Mô hình giọng nói mới của Google có thể vừa nghe vừa nói, chen ngang như người thật. Làm trang web nhỏ: chọn đề, AI đóng vai đối thủ phản bác trong 5 phút, sau đó chấm lập luận theo rubric và gửi bảng điểm. Thu phí theo gói lượt cho học sinh luyện nói.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tự thu thập (không dựa vào cảm giác).\n\n## 2. Tín hiệu đã có nguồn\nMỹ: Google (16/12) ra Gemini Live Duplex 1 — song công, nghe/nhìn/nói cùng lúc — và Gemini Live 1 (hơn 70 ngôn ngữ, hơn 2.000 giọng); 9to5Google xác nhận; trang giá API (17/12) ghi Live 1 tính theo phút âm thanh, Duplex 1 $0.09/phút. OpenAI ra Skydive (MacRumors, 9to5Mac). Trung Quốc: '谷歌推出两款实时语音模型' hạng 23 Baidu 热搜 sáng 17/12. Việt Nam: chưa có tín hiệu riêng.\n\nCác dữ kiện đã ghi nguồn:\n- Google (16/12): Gemini Live Duplex 1 nghe, xem và nói cùng lúc, không chờ lượt, chủ yếu tối ưu cho tiếng Anh; Live 1 hỗ trợ hơn 70 ngôn ngữ; cả hai thử được trong Google AI Studio qua Live Interactions API. [2+ nguồn độc lập]\n- Trang giá Gemini API (đọc 17/12, ghi trong data/tools.json): Live Duplex 1 $0.09/phút âm thanh; Live 1 Paid đầu vào $0.005/phút, đầu ra $0.018/phút. [1 nguồn gốc]\n- Baidu 热搜 ~07:07 ngày 17/12: '谷歌推出两款实时语音模型' hạng 23. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Google công bố Gemini Live Duplex 1 và Live 1 (blog 16/12, 9to5Google), giá API theo phút đọc 17/12; tin lên Baidu 热搜 hạng 23. Chưa có: dữ liệu nhu cầu luyện tranh biện bằng AI ở Việt Nam; Duplex 1 tối ưu chủ yếu cho tiếng Anh và đang ở bản v1beta. Tìm nhanh 17/12 thấy đã có 'phòng tranh luận tiếng Anh cùng AI' của một trung tâm Việt Nam và nhiều app debate AI quốc tế (kết quả tìm kiếm, chưa mở trang) — độ mới thấp–trung bình; khác biệt là AI ngắt lời thời gian thực.\n\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần một con số chưa có ở trên, ghi ‘[cần xác minh]’ và nói tôi cách tự kiểm tra.\n\n## 3. Khách hàng mục tiêu\n81% người dùng Việt tương tác với công cụ AI hằng ngày và 83% tham gia học/nâng kỹ năng AI (ai, e-Conomy SEA 2025, 1 nguồn gốc) — hợp sản phẩm học có AI. Thất nghiệp thanh niên thành thị 12,49% quý III/2026 (viec-lam-tre, 1 nguồn gốc) cho thấy áp lực kỹ năng; liên hệ với nhu cầu tiếng Anh là giả thuyết.\n\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: học sinh luyện IELTS Speaking và thành viên câu lạc bộ debate ở Hà Nội/TP.HCM thiếu người luyện phản biện. Bản đầu chỉ tiếng Anh (vì Duplex 1 tối ưu tiếng Anh), 10 đề mẫu, phiên 5 phút. Thu tiền theo gói lượt qua QR; nói rõ AI có thể sai, không thay giáo viên; lưu ghi âm chỉ khi người học đồng ý.\n\n## 4. Ràng buộc\n- Vốn: 0,5–2 triệu đồng (khoảng 19–77 USD). Ước tính của người soạn: 0,5–2 triệu đồng cho phí API thử nghiệm và tên miền; không tính công lập trình.\n- Thị trường Việt Nam; thanh toán kiểu Việt (chuyển khoản QR, ví điện tử); mọi vấn đề pháp lý, thuế, giấy phép ghi ‘cần xác minh’ thay vì khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n- Gemini (Google): Gemini Live Duplex 1/Live 1 làm đối thủ tranh biện bằng giọng nói qua Live API\n- Claude (Anthropic): Viết rubric, đề mẫu, phần chấm điểm từ bản ghi và mã nguồn web\n- Vercel: Triển khai web Next.js gọi Live API\n- Supabase: Lưu tài khoản, số lượt còn lại và bảng điểm\n- payOS (Casso): Thu tiền gói lượt qua QR\n- Rủi ro đã biết:\n  - Duplex 1 đang ở bản v1beta, có thể đổi giá/hành vi.\n  - Chi phí theo phút có thể vượt giá bán nếu người học dùng lâu.\n  - AI chấm sai làm mất uy tín — cần rubric và nhắc rõ giới hạn.\n  - Ghi âm giọng nói học sinh liên quan dữ liệu cá nhân, cần sự đồng ý (pháp lý cần xác minh).\n  - Đối thủ trung tâm tiếng Anh đã có sản phẩm tương tự.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: thử Gemini Live Duplex 1 và Live 1 trong AI Studio với 3 đề debate, ghi độ trễ, lỗi nghe, có ngắt lời tự nhiên không.\n- Ngày 2: viết rubric chấm 4 tiêu chí và 10 đề mẫu; nhờ 1 giáo viên tiếng Anh duyệt.\n- Ngày 3: dựng trang web 1 nút 'bắt đầu tranh biện' gọi Live API, hiện bảng điểm cuối phiên.\n- Ngày 4: cho 5 học sinh thử, ghi thời gian dùng và cảm nhận theo thang 1–5.\n- Ngày 5: tính chi phí API thực tế mỗi phiên từ hóa đơn thử, đặt giá gói lượt.\n- Ngày 6: đăng video demo, mở đặt gói qua QR, đếm số người đăng ký.\n- Ngày 7: quyết định đi tiếp (thêm đề, thêm tiếng Việt nếu Live 1 đủ tốt), đổi hướng, hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Đặc tả sản phẩm 1 trang (luồng người dùng, phiên 5 phút); (b) mã nguồn web chạy được (Next.js) gọi Gemini Live API, có hướng dẫn cấu hình khóa API và triển khai; (c) prompt hệ thống cho 'đối thủ tranh biện' biết ngắt lời lịch sự; (d) rubric 4 tiêu chí và mẫu bảng điểm; (e) 10 đề tranh biện mẫu; (f) bảng tính chi phí mỗi phiên theo giá theo phút (để trống ô giá cho tôi điền từ trang giá).\nMỗi sản phẩm phải dùng được ngay (chép ra là dùng), viết bằng tiếng Việt, ghi rõ chỗ nào là giả định.\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu nếu thật sự cần để làm đúng; nếu không, cứ làm với giả định ghi rõ.\n- Không bịa số liệu, tên đối thủ, giá hay điều luật; chỗ chưa chắc ghi ‘[cần xác minh]’.\n- Luôn phân biệt 3 loại: dữ kiện có nguồn (ở mục 2) / giả định của bạn / việc tôi cần tự kiểm tra ngoài thực tế.\n\n## 8. Định dạng đầu ra\n(1) Tóm tắt ý tưởng và các giả định chính; (2) bảng kế hoạch 7 ngày (ngày, việc, đầu ra, chỉ số cần ghi); (3) từng sản phẩm ở mục 6, đầy đủ; (4) chỉ số và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, gọn, dùng tiêu đề và gạch đầu dòng.\n",
+      "total_score": 6.0,
+      "rank": 3
+    },
+    {
+      "id": "20261217-01-the-giat-len-va-luoi-phoi-phang",
+      "type": "startup",
+      "category": [
+        "product",
+        "content"
+      ],
+      "title": "“Áo len sống sót qua mùa rét” — bộ lưới phơi phẳng + thẻ giặt len 1 trang + video 60 giây, nói thật là áo đã co thì khó cứu",
+      "pitch": "Bán combo nhỏ cho người Hà Nội vừa lôi áo len ra mặc: lưới phơi phẳng nhiều tầng, túi giặt, thẻ giặt in sẵn (nước lạnh, lực nhẹ, phơi phẳng) và video ngắn giải thích vì sao áo co. Khác biệt là nói thẳng: dầu xả chỉ cứu tạm, không hứa phục hồi — bán sự phòng ngừa trước đợt rét cuối tuần.",
+      "tags": [
+        "áo len",
+        "giặt giũ",
+        "mùa lạnh",
+        "đồ gia dụng",
+        "video ngắn"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: chủ đề áo len co rút lên hạng 9 Baidu 热搜 (17/12) và bài phổ biến khoa học của 科普中国 (16/12) nói dầu xả chỉ cứu tạm; miền Bắc sắp rét đậm 19–22/12 (Dân trí). Chưa có: số liệu Việt Nam về việc người trẻ làm hỏng áo len, sức mua lưới phơi/túi giặt, giá nhập. Tìm nhanh 17/12 thấy ở Việt Nam đã có tiệm giặt hấp/phục hồi áo len và bài hướng dẫn của hãng thời trang (kết quả tìm kiếm, chưa mở trang) — nên độ mới thấp; điểm khác chỉ là gói phòng ngừa + nội dung trung thực.",
+      "confidence": "thấp",
+      "image_alt": "Chiếc áo len màu cam nằm phẳng trên tấm lưới phơi hình tròn, cạnh chậu nước có bông tuyết nhỏ trên nền teal nhạt",
+      "regions": [
+        "CN",
+        "VN"
+      ],
+      "signal_text": "Trung Quốc: '好几百块的羊毛衫 洗一次就成了童装' hạng 9 Baidu 热搜 sáng 17/12 (điểm 7.138.543); 科普中国 (16/12) giải thích cơ chế co rút, nói mẹo dân gian lan truyền nhưng dầu xả chỉ cứu tạm. Việt Nam: 'thời tiết' hơn 50.000 lượt tìm trên Google Trends VN sáng 17/12; Dân trí (15/12) dự báo rét đậm, rét hại diện rộng ở Bắc Bộ từ đêm 19 đến 22/12. Tín hiệu Trung Quốc chỉ từ một bảng xếp hạng và một bài.",
+      "vn_youth_fit": "Facebook, Zalo, YouTube phủ rộng nhất (mxh-top, 2+ nguồn) nên video 60 giây có kênh phân phối; Shopee cho mua có chủ đích và TikTok Shop cho mua kết hợp giải trí (san-tmdt, 2+ nguồn) — hợp bán combo rẻ qua video. Chưa có dữ kiện người trẻ Việt mặc len nhiều đến đâu; nhu cầu có lẽ tập trung ở miền Bắc.",
+      "vn_fit_refs": [
+        "mxh-top",
+        "san-tmdt"
+      ],
+      "from_keywords": [
+        "kw-cn-09",
+        "kw-vn-06",
+        "kw-global-01"
+      ],
+      "key_facts": [
+        {
+          "text": "科普中国 (16/12): co rút do vảy sợi len móc vào nhau dưới tác động khuấy, chà và do liên kết hydro bị phá, tái tổ hợp trong nước (nhất là nước nóng); dầu xả chỉ giúp mềm, cứu tạm, không đưa áo về như cũ; khuyên giặt khô hoặc nước lạnh, lực nhẹ, phơi phẳng ở trạng thái giữ form.",
+          "source_ids": [
+            "kp-wool"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Baidu 热搜 ~07:07 ngày 17/12: chủ đề áo len vài trăm tệ giặt một lần thành cỡ trẻ em ở hạng 9.",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Dân trí (15/12): từ đêm 19 đến 22/12 Bắc Bộ có khả năng rét đậm, rét hại diện rộng.",
+          "source_ids": [
+            "dt-cold"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "kp-wool",
+          "name": "科普中国 (Tencent News)",
+          "title": "好几百块的羊毛衫，洗一次就成了童装！到底还有救吗？",
+          "url": "https://news.qq.com/rain/a/20261216A0DO8600",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Bài của tài khoản chính thức Hiệp hội Khoa học Kỹ thuật Trung Quốc, nguồn Bảo tàng Tự nhiên Thượng Hải; tác giả TS Hóa Thanh Hoa. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 — 实时热点",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Bảng xếp hạng thay đổi liên tục; ảnh chụp lúc ~07:07 ngày 17/12/2026 (UTC+7). Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "dt-cold",
+          "name": "Dân trí",
+          "title": "Miền Bắc sắp rét nhất từ đầu mùa",
+          "url": "https://dantri.com.vn/thoi-tiet/mien-bac-sap-ret-nhat-tu-dau-mua-20261215214906641.htm",
+          "published": "2026-12-15",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "gt-vn",
+          "name": "Google Trends (RSS, geo=VN)",
+          "title": "Daily Search Trends — Vietnam",
+          "url": "https://trends.google.com/trending/rss?geo=VN",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "RSS 10 mục; pubDate theo giờ Thái Bình Dương (-0800), đã đổi sang UTC+7. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        }
+      ],
+      "localize_vn": "Giả thuyết: người trẻ ở Hà Nội lôi áo len ra mặc dịp rét cuối tuần và giặt bằng máy như đồ thường. Thử bán combo 3 món dưới giá một ly trà sữa nhiều lần (giá cụ thể cần tự tính sau khi hỏi nhà cung cấp), kèm video nói thật 'áo đã co thì khó cứu, hãy phòng trước'. Không dùng ảnh/clip của người khác; không hứa phục hồi.",
+      "first_steps": [
+        "Ngày 1: đọc lại bài 科普中国, viết thẻ giặt len 1 trang bằng tiếng Việt (5 điều nên/không nên), nhờ một người bán đồ len kiểm lại.",
+        "Ngày 2: hỏi giá 3 nhà cung cấp lưới phơi phẳng và túi giặt (chợ sỉ trong nước và 1688), ghi giá, số lượng tối thiểu, thời gian giao.",
+        "Ngày 3: quay 1 video 60 giây so sánh giặt nóng/giặt lạnh trên mẫu len rẻ, quay thật, không dàn dựng số liệu.",
+        "Ngày 4: dựng trang đặt trước đơn giản và đăng video lên TikTok/Facebook; mở form đặt trước có QR.",
+        "Ngày 5: nhắn 20 người quen ở Hà Nội hỏi họ có áo len từng bị co không, ghi câu trả lời.",
+        "Ngày 6: đếm lượt xem, lượt lưu, số đơn đặt trước; trả lời bình luận hỏi về phục hồi bằng thông tin trung thực.",
+        "Ngày 7: quyết định nhập lô nhỏ, đổi sang chỉ làm nội dung, hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 1,
+        "vnd_max_m": 3,
+        "usd_min": 38,
+        "usd_max": 115,
+        "note": "Ước tính của người soạn: 1–3 triệu đồng cho mẫu thử, in thẻ và một lô nhỏ đặt trước; chưa tính vận chuyển từ Trung Quốc nếu nhập."
+      },
+      "risks": [
+        "Nhu cầu theo mùa, chỉ vài tuần rét ở miền Bắc.",
+        "Lưới phơi, túi giặt là hàng phổ thông, dễ bị cạnh tranh giá.",
+        "Nếu video nói sai về giặt len có thể bị phản bác — cần người am hiểu kiểm lại.",
+        "Nhập từ 1688 cần trung gian, phí và thời gian giao chưa xác minh.",
+        "Khách có thể chỉ xem video miễn phí mà không mua."
+      ],
+      "scores": {
+        "ease": 7,
+        "demand": 5,
+        "novelty": 3,
+        "lowcap": 8,
+        "signal": 6,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-17",
+        "confidence": "trung bình",
+        "wow": "Một video 60 giây 'vì sao áo len co' quay thật, kèm combo phòng ngừa giao trước đợt rét.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Viết thẻ giặt len 1 trang, kịch bản video 60 giây và câu trả lời mẫu cho bình luận",
+            "why": "Viết tiếng Việt gọn; dặn không bịa thông số",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Thiết kế thẻ giặt in khổ nhỏ và ảnh sản phẩm",
+            "why": "Mẫu sẵn, xuất PDF in",
+            "alt_ids": [
+              "capcut"
+            ]
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Dựng video so sánh có phụ đề tự động",
+            "why": "Phụ đề tự động, mẫu dọc",
+            "alt_ids": [
+              "canva"
+            ]
+          },
+          {
+            "tool_id": "tiktok_shop",
+            "role": "Kênh bán combo qua video",
+            "why": "Mua kết hợp giải trí, hợp hàng rẻ",
+            "alt_ids": [
+              "shopee_seller"
+            ]
+          },
+          {
+            "tool_id": "a1688",
+            "role": "Tìm nguồn sỉ lưới phơi phẳng, túi giặt",
+            "why": "Nhiều nhà cung cấp; cần trung gian mua từ VN",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Tạo mã QR nhận tiền đặt trước",
+            "why": "Chỉ cần URL ảnh, không cần lập trình",
+            "alt_ids": [
+              "payos"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "capcut",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude Free $0 + Canva Free US$0 (đọc 9/12) + CapCut Free $0 + VietQR ảnh qua URL (không ghi phí) ≈ 0đ/tháng; phí TikTok Shop tính theo đơn (tỷ lệ theo ngành) nên chưa cộng.",
+          "tradeoff": "Làm thủ công, chỉ nhận đặt trước qua QR; chưa có shop trên sàn."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "capcut",
+            "tiktok_shop",
+            "payos"
+          ],
+          "monthly_cost_note": "Claude Pro $17/tháng (trả năm) + CapCut Pro $19.99/tháng + Canva Pro US$144/năm (≈ US$12/tháng, đọc 9/12) ≈ US$49/tháng; payOS ghi miễn phí; phí hoa hồng TikTok Shop theo đơn, Shopee giá chưa xác minh.",
+          "tradeoff": "Thêm shop trên sàn và cổng thanh toán; tốn phí cố định khi chưa chắc có cầu."
+        }
+      },
+      "date": "2026-12-17",
+      "image": "assets/ideas/20261217-01-the-giat-len-va-luoi-phoi-phang.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Áo len sống sót qua mùa rét” — bộ lưới phơi phẳng + thẻ giặt len 1 trang + video 60 giây, nói thật là áo đã co thì khó cứu\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Áo len sống sót qua mùa rét” — bộ lưới phơi phẳng + thẻ giặt len 1 trang + video 60 giây, nói thật là áo đã co thì khó cứu\nMô tả: Bán combo nhỏ cho người Hà Nội vừa lôi áo len ra mặc: lưới phơi phẳng nhiều tầng, túi giặt, thẻ giặt in sẵn (nước lạnh, lực nhẹ, phơi phẳng) và video ngắn giải thích vì sao áo co. Khác biệt là nói thẳng: dầu xả chỉ cứu tạm, không hứa phục hồi — bán sự phòng ngừa trước đợt rét cuối tuần.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tự thu thập (không dựa vào cảm giác).\n\n## 2. Tín hiệu đã có nguồn\nTrung Quốc: '好几百块的羊毛衫 洗一次就成了童装' hạng 9 Baidu 热搜 sáng 17/12 (điểm 7.138.543); 科普中国 (16/12) giải thích cơ chế co rút, nói mẹo dân gian lan truyền nhưng dầu xả chỉ cứu tạm. Việt Nam: 'thời tiết' hơn 50.000 lượt tìm trên Google Trends VN sáng 17/12; Dân trí (15/12) dự báo rét đậm, rét hại diện rộng ở Bắc Bộ từ đêm 19 đến 22/12. Tín hiệu Trung Quốc chỉ từ một bảng xếp hạng và một bài.\n\nCác dữ kiện đã ghi nguồn:\n- 科普中国 (16/12): co rút do vảy sợi len móc vào nhau dưới tác động khuấy, chà và do liên kết hydro bị phá, tái tổ hợp trong nước (nhất là nước nóng); dầu xả chỉ giúp mềm, cứu tạm, không đưa áo về như cũ; khuyên giặt khô hoặc nước lạnh, lực nhẹ, phơi phẳng ở trạng thái giữ form. [1 nguồn gốc]\n- Baidu 热搜 ~07:07 ngày 17/12: chủ đề áo len vài trăm tệ giặt một lần thành cỡ trẻ em ở hạng 9. [1 nguồn gốc]\n- Dân trí (15/12): từ đêm 19 đến 22/12 Bắc Bộ có khả năng rét đậm, rét hại diện rộng. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: chủ đề áo len co rút lên hạng 9 Baidu 热搜 (17/12) và bài phổ biến khoa học của 科普中国 (16/12) nói dầu xả chỉ cứu tạm; miền Bắc sắp rét đậm 19–22/12 (Dân trí). Chưa có: số liệu Việt Nam về việc người trẻ làm hỏng áo len, sức mua lưới phơi/túi giặt, giá nhập. Tìm nhanh 17/12 thấy ở Việt Nam đã có tiệm giặt hấp/phục hồi áo len và bài hướng dẫn của hãng thời trang (kết quả tìm kiếm, chưa mở trang) — nên độ mới thấp; điểm khác chỉ là gói phòng ngừa + nội dung trung thực.\n\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần một con số chưa có ở trên, ghi ‘[cần xác minh]’ và nói tôi cách tự kiểm tra.\n\n## 3. Khách hàng mục tiêu\nFacebook, Zalo, YouTube phủ rộng nhất (mxh-top, 2+ nguồn) nên video 60 giây có kênh phân phối; Shopee cho mua có chủ đích và TikTok Shop cho mua kết hợp giải trí (san-tmdt, 2+ nguồn) — hợp bán combo rẻ qua video. Chưa có dữ kiện người trẻ Việt mặc len nhiều đến đâu; nhu cầu có lẽ tập trung ở miền Bắc.\n\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: người trẻ ở Hà Nội lôi áo len ra mặc dịp rét cuối tuần và giặt bằng máy như đồ thường. Thử bán combo 3 món dưới giá một ly trà sữa nhiều lần (giá cụ thể cần tự tính sau khi hỏi nhà cung cấp), kèm video nói thật 'áo đã co thì khó cứu, hãy phòng trước'. Không dùng ảnh/clip của người khác; không hứa phục hồi.\n\n## 4. Ràng buộc\n- Vốn: 1–3 triệu đồng (khoảng 38–115 USD). Ước tính của người soạn: 1–3 triệu đồng cho mẫu thử, in thẻ và một lô nhỏ đặt trước; chưa tính vận chuyển từ Trung Quốc nếu nhập.\n- Thị trường Việt Nam; thanh toán kiểu Việt (chuyển khoản QR, ví điện tử); mọi vấn đề pháp lý, thuế, giấy phép ghi ‘cần xác minh’ thay vì khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n- Claude (Anthropic): Viết thẻ giặt len 1 trang, kịch bản video 60 giây và câu trả lời mẫu cho bình luận\n- Canva: Thiết kế thẻ giặt in khổ nhỏ và ảnh sản phẩm\n- CapCut: Dựng video so sánh có phụ đề tự động\n- TikTok Shop Việt Nam (Seller Center): Kênh bán combo qua video\n- 1688.com: Tìm nguồn sỉ lưới phơi phẳng, túi giặt\n- VietQR Kit (Casso): Tạo mã QR nhận tiền đặt trước\n- Rủi ro đã biết:\n  - Nhu cầu theo mùa, chỉ vài tuần rét ở miền Bắc.\n  - Lưới phơi, túi giặt là hàng phổ thông, dễ bị cạnh tranh giá.\n  - Nếu video nói sai về giặt len có thể bị phản bác — cần người am hiểu kiểm lại.\n  - Nhập từ 1688 cần trung gian, phí và thời gian giao chưa xác minh.\n  - Khách có thể chỉ xem video miễn phí mà không mua.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: đọc lại bài 科普中国, viết thẻ giặt len 1 trang bằng tiếng Việt (5 điều nên/không nên), nhờ một người bán đồ len kiểm lại.\n- Ngày 2: hỏi giá 3 nhà cung cấp lưới phơi phẳng và túi giặt (chợ sỉ trong nước và 1688), ghi giá, số lượng tối thiểu, thời gian giao.\n- Ngày 3: quay 1 video 60 giây so sánh giặt nóng/giặt lạnh trên mẫu len rẻ, quay thật, không dàn dựng số liệu.\n- Ngày 4: dựng trang đặt trước đơn giản và đăng video lên TikTok/Facebook; mở form đặt trước có QR.\n- Ngày 5: nhắn 20 người quen ở Hà Nội hỏi họ có áo len từng bị co không, ghi câu trả lời.\n- Ngày 6: đếm lượt xem, lượt lưu, số đơn đặt trước; trả lời bình luận hỏi về phục hồi bằng thông tin trung thực.\n- Ngày 7: quyết định nhập lô nhỏ, đổi sang chỉ làm nội dung, hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Thẻ giặt len 1 trang (5 điều nên/không nên) dựa đúng nội dung bài 科普中国 ở mục 2; (b) kịch bản video 60 giây quay thật, có cảnh so sánh và câu nói rõ 'áo đã co thì khó cứu'; (c) tin nhắn hỏi giá gửi 3 nhà cung cấp lưới phơi/túi giặt (tiếng Việt và tiếng Trung đơn giản); (d) bảng giá vốn–giá bán có ô trống cho giá thật; (e) trang/bài đặt trước ngắn; (f) 10 câu trả lời mẫu cho bình luận hỏi 'phục hồi áo co'.\nMỗi sản phẩm phải dùng được ngay (chép ra là dùng), viết bằng tiếng Việt, ghi rõ chỗ nào là giả định.\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu nếu thật sự cần để làm đúng; nếu không, cứ làm với giả định ghi rõ.\n- Không bịa số liệu, tên đối thủ, giá hay điều luật; chỗ chưa chắc ghi ‘[cần xác minh]’.\n- Luôn phân biệt 3 loại: dữ kiện có nguồn (ở mục 2) / giả định của bạn / việc tôi cần tự kiểm tra ngoài thực tế.\n\n## 8. Định dạng đầu ra\n(1) Tóm tắt ý tưởng và các giả định chính; (2) bảng kế hoạch 7 ngày (ngày, việc, đầu ra, chỉ số cần ghi); (3) từng sản phẩm ở mục 6, đầy đủ; (4) chỉ số và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, gọn, dùng tiêu đề và gạch đầu dòng.\n",
+      "total_score": 5.74,
+      "rank": 4
+    },
+    {
+      "id": "20261217-02-lop-giu-nhiet-mong-cho-teen",
+      "type": "startup",
+      "category": [
+        "ecom",
+        "product"
+      ],
+      "title": "“Lớp ấm tàng hình” — áo giữ nhiệt mỏng thoát ẩm cho học sinh cấp 2–3 chê đồ lót nỉ, bán kèm bảng phối 3 lớp cho phụ huynh",
+      "pitch": "Teen không chịu mặc áo nỉ dày vì 'vận động xong dính dính'. Chọn 1–2 mẫu áo giữ nhiệt mỏng, ôm, thoát ẩm mặc được dưới đồng phục, bán theo combo cho phụ huynh kèm bảng phối 3 lớp theo nhiệt độ (Hà Nội sáng 10–15°C). Bán qua nhóm phụ huynh và video ngắn.",
+      "tags": [
+        "đồ giữ nhiệt",
+        "học sinh",
+        "phụ huynh",
+        "mùa lạnh",
+        "đồng phục"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: bài 都市快报 (16/12) — phụ huynh Hàng Châu kể con chê đồ lót nỉ vì bí sau vận động; chủ đề lên hạng 8 Baidu 热搜 (17/12); miền Bắc sắp rét đậm (Dân trí 15/12). Chưa có: dữ liệu Việt Nam về teen từ chối mặc ấm, chất liệu nào thật sự thoát ẩm tốt (cần thử mẫu), giá nhập. Áo giữ nhiệt là mặt hàng phổ biến trên sàn Việt Nam (nhận định chung, chưa khảo sát), nên điểm mới chỉ nằm ở cách bán 'cho teen chê nỉ' + bảng phối.",
+      "confidence": "thấp",
+      "image_alt": "Áo đồng phục màu teal mở ra để lộ lớp áo mỏng màu cam bên trong, nhiệt kế nhỏ và vài bông tuyết xung quanh",
+      "regions": [
+        "CN",
+        "VN"
+      ],
+      "signal_text": "Trung Quốc: '不要可怜孩子冷 可怜的是家长' hạng 8 Baidu 热搜 sáng 17/12 (điểm 7.236.916); 都市快报 (16/12) — Hàng Châu 2–3°C, học sinh vẫn mặc quần đơn, phụ huynh kể con không mặc áo, quần đồng phục lót nỉ vì vận động xong khó chịu. Việt Nam: Dân trí (15/12) dự báo Bắc Bộ rét đậm, rét hại diện rộng từ đêm 19 đến 22/12; 'thời tiết' hơn 50.000 lượt tìm Google Trends VN sáng 17/12.",
+      "vn_youth_fit": "Khách trả tiền là phụ huynh trẻ, người dùng là teen 13–17 tuổi (8,1% dân số, do-tuoi, 1 nguồn gốc). TikTok Shop chiếm 41,31% GMV năm 2025 và hợp mua sắm qua video (san-tmdt, 2+ nguồn); Việt Nam là thị trường video commerce lớn thứ hai Đông Nam Á (video-commerce, 1 nguồn gốc). Chưa có dữ kiện về hành vi mặc ấm của teen Việt.",
+      "vn_fit_refs": [
+        "san-tmdt",
+        "video-commerce",
+        "do-tuoi"
+      ],
+      "from_keywords": [
+        "kw-cn-08",
+        "kw-vn-06",
+        "kw-global-01"
+      ],
+      "key_facts": [
+        {
+          "text": "都市快报 (16/12): sáng 2–3°C ở Hàng Châu, một học sinh cấp 3 chỉ mặc quần đơn đi xe đạp đến trường; phụ huynh khác kể con chê áo lót nỉ và quần đồng phục lót nỉ vì vận động xong khó chịu nên chỉ mặc áo cộc tay + áo lông vũ mỏng + áo khoác đồng phục.",
+          "source_ids": [
+            "ds-kids"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Baidu 热搜 ~07:07 ngày 17/12: '不要可怜孩子冷 可怜的是家长' hạng 8.",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Dân trí (15/12): từ đêm 19 đến 22/12 Bắc Bộ có khả năng rét đậm, rét hại diện rộng, có thể là đợt rét nhất từ đầu mùa.",
+          "source_ids": [
+            "dt-cold"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ds-kids",
+          "name": "都市快报 (NetEase)",
+          "title": "据说最近全国很多家长的心情是一样的？有妈妈吐槽，不要可怜孩子冷不冷，最可怜的是家长",
+          "url": "https://www.163.com/dy/article/LEA589KI051492LM.html",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 — 实时热点",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Bảng xếp hạng thay đổi liên tục; ảnh chụp lúc ~07:07 ngày 17/12/2026 (UTC+7). Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "dt-cold",
+          "name": "Dân trí",
+          "title": "Miền Bắc sắp rét nhất từ đầu mùa",
+          "url": "https://dantri.com.vn/thoi-tiet/mien-bac-sap-ret-nhat-tu-dau-mua-20261215214906641.htm",
+          "published": "2026-12-15",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "gt-vn",
+          "name": "Google Trends (RSS, geo=VN)",
+          "title": "Daily Search Trends — Vietnam",
+          "url": "https://trends.google.com/trending/rss?geo=VN",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "RSS 10 mục; pubDate theo giờ Thái Bình Dương (-0800), đã đổi sang UTC+7. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        }
+      ],
+      "localize_vn": "Giả thuyết: phụ huynh ở Hà Nội cũng 'cãi nhau' với con về áo ấm buổi sáng. Thử 1–2 mẫu áo mỏng thoát ẩm, mặc thử trong buổi thể dục, chụp ảnh không lộ mặt trẻ. Bảng phối 3 lớp theo nhiệt độ là nội dung miễn phí kéo khách; không nói quá về khả năng giữ nhiệt khi chưa đo.",
+      "first_steps": [
+        "Ngày 1: phỏng vấn 10 phụ huynh có con cấp 2–3 ở Hà Nội: con mặc gì buổi sáng, chê gì, sẵn sàng trả bao nhiêu.",
+        "Ngày 2: hỏi giá 3 nhà cung cấp áo giữ nhiệt mỏng (trong nước và 1688), xin mẫu, ghi chất liệu theo nhãn.",
+        "Ngày 3: cho 3 học sinh mặc thử một buổi có thể dục, ghi cảm nhận bí/khô theo thang 1–5.",
+        "Ngày 4: làm bảng phối 3 lớp theo nhiệt độ và ảnh minh họa không có mặt trẻ em.",
+        "Ngày 5: đăng bảng phối và video ngắn lên nhóm phụ huynh/Zalo/TikTok, mở đặt trước.",
+        "Ngày 6: đếm số phụ huynh hỏi size, số đơn đặt trước, lý do không mua.",
+        "Ngày 7: quyết định nhập lô nhỏ trước đợt rét, đổi mẫu, hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 2,
+        "vnd_max_m": 5,
+        "usd_min": 77,
+        "usd_max": 192,
+        "note": "Ước tính của người soạn: 2–5 triệu đồng cho mẫu thử nhiều size và một lô nhỏ; chưa tính hàng tồn nếu bán chậm."
+      },
+      "risks": [
+        "Hàng phổ thông, nhiều người bán sẵn trên sàn, cạnh tranh giá mạnh.",
+        "Sai size với trẻ đang lớn gây đổi trả.",
+        "Mùa rét ngắn, dễ tồn kho.",
+        "Chụp ảnh trẻ em cần sự đồng ý của phụ huynh; tốt nhất không lộ mặt.",
+        "Không đo thật mà nói 'giữ nhiệt tốt' có thể bị coi là quảng cáo sai."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 6,
+        "novelty": 3,
+        "lowcap": 6,
+        "signal": 6,
+        "vnfit": 6
+      },
+      "toolstack": {
+        "checked": "2026-12-17",
+        "confidence": "trung bình",
+        "wow": "Bảng phối 3 lớp theo nhiệt độ buổi sáng — phụ huynh lưu lại, teen chịu mặc vì không bí.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn câu hỏi phỏng vấn phụ huynh, bảng phối 3 lớp, mô tả sản phẩm trung thực",
+            "why": "Tiếng Việt tự nhiên; nhắc không phóng đại",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "nano_banana",
+            "role": "Tạo ảnh minh họa các lớp áo không có người thật",
+            "why": "Tạo ảnh nhanh từ mô tả; tránh dùng ảnh trẻ em",
+            "alt_ids": [
+              "canva"
+            ]
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Dựng video ngắn 'mặc gì sáng 12°C'",
+            "why": "Mẫu dọc, phụ đề tự động",
+            "alt_ids": [
+              "canva"
+            ]
+          },
+          {
+            "tool_id": "tiktok_shop",
+            "role": "Bán combo qua video và livestream ngắn",
+            "why": "Hợp mua kết hợp giải trí",
+            "alt_ids": [
+              "shopee_seller"
+            ]
+          },
+          {
+            "tool_id": "a1688",
+            "role": "So giá sỉ áo giữ nhiệt mỏng",
+            "why": "Nguồn sỉ lớn; cần trung gian",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Chăm sóc nhóm phụ huynh, nhận hỏi size",
+            "why": "Phụ huynh dùng Zalo nhiều",
+            "alt_ids": []
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "capcut",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude Free $0 + Canva Free US$0 (đọc 9/12) + CapCut Free $0 ≈ 0đ/tháng; Zalo OA có 4 gói nhưng giá gói chưa xác minh (OA đã xác thực chưa mua gói được quyền lợi gói Cơ bản).",
+          "tradeoff": "Không tạo ảnh AI, dùng mẫu Canva; bán qua Zalo, chưa lên sàn."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "nano_banana",
+            "capcut",
+            "tiktok_shop",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Claude Pro $17/tháng (trả năm) + Google AI Plus 132.000đ/tháng (bản VN, có thêm Nano Banana) + CapCut Pro $19.99/tháng ≈ US$37 + 132.000đ/tháng; phí TikTok Shop theo đơn; giá gói Zalo OA chưa xác minh.",
+          "tradeoff": "Ảnh và video đẹp hơn, có shop trên sàn; tốn phí cố định khi đơn còn ít."
+        }
+      },
+      "date": "2026-12-17",
+      "image": "assets/ideas/20261217-02-lop-giu-nhiet-mong-cho-teen.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Lớp ấm tàng hình” — áo giữ nhiệt mỏng thoát ẩm cho học sinh cấp 2–3 chê đồ lót nỉ, bán kèm bảng phối 3 lớp cho phụ huynh\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Lớp ấm tàng hình” — áo giữ nhiệt mỏng thoát ẩm cho học sinh cấp 2–3 chê đồ lót nỉ, bán kèm bảng phối 3 lớp cho phụ huynh\nMô tả: Teen không chịu mặc áo nỉ dày vì 'vận động xong dính dính'. Chọn 1–2 mẫu áo giữ nhiệt mỏng, ôm, thoát ẩm mặc được dưới đồng phục, bán theo combo cho phụ huynh kèm bảng phối 3 lớp theo nhiệt độ (Hà Nội sáng 10–15°C). Bán qua nhóm phụ huynh và video ngắn.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tự thu thập (không dựa vào cảm giác).\n\n## 2. Tín hiệu đã có nguồn\nTrung Quốc: '不要可怜孩子冷 可怜的是家长' hạng 8 Baidu 热搜 sáng 17/12 (điểm 7.236.916); 都市快报 (16/12) — Hàng Châu 2–3°C, học sinh vẫn mặc quần đơn, phụ huynh kể con không mặc áo, quần đồng phục lót nỉ vì vận động xong khó chịu. Việt Nam: Dân trí (15/12) dự báo Bắc Bộ rét đậm, rét hại diện rộng từ đêm 19 đến 22/12; 'thời tiết' hơn 50.000 lượt tìm Google Trends VN sáng 17/12.\n\nCác dữ kiện đã ghi nguồn:\n- 都市快报 (16/12): sáng 2–3°C ở Hàng Châu, một học sinh cấp 3 chỉ mặc quần đơn đi xe đạp đến trường; phụ huynh khác kể con chê áo lót nỉ và quần đồng phục lót nỉ vì vận động xong khó chịu nên chỉ mặc áo cộc tay + áo lông vũ mỏng + áo khoác đồng phục. [1 nguồn gốc]\n- Baidu 热搜 ~07:07 ngày 17/12: '不要可怜孩子冷 可怜的是家长' hạng 8. [1 nguồn gốc]\n- Dân trí (15/12): từ đêm 19 đến 22/12 Bắc Bộ có khả năng rét đậm, rét hại diện rộng, có thể là đợt rét nhất từ đầu mùa. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: bài 都市快报 (16/12) — phụ huynh Hàng Châu kể con chê đồ lót nỉ vì bí sau vận động; chủ đề lên hạng 8 Baidu 热搜 (17/12); miền Bắc sắp rét đậm (Dân trí 15/12). Chưa có: dữ liệu Việt Nam về teen từ chối mặc ấm, chất liệu nào thật sự thoát ẩm tốt (cần thử mẫu), giá nhập. Áo giữ nhiệt là mặt hàng phổ biến trên sàn Việt Nam (nhận định chung, chưa khảo sát), nên điểm mới chỉ nằm ở cách bán 'cho teen chê nỉ' + bảng phối.\n\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần một con số chưa có ở trên, ghi ‘[cần xác minh]’ và nói tôi cách tự kiểm tra.\n\n## 3. Khách hàng mục tiêu\nKhách trả tiền là phụ huynh trẻ, người dùng là teen 13–17 tuổi (8,1% dân số, do-tuoi, 1 nguồn gốc). TikTok Shop chiếm 41,31% GMV năm 2025 và hợp mua sắm qua video (san-tmdt, 2+ nguồn); Việt Nam là thị trường video commerce lớn thứ hai Đông Nam Á (video-commerce, 1 nguồn gốc). Chưa có dữ kiện về hành vi mặc ấm của teen Việt.\n\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: phụ huynh ở Hà Nội cũng 'cãi nhau' với con về áo ấm buổi sáng. Thử 1–2 mẫu áo mỏng thoát ẩm, mặc thử trong buổi thể dục, chụp ảnh không lộ mặt trẻ. Bảng phối 3 lớp theo nhiệt độ là nội dung miễn phí kéo khách; không nói quá về khả năng giữ nhiệt khi chưa đo.\n\n## 4. Ràng buộc\n- Vốn: 2–5 triệu đồng (khoảng 77–192 USD). Ước tính của người soạn: 2–5 triệu đồng cho mẫu thử nhiều size và một lô nhỏ; chưa tính hàng tồn nếu bán chậm.\n- Thị trường Việt Nam; thanh toán kiểu Việt (chuyển khoản QR, ví điện tử); mọi vấn đề pháp lý, thuế, giấy phép ghi ‘cần xác minh’ thay vì khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n- Claude (Anthropic): Soạn câu hỏi phỏng vấn phụ huynh, bảng phối 3 lớp, mô tả sản phẩm trung thực\n- Nano Banana (Gemini image, Google): Tạo ảnh minh họa các lớp áo không có người thật\n- CapCut: Dựng video ngắn 'mặc gì sáng 12°C'\n- TikTok Shop Việt Nam (Seller Center): Bán combo qua video và livestream ngắn\n- 1688.com: So giá sỉ áo giữ nhiệt mỏng\n- Zalo Official Account (OA): Chăm sóc nhóm phụ huynh, nhận hỏi size\n- Rủi ro đã biết:\n  - Hàng phổ thông, nhiều người bán sẵn trên sàn, cạnh tranh giá mạnh.\n  - Sai size với trẻ đang lớn gây đổi trả.\n  - Mùa rét ngắn, dễ tồn kho.\n  - Chụp ảnh trẻ em cần sự đồng ý của phụ huynh; tốt nhất không lộ mặt.\n  - Không đo thật mà nói 'giữ nhiệt tốt' có thể bị coi là quảng cáo sai.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: phỏng vấn 10 phụ huynh có con cấp 2–3 ở Hà Nội: con mặc gì buổi sáng, chê gì, sẵn sàng trả bao nhiêu.\n- Ngày 2: hỏi giá 3 nhà cung cấp áo giữ nhiệt mỏng (trong nước và 1688), xin mẫu, ghi chất liệu theo nhãn.\n- Ngày 3: cho 3 học sinh mặc thử một buổi có thể dục, ghi cảm nhận bí/khô theo thang 1–5.\n- Ngày 4: làm bảng phối 3 lớp theo nhiệt độ và ảnh minh họa không có mặt trẻ em.\n- Ngày 5: đăng bảng phối và video ngắn lên nhóm phụ huynh/Zalo/TikTok, mở đặt trước.\n- Ngày 6: đếm số phụ huynh hỏi size, số đơn đặt trước, lý do không mua.\n- Ngày 7: quyết định nhập lô nhỏ trước đợt rét, đổi mẫu, hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Bộ câu hỏi phỏng vấn 10 phụ huynh; (b) bảng phối 3 lớp theo nhiệt độ buổi sáng (dạng bảng, không nêu thông số giữ nhiệt chưa đo); (c) phiếu mặc thử cho học sinh (thang 1–5); (d) tin nhắn hỏi mẫu và giá 3 nhà cung cấp; (e) bảng giá vốn–giá bán; (f) 3 kịch bản video ngắn không lộ mặt trẻ em và bài đăng nhóm phụ huynh.\nMỗi sản phẩm phải dùng được ngay (chép ra là dùng), viết bằng tiếng Việt, ghi rõ chỗ nào là giả định.\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu nếu thật sự cần để làm đúng; nếu không, cứ làm với giả định ghi rõ.\n- Không bịa số liệu, tên đối thủ, giá hay điều luật; chỗ chưa chắc ghi ‘[cần xác minh]’.\n- Luôn phân biệt 3 loại: dữ kiện có nguồn (ở mục 2) / giả định của bạn / việc tôi cần tự kiểm tra ngoài thực tế.\n\n## 8. Định dạng đầu ra\n(1) Tóm tắt ý tưởng và các giả định chính; (2) bảng kế hoạch 7 ngày (ngày, việc, đầu ra, chỉ số cần ghi); (3) từng sản phẩm ở mục 6, đầy đủ; (4) chỉ số và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, gọn, dùng tiêu đề và gạch đầu dòng.\n",
+      "total_score": 5.64,
+      "rank": 5
+    },
+    {
+      "id": "20261217-07-nhat-ky-cong-truong-bang-giong-noi",
+      "type": "startup",
+      "category": [
+        "ai",
+        "b2b"
+      ],
+      "title": "“Nói 1 phút, có nhật ký” — đội trưởng nói vào điện thoại cuối ngày, AI ra nhật ký thi công đúng mẫu và gửi nhóm Zalo của chủ nhà/nhà thầu chính",
+      "pitch": "Đội trưởng nhà phố thường ghi nhật ký qua loa hoặc không ghi. Làm trợ lý: cuối ngày nói 1 phút (nhân lực, việc đã làm, vật tư về, vướng mắc), kèm 3 ảnh; AI dựng nhật ký theo mẫu, tách việc ngày mai, gửi nhóm Zalo. Thu phí theo công trình/tháng.",
+      "tags": [
+        "nhật ký thi công",
+        "giọng nói",
+        "đội thợ",
+        "AI",
+        "Zalo"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Google ra Gemini Live 1 (hơn 70 ngôn ngữ) và Duplex 1 (blog 16/12, 9to5Google); đã có app quốc tế 'nói một phút ra báo cáo ngày' (Google Play) và app Đài Loan 喵總工 'nói lúc đi, chụp lúc đi, chuyển văn bản tức thì' (App Store) — độ mới rất thấp. Chưa có: Live 1 nghe tiếng Việt công trường (giọng vùng, tiếng ồn) tốt không — phải tự thử; đội trưởng Việt Nam có chịu trả tiền không. Dự thảo Hàn Quốc về thi công thông minh (13/12) cho thấy hướng số hóa hồ sơ nhưng không trực tiếp về nhật ký.",
+      "confidence": "thấp",
+      "image_alt": "Chiếc mũ bảo hộ màu cam cạnh điện thoại hiện sóng âm teal và tờ nhật ký có các dòng kẻ, nền công trường giản lược",
+      "regions": [
+        "US",
+        "KR",
+        "VN"
+      ],
+      "signal_text": "Mỹ: Google (16/12) ra Gemini Live 1 — hội thoại thời gian thực hơn 70 ngôn ngữ — và Live Duplex 1 (blog Google, 9to5Google). Đối thủ: 'Daily Report: Construction AI' trên Google Play quảng cáo nói một phút ra báo cáo ngày; app Đài Loan 喵總工 có 'nhật ký thi công bằng giọng nói'. Hàn Quốc: dự thảo chuẩn thi công thông minh (Financial News 13/12). Việt Nam: chưa có tín hiệu đo được.",
+      "vn_youth_fit": "81% người dùng Việt tương tác với AI hằng ngày (ai, 1 nguồn gốc) và Zalo nằm top 3 nền tảng (mxh-top, 2+ nguồn) — gửi nhật ký qua Zalo hợp thói quen. Người dùng chính là đội trưởng/thợ, không phải Gen Z thành thị; độ hợp thấp–trung bình.",
+      "vn_fit_refs": [
+        "ai",
+        "mxh-top"
+      ],
+      "from_keywords": [
+        "kw-cn-23"
+      ],
+      "key_facts": [
+        {
+          "text": "Google (16/12): Gemini Live 1 hỗ trợ hơn 70 ngôn ngữ và hơn 2.000 giọng, có trong Gemini Live trên app di động; Live Duplex 1 chủ yếu tối ưu cho tiếng Anh.",
+          "source_ids": [
+            "gl-blog",
+            "gl-9to5"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Google Play (đọc 17/12): app 'Daily Report: Construction AI' mô tả 'nói một phút, có báo cáo ngày hoàn chỉnh'.",
+          "source_ids": [
+            "gp-dailyreport"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "App Store (đọc 17/12): app 喵總工 (Đài Loan) mô tả vừa đi vừa chụp vừa nói, nội dung nói chuyển thành văn bản tức thì, tự nhận diện khu vực thi công, tiến độ và lỗi chất lượng.",
+          "source_ids": [
+            "as-miao"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "gl-blog",
+          "name": "Google (The Keyword)",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "gl-9to5",
+          "name": "9to5Google",
+          "title": "Google launches ‘Gemini Live 1’ just 14 days after last audio model",
+          "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "gp-dailyreport",
+          "name": "Google Play",
+          "title": "Daily Report: Construction AI",
+          "url": "https://play.google.com/store/apps/details?id=com.constructioncopilot.dailyreport&hl=en_US",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Trang ứng dụng (không có ngày đăng); dùng làm bằng chứng đối thủ. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "as-miao",
+          "name": "App Store (Đài Loan)",
+          "title": "喵總工 - 工程相機・浮水印・施工日誌與監工",
+          "url": "https://apps.apple.com/ru/app/%E5%96%B5%E7%B8%BD%E5%B7%A5-ai-%E5%B7%A5%E5%9C%B0%E8%AA%9E%E9%9F%B3%E6%97%A5%E8%AA%8C%E8%88%87%E6%99%BA%E6%85%A7%E6%B4%BE%E5%B7%A5/id6806988183",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Trang ứng dụng (không có ngày đăng); dùng làm bằng chứng đối thủ. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "fn-kr",
+          "name": "Financial News (Hàn Quốc)",
+          "title": "South Korea Sets First Smart Construction Standards With ±1-Meter Tracking",
+          "url": "https://en.fnnews.com/news/202612131131558900",
+          "published": "2026-12-13",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        }
+      ],
+      "localize_vn": "Giả thuyết: đội trưởng nhà phố, nhà xưởng nhỏ muốn có nhật ký để đối chiếu khi tranh chấp khối lượng, nhưng ghi tay mệt. Bản đầu: nhận tin nhắn thoại Zalo + ảnh, AI dựng nhật ký theo mẫu đơn giản, người làm dịch vụ đọc lại. Không thay nhật ký thi công pháp lý theo quy định (mẫu bắt buộc cần xác minh).",
+      "first_steps": [
+        "Ngày 1: ghi âm thử 5 đoạn 1 phút ở công trường thật (có tiếng ồn), thử chuyển văn bản bằng Gemini Live 1 và một mô hình khác, ghi tỷ lệ lỗi.",
+        "Ngày 2: viết mẫu nhật ký 1 trang (thời tiết, nhân lực, việc làm, vật tư về, vướng mắc, việc ngày mai).",
+        "Ngày 3: dựng luồng: nhận tin thoại + ảnh → AI dựng nhật ký → người duyệt → gửi nhóm Zalo.",
+        "Ngày 4: chạy thử với 2 đội trưởng quen trong 3 ngày.",
+        "Ngày 5: hỏi đội trưởng và chủ nhà: có đọc không, sửa bao nhiêu, sẵn sàng trả bao nhiêu.",
+        "Ngày 6: tính thời gian duyệt mỗi nhật ký và chi phí AI thực tế.",
+        "Ngày 7: quyết định đi tiếp, chuyển sang bán mẫu nhật ký + hướng dẫn, hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 0.5,
+        "vnd_max_m": 2,
+        "usd_min": 19,
+        "usd_max": 77,
+        "note": "Ước tính của người soạn: 0,5–2 triệu đồng cho phí AI và đi lại thử nghiệm; không tính công lập trình."
+      },
+      "risks": [
+        "Nhận dạng tiếng Việt có tiếng ồn, giọng vùng có thể sai nhiều.",
+        "Đối thủ quốc tế đã có app; khó tạo khác biệt ngoài tiếng Việt và Zalo.",
+        "Nhật ký có thể bị dùng làm bằng chứng tranh chấp — sai một chữ là rắc rối.",
+        "Đội trưởng không quen trả phí phần mềm.",
+        "Lưu ảnh/ghi âm công trường cần đồng ý của chủ nhà (pháp lý cần xác minh)."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 5,
+        "novelty": 3,
+        "lowcap": 8,
+        "signal": 6,
+        "vnfit": 4
+      },
+      "toolstack": {
+        "checked": "2026-12-17",
+        "confidence": "trung bình",
+        "wow": "Đội trưởng nói 1 phút lúc dọn đồ, 5 phút sau nhóm Zalo đã có nhật ký đúng mẫu kèm ảnh.",
+        "tools": [
+          {
+            "tool_id": "gemini",
+            "role": "Chuyển lời nói và ảnh cuối ngày thành nội dung có cấu trúc (thử Live 1 hoặc model đọc âm thanh)",
+            "why": "Đa ngôn ngữ, tính theo phút",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "claude",
+            "role": "Viết mẫu nhật ký, prompt dựng nhật ký và mã nguồn luồng xử lý",
+            "why": "Viết tiếng Việt chuẩn mẫu",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận tin thoại/ảnh và gửi nhật ký vào nhóm",
+            "why": "Kênh đội thợ đang dùng",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Nối luồng: nhận tin → AI → lưu → gửi",
+            "why": "Có bản tự host miễn phí",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "supabase",
+            "role": "Lưu nhật ký theo công trình để tra cứu",
+            "why": "Gói Free đủ thử",
+            "alt_ids": [
+              "vercel"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "gemini",
+            "claude",
+            "supabase"
+          ],
+          "monthly_cost_note": "Gemini Free 0đ (app) + Claude Free $0 + Supabase Free $0 ≈ 0đ/tháng; nhận tin qua Zalo cá nhân và chép tay vào luồng.",
+          "tradeoff": "Làm thủ công; gói Free có giới hạn lượt."
+        },
+        "premium": {
+          "tool_ids": [
+            "gemini",
+            "claude",
+            "zalo_oa",
+            "n8n",
+            "supabase"
+          ],
+          "monthly_cost_note": "Gemini Live 1 Paid ≈ $0.023/phút (đọc 17/12) + Claude Pro $17/tháng (trả năm) + n8n Starter €20/tháng (trả năm) + Supabase Pro $25/tháng ≈ US$42 + €20/tháng + phí theo phút; giá gói Zalo OA chưa xác minh.",
+          "tradeoff": "Tự động hoàn toàn, nhiều công trình; chi phí cố định cao khi mới thử."
+        }
+      },
+      "date": "2026-12-17",
+      "image": "assets/ideas/20261217-07-nhat-ky-cong-truong-bang-giong-noi.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Nói 1 phút, có nhật ký” — đội trưởng nói vào điện thoại cuối ngày, AI ra nhật ký thi công đúng mẫu và gửi nhóm Zalo của chủ nhà/nhà thầu chính\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Nói 1 phút, có nhật ký” — đội trưởng nói vào điện thoại cuối ngày, AI ra nhật ký thi công đúng mẫu và gửi nhóm Zalo của chủ nhà/nhà thầu chính\nMô tả: Đội trưởng nhà phố thường ghi nhật ký qua loa hoặc không ghi. Làm trợ lý: cuối ngày nói 1 phút (nhân lực, việc đã làm, vật tư về, vướng mắc), kèm 3 ảnh; AI dựng nhật ký theo mẫu, tách việc ngày mai, gửi nhóm Zalo. Thu phí theo công trình/tháng.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tự thu thập (không dựa vào cảm giác).\n\n## 2. Tín hiệu đã có nguồn\nMỹ: Google (16/12) ra Gemini Live 1 — hội thoại thời gian thực hơn 70 ngôn ngữ — và Live Duplex 1 (blog Google, 9to5Google). Đối thủ: 'Daily Report: Construction AI' trên Google Play quảng cáo nói một phút ra báo cáo ngày; app Đài Loan 喵總工 có 'nhật ký thi công bằng giọng nói'. Hàn Quốc: dự thảo chuẩn thi công thông minh (Financial News 13/12). Việt Nam: chưa có tín hiệu đo được.\n\nCác dữ kiện đã ghi nguồn:\n- Google (16/12): Gemini Live 1 hỗ trợ hơn 70 ngôn ngữ và hơn 2.000 giọng, có trong Gemini Live trên app di động; Live Duplex 1 chủ yếu tối ưu cho tiếng Anh. [2+ nguồn độc lập]\n- Google Play (đọc 17/12): app 'Daily Report: Construction AI' mô tả 'nói một phút, có báo cáo ngày hoàn chỉnh'. [1 nguồn gốc]\n- App Store (đọc 17/12): app 喵總工 (Đài Loan) mô tả vừa đi vừa chụp vừa nói, nội dung nói chuyển thành văn bản tức thì, tự nhận diện khu vực thi công, tiến độ và lỗi chất lượng. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Google ra Gemini Live 1 (hơn 70 ngôn ngữ) và Duplex 1 (blog 16/12, 9to5Google); đã có app quốc tế 'nói một phút ra báo cáo ngày' (Google Play) và app Đài Loan 喵總工 'nói lúc đi, chụp lúc đi, chuyển văn bản tức thì' (App Store) — độ mới rất thấp. Chưa có: Live 1 nghe tiếng Việt công trường (giọng vùng, tiếng ồn) tốt không — phải tự thử; đội trưởng Việt Nam có chịu trả tiền không. Dự thảo Hàn Quốc về thi công thông minh (13/12) cho thấy hướng số hóa hồ sơ nhưng không trực tiếp về nhật ký.\n\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần một con số chưa có ở trên, ghi ‘[cần xác minh]’ và nói tôi cách tự kiểm tra.\n\n## 3. Khách hàng mục tiêu\n81% người dùng Việt tương tác với AI hằng ngày (ai, 1 nguồn gốc) và Zalo nằm top 3 nền tảng (mxh-top, 2+ nguồn) — gửi nhật ký qua Zalo hợp thói quen. Người dùng chính là đội trưởng/thợ, không phải Gen Z thành thị; độ hợp thấp–trung bình.\n\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: đội trưởng nhà phố, nhà xưởng nhỏ muốn có nhật ký để đối chiếu khi tranh chấp khối lượng, nhưng ghi tay mệt. Bản đầu: nhận tin nhắn thoại Zalo + ảnh, AI dựng nhật ký theo mẫu đơn giản, người làm dịch vụ đọc lại. Không thay nhật ký thi công pháp lý theo quy định (mẫu bắt buộc cần xác minh).\n\n## 4. Ràng buộc\n- Vốn: 0,5–2 triệu đồng (khoảng 19–77 USD). Ước tính của người soạn: 0,5–2 triệu đồng cho phí AI và đi lại thử nghiệm; không tính công lập trình.\n- Thị trường Việt Nam; thanh toán kiểu Việt (chuyển khoản QR, ví điện tử); mọi vấn đề pháp lý, thuế, giấy phép ghi ‘cần xác minh’ thay vì khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n- Gemini (Google): Chuyển lời nói và ảnh cuối ngày thành nội dung có cấu trúc (thử Live 1 hoặc model đọc âm thanh)\n- Claude (Anthropic): Viết mẫu nhật ký, prompt dựng nhật ký và mã nguồn luồng xử lý\n- Zalo Official Account (OA): Nhận tin thoại/ảnh và gửi nhật ký vào nhóm\n- n8n: Nối luồng: nhận tin → AI → lưu → gửi\n- Supabase: Lưu nhật ký theo công trình để tra cứu\n- Rủi ro đã biết:\n  - Nhận dạng tiếng Việt có tiếng ồn, giọng vùng có thể sai nhiều.\n  - Đối thủ quốc tế đã có app; khó tạo khác biệt ngoài tiếng Việt và Zalo.\n  - Nhật ký có thể bị dùng làm bằng chứng tranh chấp — sai một chữ là rắc rối.\n  - Đội trưởng không quen trả phí phần mềm.\n  - Lưu ảnh/ghi âm công trường cần đồng ý của chủ nhà (pháp lý cần xác minh).\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: ghi âm thử 5 đoạn 1 phút ở công trường thật (có tiếng ồn), thử chuyển văn bản bằng Gemini Live 1 và một mô hình khác, ghi tỷ lệ lỗi.\n- Ngày 2: viết mẫu nhật ký 1 trang (thời tiết, nhân lực, việc làm, vật tư về, vướng mắc, việc ngày mai).\n- Ngày 3: dựng luồng: nhận tin thoại + ảnh → AI dựng nhật ký → người duyệt → gửi nhóm Zalo.\n- Ngày 4: chạy thử với 2 đội trưởng quen trong 3 ngày.\n- Ngày 5: hỏi đội trưởng và chủ nhà: có đọc không, sửa bao nhiêu, sẵn sàng trả bao nhiêu.\n- Ngày 6: tính thời gian duyệt mỗi nhật ký và chi phí AI thực tế.\n- Ngày 7: quyết định đi tiếp, chuyển sang bán mẫu nhật ký + hướng dẫn, hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Mẫu nhật ký 1 trang; (b) prompt chuyển lời nói + ảnh thành nhật ký đúng mẫu, đánh dấu chỗ nghe không rõ; (c) đặc tả luồng nhận tin thoại → AI → duyệt → gửi nhóm; (d) kế hoạch thử nghiệm nhận dạng tiếng Việt có tiếng ồn (cách đo tỷ lệ lỗi); (e) tin nhắn mời 2 đội trưởng thử; (f) câu hỏi phỏng vấn sau thử.\nMỗi sản phẩm phải dùng được ngay (chép ra là dùng), viết bằng tiếng Việt, ghi rõ chỗ nào là giả định.\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu nếu thật sự cần để làm đúng; nếu không, cứ làm với giả định ghi rõ.\n- Không bịa số liệu, tên đối thủ, giá hay điều luật; chỗ chưa chắc ghi ‘[cần xác minh]’.\n- Luôn phân biệt 3 loại: dữ kiện có nguồn (ở mục 2) / giả định của bạn / việc tôi cần tự kiểm tra ngoài thực tế.\n\n## 8. Định dạng đầu ra\n(1) Tóm tắt ý tưởng và các giả định chính; (2) bảng kế hoạch 7 ngày (ngày, việc, đầu ra, chỉ số cần ghi); (3) từng sản phẩm ở mục 6, đầy đủ; (4) chỉ số và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, gọn, dùng tiêu đề và gạch đầu dòng.\n",
+      "total_score": 5.38,
+      "rank": 6
+    },
+    {
+      "id": "20261217-03-goc-tuyet-trong-can-ho",
+      "type": "startup",
+      "category": [
+        "service",
+        "product"
+      ],
+      "title": "“Góc tuyết trong căn hộ” — cho thuê bộ trang trí mùa đông 1 góc phòng (rèm đèn, tuyết bông, máy bong bóng tuyết mini) cho tiệc Giáng sinh tại nhà, không dùng nhân vật bản quyền",
+      "pitch": "Harbin vừa mở công viên băng tuyết với khu nhân vật hoạt hình và hàng loạt du khách hóa trang. Ở Việt Nam, đem 'cảm giác tuyết' về một góc phòng khách: thuê theo ngày bộ đạo cụ dựng trong 30 phút, có hướng dẫn chụp ảnh, giao–nhận tận nơi ở một quận. Tránh hoàn toàn hình ảnh nhân vật có bản quyền.",
+      "tags": [
+        "Giáng sinh",
+        "tiệc tại nhà",
+        "cho thuê",
+        "trang trí",
+        "chụp ảnh"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Harbin khai trương Thế giới Băng tuyết 16/12 với khu chủ đề gần 2 vạn m² (中国新闻网, trang chính quyền Hắc Long Giang), lên hạng 19 Baidu 热搜. Chưa có: dữ liệu nhu cầu thuê đạo cụ tiệc tại nhà ở Việt Nam, giá thị trường. Tìm nhanh 17/12 thấy ở Việt Nam đã có quán cà phê tuyết, studio cho thuê chụp ảnh tuyết và dịch vụ cho thuê máy tạo tuyết sự kiện (kết quả tìm kiếm, chưa mở trang) — độ mới thấp; khác biệt chỉ là gói nhỏ cho căn hộ.",
+      "confidence": "thấp",
+      "image_alt": "Góc phòng khách với rèm đèn hình bông tuyết, cây thông nhỏ màu teal và đống tuyết bông trắng, ánh đèn cam ấm",
+      "regions": [
+        "CN",
+        "VN"
+      ],
+      "signal_text": "Trung Quốc: Thế giới Băng tuyết Harbin mùa 28 mở cửa 16/12, diện tích 125 vạn m², khu chủ đề hoạt hình gần 2 vạn m² có tượng băng nhân vật và cửa hàng pop-up (中国新闻网 qua Sina; trang chính quyền Hắc Long Giang); '哈尔滨冰雪奇缘来了海量艾莎公主' hạng 19 Baidu 热搜 sáng 17/12. Việt Nam: chưa có tín hiệu đo được về thuê đạo cụ tuyết tại nhà — chỉ có giả thuyết.",
+      "vn_youth_fit": "Hơn một nửa Gen Z sẵn sàng trả cho trải nghiệm 'cảm giác cao cấp' nếu giá hợp lý (xa-xi-vua-tui, 2+ nguồn); Facebook/Zalo/YouTube phủ rộng (mxh-top, 2+ nguồn) giúp ảnh tiệc lan truyền. Chưa có dữ kiện về chi tiêu tiệc Giáng sinh tại nhà.",
+      "vn_fit_refs": [
+        "xa-xi-vua-tui",
+        "mxh-top"
+      ],
+      "from_keywords": [
+        "kw-cn-19",
+        "kw-global-01"
+      ],
+      "key_facts": [
+        {
+          "text": "中国新闻网 (16/12): Thế giới Băng tuyết Harbin hợp tác Walt Disney (China) làm khu chủ đề gần 2 vạn m², tượng băng/tuyết nhân vật, cửa hàng pop-up; mở cửa 16/12.",
+          "source_ids": [
+            "sina-harbin",
+            "hlj-harbin"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "Trang chính quyền Hắc Long Giang xác nhận ngày mở cửa và quy mô 125 vạn m²."
+        },
+        {
+          "text": "Baidu 热搜 ~07:07 ngày 17/12: chủ đề Harbin đón hàng loạt 'công chúa băng' ở hạng 19.",
+          "source_ids": [
+            "baidu"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "sina-harbin",
+          "name": "中国新闻网 (qua Sina Finance)",
+          "title": "哈尔滨冰雪大世界开园 各国“艾莎公主”打卡“冰雪奇缘”",
+          "url": "https://finance.sina.com.cn/roll/2026-12-16/doc-inkeivwn1253417.shtml",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "hlj-harbin",
+          "name": "Chính quyền tỉnh Hắc Long Giang",
+          "title": "第二十八届哈尔滨冰雪大世界开园迎客",
+          "url": "https://www.hlj.gov.cn/hlj/c111005qsg/202612/c00_32005177.shtml",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Trang không có metadata ngày; ngày suy từ đường dẫn (202612) và nội dung (khai trương 16/12). Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "baidu",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 — 实时热点",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-17",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Bảng xếp hạng thay đổi liên tục; ảnh chụp lúc ~07:07 ngày 17/12/2026 (UTC+7). Đọc HTML gốc bằng curl ngày 17/12/2026."
+        }
+      ],
+      "localize_vn": "Giả thuyết: gia đình trẻ và nhóm bạn ở chung cư muốn ảnh 'Giáng sinh có tuyết' mà không ra quán đông. Thử 1 bộ trong 1 quận ở Hà Nội hoặc TP.HCM, cho thuê 1–2 ngày, giao–nhận tận nơi. Chỉ dùng đạo cụ chung (bông tuyết, đèn, cây thông), không in hay bán hình nhân vật có bản quyền; hỏi ban quản lý chung cư về máy bong bóng nếu dùng.",
+      "first_steps": [
+        "Ngày 1: liệt kê đạo cụ cho 1 góc 2×2 m, hỏi giá 3 nơi bán (chợ đồ Noel, sàn, 1688).",
+        "Ngày 2: dựng thử tại nhà, bấm giờ dựng/tháo, chụp 10 ảnh mẫu không có người.",
+        "Ngày 3: viết trang giới thiệu gói thuê (giá thử, đặt cọc, quy định hư hỏng).",
+        "Ngày 4: đăng ảnh mẫu lên nhóm cư dân chung cư và Zalo, mở nhận đặt lịch qua QR.",
+        "Ngày 5: giao thử 1–2 đơn cho người quen lấy phản hồi.",
+        "Ngày 6: đếm lượt hỏi, số đơn, thời gian giao–nhận thực tế.",
+        "Ngày 7: quyết định làm thêm bộ trước Giáng sinh, đổi sang gói Tết, hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 2,
+        "vnd_max_m": 5,
+        "usd_min": 77,
+        "usd_max": 192,
+        "note": "Ước tính của người soạn: 2–5 triệu đồng cho 1 bộ đạo cụ và chi phí giao–nhận; chưa tính hư hỏng."
+      },
+      "risks": [
+        "Mùa vụ rất ngắn (vài ngày quanh Giáng sinh).",
+        "Đạo cụ dễ hỏng, bẩn; cần đặt cọc rõ.",
+        "Máy bong bóng/tuyết giả có thể bị ban quản lý chung cư hạn chế.",
+        "Đối thủ quán cà phê tuyết và studio đã có sẵn.",
+        "Nếu khách tự dán hình nhân vật bản quyền vào ảnh quảng cáo có thể gây rắc rối."
+      ],
+      "scores": {
+        "ease": 6,
+        "demand": 4,
+        "novelty": 3,
+        "lowcap": 6,
+        "signal": 5,
+        "vnfit": 5
+      },
+      "toolstack": {
+        "checked": "2026-12-17",
+        "confidence": "trung bình",
+        "wow": "Một góc phòng 'có tuyết' dựng trong 30 phút, ảnh mẫu đẹp hơn quán đông người.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Viết gói thuê, quy định đặt cọc/hư hỏng, kịch bản hướng dẫn dựng",
+            "why": "Rõ ràng, tránh tranh chấp",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "nano_banana",
+            "role": "Phác moodboard bố cục góc tuyết trước khi mua đạo cụ",
+            "why": "Thử nhiều bố cục nhanh, không cần chụp",
+            "alt_ids": [
+              "canva"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm ảnh bảng giá và hướng dẫn dựng",
+            "why": "Mẫu sẵn",
+            "alt_ids": [
+              "capcut"
+            ]
+          },
+          {
+            "tool_id": "a1688",
+            "role": "So giá sỉ đèn, bông tuyết, máy bong bóng mini",
+            "why": "Nguồn sỉ; cần trung gian",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận đặt lịch và gửi hướng dẫn",
+            "why": "Cư dân dùng Zalo",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "payos",
+            "role": "Nhận tiền cọc qua link/QR",
+            "why": "Miễn phí theo trang chủ",
+            "alt_ids": [
+              "vietqr"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude Free $0 + Canva Free US$0 (đọc 9/12) + VietQR ảnh qua URL ≈ 0đ/tháng; giá gói Zalo OA chưa xác minh.",
+          "tradeoff": "Không có moodboard AI, nhận cọc chuyển khoản thủ công."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "nano_banana",
+            "canva",
+            "zalo_oa",
+            "payos"
+          ],
+          "monthly_cost_note": "Claude Pro $17/tháng (trả năm) + Google AI Plus 132.000đ/tháng (bản VN) + Canva Pro US$144/năm (≈ US$12/tháng, đọc 9/12) ≈ US$29 + 132.000đ/tháng; payOS ghi miễn phí; Zalo OA chưa xác minh.",
+          "tradeoff": "Đẹp và chuyên nghiệp hơn nhưng tốn phí cố định cho mùa ngắn."
+        }
+      },
+      "date": "2026-12-17",
+      "image": "assets/ideas/20261217-03-goc-tuyet-trong-can-ho.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Góc tuyết trong căn hộ” — cho thuê bộ trang trí mùa đông 1 góc phòng (rèm đèn, tuyết bông, máy bong bóng tuyết mini) cho tiệc Giáng sinh tại nhà, không dùng nhân vật bản quyền\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Góc tuyết trong căn hộ” — cho thuê bộ trang trí mùa đông 1 góc phòng (rèm đèn, tuyết bông, máy bong bóng tuyết mini) cho tiệc Giáng sinh tại nhà, không dùng nhân vật bản quyền\nMô tả: Harbin vừa mở công viên băng tuyết với khu nhân vật hoạt hình và hàng loạt du khách hóa trang. Ở Việt Nam, đem 'cảm giác tuyết' về một góc phòng khách: thuê theo ngày bộ đạo cụ dựng trong 30 phút, có hướng dẫn chụp ảnh, giao–nhận tận nơi ở một quận. Tránh hoàn toàn hình ảnh nhân vật có bản quyền.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tự thu thập (không dựa vào cảm giác).\n\n## 2. Tín hiệu đã có nguồn\nTrung Quốc: Thế giới Băng tuyết Harbin mùa 28 mở cửa 16/12, diện tích 125 vạn m², khu chủ đề hoạt hình gần 2 vạn m² có tượng băng nhân vật và cửa hàng pop-up (中国新闻网 qua Sina; trang chính quyền Hắc Long Giang); '哈尔滨冰雪奇缘来了海量艾莎公主' hạng 19 Baidu 热搜 sáng 17/12. Việt Nam: chưa có tín hiệu đo được về thuê đạo cụ tuyết tại nhà — chỉ có giả thuyết.\n\nCác dữ kiện đã ghi nguồn:\n- 中国新闻网 (16/12): Thế giới Băng tuyết Harbin hợp tác Walt Disney (China) làm khu chủ đề gần 2 vạn m², tượng băng/tuyết nhân vật, cửa hàng pop-up; mở cửa 16/12. [2+ nguồn độc lập]\n- Baidu 热搜 ~07:07 ngày 17/12: chủ đề Harbin đón hàng loạt 'công chúa băng' ở hạng 19. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Harbin khai trương Thế giới Băng tuyết 16/12 với khu chủ đề gần 2 vạn m² (中国新闻网, trang chính quyền Hắc Long Giang), lên hạng 19 Baidu 热搜. Chưa có: dữ liệu nhu cầu thuê đạo cụ tiệc tại nhà ở Việt Nam, giá thị trường. Tìm nhanh 17/12 thấy ở Việt Nam đã có quán cà phê tuyết, studio cho thuê chụp ảnh tuyết và dịch vụ cho thuê máy tạo tuyết sự kiện (kết quả tìm kiếm, chưa mở trang) — độ mới thấp; khác biệt chỉ là gói nhỏ cho căn hộ.\n\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần một con số chưa có ở trên, ghi ‘[cần xác minh]’ và nói tôi cách tự kiểm tra.\n\n## 3. Khách hàng mục tiêu\nHơn một nửa Gen Z sẵn sàng trả cho trải nghiệm 'cảm giác cao cấp' nếu giá hợp lý (xa-xi-vua-tui, 2+ nguồn); Facebook/Zalo/YouTube phủ rộng (mxh-top, 2+ nguồn) giúp ảnh tiệc lan truyền. Chưa có dữ kiện về chi tiêu tiệc Giáng sinh tại nhà.\n\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: gia đình trẻ và nhóm bạn ở chung cư muốn ảnh 'Giáng sinh có tuyết' mà không ra quán đông. Thử 1 bộ trong 1 quận ở Hà Nội hoặc TP.HCM, cho thuê 1–2 ngày, giao–nhận tận nơi. Chỉ dùng đạo cụ chung (bông tuyết, đèn, cây thông), không in hay bán hình nhân vật có bản quyền; hỏi ban quản lý chung cư về máy bong bóng nếu dùng.\n\n## 4. Ràng buộc\n- Vốn: 2–5 triệu đồng (khoảng 77–192 USD). Ước tính của người soạn: 2–5 triệu đồng cho 1 bộ đạo cụ và chi phí giao–nhận; chưa tính hư hỏng.\n- Thị trường Việt Nam; thanh toán kiểu Việt (chuyển khoản QR, ví điện tử); mọi vấn đề pháp lý, thuế, giấy phép ghi ‘cần xác minh’ thay vì khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n- Claude (Anthropic): Viết gói thuê, quy định đặt cọc/hư hỏng, kịch bản hướng dẫn dựng\n- Nano Banana (Gemini image, Google): Phác moodboard bố cục góc tuyết trước khi mua đạo cụ\n- Canva: Làm ảnh bảng giá và hướng dẫn dựng\n- 1688.com: So giá sỉ đèn, bông tuyết, máy bong bóng mini\n- Zalo Official Account (OA): Nhận đặt lịch và gửi hướng dẫn\n- payOS (Casso): Nhận tiền cọc qua link/QR\n- Rủi ro đã biết:\n  - Mùa vụ rất ngắn (vài ngày quanh Giáng sinh).\n  - Đạo cụ dễ hỏng, bẩn; cần đặt cọc rõ.\n  - Máy bong bóng/tuyết giả có thể bị ban quản lý chung cư hạn chế.\n  - Đối thủ quán cà phê tuyết và studio đã có sẵn.\n  - Nếu khách tự dán hình nhân vật bản quyền vào ảnh quảng cáo có thể gây rắc rối.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: liệt kê đạo cụ cho 1 góc 2×2 m, hỏi giá 3 nơi bán (chợ đồ Noel, sàn, 1688).\n- Ngày 2: dựng thử tại nhà, bấm giờ dựng/tháo, chụp 10 ảnh mẫu không có người.\n- Ngày 3: viết trang giới thiệu gói thuê (giá thử, đặt cọc, quy định hư hỏng).\n- Ngày 4: đăng ảnh mẫu lên nhóm cư dân chung cư và Zalo, mở nhận đặt lịch qua QR.\n- Ngày 5: giao thử 1–2 đơn cho người quen lấy phản hồi.\n- Ngày 6: đếm lượt hỏi, số đơn, thời gian giao–nhận thực tế.\n- Ngày 7: quyết định làm thêm bộ trước Giáng sinh, đổi sang gói Tết, hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Danh sách đạo cụ cho góc 2×2 m, có ô giá để tôi điền; (b) hướng dẫn dựng/tháo từng bước kèm thời gian mục tiêu; (c) gói thuê + quy định đặt cọc/hư hỏng/giao nhận; (d) bài đăng nhóm cư dân và tin nhắn trả lời khách; (e) checklist an toàn (điện, máy bong bóng) và câu hỏi gửi ban quản lý; (f) nhắc rõ cách tránh hình ảnh nhân vật có bản quyền.\nMỗi sản phẩm phải dùng được ngay (chép ra là dùng), viết bằng tiếng Việt, ghi rõ chỗ nào là giả định.\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu nếu thật sự cần để làm đúng; nếu không, cứ làm với giả định ghi rõ.\n- Không bịa số liệu, tên đối thủ, giá hay điều luật; chỗ chưa chắc ghi ‘[cần xác minh]’.\n- Luôn phân biệt 3 loại: dữ kiện có nguồn (ở mục 2) / giả định của bạn / việc tôi cần tự kiểm tra ngoài thực tế.\n\n## 8. Định dạng đầu ra\n(1) Tóm tắt ý tưởng và các giả định chính; (2) bảng kế hoạch 7 ngày (ngày, việc, đầu ra, chỉ số cần ghi); (3) từng sản phẩm ở mục 6, đầy đủ; (4) chỉ số và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, gọn, dùng tiêu đề và gạch đầu dòng.\n",
+      "total_score": 4.88,
+      "rank": 7
+    },
+    {
+      "id": "20261217-06-do-nghe-theo-thang-cho-doi-tho",
+      "type": "startup",
+      "category": [
+        "service",
+        "b2b"
+      ],
+      "title": "“Đồ nghề theo tháng” — gói thuê thiết bị đo–cắt (máy cân bằng laser, máy đo khoảng cách, máy cắt) trả phí cố định hằng tháng cho đội thợ hoàn thiện nhỏ, có đổi máy khi hỏng",
+      "pitch": "Holman vừa đầu tư vào Dusty Robotics để đưa robot ra công trường theo phí cố định hằng tháng thay vì mua đứt. Thu nhỏ ý đó cho đội thợ hoàn thiện ở Hà Nội/TP.HCM: một gói 4–5 thiết bị hay dùng, phí tháng cố định, đổi máy trong 24 giờ khi hỏng, nhắc hiệu chuẩn qua Zalo.",
+      "tags": [
+        "đội thợ",
+        "cho thuê thiết bị",
+        "thuê theo tháng",
+        "hoàn thiện nội thất",
+        "B2B"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Holman đầu tư vào Dusty Robotics, mảng robot cung cấp thiết bị theo phí cố định hằng tháng (Construction Industry AI 16/12); Dân trí (10/12) — thợ chính 700.000 đồng/ngày vẫn khó thuê. Chưa có: đội thợ Việt Nam có muốn trả phí tháng thay vì mua/thuê theo ngày không, tỷ lệ hỏng máy, giá. Tìm nhanh 17/12 thấy nhiều cửa hàng cho thuê máy toàn đạc, máy cân bằng laser theo ngày (kết quả tìm kiếm, chưa mở trang) — độ mới thấp; khác biệt là gói tháng + đổi máy.",
+      "confidence": "thấp",
+      "image_alt": "Hộp đồ nghề màu cam mở nắp với máy cân bằng laser phát tia teal lên bức tường, bên cạnh lịch tháng có dấu tròn",
+      "regions": [
+        "US",
+        "VN"
+      ],
+      "signal_text": "Mỹ: Holman — tập đoàn quản lý đội xe — đầu tư vào Dusty Robotics và giúp đưa robot in mặt bằng FieldPrinter ra công trường; mảng robot của Holman thường tính chi phí vận hành cố định hằng tháng thay vì vốn mua (Construction Industry AI 16/12). Việt Nam: Dân trí (10/12) — thợ chính 700.000 đồng/ngày vẫn khó thuê ở TP.HCM, chi phí xây nhà tăng 7–10%. Tín hiệu chỉ một nguồn mỗi vùng.",
+      "vn_youth_fit": "Khách là chủ đội thợ trẻ, quen thanh toán số: khoảng 30–36,2 triệu ví điện tử đang hoạt động (vi-dien-tu, 2+ nguồn). Thất nghiệp thanh niên 15–24 tuổi 9,07% quý III/2026 (viec-lam-tre, 1 nguồn gốc) — nghề thợ là một lối đi nhưng chưa có số liệu về đội thợ trẻ.",
+      "vn_fit_refs": [
+        "vi-dien-tu",
+        "viec-lam-tre"
+      ],
+      "key_facts": [
+        {
+          "text": "Construction Industry AI (16/12): Holman đầu tư (không công bố số tiền) và hợp tác triển khai, vận hành robot FieldPrinter của Dusty Robotics; mảng robot của Holman thiết kế, tài trợ và quản lý thiết bị, thường dưới dạng chi phí vận hành cố định hằng tháng thay vì mua đứt.",
+          "source_ids": [
+            "cia-holman"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Dân trí (10/12): ở TP.HCM thợ chính 700.000 đồng/ngày vẫn khó thuê; chi phí xây nhà phố 2026 tăng 7–10% so với 2025.",
+          "source_ids": [
+            "dt-build"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "cia-holman",
+          "name": "Construction Industry AI",
+          "title": "Fleet Manager Holman Invests in Dusty Robotics and Will Help Put Its Layout Robot on More Jobsites",
+          "url": "https://www.constructionindustry.ai/funding/holman-invests-dusty-robotics-fieldprinter-fleet-partnership/",
+          "published": "2026-12-16",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc bằng curl ngày 17/12/2026."
+        },
+        {
+          "id": "dt-build",
+          "name": "Dân trí",
+          "title": "Thợ chính 700.000 đồng/ngày vẫn khó thuê, nhiều người dân vỡ kế hoạch xây nhà đón Tết",
+          "url": "https://dantri.com.vn/bat-dong-san/tho-chinh-700000-dongngay-van-kho-thue-nhieu-nguoi-dan-vo-ke-hoach-xay-nha-don-tet-20261209193014738.htm",
+          "published": "2026-12-10",
+          "accessed": "2026-12-17",
+          "how_read": "mở trang",
+          "note": "Hơn 7 ngày nhưng vẫn là bối cảnh trực tiếp cho xây nhà trước Tết. Đọc HTML gốc bằng curl ngày 17/12/2026."
+        }
+      ],
+      "localize_vn": "Giả thuyết: đội thợ hoàn thiện 3–5 người ngại bỏ vốn mua máy laser tốt, hay phải mượn hoặc thuê ngày. Thử gói tháng với 5 đội ở 1 thành phố, đặt cọc, có hợp đồng đơn giản. Không cần robot — 'thuê bao thiết bị' mới là bài học từ Holman. Điều khoản cọc/hư hỏng cần luật sư xem (cần xác minh).",
+      "first_steps": [
+        "Ngày 1: phỏng vấn 8 chủ đội thợ hoàn thiện: máy nào hay dùng, đang mua hay thuê ngày, hỏng thì làm sao.",
+        "Ngày 2: chọn gói 4–5 thiết bị, hỏi giá mua sỉ và giá thuê ngày ở 3 cửa hàng để so.",
+        "Ngày 3: tính giá gói tháng hòa vốn trong vài tháng, soạn hợp đồng thuê 1 trang và quy định cọc.",
+        "Ngày 4: làm ảnh giới thiệu gói, đăng ở nhóm thợ xây/hoàn thiện, mở đăng ký.",
+        "Ngày 5: gọi lại những người quan tâm, ghi phản đối chính (giá, cọc, lo mất máy).",
+        "Ngày 6: chốt 1–2 đội thử (có thể dùng máy đang có hoặc mượn), ghi lại việc bàn giao.",
+        "Ngày 7: quyết định mua máy cho gói đầu, đổi mô hình, hoặc dừng."
+      ],
+      "capital": {
+        "vnd_min_m": 10,
+        "vnd_max_m": 30,
+        "usd_min": 385,
+        "usd_max": 1154,
+        "note": "Ước tính của người soạn: 10–30 triệu đồng cho 1–2 bộ thiết bị đầu tiên và cọc kho; chưa tính mất mát/hỏng."
+      },
+      "risks": [
+        "Vốn thiết bị cao so với các ý tưởng khác; thu hồi chậm.",
+        "Mất máy hoặc khách không trả — cần cọc và hợp đồng.",
+        "Máy đo cần hiệu chuẩn, hỏng do công trường bụi.",
+        "Cửa hàng cho thuê theo ngày đã có, giá cạnh tranh.",
+        "Đội thợ thu nhập theo công trình, khó trả phí cố định khi ít việc."
+      ],
+      "scores": {
+        "ease": 5,
+        "demand": 5,
+        "novelty": 4,
+        "lowcap": 3,
+        "signal": 5,
+        "vnfit": 4
+      },
+      "toolstack": {
+        "checked": "2026-12-17",
+        "confidence": "thấp",
+        "wow": "Đội thợ có máy laser tốt mà không phải bỏ vốn, máy hỏng được đổi trong 24 giờ.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Soạn câu hỏi phỏng vấn, bảng tính hòa vốn, hợp đồng thuê mẫu (để luật sư xem)",
+            "why": "Văn bản rõ, có thể dựng bảng tính",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Làm ảnh giới thiệu gói và tờ hướng dẫn bàn giao",
+            "why": "Mẫu sẵn",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận đăng ký, nhắc hạn trả phí và hiệu chuẩn",
+            "why": "Thợ dùng Zalo",
+            "alt_ids": [
+              "zalo_zns"
+            ]
+          },
+          {
+            "tool_id": "n8n",
+            "role": "Tự động nhắc hạn thanh toán, lịch đổi máy",
+            "why": "Có bản tự host miễn phí",
+            "alt_ids": []
+          },
+          {
+            "tool_id": "payos",
+            "role": "Thu phí tháng qua link/QR",
+            "why": "Miễn phí theo trang chủ",
+            "alt_ids": [
+              "vietqr"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Claude Free $0 + Canva Free US$0 (đọc 9/12) + VietQR qua URL ≈ 0đ/tháng (nhắc hạn thủ công trên Zalo cá nhân).",
+          "tradeoff": "Mọi nhắc nhở làm tay; khó quản lý khi quá 10 đội."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "canva",
+            "zalo_oa",
+            "zalo_zns",
+            "n8n",
+            "payos"
+          ],
+          "monthly_cost_note": "Claude Pro $17/tháng (trả năm) + n8n Starter €20/tháng (trả năm) + Zalo ZNS 'chỉ từ 200đ'/tin + Canva Free; giá gói Zalo OA chưa xác minh; payOS ghi miễn phí.",
+          "tradeoff": "Tự động nhắc hạn, chuyên nghiệp hơn; thêm chi phí khi số đội còn nhỏ."
+        }
+      },
+      "date": "2026-12-17",
+      "image": "assets/ideas/20261217-06-do-nghe-theo-thang-cho-doi-tho.webp",
+      "claude_prompt": "# Dự án thử trong 1 tuần: “Đồ nghề theo tháng” — gói thuê thiết bị đo–cắt (máy cân bằng laser, máy đo khoảng cách, máy cắt) trả phí cố định hằng tháng cho đội thợ hoàn thiện nhỏ, có đổi máy khi hỏng\n\nTôi là người ở Việt Nam muốn kiểm chứng ý tưởng này bằng việc thật. Hãy đóng vai người trợ lý nghiên cứu thực tế, nói thẳng, không tâng bốc.\n\n## 1. Ý tưởng & mục tiêu\nÝ tưởng: “Đồ nghề theo tháng” — gói thuê thiết bị đo–cắt (máy cân bằng laser, máy đo khoảng cách, máy cắt) trả phí cố định hằng tháng cho đội thợ hoàn thiện nhỏ, có đổi máy khi hỏng\nMô tả: Holman vừa đầu tư vào Dusty Robotics để đưa robot ra công trường theo phí cố định hằng tháng thay vì mua đứt. Thu nhỏ ý đó cho đội thợ hoàn thiện ở Hà Nội/TP.HCM: một gói 4–5 thiết bị hay dùng, phí tháng cố định, đổi máy trong 24 giờ khi hỏng, nhắc hiệu chuẩn qua Zalo.\nMục tiêu tuần này: kiểm chứng nhu cầu thật ở Việt Nam và quyết định đi tiếp, điều chỉnh hoặc dừng bằng số liệu tự thu thập (không dựa vào cảm giác).\n\n## 2. Tín hiệu đã có nguồn\nMỹ: Holman — tập đoàn quản lý đội xe — đầu tư vào Dusty Robotics và giúp đưa robot in mặt bằng FieldPrinter ra công trường; mảng robot của Holman thường tính chi phí vận hành cố định hằng tháng thay vì vốn mua (Construction Industry AI 16/12). Việt Nam: Dân trí (10/12) — thợ chính 700.000 đồng/ngày vẫn khó thuê ở TP.HCM, chi phí xây nhà tăng 7–10%. Tín hiệu chỉ một nguồn mỗi vùng.\n\nCác dữ kiện đã ghi nguồn:\n- Construction Industry AI (16/12): Holman đầu tư (không công bố số tiền) và hợp tác triển khai, vận hành robot FieldPrinter của Dusty Robotics; mảng robot của Holman thiết kế, tài trợ và quản lý thiết bị, thường dưới dạng chi phí vận hành cố định hằng tháng thay vì mua đứt. [1 nguồn gốc]\n- Dân trí (10/12): ở TP.HCM thợ chính 700.000 đồng/ngày vẫn khó thuê; chi phí xây nhà phố 2026 tăng 7–10% so với 2025. [1 nguồn gốc]\n\nLưu ý trung thực: Có nguồn: Holman đầu tư vào Dusty Robotics, mảng robot cung cấp thiết bị theo phí cố định hằng tháng (Construction Industry AI 16/12); Dân trí (10/12) — thợ chính 700.000 đồng/ngày vẫn khó thuê. Chưa có: đội thợ Việt Nam có muốn trả phí tháng thay vì mua/thuê theo ngày không, tỷ lệ hỏng máy, giá. Tìm nhanh 17/12 thấy nhiều cửa hàng cho thuê máy toàn đạc, máy cân bằng laser theo ngày (kết quả tìm kiếm, chưa mở trang) — độ mới thấp; khác biệt là gói tháng + đổi máy.\n\nYêu cầu: KHÔNG tự thêm số liệu, thương hiệu, đối thủ hay nguồn mới; nếu cần một con số chưa có ở trên, ghi ‘[cần xác minh]’ và nói tôi cách tự kiểm tra.\n\n## 3. Khách hàng mục tiêu\nKhách là chủ đội thợ trẻ, quen thanh toán số: khoảng 30–36,2 triệu ví điện tử đang hoạt động (vi-dien-tu, 2+ nguồn). Thất nghiệp thanh niên 15–24 tuổi 9,07% quý III/2026 (viec-lam-tre, 1 nguồn gốc) — nghề thợ là một lối đi nhưng chưa có số liệu về đội thợ trẻ.\n\nÁp dụng cho Việt Nam (đây là giả thuyết): Giả thuyết: đội thợ hoàn thiện 3–5 người ngại bỏ vốn mua máy laser tốt, hay phải mượn hoặc thuê ngày. Thử gói tháng với 5 đội ở 1 thành phố, đặt cọc, có hợp đồng đơn giản. Không cần robot — 'thuê bao thiết bị' mới là bài học từ Holman. Điều khoản cọc/hư hỏng cần luật sư xem (cần xác minh).\n\n## 4. Ràng buộc\n- Vốn: 10–30 triệu đồng (khoảng 385–1154 USD). Ước tính của người soạn: 10–30 triệu đồng cho 1–2 bộ thiết bị đầu tiên và cọc kho; chưa tính mất mát/hỏng.\n- Thị trường Việt Nam; thanh toán kiểu Việt (chuyển khoản QR, ví điện tử); mọi vấn đề pháp lý, thuế, giấy phép ghi ‘cần xác minh’ thay vì khẳng định điều luật.\n- Bộ công cụ dự kiến (tên và vai trò, chưa nêu giá):\n- Claude (Anthropic): Soạn câu hỏi phỏng vấn, bảng tính hòa vốn, hợp đồng thuê mẫu (để luật sư xem)\n- Canva: Làm ảnh giới thiệu gói và tờ hướng dẫn bàn giao\n- Zalo Official Account (OA): Nhận đăng ký, nhắc hạn trả phí và hiệu chuẩn\n- n8n: Tự động nhắc hạn thanh toán, lịch đổi máy\n- payOS (Casso): Thu phí tháng qua link/QR\n- Rủi ro đã biết:\n  - Vốn thiết bị cao so với các ý tưởng khác; thu hồi chậm.\n  - Mất máy hoặc khách không trả — cần cọc và hợp đồng.\n  - Máy đo cần hiệu chuẩn, hỏng do công trường bụi.\n  - Cửa hàng cho thuê theo ngày đã có, giá cạnh tranh.\n  - Đội thợ thu nhập theo công trình, khó trả phí cố định khi ít việc.\n\n## 5. Kế hoạch MVP 1 tuần (bản nháp để bạn rà soát và gán theo ngày)\n- Ngày 1: phỏng vấn 8 chủ đội thợ hoàn thiện: máy nào hay dùng, đang mua hay thuê ngày, hỏng thì làm sao.\n- Ngày 2: chọn gói 4–5 thiết bị, hỏi giá mua sỉ và giá thuê ngày ở 3 cửa hàng để so.\n- Ngày 3: tính giá gói tháng hòa vốn trong vài tháng, soạn hợp đồng thuê 1 trang và quy định cọc.\n- Ngày 4: làm ảnh giới thiệu gói, đăng ở nhóm thợ xây/hoàn thiện, mở đăng ký.\n- Ngày 5: gọi lại những người quan tâm, ghi phản đối chính (giá, cọc, lo mất máy).\n- Ngày 6: chốt 1–2 đội thử (có thể dùng máy đang có hoặc mượn), ghi lại việc bàn giao.\n- Ngày 7: quyết định mua máy cho gói đầu, đổi mô hình, hoặc dừng.\n\n## 6. Sản phẩm Claude PHẢI tạo\n(a) Bộ câu hỏi phỏng vấn chủ đội thợ; (b) bảng tính hòa vốn gói thuê tháng (ô trống cho giá thật); (c) hợp đồng thuê 1 trang mẫu, đánh dấu chỗ cần luật sư xem; (d) quy trình bàn giao/đổi máy; (e) ảnh/bài giới thiệu gói; (f) mẫu tin nhắc hạn và hiệu chuẩn.\nMỗi sản phẩm phải dùng được ngay (chép ra là dùng), viết bằng tiếng Việt, ghi rõ chỗ nào là giả định.\n\n## 7. Cách làm việc\n- Chỉ hỏi tôi tối đa 3 câu nếu thật sự cần để làm đúng; nếu không, cứ làm với giả định ghi rõ.\n- Không bịa số liệu, tên đối thủ, giá hay điều luật; chỗ chưa chắc ghi ‘[cần xác minh]’.\n- Luôn phân biệt 3 loại: dữ kiện có nguồn (ở mục 2) / giả định của bạn / việc tôi cần tự kiểm tra ngoài thực tế.\n\n## 8. Định dạng đầu ra\n(1) Tóm tắt ý tưởng và các giả định chính; (2) bảng kế hoạch 7 ngày (ngày, việc, đầu ra, chỉ số cần ghi); (3) từng sản phẩm ở mục 6, đầy đủ; (4) chỉ số và ngưỡng quyết định đi tiếp/điều chỉnh/dừng; (5) 5 rủi ro lớn nhất kèm cách giảm. Viết tiếng Việt có dấu, gọn, dùng tiêu đề và gạch đầu dòng.\n",
+      "total_score": 4.38,
+      "rank": 8
+    }
+  ],
+  "keywords": [
+    {
+      "id": "kw-vn-01",
+      "region": "VN",
+      "rank": 1,
+      "keyword": "uống",
+      "gloss": "Uống (tin kèm: 'thủ phủ' sản xuất hơn 1,1 tỷ lít bia mỗi năm)",
+      "theme": "food",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm",
+      "note": "Tin đi kèm từ Znews; ý nghĩa từ khóa rộng.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-vn-02",
+      "region": "VN",
+      "rank": 2,
+      "keyword": "manu koné",
+      "gloss": "Cầu thủ Manu Koné (tin: đồng ý gia nhập Chelsea)",
+      "theme": "sport",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-vn-03",
+      "region": "VN",
+      "rank": 3,
+      "keyword": "trợ cấp",
+      "gloss": "Trợ cấp (tin: rà soát tổng thể chính sách người có công)",
+      "theme": "society",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-vn-04",
+      "region": "VN",
+      "rank": 4,
+      "keyword": "ngân hàng thương mại cổ phần kỹ thương việt nam",
+      "gloss": "Techcombank (tin: chi hơn 300 tỷ đồng cho công ty AI One Nexus)",
+      "theme": "money",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm",
+      "note": "Xem tin n-20261217-19 ở tab Đọc báo.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-vn-05",
+      "region": "VN",
+      "rank": 5,
+      "keyword": "cà phê",
+      "gloss": "Cà phê (tin: giá cà phê điều chỉnh tăng ngày 16/12)",
+      "theme": "food",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-vn-06",
+      "region": "VN",
+      "rank": 6,
+      "keyword": "thời tiết",
+      "gloss": "Thời tiết (tin: bản tin VTV — Bắc Bộ có khả năng rét đậm, rét hại)",
+      "theme": "society",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "50.000+ lượt tìm — cao nhất bảng",
+      "note": "",
+      "idea_ids": [
+        "20261217-01-the-giat-len-va-luoi-phoi-phang",
+        "20261217-02-lop-giu-nhiet-mong-cho-teen"
+      ]
+    },
+    {
+      "id": "kw-vn-07",
+      "region": "VN",
+      "rank": 7,
+      "keyword": "toán học",
+      "gloss": "Toán học (tin: AI giải bài toán 'triệu USD' thứ 3 trong 3 tháng)",
+      "theme": "tech",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-vn-08",
+      "region": "VN",
+      "rank": 8,
+      "keyword": "ngoisao net",
+      "gloss": "Trang tin giải trí Ngôi sao (tin đời tư ca sĩ)",
+      "theme": "ent",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "1.000+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-vn-09",
+      "region": "VN",
+      "rank": 9,
+      "keyword": "iphone 15 pro",
+      "gloss": "iPhone 15 Pro (tin: Apple dàn xếp 250 triệu USD vụ quảng cáo Siri/AI)",
+      "theme": "tech",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-vn-10",
+      "region": "VN",
+      "rank": 10,
+      "keyword": "vneid",
+      "gloss": "VNeID (tin: 12 loại giấy tờ người dân cần tích hợp)",
+      "theme": "society",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-01",
+      "region": "KR",
+      "rank": 1,
+      "keyword": "스페이스 엑스 스타링크",
+      "gloss": "SpaceX Starlink (tin: hạ quỹ đạo 1.000 vệ tinh)",
+      "theme": "tech",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-02",
+      "region": "KR",
+      "rank": 2,
+      "keyword": "제32보병사단",
+      "gloss": "Sư đoàn bộ binh 32 (tin: quân nhân bị thương khi cứu đồng đội)",
+      "theme": "society",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-04",
+      "region": "KR",
+      "rank": 4,
+      "keyword": "lng선",
+      "gloss": "Tàu chở LNG (tin: Hanwha Ocean trở lại thị trường tàu chở khí cỡ trung sau 22 năm)",
+      "theme": "work",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-05",
+      "region": "KR",
+      "rank": 5,
+      "keyword": "이현중",
+      "gloss": "Cầu thủ bóng rổ Lee Hyun-jung",
+      "theme": "sport",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-06",
+      "region": "KR",
+      "rank": 6,
+      "keyword": "수성구",
+      "gloss": "Quận Suseong (Daegu) — tin: chuyển đổi đất doanh trại cũ thành khu y tế, giáo dục, phức hợp",
+      "theme": "home",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-07",
+      "region": "KR",
+      "rank": 7,
+      "keyword": "비용",
+      "gloss": "Chi phí (không có tin đi kèm trong RSS)",
+      "theme": "money",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm",
+      "note": "RSS không kèm bài; không rõ ngữ cảnh.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-08",
+      "region": "KR",
+      "rank": 8,
+      "keyword": "제야의 종",
+      "gloss": "Chuông giao thừa (tin: thành phố Yangsan thôi đánh chuông từ năm nay)",
+      "theme": "society",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-09",
+      "region": "KR",
+      "rank": 9,
+      "keyword": "고소영",
+      "gloss": "Diễn viên Go So-young (tin: tự lái xe đi lịch trình)",
+      "theme": "ent",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "1.000+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-10",
+      "region": "KR",
+      "rank": 10,
+      "keyword": "카를로스 알카라스",
+      "gloss": "Tay vợt Carlos Alcaraz",
+      "theme": "sport",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-01",
+      "region": "JP",
+      "rank": 1,
+      "keyword": "融資",
+      "gloss": "Cho vay/tài trợ (tin: NVIDIA cho Amazon trả chậm chip AI khoảng 1 năm)",
+      "theme": "money",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm",
+      "note": "Tin Nikkei; chưa đọc bài.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-02",
+      "region": "JP",
+      "rank": 2,
+      "keyword": "軍事費",
+      "gloss": "Chi phí quân sự (tin: một nửa hợp đồng trang bị mới, 33 nghìn tỷ yên, dồn sang tương lai)",
+      "theme": "society",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-03",
+      "region": "JP",
+      "rank": 3,
+      "keyword": "鳴門競艇",
+      "gloss": "Đua thuyền Naruto",
+      "theme": "sport",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-04",
+      "region": "JP",
+      "rank": 4,
+      "keyword": "溺愛 実は 最強 ヒーロー",
+      "gloss": "Tên phim/nhóm nhạc (tin: nhóm M!LK mở đặt trước bộ hàng sinh nhật thành viên và ảnh)",
+      "theme": "collect",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt tìm",
+      "note": "Mô hình 'đặt trước hàng sinh nhật idol'.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-05",
+      "region": "JP",
+      "rank": 5,
+      "keyword": "日銀政策決定会合",
+      "gloss": "Cuộc họp chính sách tiền tệ của BoJ (tin Nikkei: dự kiến nâng lãi suất, họp báo 18/12)",
+      "theme": "money",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm",
+      "note": "",
+      "idea_ids": [
+        "20261217-08-watchlist-yen-truoc-hop-boj"
+      ]
+    },
+    {
+      "id": "kw-jp-06",
+      "region": "JP",
+      "rank": 6,
+      "keyword": "jr 遅延",
+      "gloss": "Tàu JR trễ (tin: tuyến JR Kobe)",
+      "theme": "society",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-07",
+      "region": "JP",
+      "rank": 7,
+      "keyword": "まえだまえだ",
+      "gloss": "Bộ đôi diễn viên Maeda Maeda (tin phim truyền hình)",
+      "theme": "ent",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-08",
+      "region": "JP",
+      "rank": 8,
+      "keyword": "大堀彩",
+      "gloss": "VĐV cầu lông Ohori Aya (tin: sinh đôi)",
+      "theme": "sport",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-09",
+      "region": "JP",
+      "rank": 9,
+      "keyword": "アリサ・リュウ",
+      "gloss": "VĐV trượt băng Alysa Liu",
+      "theme": "sport",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-10",
+      "region": "JP",
+      "rank": 10,
+      "keyword": "ホーネッツ 対 クリッパーズ",
+      "gloss": "Bóng rổ NBA Hornets – Clippers",
+      "theme": "sport",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-11",
+      "region": "JP",
+      "rank": 1,
+      "keyword": "水曜日のダウンタウン",
+      "gloss": "Chương trình TV 'Suiyōbi no Downtown' (thay đổi lịch phát sóng gấp)",
+      "theme": "ent",
+      "source_id": "ks-jp-yj",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Hạng 1 bảng まとめ",
+      "note": "Bảng Yahoo! JAPAN, khác bảng Google Trends.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-12",
+      "region": "JP",
+      "rank": 7,
+      "keyword": "日本人の親切 福岡",
+      "gloss": "Sự tử tế của người Nhật — cảm nhận du khách Hàn đi Fukuoka lan trên mạng",
+      "theme": "travel",
+      "source_id": "ks-jp-yj",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Hạng 7 bảng まとめ",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-13",
+      "region": "JP",
+      "rank": 8,
+      "keyword": "キオクシア株",
+      "gloss": "Cổ phiếu Kioxia (bài đăng mua '61.000 cổ phiếu' gây chú ý)",
+      "theme": "money",
+      "source_id": "ks-jp-yj",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Hạng 8 bảng まとめ",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-14",
+      "region": "JP",
+      "rank": 9,
+      "keyword": "カープ 入場券料金改定",
+      "gloss": "Đội bóng chày Hiroshima Carp điều chỉnh giá vé sân Mazda năm 2027",
+      "theme": "sport",
+      "source_id": "ks-jp-yj",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "Hạng 9 bảng まとめ",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-us-01",
+      "region": "US",
+      "rank": 1,
+      "keyword": "aus vs nz",
+      "gloss": "Cricket Úc – New Zealand",
+      "theme": "sport",
+      "source_id": "ks-us-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "2.000+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-us-02",
+      "region": "US",
+      "rank": 2,
+      "keyword": "howard lutnick",
+      "gloss": "Bộ trưởng Thương mại Mỹ Howard Lutnick (tin: sắp bị chất vấn)",
+      "theme": "society",
+      "source_id": "ks-us-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "2.000+ lượt tìm",
+      "note": "Liên quan bối cảnh kiểm soát xuất khẩu chip (xem tin Nvidia) — chưa xác minh nội dung buổi chất vấn.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-us-04",
+      "region": "US",
+      "rank": 4,
+      "keyword": "andrew mahn hill nh",
+      "gloss": "Vụ máy bay mất tích ở New Hampshire",
+      "theme": "society",
+      "source_id": "ks-us-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "2.000+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-us-05",
+      "region": "US",
+      "rank": 5,
+      "keyword": "bucaramanga vs santa fe",
+      "gloss": "Bóng đá Colombia",
+      "theme": "sport",
+      "source_id": "ks-us-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-us-06",
+      "region": "US",
+      "rank": 6,
+      "keyword": "new mammal discovered",
+      "gloss": "Phát hiện loài thú cạn mới đầu tiên ở Mỹ sau 8 thập kỷ",
+      "theme": "society",
+      "source_id": "ks-us-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-us-07",
+      "region": "US",
+      "rank": 7,
+      "keyword": "wwe worlds collide",
+      "gloss": "Sự kiện đấu vật WWE Worlds Collide",
+      "theme": "ent",
+      "source_id": "ks-us-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "1.000+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-us-08",
+      "region": "US",
+      "rank": 8,
+      "keyword": "david muir",
+      "gloss": "Người dẫn bản tin David Muir (tin: hãng giày Red Wing)",
+      "theme": "ent",
+      "source_id": "ks-us-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-us-09",
+      "region": "US",
+      "rank": 9,
+      "keyword": "gervonta davis",
+      "gloss": "Võ sĩ quyền Anh Gervonta Davis",
+      "theme": "sport",
+      "source_id": "ks-us-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "200+ lượt tìm",
+      "note": "",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-cn-03",
+      "region": "CN",
+      "rank": 3,
+      "keyword": "胖东来发布“洗发水”调查报告",
+      "gloss": "Chuỗi bán lẻ Bàn Đông Lai công bố báo cáo điều tra về 'dầu gội'",
+      "theme": "beauty",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 7.712.158",
+      "note": "Chỉ đọc tiêu đề trên bảng.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-cn-04",
+      "region": "CN",
+      "rank": 4,
+      "keyword": "数读消费市场新动向",
+      "gloss": "Đọc số liệu: xu hướng mới của thị trường tiêu dùng",
+      "theme": "money",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 7.618.187",
+      "note": "Chỉ đọc tiêu đề.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-cn-08",
+      "region": "CN",
+      "rank": 8,
+      "keyword": "“不要可怜孩子冷 可怜的是家长”",
+      "gloss": "'Đừng thương con bị lạnh, đáng thương là phụ huynh' — teen không chịu mặc ấm",
+      "theme": "fashion",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 7.236.916",
+      "note": "Đã đọc bài 都市快报 liên quan.",
+      "idea_ids": [
+        "20261217-02-lop-giu-nhiet-mong-cho-teen"
+      ]
+    },
+    {
+      "id": "kw-cn-09",
+      "region": "CN",
+      "rank": 9,
+      "keyword": "好几百块的羊毛衫 洗一次就成了童装",
+      "gloss": "Áo len vài trăm tệ giặt một lần thành cỡ trẻ em",
+      "theme": "home",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 7.138.543",
+      "note": "Đã đọc bài 科普中国 liên quan.",
+      "idea_ids": [
+        "20261217-01-the-giat-len-va-luoi-phoi-phang"
+      ]
+    },
+    {
+      "id": "kw-cn-13",
+      "region": "CN",
+      "rank": 13,
+      "keyword": "武汉暴雪后又有暴雪",
+      "gloss": "Vũ Hán: bão tuyết nối tiếp bão tuyết",
+      "theme": "society",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 6.759.483",
+      "note": "Chỉ đọc tiêu đề.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-cn-14",
+      "region": "CN",
+      "rank": 14,
+      "keyword": "被机场拦下的充电宝去哪了",
+      "gloss": "Sạc dự phòng bị sân bay giữ lại đi đâu",
+      "theme": "travel",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 6.656.269",
+      "note": "Chủ đề sạc dự phòng xuất hiện từ 13/12; chỉ đọc tiêu đề.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-cn-17",
+      "region": "CN",
+      "rank": 17,
+      "keyword": "浙大博士称彻底解决JEPA 杨立昆围观",
+      "gloss": "Tiến sĩ ĐH Chiết Giang nói đã giải quyết triệt để JEPA, Yann LeCun chú ý",
+      "theme": "tech",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 6.377.918",
+      "note": "Chỉ đọc tiêu đề; tuyên bố chưa kiểm chứng.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-cn-18",
+      "region": "CN",
+      "rank": 18,
+      "keyword": "超长“猪周期”为何迟迟不见底",
+      "gloss": "Vì sao 'chu kỳ giá heo' kéo dài mãi chưa chạm đáy",
+      "theme": "food",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 6.283.339",
+      "note": "Chỉ đọc tiêu đề.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-cn-19",
+      "region": "CN",
+      "rank": 19,
+      "keyword": "哈尔滨冰雪奇缘来了海量艾莎公主",
+      "gloss": "Harbin: khu chủ đề hoạt hình băng tuyết đón hàng loạt du khách hóa trang công chúa băng",
+      "theme": "travel",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 6.188.284",
+      "note": "Đã đọc bài 中国新闻网 và trang chính quyền Hắc Long Giang.",
+      "idea_ids": [
+        "20261217-03-goc-tuyet-trong-can-ho"
+      ]
+    },
+    {
+      "id": "kw-cn-21",
+      "region": "CN",
+      "rank": 21,
+      "keyword": "男子免费洗眼镜后反手给店家8条差评",
+      "gloss": "Khách được rửa kính miễn phí rồi để lại 8 đánh giá xấu cho cửa hàng",
+      "theme": "society",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 5.994.021",
+      "note": "Chỉ đọc tiêu đề.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-cn-23",
+      "region": "CN",
+      "rank": 23,
+      "keyword": "谷歌推出两款实时语音模型",
+      "gloss": "Google ra hai mô hình giọng nói thời gian thực",
+      "theme": "tech",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 5.808.799",
+      "note": "Đối chiếu blog Google 16/12.",
+      "idea_ids": [
+        "20261217-04-doi-thu-tranh-bien-ai",
+        "20261217-07-nhat-ky-cong-truong-bang-giong-noi"
+      ]
+    },
+    {
+      "id": "kw-cn-26",
+      "region": "CN",
+      "rank": 26,
+      "keyword": "大雪停课日一年级萌娃包场上学",
+      "gloss": "Ngày nghỉ học vì tuyết, một bé lớp 1 vẫn đến trường 'bao trọn lớp'",
+      "theme": "society",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 5.522.779",
+      "note": "Chỉ đọc tiêu đề.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-cn-30",
+      "region": "CN",
+      "rank": 30,
+      "keyword": "员工非休息时间开空调被罚100元",
+      "gloss": "Nhân viên bật điều hòa ngoài giờ nghỉ bị phạt 100 tệ",
+      "theme": "work",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "hotScore 5.124.600",
+      "note": "Chỉ đọc tiêu đề.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-global-01",
+      "region": "GLOBAL",
+      "rank": null,
+      "keyword": "Rét/tuyết đầu mùa",
+      "gloss": "Đợt lạnh, tuyết đầu mùa cùng nổi ở Việt Nam (tìm 'thời tiết') và Trung Quốc (bão tuyết Vũ Hán, teen không chịu mặc ấm)",
+      "theme": "society",
+      "derived_from": [
+        "kw-vn-06",
+        "kw-cn-13",
+        "kw-cn-08"
+      ],
+      "confidence": "suy ra từ nhiều vùng",
+      "metric": "Suy ra từ 3 từ khóa ở 2 vùng; không phải số đo",
+      "note": "Chỉ là tổng hợp của người soạn.",
+      "idea_ids": [
+        "20261217-01-the-giat-len-va-luoi-phoi-phang",
+        "20261217-02-lop-giu-nhiet-mong-cho-teen",
+        "20261217-03-goc-tuyet-trong-can-ho"
+      ]
+    }
+  ],
+  "keyword_sources": [
+    {
+      "id": "ks-vn-gt",
+      "name": "Google Trends (RSS)",
+      "title": "Daily Search Trends — Vietnam",
+      "url": "https://trends.google.com/trending/rss?geo=VN",
+      "published": "2026-12-17",
+      "accessed": "2026-12-17",
+      "captured_at": "2026-12-17T07:07:00+07:00",
+      "how_read": "curl RSS/trang ngày 17/12/2026, đọc toàn bộ danh sách",
+      "region": "VN",
+      "note": "10 mục; pubDate 16/12 15:00–15:50 giờ Thái Bình Dương (-0800) = 17/12 06:00–06:50 UTC+7; 'metric' là approx_traffic của RSS."
+    },
+    {
+      "id": "ks-kr-gt",
+      "name": "Google Trends (RSS)",
+      "title": "Daily Search Trends — South Korea",
+      "url": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "2026-12-17",
+      "accessed": "2026-12-17",
+      "captured_at": "2026-12-17T07:07:00+07:00",
+      "how_read": "curl RSS/trang ngày 17/12/2026, đọc toàn bộ danh sách",
+      "region": "KR",
+      "note": "10 mục; bỏ hạng 3 (đời tư người nổi tiếng). pubDate đổi sang UTC+7."
+    },
+    {
+      "id": "ks-jp-gt",
+      "name": "Google Trends (RSS)",
+      "title": "Daily Search Trends — Japan",
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "published": "2026-12-17",
+      "accessed": "2026-12-17",
+      "captured_at": "2026-12-17T07:07:00+07:00",
+      "how_read": "curl RSS/trang ngày 17/12/2026, đọc toàn bộ danh sách",
+      "region": "JP",
+      "note": "10 mục; pubDate đổi sang UTC+7."
+    },
+    {
+      "id": "ks-us-gt",
+      "name": "Google Trends (RSS)",
+      "title": "Daily Search Trends — United States",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "published": "2026-12-17",
+      "accessed": "2026-12-17",
+      "captured_at": "2026-12-17T07:07:00+07:00",
+      "how_read": "curl RSS/trang ngày 17/12/2026, đọc toàn bộ danh sách",
+      "region": "US",
+      "note": "10 mục; bỏ hạng 3 và 10 (nội dung đời tư nhạy cảm, không có góc thương mại)."
+    },
+    {
+      "id": "ks-cn-baidu",
+      "name": "Baidu 热搜",
+      "title": "百度热搜 — 实时热点",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "published": "2026-12-17",
+      "accessed": "2026-12-17",
+      "captured_at": "2026-12-17T07:07:00+07:00",
+      "how_read": "curl -A 'Mozilla/5.0' ngày 17/12/2026, đọc JSON trong trang",
+      "region": "CN",
+      "note": "Đọc khối s-data (cards[0].content); hạng tính theo vị trí hiển thị, mục ghim đầu bảng là hạng 1; 'metric' là hotScore. Chỉ chọn mục có góc tiêu dùng/công nghệ/đời sống; bỏ tin chính trị."
+    },
+    {
+      "id": "ks-jp-yj",
+      "name": "Yahoo! JAPAN リアルタイム検索 (まとめ)",
+      "title": "リアルタイム検索 — 話題のまとめランキング",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome",
+      "published": "2026-12-17",
+      "accessed": "2026-12-17",
+      "captured_at": "2026-12-17T07:07:00+07:00",
+      "how_read": "curl ngày 17/12/2026, đọc JSON __NEXT_DATA__",
+      "region": "JP",
+      "note": "Đọc __NEXT_DATA__ (matomeRanking.items); hạng theo trường rank của trang."
+    }
+  ],
+  "keyword_unreachable": [
+    {
+      "region": "CN",
+      "source": "Weibo 热搜, Douyin, Xiaohongshu",
+      "reason": "Chưa thử lại ngày 17/12/2026; các lần thử trước: Weibo chuyển sang đăng nhập khách, Douyin/Xiaohongshu cần đăng nhập/JS. Dùng Baidu 热搜 thay thế."
+    },
+    {
+      "region": "VN",
+      "source": "Shopee / Lazada / TikTok Shop VN trending",
+      "reason": "Chưa thử lại ngày 17/12/2026; các lần thử trước trả JS shell, không có dữ liệu."
+    },
+    {
+      "region": "KR",
+      "source": "Naver DataLab / Daum",
+      "reason": "Không có bảng realtime công khai (theo các lần thử trước); không thử lại 17/12/2026."
+    },
+    {
+      "region": "US",
+      "source": "Amazon Movers & Shakers, TikTok Creative Center, Z Media TikTok Shop Index",
+      "reason": "Chưa thử lại ngày 17/12/2026 (hai nguồn đầu trả JS shell ở các lần thử trước)."
+    }
+  ]
+}
