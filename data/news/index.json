@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "latest": "2026-12-17",
+  "updated": "2026-12-18",
+  "latest": "2026-12-18",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2026-12-18",
+      "file": "2026-12-18.json",
+      "headline": "Google ra mô hình an ninh mạng Gemini Titanium; Micron lập kỷ lục doanh thu quý 63,61 tỷ USD; 4 bang Mỹ kiện các hãng AI lớn; AI tác tử tiến vào BIM tại Trimble Dimensions và Drewry WCI tăng 6% lên 4.609 USD/FEU; Việt Nam: thép cuộn tăng tới 300.000đ/tấn và công trường khốc liệt giành thợ",
+      "item_count": 8,
+      "topics": {
+        "ai_xd": 2,
+        "chuoi_cung_ung": 1,
+        "cong_nghe": 0,
+        "ai_toan_cau": 3,
+        "vn": 2
+      }
+    },
     {
       "date": "2026-12-17",
       "file": "2026-12-17.json",

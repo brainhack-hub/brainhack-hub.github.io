@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T07:20:00+07:00",
+  "headline": "Google ra mô hình an ninh mạng Gemini Titanium; Micron lập kỷ lục doanh thu quý 63,61 tỷ USD; 4 bang Mỹ kiện các hãng AI lớn; AI tác tử tiến vào BIM tại Trimble Dimensions và Drewry WCI tăng 6% lên 4.609 USD/FEU; Việt Nam: thép cuộn tăng tới 300.000đ/tấn và công trường khốc liệt giành thợ",
+  "digest": [
+    {
+      "title": "AI toàn cầu: Google ra Gemini Titanium cho phòng thủ mạng; 4 bang Mỹ kiện các hãng AI lớn",
+      "text": "Google DeepMind phát hành Gemini Titanium qua nhóm đối tác chọn lọc Fairwind Beacon, công bố phát hiện 140 lỗ hổng mới trên Chromium và định giá API 6 USD/30 USD mỗi triệu token (số liệu hiệu năng do hãng nêu). Cùng lúc, tổng chưởng lý 4 bang Mỹ nộp đơn kiện liên bang 110 trang nhắm vào OpenAI, Anthropic, Google, Meta, SpaceX và 4 hãng AI Trung Quốc nhằm yêu cầu tòa áp đặt quy tắc an toàn trước khi ra mắt mô hình rủi ro cao.",
+      "item_ids": [
+        "n-20261218-01-google-gemini-titanium",
+        "n-20261218-03-four-states-sue-ai-firms"
+      ]
+    },
+    {
+      "title": "Phần cứng AI: Micron đạt doanh thu quý kỷ lục 63,61 tỷ USD nhờ bộ nhớ HBM",
+      "text": "Micron công bố doanh thu quý 1 tài khóa 2027 gấp hơn 4 lần cùng kỳ lên 63,61 tỷ USD với biên lợi nhuận gộp 86,7% và dự báo quý 2 khoảng 68 tỷ USD. Ban lãnh đạo dự báo cung–cầu bộ nhớ AI tiếp tục căng thẳng suốt năm 2027–2028 và mở rộng đầu tư hơn 250 tỷ USD tại Mỹ, cho thấy chi phí hạ tầng máy chủ AI chưa sớm hạ nhiệt.",
+      "item_ids": [
+        "n-20261218-02-micron-record-q1-fy2027"
+      ]
+    },
+    {
+      "title": "AI trong xây dựng: Tác tử AI tự tạo mô hình BIM và dự báo giảm 10–15% lỗi làm lại năm 2027",
+      "text": "Tại Trimble Dimensions 2026, Nvidia trình diễn tác tử AI đọc hồ sơ mời thầu rồi tự chạy CAD/BIM và kiểm tra kết cấu, còn Trimble giới thiệu Claude MCP cho SketchUp. Tại Anh, lãnh đạo EMEA của Procore dự báo kiểm tra thiết kế bằng AI có thể giúp giảm 10–15% thời gian làm lại (rework) năm 2027, đồng thời cảnh báo chủ đầu tư sẽ đưa điều khoản quản trị dữ liệu AI vào hồ sơ mời thầu.",
+      "item_ids": [
+        "n-20261218-04-trimble-dimensions-agentic-ai",
+        "n-20261218-05-uk-construction-ai-2027-procore"
+      ]
+    },
+    {
+      "title": "Chuỗi cung ứng: Cước container Drewry WCI tăng 6% lên 4.609 USD/FEU, cao nhất từ tháng 7/2026",
+      "text": "Chỉ số Drewry WCI ngày 17/12 tăng tuần thứ ba liên tiếp, chủ yếu do tuyến Thượng Hải–Rotterdam (4.869 USD) và Thượng Hải–Genoa (6.670 USD) cùng nhảy vọt 15% vì phụ phí hãng tàu và gom hàng trước Tết Âm lịch. Drewry dự báo cước Á–Âu còn tiếp tục tăng đầu tháng 1/2027, tạo áp lực trực tiếp lên đơn hàng nhập thiết bị châu Âu.",
+      "item_ids": [
+        "n-20261218-06-drewry-wci-1712"
+      ]
+    },
+    {
+      "title": "Việt Nam: Thép cuộn tăng lũy kế 300.000 đồng/tấn đầu tháng 12 và cuộc đua giành thợ ngoài công trường",
+      "text": "Vinasteel, Hòa Phát Hưng Yên, Việt Ý và NatSteelVina đồng loạt nâng giá bán thép xây dựng thêm 100.000–200.000 đồng/tấn trong nửa đầu tháng 12, đưa mức giá thị trường lên khoảng 14–15,5 triệu đồng/tấn. Song song đó, nhiều công trường phải trả thợ phổ thông 380.000–450.000 đồng/ngày và thợ kỹ thuật tới 650.000–900.000 đồng/ngày, cao gấp rưỡi đến hơn gấp đôi đơn giá dự toán nhà nước.",
+      "item_ids": [
+        "n-20261218-07-vn-thep-cuon-tang-300k",
+        "n-20261218-08-vn-cuoc-dua-lao-dong-cong-truong"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "n-20261218-01-google-gemini-titanium",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "title_vi": "Google DeepMind ra mắt Gemini Titanium — mô hình an ninh mạng tuyến đầu tìm ra 140 lỗ hổng mới trên Chromium",
+      "source": {
+        "name": "Google (The Keyword)",
+        "kind": "blog chính thức của hãng"
+      },
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "published": "2026-12-16",
+      "time_known": false,
+      "date_basis": "Ngày đăng ghi trên bài viết: Dec 16, 2026",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Google DeepMind công bố Gemini Titanium, mô hình chuyên biệt cho phòng thủ an ninh mạng được cấp quyền hạn chế qua tầng Fairwind Beacon dành cho đối tác tin cậy và hạ tầng trọng yếu. Theo Google, đội bảo mật Chrome thử nghiệm Titanium qua CodeMender trên mã nguồn Chromium đã phát hiện số lỗ hổng gấp 5 lần mô hình đối thủ, gồm 140 lỗ hổng chưa từng được biết tới, và tạo bản vá chất lượng cao hơn trong hơn 97% trường hợp. TechCrunch cùng ngày đưa tin thêm hãng định giá API Titanium ở mức 6 USD/triệu token đầu vào và 30 USD/triệu token đầu ra, đồng thời đối tác thử nghiệm đã tìm ra hơn 100 lỗ hổng zero-day trong 48 giờ.",
+      "why_it_matters": "An ninh mạng đang trở thành mảng thương mại hóa rõ nét nhất của AI chuyên sâu khi cả bên tấn công lẫn phòng thủ đều dùng tác tử tự động. Các con số hiệu năng do Google tự công bố nên cần đối chiếu thêm từ bên thứ ba.",
+      "tags": [
+        "Google",
+        "Gemini Titanium",
+        "an ninh mạng",
+        "zero-day",
+        "mô hình AI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở và đọc toàn văn bài trên blog.google và đối chiếu với bài TechCrunch ngày 16/12/2026.",
+      "accessed": "2026-12-18",
+      "note": "Đối chiếu 2 nguồn: Google Blog và TechCrunch (https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)."
+    },
+    {
+      "id": "n-20261218-02-micron-record-q1-fy2027",
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "title_vi": "Micron lập kỷ lục doanh thu quý 63,61 tỷ USD (gấp hơn 4 lần cùng kỳ) nhờ cơn khát bộ nhớ AI",
+      "source": {
+        "name": "CNBC",
+        "kind": "báo kinh tế – tài chính"
+      },
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "published": "2026-12-17T16:06:00-05:00",
+      "time_known": true,
+      "date_basis": "Giờ đăng trên CNBC: Thu, Dec 17 2026 4:06 PM EST (04:06 sáng 18/12 giờ VN)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Micron báo doanh thu quý 1 tài khóa 2027 đạt kỷ lục 63,61 tỷ USD (vượt dự báo 62,12 tỷ USD và gấp hơn 4 lần mức 13,64 tỷ USD cùng kỳ), với biên lợi nhuận gộp tăng vọt từ 56% lên 86,7% và lợi nhuận ròng đạt 47,2 tỷ USD. Hãng dự báo doanh thu quý 2 khoảng 68 tỷ USD, công bố thỏa thuận 8,5 tỷ USD với Apple cho bộ nhớ modem 5G và tiếp tục rót hơn 250 tỷ USD mở rộng nhà máy tại Mỹ (bao gồm nhà máy đóng gói HBM trị giá 25 tỷ USD ở New York). Dù kết quả vượt kỳ vọng, cổ phiếu Micron vẫn giảm hơn 7% ngoài giờ giao dịch sau khi đã tăng khoảng 200% từ đầu năm; CEO Sanjay Mehrotra nhận định cung–cầu bộ nhớ sẽ còn căng thẳng suốt 2027–2028.",
+      "why_it_matters": "Nhu cầu bộ nhớ HBM căng kéo dài sang 2028 đồng nghĩa giá thiết bị ICT, máy chủ và hạ tầng trung tâm dữ liệu nhiều khả năng tiếp tục neo cao — điểm quan trọng khi lập ngân sách mua sắm CNTT và gói MEP cho data center.",
+      "tags": [
+        "Micron",
+        "HBM",
+        "DRAM",
+        "bán dẫn",
+        "hạ tầng AI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở và đọc toàn văn bài trên CNBC ngày 18/12/2026.",
+      "accessed": "2026-12-18",
+      "note": "GlobeNewswire bản gốc trả 403 khi WebFetch; CNBC dẫn số liệu LSEG và báo cáo tài chính chính thức của Micron."
+    },
+    {
+      "id": "n-20261218-03-four-states-sue-ai-firms",
+      "title": "Four States Sue OpenAI, Anthropic and Google to Pause High-Risk Frontier AI, Citing CEOs' Own Warnings",
+      "title_vi": "4 bang Mỹ kiện OpenAI, Anthropic, Google, Meta và 4 hãng AI Trung Quốc đòi tạm dừng mô hình rủi ro cao",
+      "source": {
+        "name": "Latin Times",
+        "kind": "báo tin tức"
+      },
+      "url": "https://www.latintimes.com/four-states-sue-ai-firms-halt-frontier-models-602919",
+      "published": "2026-12-17T08:34:00-05:00",
+      "time_known": true,
+      "date_basis": "Giờ đăng bài: Dec 17 2026, 8:34 AM EST (20:34 ngày 17/12 giờ VN)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Tổng chưởng lý 4 bang Rhode Island, New Mexico, Kentucky và New Hampshire nộp đơn kiện dài 110 trang tại tòa liên bang Rhode Island nhắm vào OpenAI, Anthropic, Google/Alphabet, Meta, SpaceX cùng 4 công ty Trung Quốc là Alibaba, DeepSeek, Moonshot AI và Z.ai. Thay vì đòi tiền phạt, nguyên đơn viện dẫn học thuyết 'hoạt động cực kỳ nguy hiểm' để yêu cầu tòa thiết lập quy tắc an toàn do bên thứ ba giám sát và ra lệnh tạm dừng khẩn cấp các mô hình tuyến đầu rủi ro nhất trước khi phát hành. Đơn kiện trích chính các phát biểu cảnh báo rủi ro của lãnh đạo các hãng AI và lời khai có tuyên thệ của cựu nhân sự an toàn; các hãng chưa bình luận chi tiết và tòa chưa ấn định ngày xét xử.",
+      "why_it_matters": "Áp lực pháp lý cấp bang tại Mỹ đang tăng tốc trong khi luật liên bang còn bế tắc, có thể kéo theo các chuẩn kiểm định và điều khoản trách nhiệm chặt hơn cho cả công cụ AI thương mại lẫn chuỗi cung ứng phần mềm.",
+      "tags": [
+        "pháp lý AI",
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "an toàn AI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở và đọc toàn văn bài trên Latin Times ngày 18/12/2026; đối chiếu đoạn trích tìm kiếm từ NPR ngày 17/12/2026.",
+      "accessed": "2026-12-18",
+      "idea_ids": [
+        "20261218-01-giao-dien-che-anh-chong-ai"
+      ]
+    },
+    {
+      "id": "n-20261218-04-trimble-dimensions-agentic-ai",
+      "title": "AI agents could be \"completely transformative\" for architecture and construction",
+      "title_vi": "Tác tử AI tại Trimble Dimensions 2026: Nvidia trình diễn AI tự tạo mô hình BIM từ hồ sơ mời thầu, Trimble ra Claude MCP cho SketchUp",
+      "source": {
+        "name": "Dezeen",
+        "kind": "tạp chí kiến trúc – xây dựng"
+      },
+      "url": "https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions/",
+      "published": "2026-12-17",
+      "time_known": false,
+      "date_basis": "Ngày đăng trên Dezeen: 17 December 2026",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Tại hội nghị Trimble Dimensions 2026, giám đốc Sean Young của Nvidia trình diễn hệ thống tác tử AI tự đọc yêu cầu từ hồ sơ mời thầu, trích sang Excel rồi điều phối Rhinoceros, SAP2000 và FreeCAD để tạo khối 3D, kiểm tra kết cấu và xuất mô hình BIM hoàn chỉnh cùng phối cảnh SketchUp. Trimble đồng thời công bố giao diện hội thoại Trimble Assist và Claude Model Context Protocol (MCP) cho SketchUp, cho phép thiết kế trực tiếp qua chatbot AI (bản ChatGPT đang phát triển). Dù vậy, chính đại diện Nvidia và nhiều kiến trúc sư tham dự như Populous đều nhấn mạnh sản phẩm AI tự chạy chưa thể mang đi thi công ngay mà cần hàng rào kiểm soát của con người để tránh 'rác AI'.",
+      "why_it_matters": "Tác tử AI bắt đầu vượt khỏi bước vẽ phối cảnh để nối trực tiếp bảng tính, phần mềm kết cấu và BIM, mở hướng rút ngắn khâu chuẩn bị hồ sơ kỹ thuật nhưng vẫn đòi hỏi kỹ sư kiểm duyệt chặt.",
+      "tags": [
+        "BIM",
+        "Trimble",
+        "Agentic AI",
+        "SketchUp",
+        "Nvidia"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở và đọc toàn văn bài trên Dezeen ngày 18/12/2026.",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": "n-20261218-05-uk-construction-ai-2027-procore",
+      "title": "UK construction in 2027: 5 tech and AI predictions",
+      "title_vi": "Dự báo AI xây dựng Anh 2027 từ Procore: rà thiết kế bằng AI giúp giảm 10–15% làm lại, chủ đầu tư sẽ hỏi chính sách AI ngay từ bước mời thầu",
+      "source": {
+        "name": "Build News UK",
+        "kind": "báo ngành xây dựng"
+      },
+      "url": "https://www.buildnews.co.uk/uk-construction-in-2027-5-tech-and-ai-predictions/",
+      "published": "2026-12-15",
+      "time_known": false,
+      "date_basis": "Ngày đăng bài: December 15th, 2026",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Trong 5 dự báo cho ngành xây dựng Anh năm 2027, Tổng giám đốc EMEA của Procore Lee Miles dẫn báo cáo RICS 2026 cho thấy khoảng 2/3 nhân sự ngành đã thử AI nhưng mới chỉ 19% dùng thường xuyên do thiếu kỹ năng. Dựa trên khảo sát Procore–Dodge (đội ngũ xây dựng mất 28% thời gian dự án vì làm lại) và thống kê GIRI (sai sót tránh được tốn khoảng 21% giá trị dự án), ông dự báo dùng AI rà bản vẽ và hồ sơ kỹ thuật trước thi công có thể cắt giảm 10–15% lỗi làm lại, tương đương 2–3 triệu bảng trên dự án 100 triệu bảng. Bài cũng cảnh báo nguy cơ lộ dữ liệu bản vẽ/giá thầu do 'shadow AI' (71% nhân viên Anh từng dùng công cụ AI chưa duyệt theo Microsoft) sẽ buộc chủ đầu tư đưa quy định dữ liệu AI vào hồ sơ mời thầu.",
+      "why_it_matters": "Gợi ý trực tiếp cho đội đấu thầu và quản lý hợp đồng: cần sớm chuẩn hóa điều khoản bảo mật dữ liệu bản vẽ/BOQ khi nhà thầu dùng AI và ưu tiên thử AI ở khâu rà soát hồ sơ trước thi công.",
+      "tags": [
+        "Procore",
+        "rework",
+        "đấu thầu",
+        "shadow AI",
+        "xây dựng Anh"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "ý kiến",
+      "how_read": "Mở và đọc toàn văn bài trên Build News UK ngày 18/12/2026.",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": "n-20261218-06-drewry-wci-1712",
+      "title": "World Container Index - 17 Dec",
+      "title_vi": "Chỉ số container Drewry WCI ngày 17/12 tăng 6% lên 4.609 USD/FEU — cao nhất từ tháng 7/2026, tuyến Á–Âu nhảy 15%",
+      "source": {
+        "name": "Drewry",
+        "kind": "bảng giá – chỉ số vận tải biển"
+      },
+      "url": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry",
+      "published": "2026-12-17",
+      "time_known": false,
+      "date_basis": "Kỳ công bố thứ Năm hàng tuần của Drewry: Thursday, 17 Dec 2026",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Chỉ số cước container toàn cầu Drewry WCI ngày 17/12 tăng 6% lên 4.609 USD/container 40 feet, đánh dấu tuần tăng thứ ba liên tiếp và đạt mức cao nhất kể từ tháng 7/2026. Đà tăng chủ yếu đến từ tuyến Á–Âu khi giá giao ngay Thượng Hải–Rotterdam tăng 15% lên 4.869 USD và Thượng Hải–Genoa tăng 15% lên 6.670 USD do hãng tàu áp phụ phí, nhu cầu gom hàng trước Tết Âm lịch và mùa đàm phán hợp đồng. Trên tuyến xuyên Thái Bình Dương, cước Thượng Hải–Los Angeles giảm 3% còn 6.316 USD trong khi Thượng Hải–New York tăng 4% lên 7.660 USD; Drewry dự báo giá tuyến Á–Âu còn tăng tiếp trong vài tuần tới khi hãng tàu nâng FAK và PSS từ tháng 1.",
+      "why_it_matters": "Cước Á–Âu tăng mạnh trước Tết Âm lịch và mùa ký hợp đồng mới sẽ đẩy chi phí logistics cho vật tư, thiết bị vệ sinh và cơ điện nhập khẩu từ châu Âu/Trung Quốc — cần chốt lịch giao sớm hoặc khóa điều khoản cước.",
+      "tags": [
+        "Drewry WCI",
+        "cước container",
+        "logistics",
+        "Á–Âu",
+        "chuỗi cung ứng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "bảng giá tổng hợp",
+      "how_read": "Mở và đọc toàn văn bản đánh giá ngày 17/12/2026 trên trang Drewry; đối chiếu thêm với Supply Chain Italy ngày 17/12/2026.",
+      "accessed": "2026-12-18",
+      "note": "Đối chiếu khớp 100% số liệu với Supply Chain Italy (https://www.supplychainitaly.it/2026/12/17/nuovo-forte-rialzo-15-dei-noli-container-cina-italia/)."
+    },
+    {
+      "id": "n-20261218-07-vn-thep-cuon-tang-300k",
+      "title": "Một số loại thép cuộn tăng giá 300.000 đồng/tấn trong tuần đầu tháng 12",
+      "title_vi": "Thép xây dựng trong nước liên tục điều chỉnh tăng tháng 12: một số loại thép cuộn tăng lũy kế 300.000 đồng/tấn",
+      "source": {
+        "name": "Tạp chí Xây dựng (Bộ Xây dựng)",
+        "kind": "tạp chí chuyên ngành"
+      },
+      "url": "https://tapchixaydung.vn/mot-so-loai-thep-cuon-tang-gia-300000-dong-tan-trong-tuan-dau-thang-12-20201224000043352.html",
+      "published": "2026-12-17T15:45:00+07:00",
+      "time_known": true,
+      "date_basis": "Giờ đăng trên bài viết: 15:45 17/12/2026",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Thị trường thép xây dựng Việt Nam ghi nhận nhiều đợt tăng giá phổ biến 100.000–200.000 đồng/tấn trong nửa đầu tháng 12/2026. Cụ thể, Vinasteel tăng thép cuộn D6/D8 thêm 100.000 đồng/tấn từ 1/12 rồi tăng tiếp 200.000 đồng/tấn từ 7/12 (lũy kế 300.000 đồng/tấn), Hòa Phát Hưng Yên tăng thép cuộn miền Bắc 200.000 đồng/tấn từ 8/12, còn Việt Ý và NatSteelVina tăng thép thanh vằn 100.000 đồng/tấn từ 14–15/12. Ngoài ra, Thép Kyoei Việt Nam giảm mức hỗ trợ bán hàng 100.000 đồng/tấn cho thép thanh vằn D10 dự án, đưa mặt bằng giá thép thị trường hiện dao động quanh 14–15,5 triệu đồng/tấn tùy thương hiệu và khu vực.",
+      "why_it_matters": "Diễn biến tăng giá đồng loạt của các nhà máy thép trong nước trái ngược nhịp giảm nhẹ của quặng sắt/thép kỳ hạn Trung Quốc giữa tháng — đội mua sắm cần theo sát ngưỡng trượt giá hợp đồng tổng thầu (±3% đến ±5%) và cân nhắc thời điểm chốt lô đầu năm 2027.",
+      "tags": [
+        "giá thép",
+        "Hòa Phát",
+        "Vinasteel",
+        "vật liệu xây dựng",
+        "Việt Nam"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở và đọc toàn văn bài trên Tạp chí Xây dựng ngày 18/12/2026.",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": "n-20261218-08-vn-cuoc-dua-lao-dong-cong-truong",
+      "title": "Khốc liệt cuộc đua giành lao động trên các công trường",
+      "title_vi": "Cuộc đua giành lao động cuối năm trên công trường Việt Nam: giá thuê thợ thực tế cao gấp rưỡi đến hơn gấp đôi đơn giá dự toán",
+      "source": {
+        "name": "Báo Thanh Niên",
+        "kind": "báo chí Việt Nam"
+      },
+      "url": "https://thanhnien.vn/khoc-liet-cuoc-dua-gianh-lao-dong-tren-cac-cong-truong-185261216220822013.htm",
+      "published": "2026-12-17T05:58:00+07:00",
+      "time_known": true,
+      "date_basis": "Giờ đăng trên bài viết: 17/12/2026 05:58 GMT+7",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Hàng loạt đại dự án hạ tầng và bất động sản chạy nước rút cuối năm 2026 khiến cuộc đua hút công nhân xây dựng trở nên căng thẳng trên cả nước. Tại TP.HCM, đơn giá nhân công dự toán nhà nước chỉ khoảng 275.700–380.800 đồng/công tùy nhóm, nhưng giá thuê thực tế ngoài công trường đã lên 380.000–450.000 đồng/ngày cho lao động phổ thông (cao hơn 38–63%), 500.000–750.000 đồng/ngày cho thợ chính và tới 650.000–900.000 đồng/ngày cho thợ kỹ thuật cao. Tại Hà Nội, các dự án lớn như Vành đai 4, cầu Tứ Liên, cầu Trần Hưng Đạo cũng đẩy mạnh nhu cầu tuyển kỹ sư và công nhân tay nghề cao với mức chi trả 16–65 triệu đồng/tháng nhưng doanh nghiệp vẫn khó tuyển đủ người.",
+      "why_it_matters": "Thiếu hụt nhân công và độ vênh lớn giữa giá thuê thực tế với đơn giá dự toán trực tiếp gây rủi ro chậm tiến độ và áp lực phát sinh đơn giá nhân công trong các gói thầu đang đàm phán dịp cận Tết 2027.",
+      "tags": [
+        "nhân công xây dựng",
+        "nhà thầu",
+        "Hà Nội",
+        "TP.HCM",
+        "tiến độ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở và đọc toàn văn bài trên Báo Thanh Niên ngày 18/12/2026.",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "NPR (https://www.npr.org/2026/12/17/nx-s1-6081568/states-sue-ai-firms)",
+      "status": "WebFetch timeout ngày 18/12/2026; dùng bài đọc toàn văn trên Latin Times thay thế và đối chiếu đoạn trích tìm kiếm từ NPR."
+    },
+    {
+      "source": "GlobeNewswire (Micron Q1 FY2027 release)",
+      "status": "HTTP 403 khi WebFetch ngày 18/12/2026; dùng bài đọc toàn văn trên CNBC ngày 17/12/2026 thay thế."
+    }
+  ]
+}

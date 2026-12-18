@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Minh họa ý tưởng kinh doanh Brain Hack">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="24" fill="url(#bg)"/>
+  <circle cx="150" cy="120" r="68" fill="#0f766e" opacity="0.12"/>
+  <circle cx="670" cy="390" r="96" fill="#f97316" opacity="0.12"/>
+  <rect x="260" y="130" width="280" height="190" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+  <circle cx="400" cy="205" r="36" fill="url(#accent)"/>
+  <path d="M388 205 l8 8 l18 -18" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="315" y="262" width="170" height="14" rx="7" fill="#cbd5e1"/>
+  <rect x="345" y="286" width="110" height="10" rx="5" fill="#e2e8f0"/>
+  <text x="400" y="382" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#334155">BRAIN HACK · IDEA CARD</text>
+</svg>

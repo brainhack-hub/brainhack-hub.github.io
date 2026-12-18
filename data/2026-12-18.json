@@ -1,0 +1,1143 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T07:15:00+07:00",
+  "headline": "Trung Quốc nóng chuyện tự chế 'lều sưởi' vài chục tệ gây cháy và AI giải mã ảnh che mờ sau 22 phút; Gen Z Trung–Hàn mua 'vận may' thay đồ xa xỉ; Nhật công bố bảng Trend Gen Z 2026; 4 bang Mỹ kiện hãng AI và Micron lập kỷ lục 63,61 tỷ USD",
+  "summary": "Ngày 18/12/2026 (bản cập nhật thứ Sáu): 4 tín hiệu xu hướng đa vùng (Trung Quốc là trọng tâm, thêm Hàn Quốc, Nhật Bản, Mỹ và Việt Nam), 4 ý tưởng kinh doanh nhỏ gọn, dễ thử và phù hợp giới trẻ Việt Nam, cùng 12 từ khóa nóng lấy trực tiếp từ Baidu 热搜 và Google Trends (VN, KR, JP, US) sáng 18/12/2026. Mọi phần áp dụng cho Việt Nam là giả thuyết cần kiểm chứng.",
+  "trends": [
+    {
+      "id": "20261218-t1-cn-leu-suoi-va-ai-pha-mosaic",
+      "title": "Baidu 热搜 sáng 18/12: trào lưu tự chế 'phòng giữ ấm' vài chục tệ bị cứu hỏa cảnh báo cháy, và AI giải mã tin nhắn che mờ sau 22 phút",
+      "summary": "Hai chủ đề đời thường nổi bật trên Baidu 热搜 sáng 18/12/2026 phản ánh hai nỗi đau rất thật của người trẻ: hạng 6 là trào lưu dùng khung kim loại, màng nilon và máy sưởi tự dựng 'phòng giữ ấm' giá vài chục tệ tại nhà bị cháy xém màng nhựa (cứu hỏa phải cảnh báo nguy cơ hỏa hoạn); hạng 15 là thử nghiệm thực tế cho thấy mô hình AI mới giải mã phần lớn đoạn chat bị làm mờ mosaic chỉ trong khoảng 22 phút khi có một phần ngữ cảnh. Tại Việt Nam, từ khóa 'nhiệt độ hôm nay' đứng hạng 4 Google Trends VN sáng 18/12 khi Hà Nội sắp đón không khí lạnh mạnh xuống 9 độ C.",
+      "why_it_matters": "Cả hai tín hiệu đều chạm đúng nhu cầu đời sống hằng ngày của Gen Z Việt: chống rét an toàn trong phòng trọ nhỏ và bảo vệ thông tin riêng tư khi đăng ảnh bill/tin nhắn lên mạng xã hội. Đây là nhóm vấn đề nhỏ, dễ làm sản phẩm gọn với vốn thấp.",
+      "tags": [
+        "Baidu",
+        "giữ ấm an toàn",
+        "bảo mật ảnh",
+        "mosaic",
+        "phòng trọ"
+      ],
+      "regions": [
+        "CN",
+        "VN"
+      ],
+      "key_facts": [
+        {
+          "text": "Baidu 热搜 sáng 18/12/2026 (~07:08 UTC+7): hạng 6 '几十元手搓“保暖房”火了 太危险' (điểm nóng 7.428.635) ghi nhận trào lưu dùng khung kim loại, màng nhựa và máy sưởi tự làm phòng giữ ấm bị nướng cháy xém và bị lực lượng cứu hỏa cảnh báo nguy cơ cháy nổ.",
+          "source_ids": [
+            "baidu-1812"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Baidu 热搜 sáng 18/12/2026: hạng 15 'AI用22分钟破解打马赛克的聊天记录' (điểm nóng 6.563.360) nêu thử nghiệm phóng viên dùng mô hình GPT-6.3 Astra với một phần ngữ cảnh đã suy đoán ra phần lớn nội dung đoạn chat bị che mờ mosaic trong khoảng 22 phút.",
+          "source_ids": [
+            "baidu-1812"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Google Trends VN sáng 18/12/2026: từ khóa 'nhiệt độ hôm nay' đứng hạng 4 (1.000+ lượt tìm) kèm tin Việt Nam sắp đón đợt không khí lạnh rất mạnh, Hà Nội có thể xuống 9 độ C.",
+          "source_ids": [
+            "gt-vn-1812"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "baidu-1812",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 — 实时热点 (ảnh chụp sáng 18/12/2026)",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-18",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Đọc HTML gốc qua Python/urllib lúc ~07:08 ngày 18/12/2026 (UTC+7); bảng thay đổi liên tục."
+        },
+        {
+          "id": "gt-vn-1812",
+          "name": "Google Trends (RSS)",
+          "title": "Daily Search Trends — Vietnam (18/12/2026)",
+          "url": "https://trends.google.com/trending/rss?geo=VN",
+          "published": "2026-12-18",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Đọc RSS gốc lúc ~07:08 ngày 18/12/2026 (UTC+7)."
+        }
+      ]
+    },
+    {
+      "id": "20261218-t2-cn-kr-mua-van-may-thay-xa-xi",
+      "title": "Gen Z Trung Quốc và Hàn Quốc chuộng 'mua vận may' (huyền học #玄学 hơn 5 tỷ lượt, Saju/tử vi) thay cho đồ xa xỉ đắt tiền",
+      "summary": "Giữa bối cảnh kinh tế bấp bênh và áp lực nghề nghiệp thời AI, giới trẻ Trung Quốc và Hàn Quốc chuyển sang các món đồ nhỏ mang ý nghĩa cầu may và an ủi tinh thần. Trên Xiaohongshu, hashtag #玄学 (huyền học) vượt 5 tỷ lượt dùng kèm làn sóng vòng đá phong thủy, charm may mắn; tại Hàn Quốc, xem Saju (tứ trụ) và tarot trở thành nội dung mạng xã hội phổ biến trước khi đổi việc hay làm dự án mới. Sáng 18/12, '운세' (vận thế/tử vi cuối tuần) đạt 2.000+ lượt tìm ở hạng 8 Google Trends Hàn Quốc, còn '18 tháng 12' (tử vi 12 con giáp) ở hạng 5 Google Trends Việt Nam.",
+      "why_it_matters": "Người trẻ không nhất thiết mê tín nặng nề, mà thích những vật phẩm nhỏ giá vài chục nghìn tạo cảm giác vui vẻ, trấn an trước mùa thi và cuối năm — dễ biến thành phụ kiện bàn học, ốp lưng hoặc thẻ quẻ vui chia sẻ story.",
+      "tags": [
+        "huyền học",
+        "vận may",
+        "Saju",
+        "charm",
+        "Gen Z"
+      ],
+      "regions": [
+        "CN",
+        "KR",
+        "VN"
+      ],
+      "key_facts": [
+        {
+          "text": "nss magazine (dẫn CNN và Jing Daily): hashtag #玄学 trên Xiaohongshu vượt 5 tỷ lượt sử dụng; tại Hàn Quốc, Saju (사주) và tarot lan mạnh trong Gen Z trước các quyết định đổi việc, tình cảm hoặc mở dự án, hình thành văn hóa 'lucky-maxxing'.",
+          "source_ids": [
+            "nss-luck"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "Bài gốc đăng tháng 8/2026 nhưng số liệu và hành vi tiêu dùng vẫn tiếp nối qua bảng từ khóa thực tế ngày 18/12/2026."
+        },
+        {
+          "text": "Google Trends sáng 18/12/2026: '운세' (vận thế/tử vi) hạng 8 tại Hàn Quốc (2.000+ lượt tìm) và '18 tháng 12' (tin tử vi 12 con giáp) hạng 5 tại Việt Nam (100+ lượt tìm).",
+          "source_ids": [
+            "gt-kr-1812",
+            "gt-vn-1812"
+          ],
+          "verification": "2+ nguồn độc lập"
+        }
+      ],
+      "sources": [
+        {
+          "id": "nss-luck",
+          "name": "nss magazine",
+          "title": "Why Gen Z in China and South Korea Is Buying Luck Instead of Luxury",
+          "url": "https://www.nssmag.com/en/fashion/46318/in-2026-luxury-in-asia-is-a-matter-of-luck",
+          "published": "2026-08-06",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Mở và đọc toàn văn ngày 18/12/2026; bài dẫn lại CNN và Jing Daily."
+        },
+        {
+          "id": "gt-kr-1812",
+          "name": "Google Trends (RSS)",
+          "title": "Daily Search Trends — South Korea (18/12/2026)",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "published": "2026-12-18",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Đọc RSS gốc lúc ~07:08 ngày 18/12/2026 (UTC+7)."
+        },
+        {
+          "id": "gt-vn-1812",
+          "name": "Google Trends (RSS)",
+          "title": "Daily Search Trends — Vietnam (18/12/2026)",
+          "url": "https://trends.google.com/trending/rss?geo=VN",
+          "published": "2026-12-18",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Đọc RSS gốc lúc ~07:08 ngày 18/12/2026 (UTC+7)."
+        }
+      ]
+    },
+    {
+      "id": "20261218-t3-jp-cn-sticker-noi-va-chinamaxxing",
+      "title": "Nhật Bản công bố bảng Trend Gen Z 2026 (17/12): sticker nổi 'Bonbon Drop Seal' từ phim Chiikawa và làn sóng 'Chinamaxxing' từ Trung Quốc qua Hàn sang Nhật",
+      "summary": "Ngày 17/12/2026, Viện Nghiên cứu Đời sống Thế hệ mới của CyberAgent công bố khảo sát 1.114 người (412 Gen Z 17–28 tuổi): bên cạnh từ lóng 'Dopagaki' (#1, 43,4%), chuỗi đồ sưu tầm xoay quanh phim Chiikawa chiếm tới 4 vị trí trong Top 30, nổi bật là sticker nổi dạng giọt nước 'Chiikawa Bonbon Drop Seal' (#16). Song song đó, báo cáo khảo sát thanh niên Trung–Hàn của nhà nghiên cứu Yohei Harada (đăng trên Livedoor News) chỉ ra mô hình 'Chinamaxxing': nhiều trào lưu tiêu dùng nhỏ như trà sữa tân trung thức, đồ chơi Pop Mart, kẹo hồ lô sinh ra trên Douyin/Xiaohongshu rồi đi qua Hàn Quốc trước khi bùng nổ tại Nhật.",
+      "why_it_matters": "Sưu tầm và trao đổi sticker 3D/sticker nổi trong sổ chống dính là thú chơi xúc giác giá rẻ, tách khỏi màn hình điện thoại và cực hợp để tổ chức các buổi đổi sticker nhỏ cuối tuần cho giới trẻ ở Hà Nội và TP.HCM.",
+      "tags": [
+        "Nhật Bản",
+        "sticker nổi",
+        "Chiikawa",
+        "Chinamaxxing",
+        "sưu tầm"
+      ],
+      "regions": [
+        "JP",
+        "CN",
+        "KR"
+      ],
+      "key_facts": [
+        {
+          "text": "CyberAgent (17/12/2026, mẫu 1.114 người trong đó 412 Gen Z 17–28 tuổi): 'Dopagaki' đứng #1 (43,4%), nhóm nhạc M!LK #2 (40,0%), bánh donut mới của Mister Donut #3 (39,3%), phim Chiikawa #9 và quà tặng sticker 'Chiikawa Bonbon Drop Seal' #16 trong Top 30.",
+          "source_ids": [
+            "ca-genz-2026"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Livedoor News (11/12/2026, dẫn khảo sát của Yohei Harada tại Thượng Hải, Bắc Kinh, Thành Đô và Seoul): xu hướng 'Chinamaxxing' đang đi theo hai tuyến — trực tiếp từ Douyin/Xiaohongshu hoặc qua Hàn Quốc (K-pop/SNS) rồi sang Nhật với các sản phẩm như CHAGEE, Pop Mart, tanghulu.",
+          "source_ids": [
+            "ld-chinamaxxing",
+            "ca-genz-2026"
+          ],
+          "verification": "2+ nguồn độc lập",
+          "note": "CyberAgent xác nhận sự lan tỏa từ nội dung/IP sang đồ lưu niệm và sticker, còn Livedoor mô tả lộ trình lan truyền CN → KR → JP."
+        }
+      ],
+      "sources": [
+        {
+          "id": "ca-genz-2026",
+          "name": "CyberAgent (thông cáo khảo sát)",
+          "title": "サイバーエージェント次世代生活研究所が「Z世代ヒットトレンドランキング2026」を発表",
+          "url": "https://www.cyberagent.co.jp/news/detail/id=34093",
+          "published": "2026-12-17",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Mở và đọc toàn văn thông cáo ngày 18/12/2026."
+        },
+        {
+          "id": "ld-chinamaxxing",
+          "name": "Livedoor News",
+          "title": "世界のZ世代に広がる「チャイナマキシング」流行は中国で生まれ韓国を経て日本に来る時代に",
+          "url": "https://news.livedoor.com/article/detail/32939697/",
+          "published": "2026-12-11",
+          "accessed": "2026-12-18",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc trích đoạn chi tiết từ kết quả tìm kiếm ngày 18/12/2026; dùng bổ trợ bối cảnh tuyến CN → KR → JP."
+        }
+      ]
+    },
+    {
+      "id": "20261218-t4-us-kr-ai-an-toan-va-con-sot-phan-cung",
+      "title": "Mỹ & Hàn Quốc: 4 bang Mỹ kiện các hãng AI đòi siết an toàn trong khi Micron lập kỷ lục doanh thu quý 63,61 tỷ USD nhờ cơn khát bộ nhớ AI",
+      "summary": "Thế giới AI cuối tháng 12/2026 thể hiện hai chiều trái ngược rõ rệt: tổng chưởng lý 4 bang Mỹ (New Mexico, Rhode Island, Kentucky, New Hampshire) nộp đơn kiện liên bang 110 trang đòi tòa án áp đặt quy tắc an toàn cho các mô hình tuyến đầu của OpenAI, Anthropic, Google, Meta cùng 4 hãng Trung Quốc; cùng ngày 17/12, Micron báo doanh thu quý 1 tài khóa 2027 đạt kỷ lục 63,61 tỷ USD (gấp hơn 4 lần cùng kỳ) nhờ bộ nhớ băng thông cao cho AI và trở thành từ khóa #1 Google Trends Hàn Quốc sáng 18/12.",
+      "why_it_matters": "AI đang tăng tốc phần cứng nhanh hơn tốc độ luật bảo vệ người dùng theo kịp. Với người dùng phổ thông và giới trẻ, các công cụ nhỏ giúp tự bảo vệ quyền riêng tư (như che ảnh an toàn, kiểm tra dữ liệu trước khi đăng) ngày càng dễ bán hơn.",
+      "tags": [
+        "an toàn AI",
+        "Micron",
+        "pháp lý AI",
+        "HBM",
+        "quyền riêng tư"
+      ],
+      "regions": [
+        "US",
+        "KR",
+        "CN"
+      ],
+      "key_facts": [
+        {
+          "text": "CNBC (17/12/2026): Micron đạt doanh thu quý 1 tài khóa 2027 kỷ lục 63,61 tỷ USD (so với 13,64 tỷ USD cùng kỳ), biên lợi nhuận gộp 86,7%, dự báo quý 2 khoảng 68 tỷ USD; từ khóa '마이크론 테크놀로지' đứng #1 Google Trends Hàn Quốc sáng 18/12 (2.000+ lượt tìm).",
+          "source_ids": [
+            "cnbc-mu",
+            "gt-kr-1812"
+          ],
+          "verification": "2+ nguồn độc lập"
+        },
+        {
+          "text": "Latin Times (17/12/2026): 4 tổng chưởng lý bang Mỹ nộp đơn kiện 110 trang tại tòa liên bang Rhode Island nhắm vào OpenAI, Anthropic, Google, Meta, SpaceX cùng Alibaba, DeepSeek, Moonshot AI và Z.ai, yêu cầu cơ chế giám sát an toàn độc lập trước khi phát hành mô hình rủi ro cao.",
+          "source_ids": [
+            "lt-lawsuit"
+          ],
+          "verification": "1 nguồn gốc",
+          "note": "NPR cùng đưa tin ngày 17/12 nhưng trang NPR bị timeout khi WebFetch nên dẫn Latin Times đã đọc toàn văn."
+        }
+      ],
+      "sources": [
+        {
+          "id": "cnbc-mu",
+          "name": "CNBC",
+          "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+          "published": "2026-12-17",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Mở và đọc toàn văn ngày 18/12/2026."
+        },
+        {
+          "id": "lt-lawsuit",
+          "name": "Latin Times",
+          "title": "Four States Sue OpenAI, Anthropic and Google to Pause High-Risk Frontier AI, Citing CEOs' Own Warnings",
+          "url": "https://www.latintimes.com/four-states-sue-ai-firms-halt-frontier-models-602919",
+          "published": "2026-12-17",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Mở và đọc toàn văn ngày 18/12/2026."
+        },
+        {
+          "id": "gt-kr-1812",
+          "name": "Google Trends (RSS)",
+          "title": "Daily Search Trends — South Korea (18/12/2026)",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "published": "2026-12-18",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Đọc RSS gốc lúc ~07:08 ngày 18/12/2026 (UTC+7)."
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "id": "20261218-02-bua-may-man-mini-cho-ban-hoc",
+      "date": "2026-12-18",
+      "type": "startup",
+      "category": [
+        "product",
+        "ecom",
+        "content"
+      ],
+      "title": "“Bùa may mắn mini cho bàn học & ốp lưng” — bộ thẻ bo góc + charm 'cầu qua môn, deadline mượt' kèm web gieo quẻ vui bằng AI",
+      "pitch": "Lấy cảm hứng từ trào lưu Gen Z Trung Quốc (#玄学 hơn 5 tỷ lượt) và Hàn Quốc (xem Saju) mua vật phẩm cầu may giá mềm thay cho đồ xa xỉ, làm bộ phụ kiện nhỏ siêu vui gồm thẻ bo góc ép nhựa, móc khóa/charm mini gắn ốp lưng mang thông điệp đời thường ('Qua môn không nợ', 'Khách chốt đơn liền tay', 'Ví cuối tháng vẫn dày') kèm mã QR dẫn tới trang gieo quẻ vui 15 giây bằng AI để chụp story khoe bạn bè. Bán combo 39.000–79.000đ trên TikTok Shop và Shopee.",
+      "tags": [
+        "charm may mắn",
+        "ốp lưng",
+        "Gen Z",
+        "TikTok Shop",
+        "quà nhỏ"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: nss magazine (dẫn CNN/Jing Daily) ghi nhận #玄学 vượt 5 tỷ lượt trên Xiaohongshu và làn sóng Saju ở Hàn; sáng 18/12 '운세' đứng #8 Google Trends Hàn và '18 tháng 12' (tử vi) đứng #5 Google Trends VN. Chưa có: số liệu chuyển đổi thực tế của combo thẻ + charm 'vận may hài hước' tại Việt Nam.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/placeholder.svg",
+      "image_alt": "Minh họa ý tưởng bộ bùa may mắn mini gắn ốp lưng và bàn học kèm quẻ vui AI cho Gen Z",
+      "regions": [
+        "CN",
+        "KR",
+        "VN"
+      ],
+      "signal_text": "Trung Quốc & Hàn Quốc: nss magazine ghi nhận Gen Z chuộng vòng/charm cầu may và Saju như 'xa xỉ vừa túi tiền' tinh thần; #玄学 vượt 5 tỷ lượt trên Xiaohongshu; '운세' #8 Google Trends KR sáng 18/12. Việt Nam: '18 tháng 12' (tử vi 12 con giáp) #5 Google Trends VN sáng 18/12.",
+      "vn_youth_fit": "Giới trẻ Việt chuộng 'xa xỉ vừa túi tiền' — chi khoản nhỏ lấy niềm vui tức thì (xa-xi-vua-tui), mua sắm mạnh qua video ngắn trên TikTok Shop/Shopee (video-commerce, san-tmdt) và hay chia sẻ nội dung vui lên mạng xã hội.",
+      "vn_fit_refs": [
+        "xa-xi-vua-tui",
+        "video-commerce",
+        "san-tmdt"
+      ],
+      "from_keywords": [
+        "kw-kr-02",
+        "kw-vn-02"
+      ],
+      "key_facts": [
+        {
+          "text": "nss magazine (dẫn CNN): trên Xiaohongshu, hashtag #玄学 (huyền học) đã được dùng hơn 5 tỷ lần khi Gen Z Trung Quốc chuyển sang đồ cầu may, vòng đá và phụ kiện mang ý nghĩa tinh thần.",
+          "source_ids": [
+            "nss-luck"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Google Trends sáng 18/12/2026: '운세' (vận thế/tử vi) đạt 2.000+ lượt tìm tại Hàn Quốc (hạng 8) và '18 tháng 12' (tử vi 12 con giáp) đạt 100+ lượt tìm tại Việt Nam (hạng 5).",
+          "source_ids": [
+            "gt-kr-1812",
+            "gt-vn-1812"
+          ],
+          "verification": "2+ nguồn độc lập"
+        }
+      ],
+      "sources": [
+        {
+          "id": "nss-luck",
+          "name": "nss magazine",
+          "title": "Why Gen Z in China and South Korea Is Buying Luck Instead of Luxury",
+          "url": "https://www.nssmag.com/en/fashion/46318/in-2026-luxury-in-asia-is-a-matter-of-luck",
+          "published": "2026-08-06",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Mở và đọc toàn văn ngày 18/12/2026."
+        },
+        {
+          "id": "gt-kr-1812",
+          "name": "Google Trends (RSS)",
+          "title": "Daily Search Trends — South Korea (18/12/2026)",
+          "url": "https://trends.google.com/trending/rss?geo=KR",
+          "published": "2026-12-18",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Đọc RSS gốc lúc ~07:08 ngày 18/12/2026 (UTC+7)."
+        },
+        {
+          "id": "gt-vn-1812",
+          "name": "Google Trends (RSS)",
+          "title": "Daily Search Trends — Vietnam (18/12/2026)",
+          "url": "https://trends.google.com/trending/rss?geo=VN",
+          "published": "2026-12-18",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Đọc RSS gốc lúc ~07:08 ngày 18/12/2026 (UTC+7)."
+        }
+      ],
+      "localize_vn": "Giữ tinh thần giải trí, tích cực và tránh tuyệt đối ngôn từ mê tín dị đoan hay hứa hẹn bói toán thật: thiết kế theo phong cách đồ họa Việt trẻ trung (mèo thần tài mặc áo phao, trà đá may mắn, thẻ 'vía thi cử'), in thử mẻ nhỏ 100 bộ tại xưởng in nhanh ở Hà Nội/TP.HCM trước khi nhập thêm phôi charm.",
+      "first_steps": [
+        "Thiết kế 6 mẫu thẻ bo góc + hình in charm móc khóa bằng Nano Banana và Canva theo 3 chủ đề: học hành/thi cử, công sở/deadline, tài chính/chốt đơn.",
+        "Đặt in thử 100 bộ thẻ ép nhũ và 50 móc khóa mica tại xưởng in nhanh nội địa (tổng chi dưới 2 triệu đồng), gắn QR dẫn tới trang gieo quẻ vui tĩnh trên GitHub Pages.",
+        "Quay 5 clip unbox & rút quẻ vui bằng CapCut đăng TikTok Shop, theo dõi tỷ lệ thêm giỏ hàng trong 7 ngày trước khi in mẻ tiếp theo."
+      ],
+      "capital": {
+        "vnd_min_m": 2.0,
+        "vnd_max_m": 5.0,
+        "usd_min": 77,
+        "usd_max": 192,
+        "note": "In thử 100 bộ thẻ bo góc, 50 charm mica, bao bì giấy nhỏ và ngân sách chạy thử video ngắn."
+      },
+      "risks": "Dễ bị sao chép mẫu in nếu viral và cần tuân thủ chính sách nội dung của TikTok Shop/Shopee (ghi rõ là phụ kiện trang trí & thẻ giải trí, không quảng cáo tâm linh/bói toán).",
+      "scores": {
+        "ease": 9,
+        "demand": 8,
+        "novelty": 7,
+        "lowcap": 9,
+        "signal": 8,
+        "vnfit": 9
+      },
+      "toolstack": {
+        "checked": "2026-12-18",
+        "confidence": "cao",
+        "wow": "Kết hợp vật phẩm in nhanh vốn 2 triệu với mã QR gieo quẻ vui chia sẻ story để khách tự lan truyền.",
+        "tools": [
+          {
+            "tool_id": "nano_banana",
+            "role": "Tạo nhân vật minh họa dễ thương cho bộ thẻ và charm",
+            "why": "Vẽ nhanh nhiều phong cách đồng nhất, dễ sửa chi tiết."
+          },
+          {
+            "tool_id": "canva",
+            "role": "Dàn trang in thẻ bo góc, chèn chữ Việt và mã QR",
+            "why": "Xuất file in chuẩn kích thước nhanh, không cần biết thiết kế chuyên sâu."
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Dựng clip unbox và rút quẻ 15 giây đăng TikTok",
+            "why": "Có sẵn mẫu chữ và nhịp cắt hợp video bán hàng ngắn."
+          },
+          {
+            "tool_id": "tiktok_shop",
+            "role": "Bán combo 39k–79k trực tiếp dưới video ngắn",
+            "why": "Phù hợp hành vi mua ngẫu hứng giá mềm của Gen Z Việt.",
+            "alt_ids": [
+              "shopee_seller"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "nano_banana",
+            "canva",
+            "capcut",
+            "tiktok_shop"
+          ],
+          "monthly_cost_note": "Dùng bản miễn phí hoặc gói cá nhân thấp của Canva/CapCut; bán hàng trả phí sàn theo đơn phát sinh.",
+          "tradeoff": "Tự đóng gói thủ công tại nhà và chỉ bán 1 sàn trước khi mở rộng."
+        },
+        "premium": {
+          "tool_ids": [
+            "nano_banana",
+            "canva",
+            "capcut",
+            "tiktok_shop",
+            "shopee_seller"
+          ],
+          "monthly_cost_note": "Mở thêm Shopee Seller và dùng gói Canva/CapCut trả phí để ra bộ sưu tập mới theo mùa thi/Tết mỗi 2 tuần.",
+          "tradeoff": "Tốn thêm công quản lý tồn kho đồng bộ giữa hai sàn."
+        }
+      },
+      "claude_prompt": "Bạn là đồng sáng lập thực chiến tại Việt Nam, hãy giúp tôi dựng nhanh phiên bản thử nghiệm (MVP) trong một tuần cho ý tưởng: “Bùa may mắn mini cho bàn học & ốp lưng” — bộ thẻ bo góc + charm 'cầu qua môn, deadline mượt' kèm web gieo quẻ vui bằng AI.\n\n## 1. Mục tiêu và bản chất ý tưởng\nTóm tắt: Bộ phụ kiện nhỏ giá 39.000 đến 79.000 đồng gồm thẻ bo góc ép nhựa, charm gắn ốp lưng mang thông điệp hài hước về thi cử và deadline, kèm mã QR mở trang gieo quẻ vui 15 giây để chụp story.\nNhóm khách hàng mục tiêu: Học sinh, sinh viên và nhân viên văn phòng trẻ (từ 18 tuổi trở lên) tại Việt Nam thích đồ trang trí nhỏ xinh giá mềm và hay chia sẻ nội dung vui cuối năm, mùa thi.\nYêu cầu cốt lõi: giữ mô hình thật gọn, vui, dễ thử trong một tuần với vốn nhỏ, không xây nền tảng cồng kềnh và không ôm hàng lớn trước khi có người mua thật.\n\n## 2. Bộ công cụ bắt buộc sử dụng\nThiết kế quy trình vận hành xoay quanh đúng các công cụ sau:\n- **Nano Banana (Gemini image, Google)**: Tạo bộ hình minh họa nhân vật cầu may phong cách dễ thương, đồng bộ màu sắc.\n- **Canva**: Dàn file in thẻ bo góc, móc khóa mica và bao bì giấy kèm mã QR.\n- **CapCut**: Dựng năm clip ngắn 15 giây quay cảnh bóc túi và rút quẻ vui.\n- **TikTok Shop Việt Nam (Seller Center)**: Mở giỏ hàng bán combo thử nghiệm gắn trực tiếp dưới video.\nGiải thích ngắn gọn cách nối dữ liệu giữa từng công cụ để một người hoặc nhóm hai người tự chạy được mỗi tối sau giờ học hoặc giờ làm.\n\n## 3. Sản phẩm tối thiểu và định giá thử nghiệm\nĐề xuất đúng ba gói lựa chọn rõ ràng (gói dùng thử, gói phổ thông, gói nhóm bạn) phù hợp túi tiền Gen Z và sinh viên Việt Nam. Nêu rõ thời gian giao hàng hoặc trả kết quả, chính sách đổi trả minh bạch và thông điệp ngắn gọn dưới một câu cho trang đặt hàng.\n\n## 4. Kế hoạch thực thi trong một tuần\nBám sát và mở rộng chi tiết các bước sau thành lịch làm việc theo từng ngày:\n1. Chốt sáu mẫu thiết kế cho ba chủ đề học hành, công sở và tài chính rồi in thử một trăm bộ tại xưởng nội địa.\n2. Dựng trang web tĩnh gieo quẻ vui một chạm gắn vào mã QR trên mặt sau thẻ.\n3. Đăng năm video ngắn lên TikTok Shop, đo tỷ lệ nhấp và đơn hàng trong bảy ngày.\n\n## 5. Kịch bản nội dung và kéo khách đầu tiên\nViết sẵn ba kịch bản video ngắn dạng dọc (mở đầu gây tò mò trong ba giây đầu, phần chứng minh trực quan và lời kêu gọi hành động tự nhiên) cùng năm mẫu bài đăng ngắn cho nhóm cộng đồng hoặc story cá nhân. Không dùng văn phong quảng cáo phóng đại.\n\n## 6. Dự toán vốn và điểm hòa vốn\nBám theo khung vốn thử nghiệm: Vốn thử nghiệm 2 đến 5 triệu đồng (77 đến 192 USD) cho mẻ in đầu tiên, bao bì và thử nghiệm nội dung.\nLập bảng chi phí cố định và chi phí biến đổi cho mẻ thử đầu tiên, chỉ ra cần bán bao nhiêu đơn để hòa vốn và ngưỡng dừng lỗ nếu sau hai tuần không đạt tỷ lệ chuyển đổi tối thiểu.\n\n## 7. Rủi ro, pháp lý và kiểm soát chất lượng\nXử lý trực diện các rủi ro đã nhận diện: Dễ bị bắt chước mẫu nếu bán chạy và phải ghi rõ là phụ kiện giải trí để không vi phạm chính sách nội dung của sàn.\nĐưa ra danh sách năm điểm kiểm tra trước khi giao cho khách hàng đầu tiên để tránh lỗi vặt, khiếu nại hoặc vi phạm quy định nền tảng.\n\n## 8. Chỉ số theo dõi sau bảy ngày\nĐề xuất một bảng theo dõi gọn trên trang tính gồm lượt xem, lượt bấm, số đơn thanh toán thật, tỷ lệ khách giới thiệu bạn bè và phản hồi chê nhiều nhất. Cuối tuần thứ nhất, dựa vào số liệu này để quyết định dừng, chỉnh sản phẩm hay nhân rộng nhẹ.",
+      "total_score": 8.4,
+      "rank": 1
+    },
+    {
+      "id": "20261218-01-giao-dien-che-anh-chong-ai",
+      "date": "2026-12-18",
+      "type": "startup",
+      "category": [
+        "ai",
+        "product"
+      ],
+      "title": "“Che ảnh chống AI đọc lén” — web mini thay hiệu ứng làm mờ mosaic bằng sticker đặc & xóa metadata cho Gen Z hay đăng bill, story chat",
+      "pitch": "Khi ảnh chụp màn hình che mờ mosaic vừa bị chứng minh AI có thể suy đoán lại sau 22 phút, người trẻ hay đăng story chuyển khoản, feedback bán hàng hay tin nhắn hài hước cần một công cụ kéo-thả cực nhanh ngay trên trình duyệt: tự nhận diện số điện thoại/số tài khoản/tên, phủ khối màu đặc kèm sticker vui mắt và xóa dữ liệu EXIF hoàn toàn trên máy khách (không tải ảnh lên máy chủ). Bản cơ bản miễn phí, thu tiền bằng gói bộ sticker che ảnh theo chủ đề hoặc mở khóa watermark riêng cho shop nhỏ.",
+      "tags": [
+        "quyền riêng tư",
+        "che ảnh",
+        "web mini",
+        "Gen Z",
+        "TikTok"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Baidu 热搜 sáng 18/12 (#15, điểm nóng 6.563.360) ghi nhận thử nghiệm AI giải mã ảnh chat che mosaic trong 22 phút; 81% giới trẻ Việt dùng công cụ AI hằng ngày và sống mạnh trên TikTok/Facebook/Zalo. Chưa có: tỷ lệ người trẻ Việt sẵn sàng trả tiền mua gói sticker/khung che ảnh thay vì dùng bút vẽ sẵn trên điện thoại.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/placeholder.svg",
+      "image_alt": "Minh họa ý tưởng web mini che ảnh chống AI đọc lén bằng sticker đặc dành cho Gen Z Việt Nam",
+      "regions": [
+        "CN",
+        "VN"
+      ],
+      "signal_text": "Trung Quốc: Baidu 热搜 sáng 18/12 (#15, điểm nóng 6.563.360) bàn tán sôi nổi việc phóng viên thử nghiệm mô hình AI mới suy đoán được phần lớn tin nhắn bị làm mờ mosaic chỉ sau 22 phút. Mỹ: 4 bang kiện các hãng AI đòi siết an toàn càng làm chủ đề tự bảo vệ dữ liệu cá nhân nóng lên. Việt Nam: chưa có công cụ web tiếng Việt chuyên che bill/chat kiểu vui mắt cho Gen Z.",
+      "vn_youth_fit": "89,1 triệu người dùng internet (ket-noi), Facebook/Zalo/YouTube phủ rộng nhất (mxh-top) và 81% người trẻ dùng AI hằng ngày (ai) nên nhận thức rủi ro lộ số tài khoản/địa chỉ khi đăng story rất nhanh.",
+      "vn_fit_refs": [
+        "ket-noi",
+        "mxh-top",
+        "ai"
+      ],
+      "from_keywords": [
+        "kw-cn-02",
+        "kw-us-02"
+      ],
+      "key_facts": [
+        {
+          "text": "Baidu 热搜 sáng 18/12/2026: chủ đề 'AI用22分钟破解打马赛克的聊天记录' đạt hạng 15 với điểm nóng 6.563.360, nêu thử nghiệm AI suy đoán phần lớn chữ bị làm mờ mosaic trong khoảng 22 phút khi có một phần ngữ cảnh.",
+          "source_ids": [
+            "baidu-1812"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Latin Times (17/12/2026): 4 bang Mỹ kiện các hãng AI lớn yêu cầu cơ chế giám sát an toàn, cho thấy nỗi lo về tốc độ năng lực AI vượt xa thói quen bảo mật cũ của người dùng.",
+          "source_ids": [
+            "lt-lawsuit"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "baidu-1812",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 — 实时热点 (hạng 15 sáng 18/12/2026)",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-18",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Ảnh chụp lúc ~07:08 ngày 18/12/2026 (UTC+7)."
+        },
+        {
+          "id": "lt-lawsuit",
+          "name": "Latin Times",
+          "title": "Four States Sue OpenAI, Anthropic and Google to Pause High-Risk Frontier AI, Citing CEOs' Own Warnings",
+          "url": "https://www.latintimes.com/four-states-sue-ai-firms-halt-frontier-models-602919",
+          "published": "2026-12-17",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Mở và đọc toàn văn ngày 18/12/2026."
+        }
+      ],
+      "localize_vn": "Làm giao diện tiếng Việt cực gọn, tối ưu cho màn hình dọc điện thoại: mở link là chọn ảnh bill ngân hàng, ảnh đơn Shopee/TikTok Shop hoặc đoạn chat Zalo, bấm 1 nút để che bằng khối màu đặc + sticker mèo/chữ vui, xuất ảnh sạch EXIF trong 3 giây. Mọi xử lý chạy bằng JavaScript ngay trên trình duyệt để khách yên tâm không bị lưu ảnh.",
+      "first_steps": [
+        "Dùng Claude viết bản web một trang chạy hoàn toàn trên trình duyệt (Canvas API che khối đặc + xóa EXIF) và đưa lên GitHub Pages hoặc Cloudflare Pages trong 2 ngày.",
+        "Thiết kế 3 bộ sticker che ảnh vui mắt bằng Canva (chủ đề 'Che bill khoe nhẹ', 'Che chat tám chuyện', 'Che địa chỉ giao hàng').",
+        "Quay 3 clip TikTok 20 giây so sánh cảnh làm mờ mosaic cũ với cách che đặc an toàn, gắn link dùng miễn phí ở bio và mở hộp ủng hộ/mua gói sticker 29.000đ qua VietQR."
+      ],
+      "capital": {
+        "vnd_min_m": 0.5,
+        "vnd_max_m": 3.0,
+        "usd_min": 20,
+        "usd_max": 115,
+        "note": "Tên miền .vn/.com nhỏ và gói công cụ thiết kế/AI 1 tháng; hosting tĩnh trên Cloudflare Pages/GitHub Pages miễn phí ở mức tải nhỏ."
+      },
+      "risks": "Người dùng có thể thấy bút vẽ sẵn trong Zalo/iPhone đã đủ dùng nên không quay lại web; cần thắng ở tốc độ che 1 chạm, xóa EXIF tự động và bộ sticker đẹp đến mức muốn khoe story.",
+      "scores": {
+        "ease": 9,
+        "demand": 7,
+        "novelty": 8,
+        "lowcap": 10,
+        "signal": 7,
+        "vnfit": 8
+      },
+      "toolstack": {
+        "checked": "2026-12-18",
+        "confidence": "cao",
+        "wow": "Xử lý ảnh 100% trên trình duyệt, không tốn phí máy chủ ảnh và ra mắt được trong 48 giờ cuối tuần.",
+        "tools": [
+          {
+            "tool_id": "claude",
+            "role": "Viết mã web một trang HTML/JS che ảnh bằng Canvas API và xóa EXIF",
+            "why": "Sinh mã giao diện di động gọn, ít lỗi, dễ sửa nhanh.",
+            "alt_ids": [
+              "chatgpt"
+            ]
+          },
+          {
+            "tool_id": "cloudflare_pages",
+            "role": "Lưu trữ web tĩnh tốc độ cao miễn phí",
+            "why": "Tải nhanh tại Việt Nam, không cần quản trị máy chủ.",
+            "alt_ids": [
+              "github_pages",
+              "vercel"
+            ]
+          },
+          {
+            "tool_id": "canva",
+            "role": "Vẽ bộ sticker và khung che ảnh vui mắt cho Gen Z",
+            "why": "Có sẵn phông tiếng Việt và xuất PNG nền trong suốt nhanh."
+          },
+          {
+            "tool_id": "vietqr",
+            "role": "Nhận tiền mở khóa gói sticker hoặc donate tự động",
+            "why": "Phù hợp thanh toán chuyển khoản quét mã của giới trẻ Việt.",
+            "alt_ids": [
+              "payos"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "claude",
+            "github_pages",
+            "canva",
+            "vietqr"
+          ],
+          "monthly_cost_note": "Tận dụng bậc miễn phí của GitHub Pages, Canva và mã VietQR cá nhân; chỉ tốn phí gói AI cơ bản hoặc tên miền.",
+          "tradeoff": "Mở khóa gói sticker bằng mã tay hoặc link tải thủ công trước khi tự động hóa."
+        },
+        "premium": {
+          "tool_ids": [
+            "claude",
+            "cloudflare_pages",
+            "canva",
+            "payos"
+          ],
+          "monthly_cost_note": "Nâng lên payOS để mở khóa gói sticker tự động theo webhook và Cloudflare Pages cho băng thông lớn.",
+          "tradeoff": "Cần thêm 1 ngày viết webhook xác nhận thanh toán tự động."
+        }
+      },
+      "claude_prompt": "Bạn là đồng sáng lập thực chiến tại Việt Nam, hãy giúp tôi dựng nhanh phiên bản thử nghiệm (MVP) trong một tuần cho ý tưởng: “Che ảnh chống AI đọc lén” — web mini thay hiệu ứng làm mờ mosaic bằng sticker đặc & xóa metadata cho Gen Z hay đăng bill, story chat.\n\n## 1. Mục tiêu và bản chất ý tưởng\nTóm tắt: Web mini chạy ngay trên trình duyệt giúp Gen Z che thông tin nhạy cảm trên ảnh bill chuyển khoản, đơn hàng và đoạn chat bằng khối màu đặc kèm sticker vui mắt, tự động xóa EXIF thay vì làm mờ mosaic.\nNhóm khách hàng mục tiêu: Gen Z, sinh viên và chủ shop online nhỏ tại Việt Nam hay đăng ảnh phản hồi khách hàng, ảnh chuyển khoản hoặc story tin nhắn lên TikTok, Facebook và Zalo.\nYêu cầu cốt lõi: giữ mô hình thật gọn, vui, dễ thử trong một tuần với vốn nhỏ, không xây nền tảng cồng kềnh và không ôm hàng lớn trước khi có người mua thật.\n\n## 2. Bộ công cụ bắt buộc sử dụng\nThiết kế quy trình vận hành xoay quanh đúng các công cụ sau:\n- **Claude (Anthropic)**: Viết mã giao diện web di động và logic Canvas API che khối đặc, xóa EXIF phía trình duyệt.\n- **Cloudflare Pages / Workers**: Triển khai web tĩnh tốc độ cao và xử lý nhẹ nếu cần.\n- **Canva**: Thiết kế ba bộ sticker PNG nền trong suốt hợp gu giới trẻ Việt.\n- **VietQR Kit (Casso)**: Tạo mã QR chuyển khoản gọn để thu phí gói sticker hoặc nhận ủng hộ.\nGiải thích ngắn gọn cách nối dữ liệu giữa từng công cụ để một người hoặc nhóm hai người tự chạy được mỗi tối sau giờ học hoặc giờ làm.\n\n## 3. Sản phẩm tối thiểu và định giá thử nghiệm\nĐề xuất đúng ba gói lựa chọn rõ ràng (gói dùng thử, gói phổ thông, gói nhóm bạn) phù hợp túi tiền Gen Z và sinh viên Việt Nam. Nêu rõ thời gian giao hàng hoặc trả kết quả, chính sách đổi trả minh bạch và thông điệp ngắn gọn dưới một câu cho trang đặt hàng.\n\n## 4. Kế hoạch thực thi trong một tuần\nBám sát và mở rộng chi tiết các bước sau thành lịch làm việc theo từng ngày:\n1. Dựng khung web một trang chạy trên điện thoại, hỗ trợ chọn ảnh, phủ khối màu đặc/sticker và tải xuống ảnh sạch EXIF trong 3 giây.\n2. Thiết kế ba bộ sticker theo chủ đề che bill, che chat và che địa chỉ.\n3. Quay ba video ngắn so sánh độ an toàn giữa làm mờ mosaic và che khối đặc rồi gắn link dùng thử miễn phí.\n\n## 5. Kịch bản nội dung và kéo khách đầu tiên\nViết sẵn ba kịch bản video ngắn dạng dọc (mở đầu gây tò mò trong ba giây đầu, phần chứng minh trực quan và lời kêu gọi hành động tự nhiên) cùng năm mẫu bài đăng ngắn cho nhóm cộng đồng hoặc story cá nhân. Không dùng văn phong quảng cáo phóng đại.\n\n## 6. Dự toán vốn và điểm hòa vốn\nBám theo khung vốn thử nghiệm: Vốn dự kiến 0,5 đến 3 triệu đồng (20 đến 115 USD) cho tên miền và gói công cụ tháng đầu.\nLập bảng chi phí cố định và chi phí biến đổi cho mẻ thử đầu tiên, chỉ ra cần bán bao nhiêu đơn để hòa vốn và ngưỡng dừng lỗ nếu sau hai tuần không đạt tỷ lệ chuyển đổi tối thiểu.\n\n## 7. Rủi ro, pháp lý và kiểm soát chất lượng\nXử lý trực diện các rủi ro đã nhận diện: Khách quen dùng bút vẽ sẵn trên điện thoại nên phải tạo khác biệt rõ về tốc độ một chạm, xóa EXIF và thẩm mỹ sticker.\nĐưa ra danh sách năm điểm kiểm tra trước khi giao cho khách hàng đầu tiên để tránh lỗi vặt, khiếu nại hoặc vi phạm quy định nền tảng.\n\n## 8. Chỉ số theo dõi sau bảy ngày\nĐề xuất một bảng theo dõi gọn trên trang tính gồm lượt xem, lượt bấm, số đơn thanh toán thật, tỷ lệ khách giới thiệu bạn bè và phản hồi chê nhiều nhất. Cuối tuần thứ nhất, dựa vào số liệu này để quyết định dừng, chỉnh sản phẩm hay nhân rộng nhẹ.",
+      "total_score": 8.14,
+      "rank": 2
+    },
+    {
+      "id": "20261218-04-goc-am-an-toan-phong-tro",
+      "date": "2026-12-18",
+      "type": "startup",
+      "category": [
+        "product",
+        "ecom"
+      ],
+      "title": "“Combo góc ấm an toàn cho phòng trọ” — bộ chắn gió khe cửa + túi sưởi chuẩn + tất dày thay thế kiểu tự chế lều nilon dễ cháy",
+      "pitch": "Trào lưu tự dựng 'phòng giữ ấm' bằng màng nilon và máy sưởi giá vài chục tệ đang đứng hạng 6 Baidu 热搜 sáng 18/12 nhưng bị cứu hỏa cảnh báo nguy cơ cháy nổ vì nướng xém màng nhựa. Đúng lúc Hà Nội sắp đón đợt không khí lạnh mạnh xuống 9 độ C ('nhiệt độ hôm nay' #4 Google Trends VN), sinh viên và người trẻ ở phòng trọ gió lùa cần giải pháp giữ ấm rẻ mà an toàn: gom sẵn 'Combo góc ấm không cần máy sưởi' gồm thanh chắn gió khe cửa, túi sưởi nước nóng vỏ bọc nỉ đạt chuẩn, đôi tất ngủ dày và thẻ checklist 5 nguyên tắc an toàn điện mùa rét, bán 149.000–229.000đ giao nhanh nội thành.",
+      "tags": [
+        "mùa rét",
+        "phòng trọ",
+        "an toàn điện",
+        "sinh viên Hà Nội",
+        "combo"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: Baidu 热搜 sáng 18/12 (#6, điểm nóng 7.428.635) cảnh báo trào lưu tự chế phòng giữ ấm bằng màng nilon + máy sưởi gây cháy xém; Google Trends VN sáng 18/12 (#4, 1.000+ lượt tìm) ghi nhận Hà Nội sắp xuống 9 độ C. Chưa có: mức độ sẵn sàng mua theo combo thay vì mua rời từng món trên Shopee của sinh viên Hà Nội.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/placeholder.svg",
+      "image_alt": "Minh họa ý tưởng combo góc ấm an toàn cho phòng trọ sinh viên gồm chắn gió cửa, túi sưởi và tất dày",
+      "regions": [
+        "CN",
+        "VN"
+      ],
+      "signal_text": "Trung Quốc: Baidu 热搜 sáng 18/12 (#6, điểm nóng 7.428.635) — trào lưu tự làm 'phòng giữ ấm' giá vài chục tệ bằng khung sắt, màng nhựa và máy sưởi bị cháy xém và bị cứu hỏa cảnh báo. Việt Nam: 'nhiệt độ hôm nay' #4 Google Trends VN sáng 18/12 (1.000+ lượt tìm) với tin Hà Nội có thể xuống 9 độ C.",
+      "vn_youth_fit": "Gen Z có xu hướng quản lý ngân sách chặt (ngan-sach), nhiều bạn trẻ sống xa nhà tại phòng trọ tiết kiệm tiền điện và quen mua sắm nhanh trên Shopee/TikTok Shop (san-tmdt).",
+      "vn_fit_refs": [
+        "ngan-sach",
+        "san-tmdt"
+      ],
+      "from_keywords": [
+        "kw-cn-01",
+        "kw-vn-01"
+      ],
+      "key_facts": [
+        {
+          "text": "Baidu 热搜 sáng 18/12/2026: chủ đề '几十元手搓“保暖房”火了 太危险' đứng hạng 6 (điểm nóng 7.428.635), cảnh báo việc dùng màng nhựa và máy sưởi tự chế lều giữ ấm gây cháy xém và tiềm ẩn hỏa hoạn.",
+          "source_ids": [
+            "baidu-1812"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Google Trends VN sáng 18/12/2026: 'nhiệt độ hôm nay' đứng hạng 4 (1.000+ lượt tìm) kèm tin Việt Nam sắp đón không khí lạnh rất mạnh, Hà Nội xuống khoảng 9 độ C.",
+          "source_ids": [
+            "gt-vn-1812"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "baidu-1812",
+          "name": "Baidu 热搜 (bảng thời gian thực)",
+          "title": "百度热搜 — 实时热点 (hạng 6 sáng 18/12/2026)",
+          "url": "https://top.baidu.com/board?tab=realtime",
+          "published": "2026-12-18",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Ảnh chụp lúc ~07:08 ngày 18/12/2026 (UTC+7)."
+        },
+        {
+          "id": "gt-vn-1812",
+          "name": "Google Trends (RSS)",
+          "title": "Daily Search Trends — Vietnam (18/12/2026)",
+          "url": "https://trends.google.com/trending/rss?geo=VN",
+          "published": "2026-12-18",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Đọc RSS gốc lúc ~07:08 ngày 18/12/2026 (UTC+7)."
+        }
+      ],
+      "localize_vn": "Chỉ chọn túi chườm đổ nước nóng (không dùng túi sưởi cắm điện trôi nổi dễ rò/chập) để giữ đúng cam kết 'an toàn không cắm điện'. Giao nhanh trong ngày tại Hà Nội qua nhóm ký túc xá, nhóm phòng trọ Cầu Giấy–Hai Bà Trưng–Thanh Xuân đúng 3–4 ngày rét đậm.",
+      "first_steps": [
+        "Lấy sỉ ngay tại chợ đầu mối/kho nội địa Hà Nội 30 bộ gồm thanh xốp chắn gió khe cửa, túi chườm nước nóng vỏ nỉ dày và tất ngủ để bán kịp đợt rét cuối tuần.",
+        "Thiết kế thẻ '5 nguyên tắc giữ ấm phòng trọ không lo chập cháy' bằng Canva in kẹp vào mỗi hộp quà.",
+        "Quay 3 clip ngắn thực tế tại phòng trọ (đo gió lùa trước–sau khi lắp chắn khe cửa) đăng TikTok Shop và nhóm sinh viên, nhận đơn giao hỏa tốc nội thành qua Zalo OA."
+      ],
+      "capital": {
+        "vnd_min_m": 2.5,
+        "vnd_max_m": 6.0,
+        "usd_min": 96,
+        "usd_max": 231,
+        "note": "Nhập 30 bộ hàng sẵn tại kho nội địa Hà Nội để bán kịp đợt rét, hộp đóng gói và in thẻ hướng dẫn."
+      },
+      "risks": "Hàng mùa vụ rất ngắn theo đợt rét miền Bắc nên tuyệt đối không ôm quá 30–50 bộ mỗi lần nhập; nếu mua rời rẻ hơn thì phải thắng ở tốc độ giao ngay trong đêm rét và sự tiện lợi đủ món.",
+      "scores": {
+        "ease": 8,
+        "demand": 8,
+        "novelty": 6,
+        "lowcap": 8,
+        "signal": 8,
+        "vnfit": 8
+      },
+      "toolstack": {
+        "checked": "2026-12-18",
+        "confidence": "cao",
+        "wow": "Bắt đúng sóng rét 9 độ C ở Hà Nội cuối tuần bằng combo không dùng điện, xoay vòng vốn trong 7 ngày.",
+        "tools": [
+          {
+            "tool_id": "canva",
+            "role": "Thiết kế thẻ checklist an toàn phòng trọ và ảnh bìa combo",
+            "why": "Nhanh, rõ ràng, dễ in tại tiệm gần nhà."
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Dựng clip thử nghiệm chắn gió khe cửa và túi chườm nước nóng",
+            "why": "Chứng minh công dụng trực quan trong 20 giây."
+          },
+          {
+            "tool_id": "tiktok_shop",
+            "role": "Bán combo cho sinh viên và người ở trọ miền Bắc",
+            "why": "Bắt sóng nhu cầu tức thời khi trời trở rét.",
+            "alt_ids": [
+              "shopee_seller"
+            ]
+          },
+          {
+            "tool_id": "zalo_oa",
+            "role": "Nhận đơn giao hỏa tốc nội thành Hà Nội trong ngày rét đậm",
+            "why": "Tiện nhắn địa chỉ phòng trọ và hẹn giờ giao trực tiếp."
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "canva",
+            "capcut",
+            "tiktok_shop",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Gói miễn phí của Canva, CapCut và Zalo OA cơ bản; chỉ bỏ vốn nhập 30 bộ hàng sẵn.",
+          "tradeoff": "Tự đóng gói và đặt giao hàng thủ công từng đơn nội thành."
+        },
+        "premium": {
+          "tool_ids": [
+            "canva",
+            "capcut",
+            "tiktok_shop",
+            "shopee_seller",
+            "zalo_oa"
+          ],
+          "monthly_cost_note": "Mở thêm Shopee Seller với chế độ giao hỏa tốc 2 giờ và chạy quảng cáo nhẹ đúng 3 ngày rét đỉnh điểm.",
+          "tradeoff": "Cần theo sát tồn kho vì hàng mùa vụ dễ hết hoặc dư nếu thời tiết ấm lại."
+        }
+      },
+      "claude_prompt": "Bạn là đồng sáng lập thực chiến tại Việt Nam, hãy giúp tôi dựng nhanh phiên bản thử nghiệm (MVP) trong một tuần cho ý tưởng: “Combo góc ấm an toàn cho phòng trọ” — bộ chắn gió khe cửa + túi sưởi chuẩn + tất dày thay thế kiểu tự chế lều nilon dễ cháy.\n\n## 1. Mục tiêu và bản chất ý tưởng\nTóm tắt: Gom sẵn combo giữ ấm không cần máy sưởi cho phòng trọ sinh viên gồm thanh chắn gió khe cửa, túi chườm nước nóng vỏ nỉ dày, tất ngủ và thẻ checklist an toàn điện mùa rét, giá 149.000 đến 229.000 đồng.\nNhóm khách hàng mục tiêu: Sinh viên và người mới đi làm thuê phòng trọ tại Hà Nội và miền Bắc đang đối mặt đợt không khí lạnh xuống 9 độ C, muốn giữ ấm tiết kiệm điện và an toàn cháy nổ.\nYêu cầu cốt lõi: giữ mô hình thật gọn, vui, dễ thử trong một tuần với vốn nhỏ, không xây nền tảng cồng kềnh và không ôm hàng lớn trước khi có người mua thật.\n\n## 2. Bộ công cụ bắt buộc sử dụng\nThiết kế quy trình vận hành xoay quanh đúng các công cụ sau:\n- **Canva**: Thiết kế thẻ năm nguyên tắc giữ ấm phòng trọ an toàn và bộ ảnh sản phẩm.\n- **CapCut**: Dựng ba clip thực tế đo gió lùa khe cửa và cách dùng túi chườm nước nóng.\n- **TikTok Shop Việt Nam (Seller Center)**: Mở bán combo gắn dưới clip đánh đúng thời điểm trở rét.\n- **Zalo Official Account (OA)**: Nhận đơn giao hỏa tốc nội thành Hà Nội và gửi hướng dẫn dùng an toàn.\nGiải thích ngắn gọn cách nối dữ liệu giữa từng công cụ để một người hoặc nhóm hai người tự chạy được mỗi tối sau giờ học hoặc giờ làm.\n\n## 3. Sản phẩm tối thiểu và định giá thử nghiệm\nĐề xuất đúng ba gói lựa chọn rõ ràng (gói dùng thử, gói phổ thông, gói nhóm bạn) phù hợp túi tiền Gen Z và sinh viên Việt Nam. Nêu rõ thời gian giao hàng hoặc trả kết quả, chính sách đổi trả minh bạch và thông điệp ngắn gọn dưới một câu cho trang đặt hàng.\n\n## 4. Kế hoạch thực thi trong một tuần\nBám sát và mở rộng chi tiết các bước sau thành lịch làm việc theo từng ngày:\n1. Nhập ba mươi bộ hàng sẵn từ kho nội địa Hà Nội trong ngày, kiểm tra kỹ không dùng túi sưởi cắm điện trôi nổi.\n2. In thẻ checklist an toàn mùa lạnh kẹp vào từng hộp combo.\n3. Quay ba clip thử thực tế trong phòng trọ, bán qua TikTok Shop và nhận đơn hỏa tốc qua Zalo OA.\n\n## 5. Kịch bản nội dung và kéo khách đầu tiên\nViết sẵn ba kịch bản video ngắn dạng dọc (mở đầu gây tò mò trong ba giây đầu, phần chứng minh trực quan và lời kêu gọi hành động tự nhiên) cùng năm mẫu bài đăng ngắn cho nhóm cộng đồng hoặc story cá nhân. Không dùng văn phong quảng cáo phóng đại.\n\n## 6. Dự toán vốn và điểm hòa vốn\nBám theo khung vốn thử nghiệm: Vốn thử nghiệm 2.5 đến 6 triệu đồng (96 đến 231 USD) cho ba mươi bộ hàng sẵn và đóng gói.\nLập bảng chi phí cố định và chi phí biến đổi cho mẻ thử đầu tiên, chỉ ra cần bán bao nhiêu đơn để hòa vốn và ngưỡng dừng lỗ nếu sau hai tuần không đạt tỷ lệ chuyển đổi tối thiểu.\n\n## 7. Rủi ro, pháp lý và kiểm soát chất lượng\nXử lý trực diện các rủi ro đã nhận diện: Sản phẩm mang tính mùa vụ ngắn theo đợt rét nên chỉ nhập lô nhỏ xoay vòng nhanh và cạnh tranh bằng tốc độ giao trong ngày.\nĐưa ra danh sách năm điểm kiểm tra trước khi giao cho khách hàng đầu tiên để tránh lỗi vặt, khiếu nại hoặc vi phạm quy định nền tảng.\n\n## 8. Chỉ số theo dõi sau bảy ngày\nĐề xuất một bảng theo dõi gọn trên trang tính gồm lượt xem, lượt bấm, số đơn thanh toán thật, tỷ lệ khách giới thiệu bạn bè và phản hồi chê nhiều nhất. Cuối tuần thứ nhất, dựa vào số liệu này để quyết định dừng, chỉnh sản phẩm hay nhân rộng nhẹ.",
+      "total_score": 7.76,
+      "rank": 3
+    },
+    {
+      "id": "20261218-03-so-dan-sticker-noi-doi-ban",
+      "date": "2026-12-18",
+      "type": "startup",
+      "category": [
+        "product",
+        "service",
+        "ecom"
+      ],
+      "title": "“Sổ dán sticker nổi ‘đổi bạn’” — kit sổ giấy chống dính + sticker 3D mềm kèm bàn giao lưu đổi sticker 2 tiếng cuối tuần tại quán cà phê",
+      "pitch": "Tại Nhật Bản, sticker nổi kiểu giọt nước ('Chiikawa Bonbon Drop Seal' #16 bảng Trend Gen Z 2026 của CyberAgent công bố 17/12) và trào lưu sổ dán sticker (shiiru-chō) đang quay lại mạnh mẽ như thú chơi xúc giác giúp giới trẻ tạm rời màn hình. Mô hình cực gọn cho Việt Nam: bán bộ kit sổ giấy chống dính cỡ A6 (dán rồi bóc đổi thoải mái không rách) kèm 3 tờ sticker nổi 3D giá 89.000–129.000đ, đồng thời hợp tác với quán cà phê nhỏ mở 'bàn đổi sticker' 2 tiếng chiều Chủ nhật — khách gọi nước là được ngồi trao đổi sticker và mua thêm gói lẻ.",
+      "tags": [
+        "sticker 3D",
+        "sổ dán sticker",
+        "off-screen",
+        "cà phê cuối tuần",
+        "Gen Z"
+      ],
+      "hypothesis": true,
+      "hypothesis_note": "Có nguồn: CyberAgent (17/12/2026, khảo sát 1.114 người) xếp 'Chiikawa Bonbon Drop Seal' hạng 16 trong Top 30 Trend Gen Z Nhật 2026. Chưa có: mức độ sẵn sàng đi offline đổi sticker của sinh viên/Gen Z Việt Nam tại các quán cà phê cuối tuần.",
+      "confidence": "trung bình",
+      "image": "assets/ideas/placeholder.svg",
+      "image_alt": "Minh họa ý tưởng bộ sổ giấy chống dính dán sticker nổi 3D và bàn đổi sticker cuối tuần tại quán cà phê",
+      "regions": [
+        "JP",
+        "CN",
+        "VN"
+      ],
+      "signal_text": "Nhật Bản: CyberAgent (17/12/2026) ghi nhận loạt sản phẩm phim Chiikawa và sticker nổi 'Bonbon Drop Seal' (#16) vào Top 30 Trend Gen Z 2026. Trung Quốc–Hàn–Nhật: đồ sưu tầm nhỏ, xúc giác và có tính cộng đồng dễ lan nhanh từ nguồn hàng sỉ nhỏ.",
+      "vn_youth_fit": "Giới trẻ Việt chuộng hoạt động trải nghiệm nhỏ, chi phí dễ chịu (xa-xi-vua-tui), có khoảng 24 triệu người 18–34 tuổi (do-tuoi) và thường hẹn nhau cuối tuần tại quán cà phê ở các thành phố lớn.",
+      "vn_fit_refs": [
+        "xa-xi-vua-tui",
+        "do-tuoi"
+      ],
+      "from_keywords": [
+        "kw-jp-02",
+        "kw-cn-03"
+      ],
+      "key_facts": [
+        {
+          "text": "CyberAgent (17/12/2026, mẫu 1.114 người gồm 412 Gen Z 17–28 tuổi): phim Chiikawa (#9) kéo theo quà tặng sticker nổi 'Chiikawa Bonbon Drop Seal' lọt hạng 16 trong Top 30 Trend Gen Z Nhật 2026.",
+          "source_ids": [
+            "ca-genz-2026"
+          ],
+          "verification": "1 nguồn gốc"
+        },
+        {
+          "text": "Livedoor News (11/12/2026): các món đồ chơi/sưu tầm nhỏ mang tính cộng đồng như Pop Mart đang lan theo chuỗi thị hiếu châu Á (Trung Quốc → Hàn Quốc → Nhật Bản) trong nhóm Gen Z.",
+          "source_ids": [
+            "ld-chinamaxxing"
+          ],
+          "verification": "1 nguồn gốc"
+        }
+      ],
+      "sources": [
+        {
+          "id": "ca-genz-2026",
+          "name": "CyberAgent (thông cáo khảo sát)",
+          "title": "サイバーエージェント次世代生活研究所が「Z世代ヒットトレンドランキング2026」を発表",
+          "url": "https://www.cyberagent.co.jp/news/detail/id=34093",
+          "published": "2026-12-17",
+          "accessed": "2026-12-18",
+          "how_read": "mở trang",
+          "note": "Mở và đọc toàn văn ngày 18/12/2026."
+        },
+        {
+          "id": "ld-chinamaxxing",
+          "name": "Livedoor News",
+          "title": "世界のZ世代に広がる「チャイナマキシング」流行は中国で生まれ韓国を経て日本に来る時代に",
+          "url": "https://news.livedoor.com/article/detail/32939697/",
+          "published": "2026-12-11",
+          "accessed": "2026-12-18",
+          "how_read": "tìm kiếm (snippet)",
+          "note": "Đọc trích đoạn từ kết quả tìm kiếm ngày 18/12/2026."
+        }
+      ],
+      "localize_vn": "Tránh hoàn toàn sticker nhái nhân vật có bản quyền (Chiikawa/Disney); thay bằng bộ sticker nổi 3D hình món ăn Việt (bánh mì, trà chanh, phở), mèo béo, cún con hoặc nhập mẫu không bản quyền hợp lệ kết hợp tự đặt in. Tổ chức miễn phí chỗ ngồi bằng cách bắt tay quán cà phê thiếu khách chiều Chủ nhật (quán bán nước, mình bán sổ và gói sticker).",
+      "first_steps": [
+        "Nhập thử 50 cuốn sổ giấy chống dính A6 và 200 tờ sticker nổi 3D (mẫu không vi phạm bản quyền) qua 1688 hoặc nguồn sỉ văn phòng phẩm nội địa.",
+        "Tạo bài đăng rủ 'Bàn đổi sticker chiều Chủ nhật' trên nhóm cộng đồng vẽ/sổ tay và Zalo OA, hợp tác 1 quán cà phê nhỏ ở khu sinh viên (Đống Đa/Cầu Giấy hoặc Quận 3/Bình Thạnh).",
+        "Bán kit sổ + 3 tờ sticker tại bàn và trên Shopee/TikTok Shop, quay clip ASMR tiếng bóc dán sticker nổi để kéo đợt khách tuần kế tiếp."
+      ],
+      "capital": {
+        "vnd_min_m": 3.0,
+        "vnd_max_m": 6.5,
+        "usd_min": 115,
+        "usd_max": 250,
+        "note": "Nhập mẻ thử 50 sổ chống dính + 200 tờ sticker nổi 3D, túi zip đựng gói và chi phí đi lại/quay clip."
+      },
+      "risks": "Rủi ro lớn nhất là vi phạm bản quyền nếu nhập nhầm sticker nhân vật nổi tiếng, và trào lưu có thể nguội sau vài tháng nên chỉ nhập lô nhỏ xoay vòng nhanh.",
+      "scores": {
+        "ease": 8,
+        "demand": 7,
+        "novelty": 8,
+        "lowcap": 8,
+        "signal": 7,
+        "vnfit": 8
+      },
+      "toolstack": {
+        "checked": "2026-12-18",
+        "confidence": "cao",
+        "wow": "Không tốn tiền thuê mặt bằng nhờ đổi lưu lượng khách với quán cà phê nhỏ và tận dụng video ASMR bóc dán.",
+        "tools": [
+          {
+            "tool_id": "a1688",
+            "role": "Tìm nguồn sỉ sổ giấy chống dính (release paper) và sticker nổi 3D không bản quyền",
+            "why": "Đa dạng mẫu và đặt được lô nhỏ thử thị trường."
+          },
+          {
+            "tool_id": "canva",
+            "role": "Thiết kế poster hẹn lịch bàn đổi sticker và thẻ hướng dẫn chơi",
+            "why": "Làm nhanh đồ họa đáng yêu cho story và bài rủ nhóm."
+          },
+          {
+            "tool_id": "capcut",
+            "role": "Dựng clip ASMR bóc dán sticker nổi và không khí bàn đổi cuối tuần",
+            "why": "Hiệu ứng âm thanh rõ, dễ bắt xu hướng video ngắn."
+          },
+          {
+            "tool_id": "shopee_seller",
+            "role": "Bán bộ kit sổ + sticker cho khách ở tỉnh không đi offline được",
+            "why": "Sàn dẫn đầu cho văn phòng phẩm và đồ trang trí sổ tay tại Việt Nam.",
+            "alt_ids": [
+              "tiktok_shop"
+            ]
+          }
+        ],
+        "budget": {
+          "tool_ids": [
+            "a1688",
+            "canva",
+            "capcut",
+            "shopee_seller"
+          ],
+          "monthly_cost_note": "Tận dụng bậc miễn phí Canva/CapCut; chi phí chủ yếu là vốn nhập lô sổ và sticker thử nghiệm.",
+          "tradeoff": "Tự quản lý lịch đăng ký buổi đổi sticker qua biểu mẫu miễn phí thay vì hệ thống đặt vé."
+        },
+        "premium": {
+          "tool_ids": [
+            "a1688",
+            "canva",
+            "capcut",
+            "shopee_seller",
+            "tiktok_shop"
+          ],
+          "monthly_cost_note": "Mở thêm TikTok Shop và đặt in bộ sticker nổi thiết kế riêng theo món ăn/văn hóa Việt để tạo khác biệt.",
+          "tradeoff": "Số lượng đặt tối thiểu cho sticker đúc nổi thiết kế riêng cao hơn hàng nhập sẵn."
+        }
+      },
+      "claude_prompt": "Bạn là đồng sáng lập thực chiến tại Việt Nam, hãy giúp tôi dựng nhanh phiên bản thử nghiệm (MVP) trong một tuần cho ý tưởng: “Sổ dán sticker nổi ‘đổi bạn’” — kit sổ giấy chống dính + sticker 3D mềm kèm bàn giao lưu đổi sticker 2 tiếng cuối tuần tại quán cà phê.\n\n## 1. Mục tiêu và bản chất ý tưởng\nTóm tắt: Bán bộ kit sổ giấy chống dính cỡ nhỏ kèm ba tờ sticker nổi 3D giá 89.000 đến 129.000 đồng, đồng thời hợp tác với quán cà phê nhỏ mở bàn giao lưu đổi sticker hai tiếng chiều Chủ nhật.\nNhóm khách hàng mục tiêu: Học sinh, sinh viên và bạn trẻ yêu thích sổ tay, đồ trang trí nhỏ và hoạt động gặp gỡ nhẹ nhàng cuối tuần tại Hà Nội và TP.HCM.\nYêu cầu cốt lõi: giữ mô hình thật gọn, vui, dễ thử trong một tuần với vốn nhỏ, không xây nền tảng cồng kềnh và không ôm hàng lớn trước khi có người mua thật.\n\n## 2. Bộ công cụ bắt buộc sử dụng\nThiết kế quy trình vận hành xoay quanh đúng các công cụ sau:\n- **1688.com**: Tìm và so sánh nguồn sỉ sổ giấy chống dính và sticker nổi 3D mẫu gốc không vi phạm bản quyền.\n- **Canva**: Thiết kế poster mời tham gia bàn đổi sticker và thẻ luật đổi vui.\n- **CapCut**: Dựng video ASMR bóc dán sticker và quay lại cảnh trao đổi tại quán.\n- **Shopee Việt Nam (Kênh Người Bán)**: Bán bộ kit sổ và gói sticker lẻ cho khách mua online toàn quốc.\nGiải thích ngắn gọn cách nối dữ liệu giữa từng công cụ để một người hoặc nhóm hai người tự chạy được mỗi tối sau giờ học hoặc giờ làm.\n\n## 3. Sản phẩm tối thiểu và định giá thử nghiệm\nĐề xuất đúng ba gói lựa chọn rõ ràng (gói dùng thử, gói phổ thông, gói nhóm bạn) phù hợp túi tiền Gen Z và sinh viên Việt Nam. Nêu rõ thời gian giao hàng hoặc trả kết quả, chính sách đổi trả minh bạch và thông điệp ngắn gọn dưới một câu cho trang đặt hàng.\n\n## 4. Kế hoạch thực thi trong một tuần\nBám sát và mở rộng chi tiết các bước sau thành lịch làm việc theo từng ngày:\n1. Nhập thử năm mươi cuốn sổ chống dính và hai trăm tờ sticker nổi mẫu hợp lệ.\n2. Liên hệ một quán cà phê khu sinh viên để mượn hai bàn chiều Chủ nhật đổi lấy khách gọi nước.\n3. Tổ chức buổi đổi sticker đầu tiên, bán bộ kit tại chỗ và đăng clip ASMR lên Shopee và mạng xã hội.\n\n## 5. Kịch bản nội dung và kéo khách đầu tiên\nViết sẵn ba kịch bản video ngắn dạng dọc (mở đầu gây tò mò trong ba giây đầu, phần chứng minh trực quan và lời kêu gọi hành động tự nhiên) cùng năm mẫu bài đăng ngắn cho nhóm cộng đồng hoặc story cá nhân. Không dùng văn phong quảng cáo phóng đại.\n\n## 6. Dự toán vốn và điểm hòa vốn\nBám theo khung vốn thử nghiệm: Vốn thử nghiệm 3 đến 6.5 triệu đồng (115 đến 250 USD) cho lô hàng đầu tiên và bao bì.\nLập bảng chi phí cố định và chi phí biến đổi cho mẻ thử đầu tiên, chỉ ra cần bán bao nhiêu đơn để hòa vốn và ngưỡng dừng lỗ nếu sau hai tuần không đạt tỷ lệ chuyển đổi tối thiểu.\n\n## 7. Rủi ro, pháp lý và kiểm soát chất lượng\nXử lý trực diện các rủi ro đã nhận diện: Tuyệt đối tránh nhập sticker nhái nhân vật có bản quyền và không ôm tồn kho lớn vì thị hiếu mẫu mã thay đổi nhanh.\nĐưa ra danh sách năm điểm kiểm tra trước khi giao cho khách hàng đầu tiên để tránh lỗi vặt, khiếu nại hoặc vi phạm quy định nền tảng.\n\n## 8. Chỉ số theo dõi sau bảy ngày\nĐề xuất một bảng theo dõi gọn trên trang tính gồm lượt xem, lượt bấm, số đơn thanh toán thật, tỷ lệ khách giới thiệu bạn bè và phản hồi chê nhiều nhất. Cuối tuần thứ nhất, dựa vào số liệu này để quyết định dừng, chỉnh sản phẩm hay nhân rộng nhẹ.",
+      "total_score": 7.64,
+      "rank": 4
+    }
+  ],
+  "keywords": [
+    {
+      "id": "kw-cn-01",
+      "region": "CN",
+      "rank": 6,
+      "keyword": "几十元手搓“保暖房”火了 太危险",
+      "gloss": "Tự chế 'phòng giữ ấm' giá vài chục tệ gây sốt nhưng quá nguy hiểm (cứu hỏa cảnh báo cháy)",
+      "theme": "home",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "điểm nóng 7.428.635",
+      "note": "Chụp từ Baidu 热搜 sáng 18/12/2026 (~07:08 UTC+7).",
+      "idea_ids": [
+        "20261218-04-goc-am-an-toan-phong-tro"
+      ]
+    },
+    {
+      "id": "kw-cn-02",
+      "region": "CN",
+      "rank": 15,
+      "keyword": "AI用22分钟破解打马赛克的聊天记录",
+      "gloss": "AI mất 22 phút giải mã đoạn chat bị làm mờ mosaic",
+      "theme": "tech",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "điểm nóng 6.563.360",
+      "note": "Thử nghiệm phóng viên với GPT-6.3 Astra khi có một phần ngữ cảnh.",
+      "idea_ids": [
+        "20261218-01-giao-dien-che-anh-chong-ai"
+      ]
+    },
+    {
+      "id": "kw-cn-03",
+      "region": "CN",
+      "rank": 5,
+      "keyword": "手机出现这行字 马上拔卡",
+      "gloss": "Điện thoại hiện dòng chữ này lập tức rút SIM (cảnh báo lừa đảo điều khiển từ xa)",
+      "theme": "tech",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "điểm nóng 7.520.770",
+      "note": "Cảnh báo bảo mật thiết bị cá nhân phổ biến trên Baidu sáng 18/12.",
+      "idea_ids": [
+        "20261218-03-so-dan-sticker-noi-doi-ban"
+      ]
+    },
+    {
+      "id": "kw-cn-04",
+      "region": "CN",
+      "rank": 2,
+      "keyword": "今天夜间将迎降雪最强时段",
+      "gloss": "Đêm nay đón đợt tuyết rơi mạnh nhất",
+      "theme": "society",
+      "source_id": "ks-cn-baidu",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "điểm nóng 7.809.784",
+      "note": "Thời tiết rét đậm đồng pha với đợt không khí lạnh về miền Bắc Việt Nam.",
+      "idea_ids": [
+        "20261218-04-goc-am-an-toan-phong-tro"
+      ]
+    },
+    {
+      "id": "kw-vn-01",
+      "region": "VN",
+      "rank": 4,
+      "keyword": "nhiệt độ hôm nay",
+      "gloss": "Tin Việt Nam sắp đón không khí lạnh rất mạnh, Hà Nội còn 9 độ C",
+      "theme": "society",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "1.000+ lượt tìm",
+      "note": "Google Trends VN sáng 18/12/2026.",
+      "idea_ids": [
+        "20261218-04-goc-am-an-toan-phong-tro"
+      ]
+    },
+    {
+      "id": "kw-vn-02",
+      "region": "VN",
+      "rank": 5,
+      "keyword": "18 tháng 12",
+      "gloss": "Tử vi 12 con giáp hôm nay 18/12",
+      "theme": "society",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm",
+      "note": "Nhu cầu xem vận may nhẹ hằng ngày đồng pha với Hàn Quốc và Trung Quốc.",
+      "idea_ids": [
+        "20261218-02-bua-may-man-mini-cho-ban-hoc"
+      ]
+    },
+    {
+      "id": "kw-vn-03",
+      "region": "VN",
+      "rank": 2,
+      "keyword": "giá cà phê hôm nay",
+      "gloss": "Giá cà phê trong nước điều chỉnh tăng",
+      "theme": "food",
+      "source_id": "ks-vn-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt tìm",
+      "note": "Từ khóa nông sản và đồ uống thường xuyên nóng cuối năm.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-01",
+      "region": "KR",
+      "rank": 1,
+      "keyword": "마이크론 테크놀로지",
+      "gloss": "Micron Technology — lập kỷ lục quý nhờ cơn sốt bộ nhớ AI",
+      "theme": "tech",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "2.000+ lượt tìm",
+      "note": "Phản ánh độ quan tâm rất lớn của nhà đầu tư Hàn Quốc với chu kỳ chip nhớ AI.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-kr-02",
+      "region": "KR",
+      "rank": 8,
+      "keyword": "운세",
+      "gloss": "Vận thế / tử vi cuối tuần 18–20/12 (theo con giáp, ngày sinh)",
+      "theme": "society",
+      "source_id": "ks-kr-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "2.000+ lượt tìm",
+      "note": "Cùng nhịp với làn sóng Saju/cầu may trong giới trẻ Hàn Quốc.",
+      "idea_ids": [
+        "20261218-02-bua-may-man-mini-cho-ban-hoc"
+      ]
+    },
+    {
+      "id": "kw-jp-01",
+      "region": "JP",
+      "rank": 2,
+      "keyword": "リーマン予想",
+      "gloss": "Giả thuyết Riemann — tạp chí Science chọn 'Cách mạng AI toán học' là thành tựu của năm",
+      "theme": "tech",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "100+ lượt tìm",
+      "note": "Tin từ Kyodo News gắn với bước tiến AI trong toán học năm 2026.",
+      "idea_ids": []
+    },
+    {
+      "id": "kw-jp-02",
+      "region": "JP",
+      "rank": 5,
+      "keyword": "格付け チェック 2027",
+      "gloss": "Chương trình Tết Dương lịch Kakuzuke Check 2027 công bố dàn khách mời",
+      "theme": "ent",
+      "source_id": "ks-jp-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt tìm",
+      "note": "Không khí giải trí và sưu tầm quà cuối năm tại Nhật (cùng dịp CyberAgent công bố bảng Trend Gen Z 2026).",
+      "idea_ids": [
+        "20261218-03-so-dan-sticker-noi-doi-ban"
+      ]
+    },
+    {
+      "id": "kw-us-02",
+      "region": "US",
+      "rank": 1,
+      "keyword": "playstation plus",
+      "gloss": "PlayStation Plus bổ sung tựa game RPG không gian miễn phí",
+      "theme": "ent",
+      "source_id": "ks-us-gt",
+      "confidence": "bảng xếp hạng gốc (đo trực tiếp)",
+      "metric": "500+ lượt tìm",
+      "note": "Giải trí số cuối tuần trên Google Trends Mỹ sáng 18/12/2026.",
+      "idea_ids": [
+        "20261218-01-giao-dien-che-anh-chong-ai"
+      ]
+    }
+  ],
+  "keyword_sources": [
+    {
+      "id": "ks-cn-baidu",
+      "name": "Baidu 热搜 (bảng thời gian thực)",
+      "title": "百度热搜 — 实时热点",
+      "url": "https://top.baidu.com/board?tab=realtime",
+      "published": "2026-12-18",
+      "accessed": "2026-12-18",
+      "captured_at": "2026-12-18T07:08:00+07:00",
+      "how_read": "đọc HTML gốc qua Python/urllib sáng 18/12/2026, lấy top 15 mục thời gian thực",
+      "region": "CN",
+      "note": "Bảng xếp hạng thay đổi theo phút; điểm nóng lấy trực tiếp từ khối JSON s-data."
+    },
+    {
+      "id": "ks-vn-gt",
+      "name": "Google Trends (RSS)",
+      "title": "Daily Search Trends — Vietnam",
+      "url": "https://trends.google.com/trending/rss?geo=VN",
+      "published": "2026-12-18",
+      "accessed": "2026-12-18",
+      "captured_at": "2026-12-18T07:08:00+07:00",
+      "how_read": "đọc RSS gốc sáng 18/12/2026",
+      "region": "VN",
+      "note": "metric là approx_traffic trong RSS."
+    },
+    {
+      "id": "ks-kr-gt",
+      "name": "Google Trends (RSS)",
+      "title": "Daily Search Trends — South Korea",
+      "url": "https://trends.google.com/trending/rss?geo=KR",
+      "published": "2026-12-18",
+      "accessed": "2026-12-18",
+      "captured_at": "2026-12-18T07:08:00+07:00",
+      "how_read": "đọc RSS gốc sáng 18/12/2026",
+      "region": "KR",
+      "note": "metric là approx_traffic trong RSS."
+    },
+    {
+      "id": "ks-jp-gt",
+      "name": "Google Trends (RSS)",
+      "title": "Daily Search Trends — Japan",
+      "url": "https://trends.google.com/trending/rss?geo=JP",
+      "published": "2026-12-18",
+      "accessed": "2026-12-18",
+      "captured_at": "2026-12-18T07:08:00+07:00",
+      "how_read": "đọc RSS gốc sáng 18/12/2026",
+      "region": "JP",
+      "note": "metric là approx_traffic trong RSS."
+    },
+    {
+      "id": "ks-us-gt",
+      "name": "Google Trends (RSS)",
+      "title": "Daily Search Trends — United States",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "published": "2026-12-18",
+      "accessed": "2026-12-18",
+      "captured_at": "2026-12-18T07:08:00+07:00",
+      "how_read": "đọc RSS gốc sáng 18/12/2026",
+      "region": "US",
+      "note": "metric là approx_traffic trong RSS."
+    }
+  ],
+  "keyword_unreachable": [
+    {
+      "region": "CN",
+      "source": "Weibo 热搜, Douyin, Xiaohongshu",
+      "reason": "Cần đăng nhập/JS theo các lần thử trước; dùng Baidu 热搜 thời gian thực thay thế ngày 18/12/2026."
+    },
+    {
+      "region": "VN",
+      "source": "Shopee / TikTok Shop VN trending",
+      "reason": "Trả JS shell không có bảng công khai; dùng Google Trends VN thay thế."
+    }
+  ]
+}
