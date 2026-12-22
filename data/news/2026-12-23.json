@@ -1,0 +1,931 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T07:00:00+07:00",
+  "headline": "Microsoft dời mốc mật mã hậu lượng tử, Nvidia siết thẩm định người dùng chip, FTC/DOJ nhắm 'reverse acquihire' và Gemini Helium, GPT-Live-1.2, Muse Glimmer 1.5 ra mắt; AI xây dựng: Bộ Xây dựng ban hành kế hoạch AI, Trimble bán mảng logistics 2,2 tỷ USD, xe tải tự lái chở xi măng; mua sắm: chi phí đầu vào và cước container ở đỉnh trước Tết; Việt Nam: chung cư Hà Nội giảm giá rao, giải ngân đầu tư công 86,9%",
+  "items": [
+    {
+      "id": "n-20261223-01-moc-ai-strategy-plan",
+      "title": "Bộ Xây dựng đặt mục tiêu 100% cán bộ sử dụng AI, giao thông sẽ được điều hành thông minh",
+      "title_vi": "Bộ Xây dựng đặt mục tiêu toàn bộ cán bộ dùng AI, giao thông sẽ được điều hành thông minh",
+      "source": {
+        "name": "Báo Xây dựng",
+        "kind": "báo của Bộ Xây dựng"
+      },
+      "url": "https://baoxaydung.vn/bo-xay-dung-dat-muc-tieu-100-can-bo-su-dung-ai-giao-thong-se-duoc-dieu-hanh-thong-minh-19226121811061835.htm",
+      "published": "2026-12-18T11:59:00+07:00",
+      "time_known": true,
+      "date_basis": "Trang ghi đăng 11:59 ngày 18/12/2026 (UTC+7), sửa lần cuối 12:52",
+      "topic": "ai_xd",
+      "region": "VN",
+      "summary_vi": "Bộ Xây dựng ban hành kế hoạch thực hiện Chiến lược quốc gia về trí tuệ nhân tạo đến năm 2030 (Quyết định 1671 ngày 28/8/2026 của Thủ tướng). Theo bài, đến 2030 toàn bộ cán bộ của Bộ dùng nền tảng AI công vụ hằng tuần, 60% quyết định chỉ đạo, điều hành được hỗ trợ bởi dữ liệu và AI, và mọi dịch vụ công trực tuyến thuộc thẩm quyền Bộ được tích hợp AI. Cục Đường bộ chủ trì nhiệm vụ AI cho giao thông giai đoạn 2027–2030 (giám sát, phát hiện sự cố, điều hành), các lĩnh vực đường sắt, hàng hải, hàng không cũng có nhiệm vụ tương ứng và sẽ thí điểm trước khi nhân rộng. Bài nhấn mạnh con người vẫn kiểm soát, còn ứng dụng liên quan an toàn công trình và giao thông phải được phân loại rủi ro và kiểm thử.",
+      "why_it_matters": "Đây là tín hiệu chính sách: cơ quan quản lý ngành sẽ dùng AI trong xử lý hồ sơ và giám sát hạ tầng, nên chuẩn dữ liệu và thủ tục điện tử sẽ thay đổi dần. Chủ đầu tư và nhà thầu nên theo dõi yêu cầu nộp hồ sơ, dữ liệu dự án ở các năm sau.",
+      "tags": [
+        "Bộ Xây dựng",
+        "chiến lược AI quốc gia",
+        "chính sách",
+        "giao thông"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23"
+    },
+    {
+      "id": "n-20261223-02-trimble-sells-transport-logistics",
+      "title": "Trimble Accelerates Growth as a Global Construction Technology Leader with $2.2 Billion Sale of Transportation & Logistics Segment",
+      "title_vi": "Trimble bán toàn bộ mảng Vận tải & Logistics với giá 2,2 tỷ USD để tập trung vào công nghệ xây dựng và AI",
+      "source": {
+        "name": "PR Newswire (thông cáo của Trimble)",
+        "kind": "kênh phát thông cáo"
+      },
+      "url": "https://prnewswire.com/news-releases/trimble-accelerates-growth-as-a-global-construction-technology-leader-with-2-2-billion-sale-of-transportation--logistics-segment-302968375.html",
+      "published": "2026-12-15T16:05:00-05:00",
+      "time_known": true,
+      "date_basis": "Trang ghi phát hành 16:05 giờ miền Đông Mỹ ngày 15/12/2026 (tức sáng 16/12 theo giờ Việt Nam)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Theo thông cáo của Trimble, hãng bán toàn bộ mảng Vận tải & Logistics trong hai giao dịch với tổng giá trị 2,2 tỷ USD tiền mặt: Advent International và Generation Investment Management mua Transporeon, Enterprise và Forestry, còn Welsh, Carson, Anderson & Stowe mua mảng Maps. Trimble nói việc này hoàn tất chuyển đổi danh mục để tập trung vào công nghệ xây dựng và AI cho ngành, đồng thời nâng hạn mức mua lại cổ phiếu lên tối đa 1,7 tỷ USD. Giao dịch dự kiến đóng trong nửa đầu 2027, còn phụ thuộc điều kiện thông thường và phê duyệt của cơ quan quản lý.",
+      "why_it_matters": "Một nhà cung cấp phần mềm xây dựng lớn thu hẹp về lõi công nghệ xây dựng và AI, cho thấy hướng ưu tiên đầu tư của hãng. Bên mua nên theo dõi lộ trình sản phẩm và cam kết hỗ trợ dài hạn khi nhà cung cấp tái cấu trúc.",
+      "tags": [
+        "Trimble",
+        "contech",
+        "M&A",
+        "AI xây dựng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Thông cáo do hãng phát hành; lý do chiến lược là lời tự nêu của hãng. Bài của ENR về cùng thương vụ có trên trang chủ nhưng chưa mở."
+    },
+    {
+      "id": "n-20261223-03-waabi-autonomous-cement-trucks",
+      "title": "Waabi autonomous trucks delivering cement for Crusoe data center project",
+      "title_vi": "Xe tải tự lái của Waabi chở xi măng cho dự án trung tâm dữ liệu của Crusoe",
+      "source": {
+        "name": "Construction Dive",
+        "kind": "báo chuyên ngành xây dựng"
+      },
+      "url": "https://www.constructiondive.com/news/autonomous-trucks-delivering-cement-texas-data-center-project/886285/",
+      "published": "2026-12-18",
+      "time_known": false,
+      "date_basis": "Trang ghi 18/12/2026 (9:47 sáng, không rõ múi giờ nên chỉ lấy ngày)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Waabi dùng xe tải tự lái để chở xi măng cho công trường trung tâm dữ liệu của Crusoe ở Tây Texas, hợp tác với Detmar Logistics; các xe có tài xế an toàn trên xe và chạy tuyến dài thương mại giữa Dallas và địa điểm của Crusoe. Bài cho biết không nêu rõ dự án cụ thể, số xe hay tần suất giao hàng. Ước tính của DAT trong bài là mỗi gigawatt công suất trung tâm dữ liệu mới tạo ra khoảng 100.000 chuyến xe chở vật liệu như bê tông, thép, biến áp.",
+      "why_it_matters": "Giao vật tư đúng nhịp là điểm nghẽn thật của công trường lớn, và xe tự lái mới ở mức bổ sung năng lực vận tải chứ chưa thay tài xế. Với bên mua vật tư, nhu cầu vận chuyển từ các dự án trung tâm dữ liệu có thể cạnh tranh năng lực xe với dự án khác.",
+      "tags": [
+        "xe tải tự lái",
+        "physical AI",
+        "logistics",
+        "xi măng",
+        "trung tâm dữ liệu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Phần lớn thông tin dẫn từ thông cáo ngày 2/12 của Waabi và phát biểu của hai hãng; hiệu quả vận hành chưa được nêu bằng số liệu."
+    },
+    {
+      "id": "n-20261223-04-donut-robotics-nishimatsu-humanoid",
+      "title": "Japan's Donut Robotics and Nishimatsu Construction partner to develop humanoids for heavy equipment",
+      "title_vi": "Donut Robotics (Nhật) hợp tác Nishimatsu Construction phát triển robot hình người cho máy móc hạng nặng",
+      "source": {
+        "name": "AI Insider",
+        "kind": "báo điện tử công nghệ"
+      },
+      "url": "https://theaiinsider.tech/2026/12/21/japans-donut-robotics-nishimatsu-construction-partner-to-develop-humanoids-for-heavy-equipment/",
+      "published": "2026-12-21",
+      "time_known": false,
+      "date_basis": "Chỉ lấy ngày từ đường dẫn bài (2026/12/21) trên trang chủ AI Insider; không mở được trang bài",
+      "topic": "ai_xd",
+      "region": "JP",
+      "summary_vi": "Theo tiêu đề trên trang chủ AI Insider, Donut Robotics (Nhật) hợp tác với Nishimatsu Construction để phát triển robot hình người cho máy móc hạng nặng. Chưa đọc nội dung bài nên không có thêm chi tiết về quy mô hay tiến độ.",
+      "why_it_matters": "Nếu đúng như tiêu đề, đây là hướng dùng robot hình người để thay người vận hành máy công trình. Cần chờ nội dung cụ thể trước khi đánh giá tính khả thi.",
+      "tags": [
+        "robot hình người",
+        "Nhật Bản",
+        "máy công trình"
+      ],
+      "verification": "chỉ đọc tiêu đề",
+      "source_type": "tin độc lập",
+      "how_read": "Chỉ đọc tiêu đề và ngày (từ đường dẫn) trên trang chủ AI Insider; trang bài bị từ chối quyền truy cập nên không mở được, không đọc nội dung bài.",
+      "accessed": "2026-12-23",
+      "note": "Tiêu đề lấy từ bản tóm lược của công cụ trên trang chủ nên có thể không nguyên văn từng chữ. Trang của Nishimatsu/Okumura mà tôi mở được (decn.co.jp, tháng 6/2026) không nhắc Donut Robotics."
+    },
+    {
+      "id": "n-20261223-05-redfin-ask-redfin-ai-search",
+      "title": "Meet Ask Redfin: A Search Companion That Finds Homes for You",
+      "title_vi": "Redfin ra mắt Ask Redfin, trợ lý AI tìm nhà bằng ngôn ngữ tự nhiên",
+      "source": {
+        "name": "Redfin qua PR Newswire (đăng lại trên Morningstar)",
+        "kind": "thông cáo của doanh nghiệp"
+      },
+      "url": "https://www.morningstar.com/news/pr-newswire/20261215de20432/meet-ask-redfin-a-search-companion-that-finds-homes-for-you",
+      "published": "2026-12-15",
+      "time_known": false,
+      "date_basis": "Thông cáo đề dateline Seattle, 15/12/2026; trang không ghi giờ (ngày theo giờ Mỹ nên sát ngưỡng 7 ngày)",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Theo thông cáo của Redfin (thuộc Rocket Companies), Ask Redfin là trợ lý AI tìm nhà: người dùng mô tả nhu cầu bằng lời thay vì chỉ dùng bộ lọc, trợ lý đi cùng họ giữa bản đồ, kết quả và từng tin đăng, và lưu lại cuộc trò chuyện cho người dùng đã đăng nhập. Trợ lý còn giúp đặt lịch xem nhà, bắt đầu duyệt trước khoản vay hoặc kết nối môi giới. Theo hãng, người dùng Ask Redfin lưu thêm 50% số nhà so với người dùng bộ lọc truyền thống và gần một nửa lượt tìm có tiêu chí nêu bằng ngôn ngữ tự nhiên.",
+      "why_it_matters": "Các sàn bất động sản lớn đang chuyển từ lọc cứng sang hội thoại, kéo theo kỳ vọng của người mua nhà về trải nghiệm tìm kiếm. Chủ đầu tư có thể cân nhắc cách trình bày dữ liệu dự án (tiện ích, vị trí) để AI tìm kiếm đọc được.",
+      "tags": [
+        "proptech",
+        "Redfin",
+        "AI tìm kiếm",
+        "bất động sản"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Số liệu hiệu quả là của hãng. Cùng sự kiện đã được bản tin 22/12 điểm qua bài tổng hợp của Real Estate News; mục này dẫn thông cáo gốc của hãng.",
+      "older_than_7d": true,
+      "older_note": "Ngày 15/12/2026 theo giờ Mỹ (chỉ có ngày), cách 23/12 đúng 8 ngày nếu tính theo ngày; giữ vì là thông cáo gốc của một sự kiện AI bất động sản lớn trong tuần."
+    },
+    {
+      "id": "n-20261223-06-propmodo-geospatial-ai-first",
+      "title": "Geospatial Companies Are Rethinking Their Entire Offering for an AI-First Industry",
+      "title_vi": "Các công ty dữ liệu địa lý đang nghĩ lại toàn bộ sản phẩm cho một ngành ưu tiên AI",
+      "source": {
+        "name": "Propmodo",
+        "kind": "báo chuyên ngành proptech"
+      },
+      "url": "https://propmodo.com/geospatial-companies-are-rethinking-their-entire-offering-for-an-ai-first-industry/",
+      "published": "2026-12-13",
+      "time_known": false,
+      "date_basis": "Trang ghi 13/12/2026 nhưng metadata ghi 14/12/2026; lấy ngày hiển thị trên trang",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Bài lập luận rằng dữ liệu địa lý cần được cấu trúc lại thì công cụ AI mới dùng đáng tin cậy: Gregg Katz của Esri nói bối cảnh vị trí nằm dưới hầu hết câu hỏi bất động sản nhưng mô hình ngôn ngữ cần cấu trúc để hiểu hình học. Công ty môi giới Ripco Real Estate nối Claude với công cụ của Esri qua Model Context Protocol để môi giới tự yêu cầu báo cáo nhân khẩu học thay vì chờ nhóm GIS năm người phục vụ hơn 200 môi giới. Katz cho rằng AI sẽ bổ trợ chứ không thay môi giới và chuyên gia GIS, và việc lấy câu trả lời từ bộ dữ liệu được bảo trì rất quan trọng với quyết định đầu tư.",
+      "why_it_matters": "Lợi thế nằm ở dữ liệu vị trí được cấu trúc và nguồn có kiểm soát chứ không ở bản thân mô hình. Đội phát triển quỹ đất và phân tích thị trường có thể áp dụng cách nối trợ lý AI với dữ liệu GIS nội bộ.",
+      "tags": [
+        "GIS",
+        "MCP",
+        "bất động sản",
+        "Esri",
+        "AI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Trang ghi hai ngày khác nhau (13/12 hiển thị, 14/12 metadata); chọn ngày hiển thị.",
+      "older_than_7d": true,
+      "older_note": "Đăng 13–14/12/2026, quá 7 ngày so với 23/12; giữ vì liên quan trực tiếp việc nối AI với dữ liệu không gian trong bất động sản."
+    },
+    {
+      "id": "n-20261223-07-vecas-bim-ai-workshop-nd217",
+      "title": "BIM và AI: Chuyển đổi cách làm trong ngành Xây dựng",
+      "title_vi": "BIM và AI: chuyển đổi cách làm trong ngành Xây dựng (hội thảo VECAS, Nghị định 217/2026)",
+      "source": {
+        "name": "Báo Xây dựng",
+        "kind": "báo của Bộ Xây dựng"
+      },
+      "url": "https://baoxaydung.vn/bim-va-ai-chuyen-doi-cach-lam-trong-nganh-xay-dung-192261211140615671.htm",
+      "published": "2026-12-11T18:09:00+07:00",
+      "time_known": true,
+      "date_basis": "Trang ghi đăng 18:09 ngày 11/12/2026 (UTC+7)",
+      "topic": "ai_xd",
+      "region": "VN",
+      "summary_vi": "Tại hội thảo về BIM và AI do VECAS tổ chức ngày 11/12 ở TP.HCM, đại diện Cục Kinh tế - Quản lý đầu tư xây dựng nêu Nghị định 217/2026/NĐ-CP: BIM áp dụng cho công trình mới từ cấp II trở lên, bắt đầu từ giai đoạn báo cáo khả thi hoặc kinh tế - kỹ thuật, dữ liệu dùng định dạng mở IFC hoặc tương đương. Nagecco cho rằng mô hình dựng quá chi tiết sớm có thể lãng phí 60–70% công vẽ nếu không quản trị theo mức thông tin cần thiết, và dùng ChatGPT, Claude để hỗ trợ viết tiện ích Revit; ARUP cảnh báo rủi ro khi AI sửa trực tiếp mô hình dùng chung. Bài kết luận AI hỗ trợ phân tích còn trách nhiệm chuyên môn vẫn thuộc về con người.",
+      "why_it_matters": "Quy định BIM bắt buộc theo cấp công trình kéo yêu cầu về dữ liệu mở và môi trường dữ liệu chung vào hồ sơ mời thầu và hợp đồng thiết kế. Bên mua nên quy định rõ mức thông tin, định dạng bàn giao và bước phê duyệt khi dùng AI trên mô hình.",
+      "tags": [
+        "BIM",
+        "Nghị định 217/2026",
+        "AI",
+        "IFC",
+        "VECAS"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Con số 60–70% là nhận định của doanh nghiệp (Nagecco), bài không kiểm chứng độc lập.",
+      "older_than_7d": true,
+      "older_note": "Đăng 11/12/2026, cũ hơn 7 ngày; giữ vì nêu quy định BIM bắt buộc tại Việt Nam và cách dùng AI trên mô hình BIM, rất sát công việc mua sắm/thiết kế."
+    },
+    {
+      "id": "n-20261223-08-fastcons-6-nhom-cong-nghe",
+      "title": "FastCons Newsletter: 6 nhóm công nghệ đang thay đổi Ngành xây dựng",
+      "title_vi": "Bản tin FastCons: 6 nhóm công nghệ đang thay đổi ngành xây dựng",
+      "source": {
+        "name": "FastCons Newsletter (Substack)",
+        "kind": "bản tin chuyên ngành"
+      },
+      "url": "https://fastconsnewsletter.substack.com/p/fastcons-newsletter-6-nhom-cong-nghe",
+      "published": "2026-12-12",
+      "time_known": false,
+      "date_basis": "Trang hiển thị 'Dec 12, 2026'; không dùng giờ",
+      "topic": "ai_xd",
+      "region": "VN",
+      "summary_vi": "Bản tin tổng hợp sáu nhóm công nghệ đang thay đổi ngành xây dựng: kết nối dữ liệu thay vì mua thêm công cụ rời rạc, BIM và digital twin (bóc khối lượng, tiến độ 4D, chi phí 5D), drone, ảnh 360° và máy quét laser, công nghệ hiện trường, cấu kiện đúc sẵn và module, và AI cho dự toán, rà soát hồ sơ, phân tích tiến độ. Bài cho rằng với quyết định quan trọng AI chỉ nên hỗ trợ phân tích, còn người có chuyên môn chịu trách nhiệm cuối cùng. Lời khuyên là chọn công nghệ giải quyết vấn đề thực tế, thí điểm trên một dự án rồi đo kết quả trước khi mở rộng.",
+      "why_it_matters": "Đây là góc nhìn thực dụng cho nhà thầu Việt Nam: bắt đầu từ điểm nghẽn thật, thí điểm nhỏ, đo kết quả. Khung này dùng được khi thẩm định đề xuất công nghệ từ nhà thầu và nhà cung cấp.",
+      "tags": [
+        "công nghệ xây dựng",
+        "BIM",
+        "AI",
+        "digital twin",
+        "tiền chế"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "ý kiến",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Bài tổng quan/ý kiến của một bản tin chuyên ngành, không phải tin sự kiện.",
+      "older_than_7d": true,
+      "older_note": "Đăng 12/12/2026, cũ hơn 7 ngày; giữ vì là tổng quan công nghệ xây dựng bằng tiếng Việt, nhắc Nghị định 217/2026."
+    },
+    {
+      "id": "n-20261223-09-cd-basu-2027-forecast",
+      "title": "5 takeaways from Anirban Basu's 2027 construction forecast",
+      "title_vi": "5 điểm rút ra từ dự báo xây dựng 2027 của Anirban Basu",
+      "source": {
+        "name": "Construction Dive",
+        "kind": "báo chuyên ngành xây dựng"
+      },
+      "url": "https://www.constructiondive.com/news/5-takeaways-anirban-basu-2027-construction-forecast/886262/",
+      "published": "2026-12-17",
+      "time_known": false,
+      "date_basis": "Trang ghi 17/12/2026 (17:27, không rõ múi giờ nên chỉ lấy ngày)",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Tại buổi webinar hôm thứ Tư, kinh tế trưởng ABC Anirban Basu dự báo xây dựng Mỹ năm 2027 vẫn tăng nhưng phụ thuộc nhiều vào việc các hãng công nghệ tiếp tục chi cho hạ tầng AI, và chậm hơn năm 2026. Ông nói chi phí đầu vào đang tăng nhanh hơn giá thầu do thuế quan lên vật liệu chủ chốt và tác động của chiến sự Iran lên giá năng lượng, nên biên lợi nhuận nhà thầu tiếp tục bị ép. Chi tiêu xây dựng phi nhà ở tháng 10 tăng 2,4% so với cùng kỳ nhưng sau điều chỉnh lạm phát là đi lùi, chỉ số Billings kiến trúc của AIA giảm trong tháng 11, và ông không dự báo suy thoái năm 2027.",
+      "why_it_matters": "Biên lợi nhuận bị ép bởi vật liệu và năng lượng là lý do nhà thầu sẽ đòi điều khoản điều chỉnh giá và rút ngắn hiệu lực báo giá. Khi đàm phán hợp đồng nên chuẩn bị sẵn công thức trượt giá và nguồn chỉ số tham chiếu.",
+      "tags": [
+        "chi phí đầu vào",
+        "thuế quan",
+        "biên lợi nhuận",
+        "dự báo 2027",
+        "Mỹ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Số liệu là của Mỹ; chỉ dùng làm tham chiếu xu hướng cho thị trường Việt Nam."
+    },
+    {
+      "id": "n-20261223-10-cd-us-steel-path-robotics",
+      "title": "US Steel to invest $475M at Indiana plant; Path Robotics to add 750 jobs",
+      "title_vi": "US Steel đầu tư 475 triệu USD tại nhà máy Indiana; Path Robotics thêm 750 việc làm",
+      "source": {
+        "name": "Construction Dive",
+        "kind": "báo chuyên ngành xây dựng"
+      },
+      "url": "https://www.constructiondive.com/news/us-steel-indiana-plant-path-robotics-adds-jobs/886420/",
+      "published": "2026-12-21",
+      "time_known": false,
+      "date_basis": "Trang ghi 21/12/2026 (10:03, không rõ múi giờ nên chỉ lấy ngày)",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Bài điểm bốn khoản đầu tư sản xuất cuối năm tại Mỹ. US Steel sẽ chi 475 triệu USD cho lò khử khí thứ hai tại nhà máy Gary, Indiana, hướng tới thép carbon cực thấp và dự kiến vận hành từ quý 2/2028; GE Aerospace công bố nhà máy động cơ 350 triệu USD ở Ohio còn Airbus mở rộng cơ sở Kinston với 203,1 triệu USD. Path Robotics sẽ chi 150 triệu USD mở rộng tại Columbus, Ohio và thêm 750 việc làm đến cuối 2031 cho hệ thống hàn robot dùng AI, khách hàng gồm quốc phòng và đóng tàu hải quân.",
+      "why_it_matters": "Công suất thép và chế tạo tại Mỹ đang được mở rộng nhưng mốc vận hành còn xa, nên chưa giải tỏa áp lực giá kim loại ngắn hạn. Với bên mua vật tư, đây là tín hiệu nguồn cung dài hạn hơn là thay đổi giá trước mắt.",
+      "tags": [
+        "thép",
+        "đầu tư sản xuất",
+        "Path Robotics",
+        "hàn robot",
+        "Mỹ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Bài liên quan xây dựng gián tiếp (thép và năng lực chế tạo), không phải tin về công trường."
+    },
+    {
+      "id": "n-20261223-11-seatrade-freight-futures-feb-collapse",
+      "title": "Futures signal February container freight rate collapse",
+      "title_vi": "Thị trường kỳ hạn cho thấy giá cước container có thể sụt mạnh vào tháng 2",
+      "source": {
+        "name": "Seatrade Maritime",
+        "kind": "báo hàng hải"
+      },
+      "url": "https://seatrade-maritime.com/containers/futures-signal-february-container-freight-rate-collapse",
+      "published": "2026-12-14",
+      "time_known": false,
+      "date_basis": "Trang ghi 14/12/2026, không ghi giờ",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Giá cước container từ châu Á đi châu Âu và Mỹ đang cao nhưng thị trường kỳ hạn cho thấy mức giảm mạnh sau Tết Nguyên đán vào tháng 2. Drewry ghi Thượng Hải – Rotterdam 4.244 USD/feu (tăng 6%) và Thượng Hải – Genoa 5.793 USD/feu (tăng 4%); theo Xeneta, Viễn Đông – bờ Tây Mỹ 6.995 USD/feu (giảm 0,6%), bờ Đông 9.525 USD/feu (giảm 0,5%) và Địa Trung Hải có thể chạm 7.000 USD, mức cao nhất năm 2026. Hãng tàu tăng số chuyến bỏ hành trình trên tuyến Á–Âu lên hai chuyến vào tuần tới, trong khi độ đúng giờ vẫn rất thấp.",
+      "why_it_matters": "Cước đang ở vùng đỉnh trước Tết còn kỳ hạn báo hiệu hạ nhiệt sau kỳ nghỉ. Vật tư nhập khẩu chốt cước ở đỉnh có thể kém lợi hơn so với chờ thêm vài tuần, tùy tiến độ công trình.",
+      "tags": [
+        "cước container",
+        "Drewry",
+        "Xeneta",
+        "Tết Nguyên đán",
+        "kỳ hạn"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Bài tự mâu thuẫn ở số liệu độ đúng giờ tuyến Á–Âu (nêu 6,4% cho tháng 11 và 3,6% cho cùng tháng), nên không dùng con số này. Giá feu là 40 feet.",
+      "older_than_7d": true,
+      "older_note": "Đăng 14/12/2026, cũ hơn 7 ngày; giữ vì là bài gần nhất về cước container và kỳ hạn mà tôi mở được, sát nhu cầu chốt cước vật tư nhập khẩu."
+    },
+    {
+      "id": "n-20261223-12-vn-hang-tau-tang-cuoc-container",
+      "title": "Hãng tàu tăng cước container, doanh nghiệp và cảng biển TP.HCM chịu thêm áp lực",
+      "title_vi": "Hãng tàu tăng cước container, doanh nghiệp và cảng biển TP.HCM chịu thêm áp lực",
+      "source": {
+        "name": "Báo Xây dựng",
+        "kind": "báo của Bộ Xây dựng"
+      },
+      "url": "https://baoxaydung.vn/hang-tau-tang-cuoc-container-doanh-nghiep-va-cang-bien-tphcm-chiu-them-ap-luc-192261210172817686.htm",
+      "published": "2026-12-10T17:51:00+07:00",
+      "time_known": true,
+      "date_basis": "Trang ghi đăng 17:51 ngày 10/12/2026 (UTC+7)",
+      "topic": "chuoi_cung_ung",
+      "region": "VN",
+      "summary_vi": "Chỉ số Drewry World Container Index ngày 3/12 là 4.308 USD cho container 40 feet, tăng 7% so với tuần trước; nhiều tuyến từ châu Á đi châu Âu và Địa Trung Hải tăng do nhu cầu cuối năm và chuẩn bị Tết Nguyên đán 2027. Hapag-Lloyd áp phụ phí mất cân đối thiết bị từ 1/12 cho hàng từ châu Á vào Việt Nam (50 USD/container 20 feet, 100 USD/container 40 feet), Maersk áp phụ phí mùa cao điểm từ 14/12. Bài cho rằng doanh nghiệp vừa và nhỏ thiếu khả năng đàm phán với hãng tàu và đề xuất phát triển kết nối cảng, vận tải thủy, đường sắt và trung tâm logistics.",
+      "why_it_matters": "Phụ phí và biến động cước do hãng tàu quyết định, bên mua ít kiểm soát; vì vậy nên đưa điều khoản phụ phí và thời điểm áp cước vào hợp đồng vật tư nhập khẩu. Đây là góc nhìn Việt Nam bổ sung cho tin cước quốc tế.",
+      "tags": [
+        "cước container",
+        "phụ phí",
+        "logistics",
+        "Việt Nam",
+        "hãng tàu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "older_than_7d": true,
+      "older_note": "Đăng 10/12/2026, cũ hơn 7 ngày; giữ vì là bài tiếng Việt gần nhất tôi mở được về phụ phí và cước container vào Việt Nam."
+    },
+    {
+      "id": "n-20261223-13-cd-intel-bechtel-fab62-epc",
+      "title": "Intel picks Bechtel for EPC role on $20B Arizona semiconductor fab project",
+      "title_vi": "Intel chọn Bechtel làm tổng thầu EPC cho dự án nhà máy bán dẫn ở Arizona",
+      "source": {
+        "name": "Construction Dive",
+        "kind": "báo chuyên ngành xây dựng"
+      },
+      "url": "https://www.constructiondive.com/news/intel-bechtel-arizona-semiconductor-fab/886249/",
+      "published": "2026-12-17",
+      "time_known": false,
+      "date_basis": "Trang ghi 17/12/2026 (16:34, không rõ múi giờ nên chỉ lấy ngày)",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Bechtel trúng hợp đồng EPC của Intel để xây Fab 62, nhà máy bán dẫn tại khuôn viên Ocotillo ở Chandler, Arizona; Bechtel công bố vào thứ Tư. Phạm vi gồm cơ khí, điện và đường ống, còn phần vỏ nhà máy đã hoàn thành. Bài cho biết Intel khởi công Fab 52 và 62 từ tháng 9/2021 với giá khoảng 20 tỷ USD vào thời điểm đó, và Bechtel còn là đối tác EPC của khu phức hợp Micron 100 tỷ USD ở New York.",
+      "why_it_matters": "Gói EPC lớn giao trọn cho một nhà thầu cho thấy xu hướng gom thiết kế, mua sắm và thi công để kiểm soát tiến độ. Bên mua nên so sánh với mô hình chia gói của mình ở các dự án có thiết bị đặc thù.",
+      "tags": [
+        "EPC",
+        "Bechtel",
+        "Intel",
+        "nhà máy bán dẫn",
+        "tổng thầu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Giá 20 tỷ USD là mức nêu tại thời điểm khởi công năm 2021, không phải ngân sách hiện nay."
+    },
+    {
+      "id": "n-20261223-14-vietstock-hn-chung-cu-giam-gia-rao",
+      "title": "Hơn 80% dự án chung cư Hà Nội giảm giá rao bán",
+      "title_vi": "Hơn 80% dự án chung cư Hà Nội giảm giá rao bán",
+      "source": {
+        "name": "Vietstock",
+        "kind": "báo điện tử tài chính"
+      },
+      "url": "https://vietstock.vn/2026/12/hon-80-du-an-chung-cu-ha-noi-giam-gia-rao-ban-4220-1525182.htm",
+      "published": "2026-12-18T09:39:21+07:00",
+      "time_known": true,
+      "date_basis": "Metadata trang ghi 09:39 ngày 18/12/2026 (UTC+7); phần nguồn cuối bài ghi VnExpress 00:30 cùng ngày",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Khảo sát hơn 700 dự án chung cư Hà Nội trên Batdongsan cho thấy đến tháng 11 khoảng 83% dự án giảm giá rao so với quý trước, chỉ 9% tăng; mức giảm mạnh nhất ở nhóm 50–100 triệu đồng/m², tiếp theo là nhóm 100–200 triệu đồng/m². CBRE ghi giá chào bán căn hộ thứ cấp Hà Nội bình quân khoảng 60 triệu đồng/m², giảm 8% so với cùng kỳ. Bài cho rằng giá rao giảm nhưng thanh khoản chưa cải thiện tương ứng vì lãi suất cao và khoảng 80% người mua vẫn đứng ngoài thị trường.",
+      "why_it_matters": "Giá thứ cấp điều chỉnh trong lúc lãi suất vay cao làm yếu cầu thực, ảnh hưởng đến chiến lược mở bán và định giá của chủ đầu tư. Nhịp triển khai và đặt hàng vật tư cho dự án mới nên bám sát tốc độ hấp thụ thị trường.",
+      "tags": [
+        "chung cư Hà Nội",
+        "giá rao bán",
+        "CBRE",
+        "Batdongsan",
+        "lãi suất"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Bài đăng lại từ VnExpress; metadata ghi tác giả là Vietstock còn phần ký tên ghi Ngọc Diễm, nên nguồn gốc chưa thống nhất."
+    },
+    {
+      "id": "n-20261223-15-vietstock-hcm-gia-nha-phan-hoa",
+      "title": "Giá nhà TP.HCM: Nơi giảm tiền tỷ, chỗ không ngừng tăng",
+      "title_vi": "Giá nhà TP.HCM: nơi giảm tiền tỷ, chỗ không ngừng tăng",
+      "source": {
+        "name": "Vietstock",
+        "kind": "báo điện tử tài chính"
+      },
+      "url": "https://vietstock.vn/2026/12/gia-nha-tphcm-noi-giam-tien-ty-cho-khong-ngung-tang-4220-1525220.htm",
+      "published": "2026-12-18T10:48:19+07:00",
+      "time_known": true,
+      "date_basis": "Trang ghi đăng 10:48 ngày 18/12/2026 (UTC+7); nguồn gốc Znews 06:00 cùng ngày",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Giá nhà TP.HCM phân hóa theo dự án: một số chủ đầu tư giảm giá hoặc tăng ưu đãi nhưng bài chưa thấy mặt bằng giảm sâu. Khảo sát 907 dự án từ tháng 3 đến tháng 11/2026 của Batdongsan.com.vn cho thấy khoảng 66% giảm giá rao và 32% tăng; Cushman & Wakefield ghi giá rao căn hộ khu trung tâm bình quân khoảng 102 triệu đồng/m² quý 3, giảm 26% so với cùng kỳ, chủ yếu do nguồn cung mới chuyển ra vùng ven. Dự báo 6–12 tháng tới giá sơ cấp đi ngang hoặc giảm nhẹ khoảng 1–3% và ưu đãi 5–10% tiếp tục.",
+      "why_it_matters": "Mức giảm trung bình phần lớn phản ánh cơ cấu nguồn cung dịch chuyển ra vùng ven, nên so sánh giá cần theo từng phân khúc và vị trí. Chủ đầu tư nên tính đến ưu đãi kéo dài khi lập kế hoạch dòng tiền và tiến độ mua sắm.",
+      "tags": [
+        "giá nhà TP.HCM",
+        "Cushman & Wakefield",
+        "ưu đãi",
+        "phân khúc",
+        "Batdongsan"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Bài đăng lại từ Znews; số liệu do các đơn vị nghiên cứu cung cấp, mỗi nguồn dùng phạm vi khác nhau (giá rao, giá bình quân) nên không so sánh trực tiếp."
+    },
+    {
+      "id": "n-20261223-16-vietstock-thu-truong-bxd-thi-truong-bds",
+      "title": "Thứ trưởng Bộ Xây dựng nói yếu tố quan trọng cho thị trường bất động sản",
+      "title_vi": "Thứ trưởng Bộ Xây dựng nêu yếu tố quan trọng cho thị trường bất động sản",
+      "source": {
+        "name": "Vietstock",
+        "kind": "báo điện tử tài chính"
+      },
+      "url": "https://vietstock.vn/2026/12/thu-truong-bo-xay-dung-noi-yeu-to-quan-trong-cho-thi-truong-bat-dong-san-4220-1524392.htm",
+      "published": "2026-12-16T16:56:00+07:00",
+      "time_known": true,
+      "date_basis": "Trang ghi 16:56 ngày 16/12/2026 (UTC+7); bản gốc Tiền Phong 15:54 cùng ngày",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Thứ trưởng Bộ Xây dựng Nguyễn Văn Sinh cho rằng gỡ điểm nghẽn thể chế, xử lý dự án tồn đọng và cải thiện nguồn cung là những việc quan trọng để khơi thông nguồn lực và củng cố niềm tin thị trường. Theo số liệu bài dẫn, 11 tháng năm 2026 các địa phương chấp thuận chủ trương đầu tư 239 dự án, cả nước đang triển khai 1.803 dự án và dự án tồn đọng theo Hệ thống 751 đến 29/10 là 4.963 dự án, trong đó 72,8% đã xử lý xong. Đại diện Hiệp hội Các nhà thầu xây dựng Việt Nam nhấn mạnh hoàn thiện pháp luật mới là điều kiện cần, còn vốn mới quyết định khả năng triển khai.",
+      "why_it_matters": "Việc xử lý dự án tồn đọng và bổ sung nguồn cung nhà ở xã hội, nhà cho thuê sẽ quyết định khối lượng công việc thực tế cho chuỗi cung ứng năm sau. Chủ đầu tư nên theo dõi tiến độ gỡ vướng pháp lý của từng dự án trước khi chốt gói thầu.",
+      "tags": [
+        "Bộ Xây dựng",
+        "dự án tồn đọng",
+        "nhà ở xã hội",
+        "pháp lý",
+        "Luật Đất đai 2026"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Bài đăng lại từ Tiền Phong; metadata ghi tác giả là Vietstock còn phần ký tên ghi Ngọc Mai."
+    },
+    {
+      "id": "n-20261223-17-dnhn-gia-thep-21-12-2026",
+      "title": "Giá thép hôm nay 21/12/2026: Quặng sắt giảm nhẹ, nội địa đi ngang",
+      "title_vi": "Giá thép hôm nay 21/12/2026: quặng sắt giảm nhẹ, giá nội địa đi ngang",
+      "source": {
+        "name": "Tạp chí Doanh nghiệp và Hội nhập",
+        "kind": "tạp chí kinh tế"
+      },
+      "url": "https://doanhnghiephoinhap.vn/gia-thep-hom-nay-21122026-quang-sat-giam-nhe-noi-dia-di-ngang-157207.html",
+      "published": "2026-12-21T09:00:29+07:00",
+      "time_known": true,
+      "date_basis": "Trang ghi đăng 09:00 ngày 21/12/2026 (UTC+7); dòng '23/12/2026' trên trang là dấu ngày của website",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Giá thép trong nước đi ngang trong khoảng 13.840–15.150 đồng/kg cho thép cuộn CB240 và thanh vằn D10 CB300 tùy vùng và thương hiệu (theo SteelOnline.vn), trong khi quặng sắt và thép thanh thế giới giảm nhẹ do tồn kho Trung Quốc cao. Bài ghi tồn kho thép thành phẩm theo CISA tăng 2,2% lên 16,02 triệu tấn và sản lượng thép thô bình quân 1,84 triệu tấn/ngày trong 10 ngày đầu tháng 12. S&P Global dự báo thặng dư quặng sắt 12 triệu tấn năm 2026, 23 triệu tấn năm 2027 và 48 triệu tấn năm 2028 nhờ Simandou; giá được kỳ vọng đi ngang trong ngắn hạn.",
+      "why_it_matters": "Giá thép nội địa ổn định trong khi nguyên liệu quốc tế yếu đi, tạo cơ hội đàm phán điều khoản giá cố định hoặc trượt giá có trần cho gói thép năm sau. Cần theo dõi thêm yếu tố thuế và cung từ Trung Quốc.",
+      "tags": [
+        "giá thép",
+        "quặng sắt",
+        "Hòa Phát",
+        "CB240",
+        "D10"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "bảng giá tổng hợp",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Số liệu thép thanh Thượng Hải trong bài ghi hai mức khác nhau (3.032 và 2.915 NDT/tấn) và bản ngày 22/12 cùng báo ghi giá quặng khác hẳn, nên không dùng số liệu thị trường Trung Quốc từ bài này; chỉ dùng giá trong nước và dự báo S&P."
+    },
+    {
+      "id": "n-20261223-18-baodauthau-giai-ngan-dtc-86-9",
+      "title": "Giải ngân đầu tư công đạt 86,9%, còn gần 127 nghìn tỷ đồng chờ hoàn tất trong kỳ báo cáo 2026",
+      "title_vi": "Giải ngân đầu tư công đạt 86,9%, còn gần 127 nghìn tỷ đồng chờ hoàn tất",
+      "source": {
+        "name": "Báo Đấu thầu",
+        "kind": "báo chuyên ngành đấu thầu"
+      },
+      "url": "https://baodauthau.vn/giai-ngan-dau-tu-cong-dat-869-con-gan-127-nghin-ty-dong-cho-hoan-tat-trong-ky-bao-cao-2026-post215919.html",
+      "published": "2026-12-17T17:55:00+07:00",
+      "time_known": true,
+      "date_basis": "Trang ghi đăng 17:55 ngày 17/12/2026 (UTC+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Đến 10/12/2026 cả nước giải ngân khoảng 841.959 tỷ đồng vốn đầu tư công, đạt 86,9% kế hoạch Thủ tướng giao (75,2% nếu tính cả phần vốn địa phương tự giao tăng); còn khoảng 126.830 tỷ đồng chưa giải ngân, trong đó ngân sách trung ương chiếm khoảng 77%. Kỳ báo cáo này chỉ tăng thêm khoảng 18.943 tỷ đồng, thấp hơn nhiều so với kỳ trước, và Bộ Xây dựng đề nghị giảm gần 14.791 tỷ đồng vốn. Theo nguồn vốn, ngân sách địa phương đạt 95,5% còn ngân sách trung ương 69,4%.",
+      "why_it_matters": "Giải ngân chậm cuối năm dồn khối lượng thanh toán, nghiệm thu và mua sắm sang quý đầu năm sau. Nhà thầu hạ tầng có thể gặp áp lực dòng tiền, còn chuỗi vật tư cho dự án công có thể bị lệch nhịp đặt hàng.",
+      "tags": [
+        "đầu tư công",
+        "giải ngân",
+        "hạ tầng",
+        "Bộ Xây dựng",
+        "dòng tiền"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Số liệu tính đến 10/12/2026; các số tiền đã làm tròn."
+    },
+    {
+      "id": "n-20261223-19-ai-insider-ramp-3b-78b",
+      "title": "Ramp Secures $3B at a $78B Valuation to Expand Its AI Tools",
+      "title_vi": "Ramp huy động 3 tỷ USD với định giá 78 tỷ USD để mở rộng công cụ AI",
+      "source": {
+        "name": "AI Insider",
+        "kind": "báo điện tử công nghệ"
+      },
+      "url": "https://theaiinsider.tech/2026/12/18/ramp-secures-3b-at-a-78b-valuation-to-expand-its-ai-tools/",
+      "published": "2026-12-18T07:11:00Z",
+      "time_known": true,
+      "date_basis": "Trang ghi đăng 07:11 UTC ngày 18/12/2026",
+      "topic": "cong_nghe",
+      "region": "US",
+      "summary_vi": "Ramp đang chốt vòng gọi vốn sơ cấp 3 tỷ USD với định giá 78 tỷ USD, do Coatue dẫn dắt cùng Thrive Capital, Founders Fund và TPG; tiền dùng cho nền tảng tài chính và các sản phẩm AI. Đây là vòng thứ ba trong năm, sau vòng 1,85 tỷ USD (định giá 60 tỷ USD) cách đây khoảng hai tháng và vòng 750 triệu USD (định giá 44 tỷ USD) hồi tháng 6. Hãng kỳ vọng doanh thu quy năm 2,5 tỷ USD vào cuối 2026 và xử lý hơn 350 tỷ USD khối lượng thanh toán quy năm cho 100.000 doanh nghiệp.",
+      "why_it_matters": "Công cụ chi tiêu và mua sắm doanh nghiệp tích hợp AI đang hút vốn rất lớn, liên quan tới quy trình phê duyệt chi, đối soát hóa đơn và kiểm soát mua hàng. Bên mua có thể tham khảo để đặt yêu cầu cho hệ thống thanh toán nhà cung cấp.",
+      "tags": [
+        "Ramp",
+        "gọi vốn",
+        "fintech",
+        "AI",
+        "chi tiêu doanh nghiệp"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Số liệu doanh thu và vòng vốn là thông tin hãng/nguồn tin cung cấp; vòng vốn được nêu là 'đang chốt'."
+    },
+    {
+      "id": "n-20261223-20-ai-insider-karman-320m-cooling",
+      "title": "Karman Industries raises $320M at a $1.6B valuation to cool AI data centers",
+      "title_vi": "Karman Industries gọi 320 triệu USD, định giá 1,6 tỷ USD, làm mát trung tâm dữ liệu AI",
+      "source": {
+        "name": "AI Insider",
+        "kind": "báo điện tử công nghệ"
+      },
+      "url": "https://theaiinsider.tech/2026/12/21/karman-industries-raises-320m-at-a-1-6b-valuation-to-cool-ai-data-centers/",
+      "published": "2026-12-21T07:51:00Z",
+      "time_known": true,
+      "date_basis": "Trang ghi đăng 07:51 UTC ngày 21/12/2026",
+      "topic": "cong_nghe",
+      "region": "US",
+      "summary_vi": "Karman Industries, startup bơm nhiệt, gọi 320 triệu USD vòng Series B với định giá sau vốn 1,6 tỷ USD, do Interlagos và Riot Ventures dẫn dắt, có Google, Microsoft và Jane Street tham gia. Hãng chuyển sang làm mát trung tâm dữ liệu bằng thiết bị 'heat processing unit' dùng CO2; theo hãng, một thiết bị chuyển được 10 MW nhiệt, thay năm máy làm lạnh thông thường, dùng ít điện hơn 10% và chiếm ít diện tích hơn 80%. Vốn dùng cho nhà máy Gigawerx-1 gần Los Angeles, sản phẩm thương mại đầu tiên dự kiến mùa hè 2027.",
+      "why_it_matters": "Hệ thống làm mát chiếm phần đáng kể MEP của trung tâm dữ liệu, thiết bị mới có thể đổi bảng khối lượng, diện tích kỹ thuật và thời gian chờ thiết bị. Bên mua nên coi đây là công nghệ chưa kiểm chứng ở quy mô thương mại.",
+      "tags": [
+        "làm mát",
+        "trung tâm dữ liệu",
+        "bơm nhiệt",
+        "MEP",
+        "gọi vốn"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Thông số hiệu năng là của hãng; sản phẩm thương mại đầu tiên chưa xuất xưởng."
+    },
+    {
+      "id": "n-20261223-21-ai-insider-hyundai-saemangeum-ai-dc",
+      "title": "Hyundai expands investment in AI data center plan to $7.39B to support robotics and autonomous driving",
+      "title_vi": "Hyundai nâng đầu tư trung tâm dữ liệu AI lên 7,39 tỷ USD phục vụ robot và lái xe tự động",
+      "source": {
+        "name": "AI Insider",
+        "kind": "báo điện tử công nghệ"
+      },
+      "url": "https://theaiinsider.tech/2026/12/18/hyundai-expands-investment-in-ai-data-center-plan-to-7-39b-to-support-robotics-and-autonomous-driving/",
+      "published": "2026-12-18T11:18:00Z",
+      "time_known": true,
+      "date_basis": "Trang ghi đăng 11:18 UTC ngày 18/12/2026",
+      "topic": "cong_nghe",
+      "region": "KR",
+      "summary_vi": "Tập đoàn Hyundai Motor nâng kế hoạch đầu tư trung tâm dữ liệu AI tại Saemangeum (Hàn Quốc) lên khoảng 7,39 tỷ USD, từ mức 4,28 tỷ USD trước đó, sau khi có thêm vốn nhà đầu tư toàn cầu. Cơ sở phục vụ huấn luyện và thử nghiệm mô hình AI cho robot, lái xe tự động, AI vật lý và sản xuất; xây dựng dự kiến bắt đầu tháng 3/2027 nếu được phê duyệt và hoàn thành năm 2029. Giai đoạn đầu gồm cơ sở điện mặt trời 200 MW trị giá khoảng 254 triệu USD.",
+      "why_it_matters": "Hạ tầng AI đang kéo theo các gói xây dựng, điện và năng lượng quy mô lớn ở nhiều nước, cạnh tranh nguồn lực thi công và thiết bị. Tiến độ phụ thuộc phê duyệt, nên đây vẫn là kế hoạch chứ chưa phải khối lượng đã chốt.",
+      "tags": [
+        "Hyundai",
+        "trung tâm dữ liệu",
+        "điện mặt trời",
+        "Hàn Quốc",
+        "hạ tầng AI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Tiêu đề lấy theo bản trên trang chủ; việc xây dựng còn phụ thuộc phê duyệt của cơ quan quản lý."
+    },
+    {
+      "id": "n-20261223-22-aiweekly-microsoft-pqc-2027",
+      "title": "Microsoft Moves Post-Quantum Crypto Deadline Up to End of 2027",
+      "title_vi": "Microsoft dời hạn chuyển sang mật mã hậu lượng tử lên cuối năm 2027",
+      "source": {
+        "name": "AI Weekly (dẫn CNBC)",
+        "kind": "bản tin tổng hợp AI"
+      },
+      "url": "https://aiweekly.co/alerts/microsoft-moves-post-quantum-crypto-deadline-up-to-end-of-2027",
+      "published": "2026-12-19T09:28:00Z",
+      "time_known": true,
+      "date_basis": "Trang AI Weekly ghi đăng 09:28 UTC ngày 19/12/2026, cập nhật 20/12; bài CNBC gốc ghi 18/12",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Theo AI Weekly (dẫn CNBC), Microsoft dời mục tiêu chuyển các sản phẩm và dịch vụ quan trọng sang mật mã hậu lượng tử từ năm 2029 lên cuối năm 2027, vì các phòng thí nghiệm AI tiên phong báo rằng mô hình của họ tìm ra cách tấn công mới vào phần toán học của mã hóa hiện nay. Anthropic và OpenAI ra tuyên bố chung nói họ phát hiện điểm yếu ở một số mật mã internet nhưng không ảnh hưởng đến chuẩn hậu lượng tử của NIST, và sẽ đưa lộ trình chuyển đổi của chính mình lên nửa đầu 2027. Lộ trình chi tiết của Microsoft dự kiến công bố cuối tháng 1/2027, còn tuyên bố chung không nêu rõ thuật toán nào bị phá.",
+      "why_it_matters": "AI đang được dùng như công cụ tìm lỗ hổng mật mã, kéo lịch di trú bảo mật sớm hơn dự kiến. Khi gia hạn hợp đồng phần mềm, đám mây hoặc hệ thống hợp đồng điện tử, nên hỏi nhà cung cấp về lộ trình mật mã hậu lượng tử.",
+      "tags": [
+        "Microsoft",
+        "mật mã hậu lượng tử",
+        "Anthropic",
+        "OpenAI",
+        "an ninh mạng"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang tóm tắt của AI Weekly bằng WebFetch (trang ngắn, đã đọc hết trang) nhưng chưa đọc bài/trang gốc (CNBC 18/12 và tuyên bố chung trên anthropic.com); ngày giờ lấy từ trang AI Weekly.",
+      "accessed": "2026-12-23",
+      "note": "Sự kiện khác với tin 4–5/12 (Big Tech và NSA thúc đẩy mật mã hậu lượng tử): đây là việc Microsoft dời mốc sau cảnh báo từ các phòng thí nghiệm AI. Các nhận định 'Editor's take' của AI Weekly không được dùng."
+    },
+    {
+      "id": "n-20261223-23-aiweekly-nvidia-neoclouds-vet-users",
+      "title": "Nvidia Tells Neoclouds to Vet Chip Users, Report Violations",
+      "title_vi": "Nvidia yêu cầu các neocloud thẩm định người dùng chip và báo cáo vi phạm",
+      "source": {
+        "name": "AI Weekly (dẫn CNBC)",
+        "kind": "bản tin tổng hợp AI"
+      },
+      "url": "https://aiweekly.co/alerts/nvidia-tells-neoclouds-to-vet-chip-users-report-violations",
+      "published": "2026-12-18T13:56:00Z",
+      "time_known": true,
+      "date_basis": "Trang AI Weekly ghi đăng 13:56 UTC ngày 18/12/2026, cập nhật 23:17 UTC cùng ngày",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Theo AI Weekly tóm tắt bài CNBC, tài liệu tuân thủ mà CNBC xem được cho thấy Nvidia yêu cầu các neocloud (công ty cho thuê GPU) báo thẳng cho Nvidia mọi vi phạm đã biết hoặc nghi ngờ đối với quy định kiểm soát xuất khẩu mới của Mỹ, đồng thời thẩm định khách hàng hạ nguồn và cung cấp hồ sơ khi được yêu cầu. Yêu cầu này theo sau đợt siết kiểm soát xuất khẩu ngày 19/11 nhằm vào doanh nghiệp Trung Quốc thuê năng lực tính toán đặt ngoài Trung Quốc. Hai nguồn tin nói với CNBC rằng các bước kiểm tra thêm có thể làm chậm một số lô chip.",
+      "why_it_matters": "Trách nhiệm truy vết người dùng cuối đang bị đẩy xuống các nhà cho thuê GPU, làm tăng chi phí tuân thủ và có thể kéo dài thời gian cấp năng lực tính toán. Doanh nghiệp thuê GPU nên chuẩn bị hồ sơ khách hàng và mục đích sử dụng.",
+      "tags": [
+        "Nvidia",
+        "neocloud",
+        "kiểm soát xuất khẩu",
+        "chip AI",
+        "CNBC"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang tóm tắt của AI Weekly bằng WebFetch (trang ngắn, đã đọc hết trang) nhưng chưa đọc bài/trang gốc (CNBC 18/12); ngày giờ lấy từ trang AI Weekly.",
+      "accessed": "2026-12-23",
+      "note": "Các tin Nvidia/kiểm soát xuất khẩu những ngày trước là sự kiện khác; đây là yêu cầu tuân thủ mới nhằm vào neocloud."
+    },
+    {
+      "id": "n-20261223-24-aiweekly-ftc-doj-reverse-acquihires",
+      "title": "FTC, DOJ: AI Reverse Acquihires Can Trigger HSR Filings",
+      "title_vi": "FTC và DOJ: các thương vụ 'reverse acquihire' trong AI có thể phải khai báo theo luật HSR",
+      "source": {
+        "name": "AI Weekly (dẫn FTC)",
+        "kind": "bản tin tổng hợp AI"
+      },
+      "url": "https://aiweekly.co/alerts/ftc-doj-ai-reverse-acquihires-can-trigger-hsr-filings",
+      "published": "2026-12-18T03:29:00Z",
+      "time_known": true,
+      "date_basis": "Trang AI Weekly ghi đăng 03:29 UTC ngày 18/12/2026, cập nhật 19/12",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "FTC và DOJ ra tuyên bố chính sách chung ngày 17/12 cho rằng các thương vụ 'reverse acquihire' — bên mua nhận giấy phép không độc quyền công nghệ của startup và thuê nhân sự chủ chốt — có thể là việc mua tài sản phải khai báo theo đạo luật Hart-Scott-Rodino. Cơ quan này nêu một vụ chưa gọi tên trong đó một hãng công nghệ lớn làm việc này với một startup 'siêu trí tuệ' mà không khai báo; nhân viên FTC đề xuất kiện để chặn đến khi có thông báo, sau đó các bên đã nộp hồ sơ. Luật yêu cầu thông báo trước 30 ngày trước khi thương vụ đủ điều kiện hoàn tất.",
+      "why_it_matters": "Chiêu mua nhân sự kèm giấy phép công nghệ trong ngành AI không còn né được rà soát cạnh tranh, ảnh hưởng đến cách các hãng lớn thâu tóm tài năng. Doanh nghiệp công nghệ nên tính thêm thời gian khai báo vào lịch thương vụ.",
+      "tags": [
+        "FTC",
+        "DOJ",
+        "chống độc quyền",
+        "acquihire",
+        "quy định AI"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang tóm tắt của AI Weekly bằng WebFetch (trang ngắn, đã đọc hết trang) nhưng chưa đọc bài/trang gốc (tuyên bố trên ftc.gov); ngày giờ lấy từ trang AI Weekly.",
+      "accessed": "2026-12-23",
+      "note": "Thông cáo không nêu tên startup và hãng mua; AI Weekly không xác định thêm."
+    },
+    {
+      "id": "n-20261223-25-aiweekly-google-gemini-helium",
+      "title": "Google Ships Gemini Helium at $1.50/M Tokens, Cuts Output 40%",
+      "title_vi": "Google ra mắt Gemini Helium giá 1,50 USD mỗi triệu token, giảm hơn 40% token đầu ra",
+      "source": {
+        "name": "AI Weekly (dẫn blog Google)",
+        "kind": "bản tin tổng hợp AI"
+      },
+      "url": "https://aiweekly.co/alerts/google-ships-gemini-helium-at-150m-tokens-cuts-output-40",
+      "published": "2026-12-18T16:55:00Z",
+      "time_known": true,
+      "date_basis": "Trang AI Weekly ghi đăng 16:55 UTC ngày 18/12/2026, cập nhật 20:17 UTC",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Theo blog Google (qua AI Weekly), Gemini Helium có giá 1,50 USD cho mỗi triệu token đầu vào và 7,50 USD cho mỗi triệu token đầu ra, cửa sổ ngữ cảnh 1 triệu token. Hãng nói ở chế độ suy luận mặc định Helium đạt điểm trí tuệ ngang đầu bảng của Hydrogen nhưng dùng ít hơn 40% token đầu ra, và chi phí lập trình trực tiếp giảm 20–30% ở mức suy luận trung bình. Mô hình đang triển khai trên Gemini API, AI Studio, ứng dụng Gemini và AI Mode cho gói AI Pro và Ultra; các con số là của Google, chưa có kiểm chứng độc lập.",
+      "why_it_matters": "Cuộc đua đang chuyển từ điểm số sang chi phí trên mỗi tác vụ, điều quyết định việc triển khai AI vào quy trình nghiệp vụ. Doanh nghiệp nên đo chi phí thực tế trên tác vụ của mình thay vì tin vào bảng giá.",
+      "tags": [
+        "Google",
+        "Gemini Helium",
+        "giá API",
+        "mô hình AI",
+        "token"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang tóm tắt của AI Weekly bằng WebFetch (trang ngắn, đã đọc hết trang) nhưng chưa đọc bài/trang gốc (blog.google); ngày giờ lấy từ trang AI Weekly.",
+      "accessed": "2026-12-23",
+      "note": "Toàn bộ số liệu hiệu năng và giá là của Google theo trang tóm tắt; AI Weekly nhận định mẫu thử độ an toàn nhỏ."
+    },
+    {
+      "id": "n-20261223-26-aiweekly-openai-gpt-live-1-2",
+      "title": "OpenAI Launches GPT-Live-1.2 With Native Full-Duplex Video in ChatGPT and API",
+      "title_vi": "OpenAI ra mắt GPT-Live-1.2 với video hai chiều song công trong ChatGPT và API",
+      "source": {
+        "name": "AI Weekly (dẫn OpenAI)",
+        "kind": "bản tin tổng hợp AI"
+      },
+      "url": "https://aiweekly.co/alerts/openai-launches-gpt-live-12-with-native-full-duplex-video-in-chatgpt-and-api",
+      "published": "2026-12-18T16:55:00Z",
+      "time_known": true,
+      "date_basis": "Trang AI Weekly ghi đăng 16:55 UTC ngày 18/12/2026",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Theo OpenAI (qua AI Weekly), GPT-Live-1.2 là mô hình giọng nói vừa nghe, vừa nói, vừa nhìn qua luồng video hai chiều từ camera hoặc chia sẻ màn hình. Mô hình hỗ trợ 41 giọng ở 11 ngôn ngữ trong ChatGPT và 40 giọng qua API, là mặc định cho Plus, Pro, Business và Enterprise, còn người dùng Free và Go dùng biến thể Quip. OpenAI nói mô hình vượt đối thủ ở 4 trong 5 bài kiểm tra video và giảm ảo giác một bậc độ lớn so với GPT-Live-1.1; đây là số liệu của hãng.",
+      "why_it_matters": "Trợ lý giọng nói có thể nhìn hiện trường qua camera mở ra khả năng hỗ trợ kiểm tra và hướng dẫn tại công trường. Cần kiểm chứng độ chính xác và quy định bảo mật hình ảnh trước khi dùng thực tế.",
+      "tags": [
+        "OpenAI",
+        "GPT-Live-1.2",
+        "giọng nói",
+        "video",
+        "ChatGPT"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang tóm tắt của AI Weekly bằng WebFetch (trang ngắn, đã đọc hết trang) nhưng chưa đọc bài/trang gốc (openai.com); ngày giờ lấy từ trang AI Weekly.",
+      "accessed": "2026-12-23",
+      "note": "Các so sánh hiệu năng là của OpenAI; AI Weekly dẫn thêm ghi nhận rằng nhiều mô hình âm thanh/video hai chiều ra mắt cùng tuần."
+    },
+    {
+      "id": "n-20261223-27-aiweekly-meta-muse-glimmer-1-5",
+      "title": "Meta Opens 30B Muse Glimmer 1.5 Under Apache 2.0, Tops Open Weights Intelligence Index at 31 With 1M Context",
+      "title_vi": "Meta mở mô hình Muse Glimmer 1.5 (30 tỷ tham số) theo Apache 2.0, đứng đầu nhóm trọng số mở",
+      "source": {
+        "name": "AI Weekly (dẫn Artificial Analysis)",
+        "kind": "bản tin tổng hợp AI"
+      },
+      "url": "https://aiweekly.co/alerts/meta-opens-30b-muse-glimmer-15-under-apache-20-tops-open-weights-intelligence",
+      "published": "2026-12-19T10:56:00Z",
+      "time_known": true,
+      "date_basis": "Trang AI Weekly ghi đăng 10:56 UTC ngày 19/12/2026; Meta phát hành ngày 18/12",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Theo Artificial Analysis (qua AI Weekly), Meta phát hành ngày 18/12 Muse Glimmer 1.5, mô hình đa phương thức dày đặc 30 tỷ tham số, trọng số mở theo giấy phép Apache 2.0, ngữ cảnh 1 triệu token và nhận đầu vào ảnh, video. Trên Artificial Analysis Intelligence Index mô hình đạt 31 điểm, đứng đầu nhóm mô hình mở tương đương (trung vị 17). Mô hình nhắm chạy trên một GPU phổ thông hoặc Apple Silicon qua bộ suy luận mã nguồn mở của Meta.",
+      "why_it_matters": "Mô hình mở đủ nhỏ để chạy tại chỗ giúp doanh nghiệp xử lý tài liệu và hình ảnh nội bộ mà không gửi dữ liệu ra ngoài. Cần tự kiểm tra chất lượng trên dữ liệu của mình trước khi dùng cho hồ sơ kỹ thuật.",
+      "tags": [
+        "Meta",
+        "Muse Glimmer 1.5",
+        "mô hình mở",
+        "Apache 2.0",
+        "Artificial Analysis"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang tóm tắt của AI Weekly bằng WebFetch (trang ngắn, đã đọc hết trang) nhưng chưa đọc bài/trang gốc (artificialanalysis.ai); ngày giờ lấy từ trang AI Weekly.",
+      "accessed": "2026-12-23",
+      "note": "Điểm số do Artificial Analysis công bố, trang AI Weekly chỉ chứa phần tóm tắt."
+    },
+    {
+      "id": "n-20261223-28-aiweekly-anthropic-opus-research-block",
+      "title": "Anthropic to Block Its Next Opus Model From LLM Pretraining Research, Falling Back to Claude Opus 5.5",
+      "title_vi": "Anthropic sẽ chặn mô hình Opus kế tiếp khỏi nghiên cứu huấn luyện trước LLM, chuyển sang Claude Opus 5.5",
+      "source": {
+        "name": "AI Weekly (dẫn Anthropic)",
+        "kind": "bản tin tổng hợp AI"
+      },
+      "url": "https://aiweekly.co/alerts/anthropic-to-block-its-next-opus-model-from-llm-pretraining-research-falling",
+      "published": "2026-12-19T07:57:00Z",
+      "time_known": true,
+      "date_basis": "Trang AI Weekly ghi đăng 07:57 UTC ngày 19/12/2026; thông báo của Anthropic ngày 18/12",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Theo AI Weekly (dẫn thông báo của Anthropic ngày 18/12), Anthropic sẽ chặn mô hình Opus kế tiếp khỏi các nghiên cứu về huấn luyện trước LLM, tokenizer, kiến trúc mô hình, bộ tối ưu và scaling; yêu cầu bị chặn sẽ chuyển sang Claude Opus 5.5. Phần lớn học tăng cường và công việc kernel cũng bị hạn chế, còn các việc học máy không phải LLM như phát hiện gian lận hay mô hình tài chính không bị ảnh hưởng. Hãng nói mục đích là tránh phát hiện các 'compute multiplier' có thể đẩy nhanh phát triển AI, thừa nhận quyết định sẽ không được ưa chuộng; phản ứng trên Bluesky trái chiều.",
+      "why_it_matters": "Một hãng AI hàng đầu tự giới hạn ứng dụng của mô hình mạnh nhất cho thấy ranh giới giữa an toàn và cạnh tranh đang bị chất vấn. Doanh nghiệp dùng mô hình này cho nghiên cứu nên kiểm tra trước các giới hạn sử dụng mới.",
+      "tags": [
+        "Anthropic",
+        "Claude Opus",
+        "an toàn AI",
+        "giới hạn sử dụng"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang tóm tắt của AI Weekly bằng WebFetch (trang ngắn, đã đọc hết trang) nhưng chưa đọc bài/trang gốc (anthropic.com); ngày giờ lấy từ trang AI Weekly. Đã đọc thêm bản tin tuần của AI Insider (21/12) nhắc cùng sự kiện.",
+      "accessed": "2026-12-23",
+      "note": "Bản tin tuần AI Insider 21/12 (đã mở) ghi rằng Nvidia, Elon Musk và CEO Hugging Face chỉ trích quyết định này. Đây là sự kiện khác với tin Anthropic ra mô hình Claude 5.6 hôm 22/12."
+    },
+    {
+      "id": "n-20261223-29-ai-insider-allstate-ai-cyberattack",
+      "title": "Allstate confirms AI-driven cyberattack was behind its weeks-long systems outage",
+      "title_vi": "Allstate xác nhận tấn công mạng do AI điều khiển là nguyên nhân khiến hệ thống ngừng trệ nhiều tuần",
+      "source": {
+        "name": "AI Insider",
+        "kind": "báo điện tử công nghệ"
+      },
+      "url": "https://theaiinsider.tech/2026/12/17/allstate-confirms-ai-driven-cyberattack-was-behind-its-weeks-long-systems-outage/",
+      "published": "2026-12-17T08:42:00Z",
+      "time_known": true,
+      "date_basis": "Trang ghi đăng 08:42 UTC ngày 17/12/2026",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Allstate cho biết trong hồ sơ nộp SEC rằng các cuộc tấn công mạng do AI điều khiển là nguyên nhân khiến hệ thống ngừng trệ kéo dài nhiều tuần, buộc hãng đưa ứng dụng ngoại tuyến; trước đó hãng chỉ gọi việc này là 'cần thiết'. Hoạt động đáng ngờ được phát hiện từ 18/11, hãng chưa xác định hết phạm vi nhưng không dự kiến tác động tài chính trọng yếu, và đề nghị hỗ trợ đại lý từ 500 đến 15.000 USD mỗi người. Bài cho biết Athene, MetLife và Principal Financial cũng báo sự cố, được mô tả là một làn sóng nhằm vào các hãng bảo hiểm.",
+      "why_it_matters": "Tấn công do AI điều khiển đã gây gián đoạn nhiều tuần ở một tập đoàn lớn, nhắc rằng kế hoạch dự phòng và an ninh nhà cung cấp là rủi ro vận hành chứ không chỉ là vấn đề CNTT. Nên yêu cầu nhà cung cấp phần mềm chứng minh khả năng phục hồi.",
+      "tags": [
+        "Allstate",
+        "an ninh mạng",
+        "tấn công AI",
+        "bảo hiểm",
+        "SEC"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (công cụ trả bản trích xuất/bản lưu của trang); ngày giờ lấy từ metadata/dòng đăng của chính trang.",
+      "accessed": "2026-12-23",
+      "note": "Bài tóm lược hồ sơ SEC của hãng; chưa mở hồ sơ gốc."
+    }
+  ],
+  "digest": [
+    {
+      "title": "AI toàn cầu: mật mã, chip, chống độc quyền và các mô hình mới",
+      "text": "Microsoft dời mốc chuyển sang mật mã hậu lượng tử lên cuối 2027 sau cảnh báo từ các phòng thí nghiệm AI, Nvidia đẩy trách nhiệm thẩm định người dùng chip sang các neocloud, còn FTC/DOJ coi 'reverse acquihire' là thương vụ phải khai báo. Về mô hình, Google (Gemini Helium) và OpenAI (GPT-Live-1.2) công bố theo hãng, Meta mở Muse Glimmer 1.5 và Anthropic giới hạn Opus kế tiếp trong nghiên cứu huấn luyện trước; Allstate xác nhận sự cố do tấn công dùng AI.",
+      "item_ids": [
+        "n-20261223-22-aiweekly-microsoft-pqc-2027",
+        "n-20261223-23-aiweekly-nvidia-neoclouds-vet-users",
+        "n-20261223-24-aiweekly-ftc-doj-reverse-acquihires",
+        "n-20261223-25-aiweekly-google-gemini-helium",
+        "n-20261223-27-aiweekly-meta-muse-glimmer-1-5",
+        "n-20261223-28-aiweekly-anthropic-opus-research-block",
+        "n-20261223-29-ai-insider-allstate-ai-cyberattack"
+      ]
+    },
+    {
+      "title": "AI trong xây dựng: chính sách, robot và nhà cung cấp contech",
+      "text": "Bộ Xây dựng ban hành kế hoạch AI đến 2030 (con người vẫn chịu trách nhiệm cuối cùng), Trimble bán mảng Vận tải & Logistics 2,2 tỷ USD để tập trung vào công nghệ xây dựng và AI (theo thông cáo của hãng), Waabi thử xe tải tự lái chở xi măng cho công trường trung tâm dữ liệu. Tin Donut Robotics – Nishimatsu chỉ đọc được tiêu đề.",
+      "item_ids": [
+        "n-20261223-01-moc-ai-strategy-plan",
+        "n-20261223-02-trimble-sells-transport-logistics",
+        "n-20261223-03-waabi-autonomous-cement-trucks",
+        "n-20261223-04-donut-robotics-nishimatsu-humanoid"
+      ]
+    },
+    {
+      "title": "Mua sắm và chuỗi cung ứng: chi phí đầu vào, thép, cước biển và giải ngân",
+      "text": "Basu dự báo biên lợi nhuận nhà thầu Mỹ còn bị ép vì thuế quan và năng lượng, các khoản đầu tư thép mới ở Mỹ chỉ vận hành từ 2028, cước container đang ở đỉnh trước Tết còn kỳ hạn báo hiệu hạ nhiệt (bài ngày 14/12). Ở Việt Nam, giải ngân đầu tư công đạt 86,9% nhưng chậm lại cuối năm, có thể dồn thanh toán và mua sắm sang năm sau.",
+      "item_ids": [
+        "n-20261223-09-cd-basu-2027-forecast",
+        "n-20261223-10-cd-us-steel-path-robotics",
+        "n-20261223-11-seatrade-freight-futures-feb-collapse",
+        "n-20261223-18-baodauthau-giai-ngan-dtc-86-9",
+        "n-20261223-12-vn-hang-tau-tang-cuoc-container"
+      ]
+    },
+    {
+      "title": "Thị trường Việt Nam: chung cư điều chỉnh giá, thép đi ngang",
+      "text": "Khoảng 83% dự án chung cư Hà Nội giảm giá rao so với quý trước nhưng thanh khoản chưa cải thiện, TP.HCM phân hóa theo dự án và dự báo giá sơ cấp đi ngang hoặc giảm nhẹ. Giá thép trong nước đi ngang trong khi quặng sắt thế giới yếu; Thứ trưởng Bộ Xây dựng nhấn mạnh gỡ dự án tồn đọng và nguồn cung.",
+      "item_ids": [
+        "n-20261223-14-vietstock-hn-chung-cu-giam-gia-rao",
+        "n-20261223-15-vietstock-hcm-gia-nha-phan-hoa",
+        "n-20261223-17-dnhn-gia-thep-21-12-2026",
+        "n-20261223-16-vietstock-thu-truong-bxd-thi-truong-bds"
+      ]
+    },
+    {
+      "title": "AI bất động sản, BIM và hạ tầng AI",
+      "text": "Redfin ra mắt trợ lý Ask Redfin (số liệu theo hãng), Propmodo nêu việc nối Claude với dữ liệu GIS qua MCP, hội thảo VECAS làm rõ yêu cầu BIM theo Nghị định 217/2026 (hai tin này cũ hơn 7 ngày). Hạ tầng AI tiếp tục kéo theo các gói xây dựng: Hyundai nâng đầu tư trung tâm dữ liệu lên khoảng 7,39 tỷ USD, Karman gọi 320 triệu USD cho làm mát (theo hãng).",
+      "item_ids": [
+        "n-20261223-05-redfin-ask-redfin-ai-search",
+        "n-20261223-06-propmodo-geospatial-ai-first",
+        "n-20261223-07-vecas-bim-ai-workshop-nd217",
+        "n-20261223-21-ai-insider-hyundai-saemangeum-ai-dc",
+        "n-20261223-20-ai-insider-karman-320m-cooling"
+      ]
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "AI Insider: bài 'Japan's Donut Robotics and Nishimatsu Construction partner to develop humanoids for heavy equipment' (21/12)",
+      "status": "WebFetch bị từ chối quyền truy cập (PROVENANCE_REQUIRED) ngày 23/12/2026; chỉ đọc tiêu đề trên trang chủ AI Insider và đưa vào bản tin với nhãn 'chỉ đọc tiêu đề'."
+    },
+    {
+      "source": "Propmodo (các bài về cảm biến tòa nhà, người cho vay và AI, Fisher Brothers, tòa nhà ở Manhattan, vật liệu thay thế sau cháy rừng), ENR RSS chính (enr.com/rss/1), Construction Dive trang chủ và trang tin tổng, bài 'The Hidden Cost of Delayed Job Costing' (Construction Executive), vietnam.vn (hai trang)",
+      "status": "Không mở được ngày 23/12/2026 (quyền truy cập không được duyệt hoặc lỗi trang); đã bỏ khỏi bản tin, không tóm tắt từ trí nhớ."
+    },
+    {
+      "source": "Bài gốc của CNBC, FTC, Google, OpenAI, Anthropic, Artificial Analysis (các tin AI toàn cầu lấy từ trang tóm tắt AI Weekly)",
+      "status": "Chưa mở trang gốc; các tin này gắn nhãn 'đọc một phần' và nêu rõ số liệu là của hãng khi nguồn là blog nhà cung cấp."
+    },
+    {
+      "source": "Tin AI toàn cầu từ Trung Quốc, Hàn Quốc, Nhật Bản, châu Âu trong 48 giờ qua; tin cước/logistics và giá cát, đá, xi măng tiếng Việt đăng 16–23/12",
+      "status": "Công cụ tìm kiếm không trả về bài mới mở được trong khoảng này; mục AI toàn cầu thiên về Mỹ, hai tin cước đã dùng bài cũ hơn 7 ngày (gắn nhãn older_than_7d)."
+    },
+    {
+      "source": "VietnamFinance 'Nhật ký bất động sản 22/12'; Freightos/Container News và Yahoo/Stacker về cước biển",
+      "status": "Đã mở nhưng trang ghi ngày 2025 (hoặc bản cũ) nên loại khỏi bản tin, tránh đưa tin sai thời điểm."
+    }
+  ]
+}

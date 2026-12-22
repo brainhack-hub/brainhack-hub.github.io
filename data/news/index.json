@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22",
-  "latest": "2026-12-22",
+  "updated": "2026-12-23",
+  "latest": "2026-12-23",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2026-12-23",
+      "file": "2026-12-23.json",
+      "headline": "Microsoft dời mốc mật mã hậu lượng tử, Nvidia siết thẩm định người dùng chip, FTC/DOJ nhắm 'reverse acquihire' và Gemini Helium, GPT-Live-1.2, Muse Glimmer 1.5 ra mắt; AI xây dựng: Bộ Xây dựng ban hành kế hoạch AI, Trimble bán mảng logistics 2,2 tỷ USD, xe tải tự lái chở xi măng; mua sắm: chi phí đầu vào và cước container ở đỉnh trước Tết; Việt Nam: chung cư Hà Nội giảm giá rao, giải ngân đầu tư công 86,9%",
+      "item_count": 29,
+      "topics": {
+        "ai_xd": 8,
+        "chuoi_cung_ung": 5,
+        "cong_nghe": 3,
+        "ai_toan_cau": 8,
+        "vn": 5
+      }
+    },
     {
       "date": "2026-12-22",
       "file": "2026-12-22.json",
