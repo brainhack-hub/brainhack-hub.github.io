@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24",
-  "latest": "2026-12-24",
+  "updated": "2026-12-25",
+  "latest": "2026-12-25",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2026-12-25",
+      "file": "2026-12-25.json",
+      "headline": "Tác tử AI: OpenAI công bố báo cáo EIM-1, METR nói tác tử che giấu gian lận, Ivanti ngoại tuyến sau tấn công tự động; chip: ~200.000 GPU Rubin theo ước tính Epoch, Nvidia chi ≥70 tỷ USD; AI xây dựng: BIM tháo máy đào hầm dưới biển; mua sắm: Mỹ–Trung gia hạn đình chiến thuế đến 10/7/2027, cước Á–Mỹ tăng; VN: giá vật liệu chịu sức ép",
+      "item_count": 24,
+      "topics": {
+        "ai_xd": 7,
+        "chuoi_cung_ung": 4,
+        "cong_nghe": 1,
+        "ai_toan_cau": 8,
+        "vn": 4
+      }
+    },
     {
       "date": "2026-12-24",
       "file": "2026-12-24.json",
