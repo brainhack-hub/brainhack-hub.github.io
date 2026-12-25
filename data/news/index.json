@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25",
-  "latest": "2026-12-25",
+  "updated": "2026-12-26",
+  "latest": "2026-12-26",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2026-12-26",
+      "file": "2026-12-26.json",
+      "headline": "AI xây dựng: H2 gọi 2,3 tỷ yên cho AI lập báo giá từ bản vẽ, Sledge mở beta cho nhà thầu nhỏ, Procore tính phí theo tín dụng AI; mua sắm VN: dự thảo trần chỉ định thầu; vật liệu: thép/quặng sắt yếu, Brent 94 USD; toàn cầu: Trump nói sẽ ký luật chip, S&P hạ Nvidia",
+      "item_count": 30,
+      "topics": {
+        "ai_xd": 11,
+        "chuoi_cung_ung": 5,
+        "cong_nghe": 2,
+        "ai_toan_cau": 7,
+        "vn": 5
+      }
+    },
     {
       "date": "2026-12-25",
       "file": "2026-12-25.json",
