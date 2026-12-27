@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:30:00+07:00",
+  "headline": "AI xây dựng: điều khoản AI trong hợp đồng thầu còn hiếm (7%), Zoomlion bán thử máy xúc AI; toàn cầu: DeepMind siết Gemini với mật mã, OpenAI tuyên bố chứng minh mạnh hơn; chuỗi cung ứng: UniUni vỡ nợ, cước 2027 dự báo hạ; Việt Nam: vật liệu quý 4 tăng giá",
+  "digest": [
+    {
+      "title": "AI trong thầu và hợp đồng: điều khoản AI còn hiếm, công cụ ‘nên dự thầu gói nào’ lên sàn",
+      "text": "Federal News Network (25/12) dẫn dự báo của hiệp hội PSC: nhà thầu dùng AI viết hồ sơ đề xuất nên cơ quan mua sắm công Mỹ chuyển sang vòng thuyết trình trực tiếp để xác minh năng lực; chưa có quy định liên bang riêng về dùng AI trong mua sắm. Highways Today (23/12) nêu 12Build mở không gian làm việc cho nhà thầu phụ quyết định dự thầu, AI tóm tắt hồ sơ; mức tiết kiệm 4–6 giờ do hãng tự nêu. Với mua sắm: khi hồ sơ do AI soạn, cần thêm bước kiểm chứng như phỏng vấn hay tham quan công trình mẫu.",
+      "item_ids": [
+        "n-20261228-04-fnn-ai-proposals-orals",
+        "n-20261228-01-12build-workspace",
+        "n-20261228-07-deadfront-december-roundup"
+      ]
+    },
+    {
+      "title": "Robot và thiết bị tự hành: Zoomlion bán thử ‘máy + AI’, Holman cho thuê cả đội robot in bản vẽ",
+      "text": "Zoomlion (Khoa học & Công nghệ Nhật báo, 21/12) giới thiệu máy xúc robot AI và mở đợt thử nghiệm đầu cho khách quốc tế; mọi số liệu hiệu quả là theo hãng. Procore (ghi chú phát hành 15/12, ngoài khung 7 ngày) cho nhập thiết bị thuê từ United Rentals theo công trường (bản thử nghiệm mở), và bản tin ConTech Weekly (6/12) dẫn ước tính của Rabbet về thanh toán chậm gây thiệt hại khoảng 437 tỷ USD mỗi năm cho ngành xây dựng Mỹ (số của hãng). Cần pilot độc lập và điều khoản dữ liệu rõ ràng trước khi mua/thuê.",
+      "item_ids": [
+        "n-20261228-02-zoomlion-physical-ai",
+        "n-20261228-05-procore-release-notes-15-12",
+        "n-20261228-06-contech-weekly-187-rabbet"
+      ]
+    },
+    {
+      "title": "Công nghệ & AI toàn cầu: DeepMind siết Gemini với mật mã, OpenAI tuyên bố chứng minh mạnh hơn, Claude thử đăng nhập thay người dùng",
+      "text": "Google DeepMind (27/12, lời hãng) bắt đầu rào chắn để Gemini Carbon/Neon không giúp phá mã hóa; OpenAI nói AI của mình giải dạng mạnh của giả thuyết Birch–Swinnerton-Dyer (27/12, chưa có kiểm tra độc lập); Anthropic thử nghiệm ‘đăng nhập đã lưu’ cho người dùng trả phí ở Mỹ (26/12, qua trang tổng hợp). Ý nghĩa với doanh nghiệp: quyền hạn của tác tử AI (đăng nhập, truy cập dữ liệu) cần được đặt thành yêu cầu khi chọn công cụ.",
+      "item_ids": [
+        "n-20261228-09-deepmind-gemini-encryption",
+        "n-20261228-10-openai-bsd-stronger",
+        "n-20261228-12-claude-saved-logins"
+      ]
+    },
+    {
+      "title": "Chuỗi cung ứng: Tết Nguyên đán 6/2 và rủi ro đối tác vận chuyển, nhưng cước 2027 được dự báo hạ",
+      "text": "Tradlinx (18/12) dự báo cước container 2027 thấp hơn khoảng 25% (có điều kiện về Suez); SCMR (23/12) nêu phí bảo hiểm và cước tăng vì rủi ro chiến sự ở Biển Đen và cước tàu dầu vẫn cao; UniUni vỡ nợ làm kẹt hơn 1.000 kiện tại một đơn vị hoàn tất đơn hàng (Supply Chain Dive, 22/12). Cần lịch cắt đơn trước kỳ nghỉ Tết và hãng vận chuyển dự phòng; các dự báo là của từng công ty, chưa độc lập.",
+      "item_ids": [
+        "n-20261228-18-tradlinx-2027-outlook",
+        "n-20261228-15-scmr-war-risk-2027",
+        "n-20261228-16-uniuni-receivership",
+        "n-20261228-17-gcaptain-supertanker-rates"
+      ]
+    },
+    {
+      "title": "Việt Nam: chi phí vật liệu quý 4 tăng trong khi thép/quặng thế giới ở đáy; tổ hợp AI 7.600 tỷ khởi công ở Hòa Lạc",
+      "text": "VnEconomy (22/12, dịch máy) nêu báo giá quý 4: thép +450.000 đồng/tấn, xi măng/cát/đá +8%, 65% trong 5.826 doanh nghiệp xây dựng khảo sát coi giá nguyên liệu là trở ngại hàng đầu; Doanh nghiệp và Hội nhập (25 và 27/12) cho thấy thép nội địa 13.840–15.150 đồng/kg, tồn kho quặng cảng Trung Quốc cao nhất năm. CafeF (21/12) đưa tin khởi công G-Campus gần 7.600 tỷ đồng, 20 MW, hai trung tâm dữ liệu AI. Khoảng cách giữa giá báo của nhà cung cấp và giá thế giới là chỗ điều khoản trượt giá cần làm rõ.",
+      "item_ids": [
+        "n-20261228-23-vneconomy-cost-pressure",
+        "n-20261228-21-gia-thep-27-12",
+        "n-20261228-22-gia-thep-25-12",
+        "n-20261228-03-hoa-lac-g-campus"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "n-20261228-01-12build-workspace",
+      "title": "12Build Gives Subcontractors a Workspace for Deciding What to Bid",
+      "title_vi": "12Build cho nhà thầu phụ một không gian làm việc để quyết định nên dự thầu gói nào",
+      "source": {
+        "name": "Highways Today",
+        "kind": "báo ngành hạ tầng"
+      },
+      "url": "https://highways.today/2026/12/23/12build-workspace/",
+      "published": "2026-12-23T17:17:56+00:00",
+      "time_known": true,
+      "date_basis": "Metadata trang: 2026-12-23T17:17:56+00:00 (thân bài chỉ hiện ngày); tác giả Lena Lau",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Công ty phần mềm tiền xây dựng 12Build của Hà Lan mở rộng công cụ cho nhà thầu phụ: bản phát hành tháng 10/2026 triển khai ở Hà Lan và Bỉ gom hồ sơ thầu, thư từ và trạng thái yêu cầu vào một không gian làm việc và thêm AI tóm tắt tài liệu để xem xét ban đầu. Hãng nói tiết kiệm trung bình 4–6 giờ nghiên cứu ban đầu, nhưng bài ghi rõ thông báo không nêu cỡ mẫu hay mốc so sánh. Nền tảng Úc E1 (trước là EstimateOne) đã mua lại 12Build hồi tháng 1/2026.",
+      "why_it_matters": "Công cụ hướng tới câu hỏi 'có nên bỏ công làm hồ sơ gói này không' của nhà thầu phụ — chính là khâu mà phía mua sắm thấy qua số lượng và chất lượng hồ sơ dự thầu nhận về. Con số tiết kiệm là của hãng, chưa kiểm chứng.",
+      "tags": [
+        "dự thầu",
+        "nhà thầu phụ",
+        "AI tóm tắt",
+        "tiền xây dựng",
+        "Hà Lan"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Trang có đoạn cuối là mô tả sự kiện không khớp với bài nên đã bỏ; chỉ dùng phần thân bài. Con số 4–6 giờ do hãng tự nêu.",
+      "idea_ids": [
+        "20261228-06-bang-go-no-go-du-thau-nha-thau-phu"
+      ]
+    },
+    {
+      "id": "n-20261228-02-zoomlion-physical-ai",
+      "title": "机械“人”化：中联重科重构高端装备物理AI生态",
+      "title_vi": "Máy móc 'hóa người': Zoomlion tái cấu trúc hệ sinh thái AI vật lý cho thiết bị cao cấp",
+      "source": {
+        "name": "Khoa học & Công nghệ Nhật báo (科技日报)",
+        "kind": "báo nhà nước Trung Quốc"
+      },
+      "url": "https://www.stdaily.com/web/gdxw/2026-12/21/content_633747.html",
+      "published": "2026-12-21",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang: 2026-12-21 20:20:20 (múi giờ không ghi); phóng viên 俞慧友",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Zoomlion trình diễn robot chế tạo từ thiết bị của hãng ở giải RCAP Robot World Cup khu vực Châu Á–Thái Bình Dương tại Trường Sa (chung kết 19/12) và nói là hãng máy xây dựng duy nhất có dải robot đầy đủ ở bauma CHINA 2026. Hai máy xúc robot AI được nêu là ZE145GUB (15 tấn) và ZE20GE (2 tấn, chạy điện), dùng 'bộ não' ZE-Brain. Theo hãng: khoảng 100 xe tải mỏ không người lái ở Tân Cương và Nội Mông, tỷ lệ chuyên cần trên 95%, độ trễ điều khiển từ xa 120 ms, số chuyến mỗi ngày tăng 10%; ZE-Brain đã mở đợt thử nghiệm đầu cho khách hàng toàn cầu.",
+      "why_it_matters": "Với người mua/thuê thiết bị, đây là tín hiệu rằng nhà sản xuất Trung Quốc đang đóng gói 'máy + AI' để bán thử cho khách nước ngoài; mọi con số hiệu quả là của hãng nên cần pilot độc lập trước khi đưa vào điều kiện hợp đồng.",
+      "tags": [
+        "Zoomlion",
+        "máy xúc AI",
+        "robot",
+        "Trung Quốc",
+        "vendor claim"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Phần lớn số liệu do Zoomlion tự nêu (theo hãng). Cùng hãng đã xuất hiện trong tin ngày 1/12 và 9/12 nhưng là bài khác.",
+      "idea_ids": [
+        "20261228-07-bang-cham-thu-nghiem-robot-ai-cong-truong"
+      ]
+    },
+    {
+      "id": "n-20261228-03-hoa-lac-g-campus",
+      "title": "Khởi công tổ hợp công nghệ AI gần 7.600 tỷ đồng tại Hòa Lạc",
+      "title_vi": "Khởi công tổ hợp công nghệ AI gần 7.600 tỷ đồng tại Hòa Lạc",
+      "source": {
+        "name": "CafeF (đăng lại từ Sài Gòn Giải Phóng)",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://cafef.vn/khoi-cong-to-hop-cong-nghe-ai-gan-7600-ty-dong-tai-hoa-lac-188261221150048441.chn",
+      "published": "2026-12-21T15:46:00+07:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang: 21-12-2026 15:46, mục Bất động sản",
+      "topic": "ai_xd",
+      "region": "VN",
+      "summary_vi": "Sáng 21/12, tổ hợp trung tâm nghiên cứu và trung tâm dữ liệu AI G-Campus khởi công tại Khu công nghệ cao Hòa Lạc, Hà Nội, tổng vốn gần 7.600 tỷ đồng. Công suất thiết kế 20 MW, mở rộng được đến 30 MW, dự kiến hoàn thành và vận hành sau khoảng hai năm; công trình gồm hai tòa nhà nghiên cứu và hai trung tâm dữ liệu cho AI và tính toán hiệu năng cao theo chuẩn Tier III quốc tế, sàn khoảng 68.000 m² trên gần 4 ha. Bài không nêu tên chủ đầu tư.",
+      "why_it_matters": "Đây là mảng 'bất động sản/hạ tầng cho AI', không phải AI ứng dụng trong thi công, nhưng nó kéo theo nhu cầu thầu M&E, điện, làm mát và vật liệu quy mô lớn trong 12–24 tháng tới.",
+      "tags": [
+        "trung tâm dữ liệu",
+        "Hòa Lạc",
+        "Tier III",
+        "hạ tầng AI",
+        "BĐS công nghệ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Xếp vào ai_xd vì liên quan BĐS/hạ tầng cho AI; chủ đầu tư không được nêu trong bài."
+    },
+    {
+      "id": "n-20261228-04-fnn-ai-proposals-orals",
+      "title": "As contractors embrace AI to write proposals, agencies turn to live presentations",
+      "title_vi": "Nhà thầu dùng AI viết hồ sơ đề xuất, cơ quan mua sắm công của Mỹ chuyển sang thuyết trình trực tiếp",
+      "source": {
+        "name": "Federal News Network",
+        "kind": "báo chuyên về mua sắm công liên bang Mỹ"
+      },
+      "url": "https://federalnewsnetwork.com/contracting/2026/12/as-contractors-embrace-ai-to-write-proposals-agencies-turn-to-live-presentations",
+      "published": "2026-12-25",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang: December 25, 2026, 1:49 pm (múi giờ không ghi); tác giả Anastasia Obis",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Theo dự báo thị trường liên bang của Hội đồng Dịch vụ Chuyên nghiệp Mỹ (PSC, tổng hợp từ hơn 400 tình nguyện viên trong ngành), việc nhà thầu dùng AI soạn hồ sơ đề xuất sẽ tiếp tục sang 2027 và các cơ quan đáp lại bằng vòng thuyết trình trực tiếp để xem nhân sự có tự trình bày được đề xuất hay không. Một chuyên gia của PSC khuyên dùng AI làm kho tư liệu và bản nháp đầu, không để AI viết toàn bộ hồ sơ. Bài nói cơ quan chủ yếu dùng AI để nghiên cứu thị trường hơn là chấm thầu, hiện chưa có quy định liên bang riêng về dùng AI trong mua sắm và cơ quan không phải công bố; ngành đang đề nghị Hội đồng FAR đặt chuẩn chung.",
+      "why_it_matters": "Đây không phải tin xây dựng thuần túy mà là tín hiệu cho đấu thầu nói chung: khi hồ sơ do AI viết, bên mời thầu cần thêm bước xác minh năng lực thật (phỏng vấn, thuyết trình, tham quan công trình mẫu). Nhận định của PSC là của hiệp hội, chưa kiểm chứng độc lập.",
+      "tags": [
+        "đấu thầu",
+        "AI viết hồ sơ",
+        "thuyết trình trực tiếp",
+        "mua sắm công",
+        "Mỹ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Bài về mua sắm công liên bang Mỹ nói chung, không riêng ngành xây dựng; xếp vào ai_xd vì liên quan trực tiếp đến cách đánh giá hồ sơ thầu khi nhà thầu dùng AI.",
+      "idea_ids": [
+        "20261228-06-bang-go-no-go-du-thau-nha-thau-phu"
+      ]
+    },
+    {
+      "id": "n-20261228-05-procore-release-notes-15-12",
+      "title": "Procore What's New: product releases dated December 15, 2026",
+      "title_vi": "Procore cập nhật sản phẩm ngày 15/12/2026: sổ tài sản, chấm công, nhập thiết bị thuê từ United Rentals",
+      "source": {
+        "name": "Procore (trang ghi chú phát hành)",
+        "kind": "blog/ghi chú phát hành của nhà cung cấp"
+      },
+      "url": "https://www.procore.com/whats-new/en/procore-provizual",
+      "published": "2026-12-15",
+      "time_known": false,
+      "date_basis": "Các mục đầu danh sách trên trang đều ghi ngày 15/12/2026; đây là trang tổng hợp, không phải một bài đơn",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Trang ghi chú phát hành của Procore liệt kê các cập nhật ngày 15/12/2026, gồm: Asset Register cho phép liên kết hàng loạt hồ sơ tới tối đa 500 tài sản và tạo phiếu kiểm tra từ sổ tài sản; dữ liệu phân tích giai đoạn tiền xây dựng làm mới trung bình hai lần mỗi giờ thay vì một lần; chấm công cấp công ty có thể đóng và mở lại kỳ lương; và (bản thử nghiệm mở) nhập thiết bị thuê từ United Rentals theo công trường, tự gỡ khỏi sổ đăng ký sau 30 ngày kể từ khi trả máy. Chỉ đọc 10 trong 942 mục.",
+      "why_it_matters": "Cho thấy các nền tảng quản lý dự án đang kéo dữ liệu thiết bị thuê và tài sản vào cùng một sổ; với mua sắm, đây là điểm cần hỏi nhà cung cấp về chuẩn nhập/xuất dữ liệu thiết bị. Đây là ghi chú phát hành của hãng, không có số liệu hiệu quả độc lập, và phần lớn không phải tính năng AI.",
+      "tags": [
+        "Procore",
+        "ghi chú phát hành",
+        "thiết bị thuê",
+        "sổ tài sản"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bằng WebFetch; chỉ đọc một phần: 10 trong 942 mục đầu danh sách. Slug URL (provizual) không khớp mục nào đã đọc nên không nói gì về Provizual.",
+      "accessed": "2026-12-28",
+      "note": "Trang tổng hợp (feed), không phải bài đơn; ngày lấy từ các mục đầu danh sách.",
+      "older_than_7d": true,
+      "older_note": "Các mục ghi ngày 15/12/2026, quá 7 ngày; giữ vì liên quan nhập dữ liệu thiết bị thuê vào nền tảng dự án."
+    },
+    {
+      "id": "n-20261228-06-contech-weekly-187-rabbet",
+      "title": "ConTech Weekly: Smarter Construction Starts Here - No. 187",
+      "title_vi": "ConTech Weekly số 187: báo cáo thanh toán xây dựng của Rabbet và các tin công nghệ xây dựng trong tuần",
+      "source": {
+        "name": "Construction Links Network (bản tin ConTech Weekly)",
+        "kind": "bản tin tổng hợp có phần tài trợ"
+      },
+      "url": "https://constructionlinks.ca/news/contech-weekly-187-ai-agents-in-construction/",
+      "published": "2026-12-06",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang: December 6, 2026 (không có giờ); tác giả Arnie Gess",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Bản tin tuần tổng hợp khoảng 10 tin công nghệ xây dựng, kèm các phần tài trợ. Điểm chưa xuất hiện ở các ngày trước là báo cáo thanh toán xây dựng 2026 của Rabbet: ước tính thanh toán chậm và tranh chấp gây thiệt hại khoảng 437 tỷ USD mỗi năm cho ngành xây dựng Mỹ, dựa trên khảo sát ở 39 bang và Washington D.C. Bản tin cũng điểm Trimble nói hệ điều khiển cao độ Earthworks tăng tới 50% tốc độ và độ chính xác trên máy xúc Liebherr (theo nghiên cứu của chính Trimble); các tin khác trong bản tin đã được đăng ở những ngày trước.",
+      "why_it_matters": "Con số 437 tỷ USD là ước tính của một nhà cung cấp phần mềm thanh toán nên cần đọc như dữ kiện thị trường tham khảo, không phải số liệu độc lập; nó gợi ý rằng điều khoản và quy trình thanh toán là rủi ro lớn với chuỗi nhà thầu phụ.",
+      "tags": [
+        "thanh toán",
+        "Rabbet",
+        "bản tin tuần",
+        "Trimble"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Bản tin có phần tài trợ; số liệu Rabbet và Trimble do chính các hãng nêu.",
+      "older_than_7d": true,
+      "older_note": "Đăng 6/12/2026, quá 7 ngày; giữ vì dữ liệu thanh toán chậm liên quan đến điều khoản thanh toán với nhà thầu phụ.",
+      "idea_ids": [
+        "20261228-03-lich-cat-don-truoc-tet-2027"
+      ]
+    },
+    {
+      "id": "n-20261228-07-deadfront-december-roundup",
+      "title": "December 2026 AI Construction Roundup: Procore's Magpie 3.0, a Document-QA Raise, and the Takeoff M&A Begins",
+      "title_vi": "Tổng hợp tháng 12/2026 về AI xây dựng: Magpie 3.0 của Procore, vòng gọi vốn hỏi–đáp tài liệu và làn sóng mua bán–sáp nhập công cụ bóc khối lượng",
+      "source": {
+        "name": "DeadFront",
+        "kind": "blog tổng hợp"
+      },
+      "url": "https://www.deadfront.ai/blog/december-2026-ai-construction-roundup",
+      "published": "2026-12-01",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang: December 1, 2026 (không có giờ); bản tổng hợp tin khoảng tháng 10–11/2026",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Bài tổng hợp hằng tháng dành cho nhà thầu: Procore đưa Bidding Templates vào dùng chung ngày 17/11 và ra Magpie 3.0 ngày 19/11; Oracle đưa năng lực AI của Primavera Cloud vào dùng chung ngày 18/11; Archiboost AI gọi 6,2 triệu USD vòng tiền hạt giống; Attentive.ai mua Takeoff Monkey ngày 12/11 (hãng nêu công cụ Beam AI đã báo giá trên 500 tỷ USD hồ sơ thầu — số do hãng); Promise Robotics đóng vòng Series B 40 triệu CAD ngày 17/11. Bài dẫn Crunchbase News: khoảng 1,6 tỷ USD vốn cho robot xây dựng đến cuối tháng 10/2026, so với 389 triệu USD cả năm 2025.",
+      "why_it_matters": "Cho thấy bóc khối lượng, lập hồ sơ thầu và dự toán bằng AI đang được các nền tảng lớn đóng gói và thâu tóm; mua sắm nên hỏi nhà cung cấp về khả năng xuất dữ liệu và chuẩn mở trước khi chọn một hệ sinh thái.",
+      "tags": [
+        "Procore",
+        "bóc khối lượng",
+        "M&A",
+        "gọi vốn",
+        "Primavera"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Blog tổng hợp, nhiều số liệu do hãng/bài khác nêu lại (vendor claim); không phải nghiên cứu độc lập.",
+      "older_than_7d": true,
+      "older_note": "Đăng 1/12/2026, quá 7 ngày; giữ làm bối cảnh cho làn sóng mua bán–sáp nhập công cụ dự toán/bóc khối lượng.",
+      "idea_ids": [
+        "20261228-06-bang-go-no-go-du-thau-nha-thau-phu"
+      ]
+    },
+    {
+      "id": "n-20261228-08-xinhua-ai-urban-governance",
+      "title": "AI+城市治理加速推进 开辟产业发展新空间",
+      "title_vi": "AI + quản trị đô thị tăng tốc, mở ra không gian phát triển ngành mới",
+      "source": {
+        "name": "Xinhua (新华网; đăng lại từ Kinh tế Tham khảo báo)",
+        "kind": "báo nhà nước Trung Quốc"
+      },
+      "url": "https://www.news.cn/tech/20261211/4b8a78130e93458392954a9c7920a716/c.html",
+      "published": "2026-12-11T08:55:41+08:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang: 2026-12-11 08:55:41 (giờ Bắc Kinh); phóng viên 陈涵旸",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Bài mô tả các dự án AI cho quản trị đô thị đang triển khai ở Trung Quốc, trong đó hạ tầng thông minh là mảng lõi. Hồ Bắc dự kiến cải tạo trên 15.000 km mạng ống ngầm trong kỳ kế hoạch 5 năm lần thứ 15; dự án an toàn 'đường ống sinh mệnh' của An Huy phủ 16 thành phố cấp địa khu với 236.000 thiết bị cảm biến và nền số cho 170.000 km ống ngầm cùng hơn một nghìn cầu đô thị. Theo một báo cáo chứng khoán được trích, cải tạo thông minh chiếm khoảng 20–30% tổng đầu tư thay mới ống ngầm, thị trường trên 1.000 tỷ nhân dân tệ.",
+      "why_it_matters": "Cho thấy phía nhà nước Trung Quốc đang đẩy số hóa hạ tầng ngầm theo gói thầu lớn; đáng theo dõi nếu nhà cung cấp cảm biến/phần mềm của họ chào sang thị trường khác. Số liệu theo bài báo, chưa kiểm chứng độc lập.",
+      "tags": [
+        "hạ tầng thông minh",
+        "đường ống ngầm",
+        "cảm biến",
+        "Trung Quốc",
+        "đô thị"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "older_than_7d": true,
+      "older_note": "Đăng 11/12/2026, quá 7 ngày; công cụ trả về bản lưu cũ của ngày 14/12; giữ làm bối cảnh về AI trong hạ tầng đô thị Trung Quốc."
+    },
+    {
+      "id": "n-20261228-09-deepmind-gemini-encryption",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "title_vi": "Google DeepMind áp dụng rào chắn mới để Gemini không giúp phá mã hóa",
+      "source": {
+        "name": "The Decoder",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "published": "2026-12-27T18:35:03+00:00",
+      "time_known": true,
+      "date_basis": "Metadata trang: 2026-12-27T18:35:03+00:00; tác giả Matthias Bastian",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Theo Google DeepMind (lời hãng), công ty bắt đầu triển khai rào chắn cho các mô hình Gemini mới nhất là Carbon và Neon và sẽ cập nhật chính sách sử dụng. Hãng nói một số phương pháp mã hóa phổ biến 'không an toàn như từng nghĩ' trước kẻ tấn công dùng AI hoặc máy tính lượng tử. Rào chắn nhằm ngăn Gemini phá các sơ đồ mật mã phổ biến, nhưng vẫn cho phép an ninh phòng thủ, giảng dạy, chứng minh toán học và chuyển sang mật mã kháng lượng tử; hãng thừa nhận đôi khi có thể từ chối nhầm yêu cầu hợp lệ.",
+      "why_it_matters": "Doanh nghiệp dùng AI trong quy trình có dữ liệu nhạy cảm (hồ sơ thầu, giá) nên theo dõi các thay đổi chính sách sử dụng của nhà cung cấp mô hình; đây là mô tả của chính hãng, chưa có đánh giá độc lập.",
+      "tags": [
+        "Gemini",
+        "mật mã",
+        "an toàn AI",
+        "DeepMind",
+        "chính sách"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Bản lưu của công cụ lấy lúc 2026-12-27 19:24 UTC. Các tên mô hình 'Carbon' và 'Neon' do bài nêu theo hãng. Khác sự kiện Anthropic–OpenAI đăng ngày 11/12 (bài này nhắc tới tuyên bố chung tháng 12)."
+    },
+    {
+      "id": "n-20261228-10-openai-bsd-stronger",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "title_vi": "OpenAI nói AI của hãng đã giải phiên bản mạnh hơn của một bài toán Giải thưởng Thiên niên kỷ",
+      "source": {
+        "name": "The Decoder",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "published": "2026-12-27T10:45:24+00:00",
+      "time_known": true,
+      "date_basis": "Metadata trang: 2026-12-27T10:45:24+00:00; tác giả Matthias Bastian",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "OpenAI cho biết (lời hãng) AI của họ đã chứng minh dạng mạnh của giả thuyết Birch–Swinnerton-Dyer, đăng kết quả trên GitHub, sáu ngày sau khi đề xuất chứng minh dạng yếu ngày 19/12. Cả hai chứng minh còn cần giới chuyên môn độc lập kiểm tra. Giáo sư toán Abhishek Saha ở London gọi đây là dấu hiệu rõ nhất cho thấy có điều gì đó giống tự cải tiến đệ quy đang diễn ra bên trong OpenAI; theo ông mô hình đã phát triển hai lý thuyết toán mới.",
+      "why_it_matters": "Là tuyên bố chưa được kiểm chứng; ý nghĩa với người làm mua sắm chủ yếu là thước đo tốc độ tiến bộ của AI. Cần chờ phản biện độc lập trước khi coi là kết quả toán học.",
+      "tags": [
+        "OpenAI",
+        "toán học",
+        "BSD",
+        "tuyên bố chưa kiểm chứng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Tin ngày 22/12 trong kho đã nhắc phiên bản yếu; bài này là diễn biến mới (dạng mạnh). Bài lệch nhẹ về ngày đề xuất dạng yếu (19 hoặc 20/12) giữa phần thân bài và liên kết; tóm tắt dùng ngày trong thân bài."
+    },
+    {
+      "id": "n-20261228-11-hy-world-3",
+      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+      "title_vi": "Hy World 3 của Tencent biến văn bản hoặc ảnh thành thế giới 3D chỉnh sửa được",
+      "source": {
+        "name": "The Decoder",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "published": "2026-12-27T09:54:10+00:00",
+      "time_known": true,
+      "date_basis": "Metadata trang: 2026-12-27T09:54:10+00:00; tác giả Jonathan Kemper",
+      "topic": "ai_toan_cau",
+      "region": "CN",
+      "summary_vi": "Theo bài, Hy World 3 của Tencent tạo cảnh 3D khám phá được từ văn bản, ảnh hoặc ảnh toàn cảnh; người dùng có thể sắp xếp lại, nối cảnh, và một tác tử lập trình cho phép dời hoặc thay từng vật thể. Tencent (lời hãng) thấy ứng dụng trong game, thực tế ảo và môi trường ảo cho robot AI. Trong so sánh do Tencent công bố, mô hình vượt các đối thủ của World Labs và Nvidia, nhưng hình học vẫn chưa đạt chuẩn dùng được mà Tencent tự đặt.",
+      "why_it_matters": "Công nghệ tạo cảnh 3D từ ảnh có thể chạm tới dựng mô phỏng công trình/nội thất sau này, nhưng hiện mới ở mức công bố của hãng và chất lượng hình học chưa đạt chuẩn.",
+      "tags": [
+        "Tencent",
+        "3D",
+        "mô hình thế giới",
+        "Trung Quốc"
+      ],
+      "verification": "chỉ đọc đoạn trích",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch; bài bị chặn trả phí sau phần mở đầu nên chỉ đọc đoạn mở đầu.",
+      "accessed": "2026-12-28",
+      "note": "Chỉ đọc phần mở đầu (phần còn lại thuộc bản trả phí)."
+    },
+    {
+      "id": "n-20261228-12-claude-saved-logins",
+      "title": "Anthropic opens Claude Saved Logins beta to US paid users",
+      "title_vi": "Anthropic mở thử nghiệm 'Đăng nhập đã lưu' của Claude cho người dùng trả phí ở Mỹ",
+      "source": {
+        "name": "AI Weekly (nguồn gốc: The Next Web)",
+        "kind": "trang tổng hợp tin AI"
+      },
+      "url": "https://aiweekly.co/alerts/anthropic-opens-claude-saved-logins-beta-to-us-paid-users",
+      "published": "2026-12-26T09:31:00+00:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang: December 26, 2026 09:31 UTC (cập nhật 17:47 UTC)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo bài, Anthropic bắt đầu thử nghiệm tính năng để Claude lưu mật khẩu website và đăng nhập thay người dùng, cho người dùng Pro, Max, Ultra ở Mỹ trên web, iPhone và Mac (chưa có Android, Windows). Chế độ mặc định yêu cầu duyệt từng lần đăng nhập bằng passkey; chế độ 'Always allow' cho Claude tự đăng nhập và bài nói khi đó Anthropic giữ khóa. Mật khẩu lưu hết hạn sau 90 ngày, nhiều ngân hàng bị chặn; giới nghiên cứu bảo mật nêu tiêm lệnh (prompt injection) là rủi ro chính.",
+      "why_it_matters": "Khi trợ lý AI được phép đăng nhập thay người dùng, quy tắc phân quyền và chế độ duyệt từng lần trở thành yêu cầu mua sắm/an ninh cần đặt ra với bất kỳ công cụ tác tử nào trong doanh nghiệp.",
+      "tags": [
+        "Claude",
+        "tác tử AI",
+        "đăng nhập",
+        "passkey",
+        "bảo mật"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Trang AI Weekly là bên tổng hợp, ghi nguồn gốc là The Next Web; chưa đối chiếu với trang trợ giúp của Anthropic."
+    },
+    {
+      "id": "n-20261228-13-deepseek-image-search",
+      "title": "DeepSeek Image Search API Debuts at $0.75 per 1,000 Calls",
+      "title_vi": "API tìm kiếm hình ảnh của DeepSeek ra mắt với giá 0,75 USD cho 1.000 lượt gọi",
+      "source": {
+        "name": "AI Weekly (nguồn gốc: TechNode)",
+        "kind": "trang tổng hợp tin AI"
+      },
+      "url": "https://aiweekly.co/alerts/deepseek-image-search-api-debuts-at-075-per-1000-calls",
+      "published": "2026-12-27T09:29:00+00:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang: December 27, 2026 09:29 UTC",
+      "topic": "ai_toan_cau",
+      "region": "CN",
+      "summary_vi": "Theo TechNode (qua AI Weekly), DeepSeek mở rộng API Search sang truy vấn ảnh với giá 5 nhân dân tệ (0,75 USD) cho 1.000 lượt gọi thành công, bằng giá tìm văn bản. Có hai chế độ: text_to_image (trả ảnh kèm ngữ cảnh trang) và image_to_image (nhận URL hoặc Base64, cắt vùng theo tọa độ tương đối); mỗi phản hồi tối đa 50 kết quả (mặc định 10). Chỉ tính phí với phản hồi HTTP 200 có kết quả; URL ảnh và ảnh thu nhỏ trả về hết hiệu lực sau 7 ngày.",
+      "why_it_matters": "Giá công khai theo lượt gọi giúp tính nhanh chi phí khi nhờ AI tìm ảnh vật liệu/sản phẩm tương tự, nhưng URL ảnh hết hạn sau 7 ngày nên không thể dùng làm hồ sơ lưu.",
+      "tags": [
+        "DeepSeek",
+        "API",
+        "tìm kiếm ảnh",
+        "giá",
+        "Trung Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Trang AI Weekly là bên tổng hợp, ghi nguồn gốc là TechNode; chưa đối chiếu trang chính thức của DeepSeek."
+    },
+    {
+      "id": "n-20261228-14-poisonless-poisoning",
+      "title": "'Poisonless Poisoning' lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "title_vi": "'Poisonless Poisoning' cho phép nhà nghiên cứu cài cửa hậu vào mô hình AI chỉ bằng chỉnh sửa nhỏ ở prompt huấn luyện",
+      "source": {
+        "name": "The Decoder",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "published": "2026-12-27",
+      "time_known": false,
+      "date_basis": "Ngày đăng ghi trên trang chủ The Decoder (27/12/2026); không mở được bài",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Chỉ đọc tiêu đề: bài nói về một kỹ thuật nghiên cứu mang tên 'Poisonless Poisoning', cho phép cài cửa hậu vào mô hình AI bằng những chỉnh sửa nhỏ ở prompt huấn luyện. Chưa có thông tin nào ngoài tiêu đề.",
+      "why_it_matters": "Chỉ ghi nhận như tín hiệu về rủi ro chuỗi cung ứng mô hình AI; chưa đủ dữ liệu để đánh giá.",
+      "tags": [
+        "an toàn AI",
+        "backdoor",
+        "huấn luyện mô hình"
+      ],
+      "verification": "chỉ đọc tiêu đề",
+      "source_type": "tin độc lập",
+      "how_read": "Chỉ đọc tiêu đề và ngày trên trang chủ The Decoder (không mở bài).",
+      "accessed": "2026-12-28",
+      "note": "Tóm tắt giới hạn ở những gì tiêu đề cho biết."
+    },
+    {
+      "id": "n-20261228-15-scmr-war-risk-2027",
+      "title": "First Shift: War risk and trade volatility reshape 2027 planning",
+      "title_vi": "First Shift: Rủi ro chiến tranh và biến động thương mại định hình kế hoạch 2027",
+      "source": {
+        "name": "SCMR (Supply Chain Management Review)",
+        "kind": "tạp chí chuỗi cung ứng"
+      },
+      "url": "https://www.scmr.com/article/first-shift-war-risk-and-trade-volatility-reshape-2027-planning",
+      "published": "2026-12-23",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang: December 23, 2026 (không có giờ)",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Bản tin tổng hợp nêu: máy bay không người lái tấn công tàu buôn gần vùng biển Romania làm tăng phí bảo hiểm và cước vận tải hạt ở Biển Đen; theo một tin của Reuters, cước tàu chở dầu siêu lớn vẫn cao hơn nhiều so với trước chiến tranh, vận tải chiếm khoảng một phần tư giá giao của một số lô dầu; các nhà sản xuất Canada chịu thuế chỉ bù được khoảng 20 CAD doanh thu thị trường thay thế cho mỗi 100 CAD mất ở Mỹ. DHL Supply Chain tạm tăng 43% đội robot ở Bắc Mỹ trong khi giữ lao động thời vụ ở mức khoảng 7.000.",
+      "why_it_matters": "Phí bảo hiểm và cước do rủi ro chiến sự là loại chi phí khó dự báo; điều khoản chia sẻ rủi ro vận tải/bảo hiểm trong hợp đồng nhập khẩu vật tư nên được rà soát trước các đơn lớn của quý 1.",
+      "tags": [
+        "cước vận tải",
+        "bảo hiểm",
+        "Biển Đen",
+        "thuế quan",
+        "kế hoạch 2027"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "idea_ids": [
+        "20261228-03-lich-cat-don-truoc-tet-2027"
+      ]
+    },
+    {
+      "id": "n-20261228-16-uniuni-receivership",
+      "title": "UniUni placed in receivership as brands, 3PLs navigate US pickup halt",
+      "title_vi": "UniUni bị đặt vào diện quản lý tài sản khi các thương hiệu và 3PL xoay xở sau việc ngừng nhận hàng ở Mỹ",
+      "source": {
+        "name": "Supply Chain Dive",
+        "kind": "báo ngành chuỗi cung ứng"
+      },
+      "url": "https://www.supplychaindive.com/news/uniuni-placed-in-receivership-as-brands-3pls-navigate-us-pickup-halt/886561/",
+      "published": "2026-12-22",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang: Tuesday, December 22, 2026, 12:34 PM (múi giờ không ghi); tác giả Max Garland",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Tòa án Tối cao British Columbia ra lệnh đặt hãng giao hàng UniUni vào diện quản lý tài sản và chỉ định FTI Consulting Canada làm người quản lý. Hãng nợ Royal Bank of Canada khoảng 28,2 triệu USD và gần 4 triệu CAD cùng chi phí do không trả khoản vay đến hạn 9/10, và đã tạm dừng nhận hàng ở Mỹ tuần trước. Tondo Fulfillment báo hơn 1.000 kiện nằm trong mạng lưới UniUni.",
+      "why_it_matters": "Một ví dụ về rủi ro đối tác vận chuyển nhỏ: hàng đang nằm trong mạng lưới của hãng vỡ nợ có thể kẹt nhiều ngày. Với mua sắm, cần có hãng dự phòng và điều khoản về hàng hóa đang vận chuyển.",
+      "tags": [
+        "giao hàng chặng cuối",
+        "vỡ nợ",
+        "rủi ro đối tác",
+        "3PL"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "idea_ids": [
+        "20261228-04-phieu-rui-ro-doi-tac-van-chuyen"
+      ]
+    },
+    {
+      "id": "n-20261228-17-gcaptain-supertanker-rates",
+      "title": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
+      "title_vi": "Cước tàu chở dầu siêu lớn nhiều khả năng còn cao sau khi tăng vọt trong 2026",
+      "source": {
+        "name": "gCaptain (tin Reuters)",
+        "kind": "báo hàng hải"
+      },
+      "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
+      "published": "2026-12-22T12:09:49-08:00",
+      "time_known": true,
+      "date_basis": "Metadata trang: 2026-12-22T12:09:49-08:00; phóng viên Reuters Enes Tunagur",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Cước VLCC tuyến Vùng Vịnh – Trung Quốc ở mức Worldscale 700 ngày 21/12, gần gấp 10 lần mức trung bình 73 của năm 2025 theo SSY, sau khi đạt đỉnh 1.423 vào tháng 10. Xuất khẩu từ Vùng Vịnh gần về mức trước chiến tranh nhờ chuyển hàng giữa tàu và 'băng qua trong bóng tối', cách làm giữ nhiều tàu bận rộn và đẩy cước cao. Kpler dự báo cước 2027 vẫn trên mức trước chiến tranh nhưng giảm so với đỉnh 2026; vận tải có thể chiếm một phần tư giá giao của một số lô dầu thô.",
+      "why_it_matters": "Cước dầu cao làm tăng chi phí nhiên liệu và nhựa đường–hóa dầu đầu vào; nên theo dõi khi so sánh báo giá vật liệu có thành phần dầu.",
+      "tags": [
+        "cước tàu dầu",
+        "VLCC",
+        "năng lượng",
+        "Vùng Vịnh"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Bản lưu của công cụ lấy lúc 2026-12-27 13:56 UTC."
+    },
+    {
+      "id": "n-20261228-18-tradlinx-2027-outlook",
+      "title": "2027 Global Supply Chain Outlook",
+      "title_vi": "Triển vọng chuỗi cung ứng toàn cầu 2027",
+      "source": {
+        "name": "Tradlinx",
+        "kind": "báo cáo của nền tảng logistics"
+      },
+      "url": "https://www.tradlinx.com/resources/2027-global-supply-chain-outlook",
+      "published": "2026-12-18",
+      "time_known": false,
+      "date_basis": "Metadata trang: 2026-12-18 (chỉ ngày)",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Báo cáo của Tradlinx dự báo giá cước container giao ngay các tuyến chính năm 2027 thấp hơn khoảng 25% so với 2026 (khoảng 35% nếu tàu quay lại Suez nhanh, khoảng 10% nếu chậm). Công suất hiệu dụng thêm khoảng 9% đội tàu trung bình 2026 trong khi sản lượng tăng khoảng 3%; tỷ lệ cảng tắc nghẽn dự báo giảm từ 27,7% (tháng 11/2026) xuống 21–23% nửa cuối 2027; độ tin cậy lịch tàu 46,6% vào tháng 10 so với đỉnh 64,5% vào tháng 5/2026. Mốc cần nhớ gồm 5/1 (hạn góp ý đề xuất Mục 301 của Mỹ) và 1/5 (hợp đồng năm xuyên Thái Bình Dương bắt đầu).",
+      "why_it_matters": "Nếu dự báo đúng, đàm phán hợp đồng cước năm 2027 có lợi cho bên mua; nhưng đây là dự báo của một công ty và có điều kiện (Suez), nên cần đối chiếu với báo giá thực tế từ hãng giao nhận.",
+      "tags": [
+        "cước container",
+        "dự báo 2027",
+        "Suez",
+        "hợp đồng cước"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bằng WebFetch; chỉ đọc một phần: khoảng 40.000 trong 173.000 ký tự đầu là nguyên văn, phần sau là bản tóm tắt của công cụ nên không dùng.",
+      "accessed": "2026-12-28",
+      "note": "Dự báo của một công ty, chưa có nguồn độc lập đối chiếu.",
+      "older_than_7d": true,
+      "older_note": "Đăng 18/12/2026, quá 7 ngày; giữ vì là dự báo cước 2027 phục vụ lập kế hoạch mua sắm.",
+      "idea_ids": [
+        "20261228-03-lich-cat-don-truoc-tet-2027"
+      ]
+    },
+    {
+      "id": "n-20261228-19-chipotle-cook-to-needs",
+      "title": "Chipotle deploys AI forecast tool, creates AI exec role",
+      "title_vi": "Chipotle triển khai công cụ dự báo bằng AI và lập chức danh lãnh đạo AI",
+      "source": {
+        "name": "Supply Chain Dive (đăng lại từ Restaurant Dive)",
+        "kind": "báo ngành chuỗi cung ứng"
+      },
+      "url": "https://www.supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/",
+      "published": "2026-12-21",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang: Monday, December 21, 2026, 11:05 AM; tác giả Aneurin Canham-Clyne",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Chipotle triển khai toàn quốc công cụ 'Cook to Needs' dự báo lượng nguyên liệu cần chuẩn bị ở từng cửa hàng từ lịch sử bán, đơn đặt tiệc và doanh số trong ngày; theo thông cáo ngày 14/12, hãng đẩy sớm việc triển khai so với kế hoạch 2027. Hãng nói các cửa hàng dùng nhiều công cụ có ít phàn nàn và ít hoàn tiền hơn nhưng không đưa số cụ thể. Chipotle cũng tuyển Graham Ganssle, nguyên trưởng bộ phận AI của Wayfair, làm phó chủ tịch phụ trách AI và kiến trúc.",
+      "why_it_matters": "Ví dụ dự báo nhu cầu theo cửa hàng giúp cắt hàng thừa/thiếu; lợi ích do hãng tự nêu, không có số.",
+      "tags": [
+        "dự báo nhu cầu",
+        "F&B",
+        "AI",
+        "Chipotle"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Dựa trên thông cáo của Chipotle; lợi ích do hãng tự nêu, không có số.",
+      "idea_ids": [
+        "20261228-02-bang-chuan-bi-hang-theo-thoi-tiet"
+      ]
+    },
+    {
+      "id": "n-20261228-20-ccid-2027-ai-outlook",
+      "title": "报告预测明年我国人工智能将嵌入行业核心业务流程",
+      "title_vi": "Báo cáo dự báo năm tới AI của Trung Quốc sẽ đi vào quy trình nghiệp vụ cốt lõi của các ngành",
+      "source": {
+        "name": "Xinhua (新华网)",
+        "kind": "báo nhà nước Trung Quốc"
+      },
+      "url": "https://www.news.cn/tech/20261224/31addde846c54d4e8cf2485121eb1b20/c.html",
+      "published": "2026-12-24T17:40:25+08:00",
+      "time_known": true,
+      "date_basis": "Dòng đăng trên trang: 2026-12-24 17:40:25 (giờ Bắc Kinh), dateline Bắc Kinh 24/12; phóng viên 周圆",
+      "topic": "cong_nghe",
+      "region": "CN",
+      "summary_vi": "Báo cáo của Viện Nghiên cứu CCID (赛迪) 'Triển vọng phát triển ngành AI Trung Quốc 2027' dự báo năm 2027 AI sẽ vào giai đoạn ứng dụng sâu, với mô hình ngành và tác tử định hình lại quy trình kinh doanh. Báo cáo nêu năm 2026 tỷ lệ thâm nhập ứng dụng AI ở doanh nghiệp công nghiệp quy mô lớn vượt 30%, mở rộng sang thiết kế R&D, kiểm tra chất lượng và điều độ sản xuất. Phó viện trưởng Triệu Yến (赵燕) cho rằng chi phí trí tuệ trên đơn vị sẽ tiếp tục giảm và hạ tầng chạy tác tử sẽ thành một mắt xích mới của ngành.",
+      "why_it_matters": "Dự báo của một viện nhà nước; hữu ích để hiểu hướng thị trường nhà cung cấp Trung Quốc chứ không phải số liệu đo.",
+      "tags": [
+        "CCID",
+        "AI ngành",
+        "dự báo 2027",
+        "tác tử",
+        "Trung Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Công cụ trả về bản lưu lấy lúc 2026-12-25 23:25 UTC; bài là dự báo, không có thêm số liệu. Tin về một báo cáo CCID khác đã đăng ngày 11/12."
+    },
+    {
+      "id": "n-20261228-21-gia-thep-27-12",
+      "title": "Giá thép hôm nay 27/12/2026: Tuần giằng co quanh đáy 4 năm vì áp lực dư cung",
+      "title_vi": "Giá thép hôm nay 27/12/2026: tuần giằng co quanh đáy 4 năm vì áp lực dư cung",
+      "source": {
+        "name": "Tạp chí Doanh nghiệp và Hội nhập",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://doanhnghiephoinhap.vn/gia-thep-hom-nay-27122026-tuan-giang-co-quanh-day-4-nam-vi-ap-luc-du-cung-157638.html",
+      "published": "2026-12-27T09:00:27+07:00",
+      "time_known": true,
+      "date_basis": "Metadata trang: 2026-12-27T09:00:27+07:00; tác giả Minh Nguyễn",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Theo SteelOnline.vn, thép nội địa dao động 13.840–15.150 đồng/kg, ví dụ thép cuộn CB240 Hòa Phát 14.920 đồng/kg và D10 CB300 Việt Đức 13.950 đồng/kg ở miền Bắc. Trên sàn Thượng Hải, thép cây đóng cửa tuần gần 3.048 tệ/tấn; tồn kho quặng tại 35 cảng lớn của Trung Quốc 159,03 triệu tấn, cao nhất năm, còn sản lượng gang giảm xuống 2,23 triệu tấn/ngày, thấp nhất 9 tháng.",
+      "why_it_matters": "Giá quặng và tồn kho cảng là chỉ báo đầu nguồn cho đàm phán giá thép; không nên suy trực tiếp ra giá hợp đồng.",
+      "tags": [
+        "giá thép",
+        "quặng sắt",
+        "dư cung",
+        "Hòa Phát"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "bảng giá tổng hợp",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Bài ngày 25/12 cùng tờ báo nêu mức giá quặng Đại Liên khác (654 tệ/tấn ngày 24/12) so với bài này (khoảng 621,5 tệ/tấn cuối tuần); không dùng mức giá quặng cụ thể.",
+      "idea_ids": [
+        "20261228-05-watchlist-chi-bao-gia-thep-dau-vao"
+      ]
+    },
+    {
+      "id": "n-20261228-22-gia-thep-25-12",
+      "title": "Giá thép hôm nay 25/12/2026: Quặng sắt khởi sắc sau thỏa thuận mới",
+      "title_vi": "Giá thép hôm nay 25/12/2026: quặng sắt khởi sắc sau thỏa thuận mới",
+      "source": {
+        "name": "Tạp chí Doanh nghiệp và Hội nhập",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://doanhnghiephoinhap.vn/gia-thep-hom-nay-25122026-quang-sat-khoi-sac-sau-thoa-thuan-moi-157552.html",
+      "published": "2026-12-25T09:00:39+07:00",
+      "time_known": true,
+      "date_basis": "Metadata trang: 2026-12-25T09:00:39+07:00; tác giả Minh Nguyễn",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Thép cây trên sàn Thượng Hải tăng 5 tệ (+0,16%) lên 3.055 tệ/tấn khi đóng cửa 24/12; quặng sắt SGX tăng 0,44 USD lên 85,85 USD/tấn. Theo Reuters được bài dẫn, tập đoàn CMRG của Trung Quốc đã đồng ý bằng lời cho một số nhà máy và thương nhân nối lại mua quặng Super Special Fines của Fortescue từ 24/12 sau gần sáu tháng dừng; tồn kho loại quặng này tại cảng 20,1 triệu tấn (22/12), tăng 234% so với giữa tháng 7 và cao nhất từ cuối 2018.",
+      "why_it_matters": "Quyết định nối lại mua quặng có thể đổi tâm lý thị trường nhưng tồn kho vẫn rất cao; đáng theo dõi như một chỉ báo trong watchlist thép đầu vào.",
+      "tags": [
+        "quặng sắt",
+        "Fortescue",
+        "CMRG",
+        "giá thép"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "bảng giá tổng hợp",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Việc CMRG chấp thuận là bằng lời theo Reuters (qua bài); cổ phiếu Fortescue và giá quặng Đại Liên được bài nêu nhưng không dùng ở đây do mâu thuẫn số liệu giữa các bài.",
+      "idea_ids": [
+        "20261228-05-watchlist-chi-bao-gia-thep-dau-vao"
+      ]
+    },
+    {
+      "id": "n-20261228-23-vneconomy-cost-pressure",
+      "title": "Acute cost pressure for construction projects",
+      "title_vi": "Áp lực chi phí gay gắt lên các dự án xây dựng",
+      "source": {
+        "name": "VnEconomy (bản tiếng Anh)",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://en.vneconomy.vn/acute-cost-pressure-for-construction-projects.htm",
+      "published": "2026-12-22",
+      "time_known": false,
+      "date_basis": "Dòng đăng trên trang: 22/12/2026 17:00 (múi giờ không ghi); trang ghi là bản dịch máy từ tiếng Việt",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Các nhà cung cấp cho biết giá bê tông, xi măng, cát, đá và thép cốt bê tông tiếp tục tăng trong quý 4/2026; Hiệp hội VACC nói giá nhựa đường có lúc gấp đôi mức bình thường. Theo báo giá quý 4, thép xây dựng tăng khoảng 450.000 đồng/tấn (17,31 USD) còn xi măng, cát, đá tăng khoảng 8%. Trong 5.826 doanh nghiệp xây dựng Cục Thống kê khảo sát, 65% nêu giá nguyên liệu tăng là trở ngại hàng đầu.",
+      "why_it_matters": "Cho thấy chi phí thực tế của nhà thầu quý 4 tăng trong khi giá thép/quặng thế giới yếu — khoảng cách đó chính là chỗ điều khoản điều chỉnh giá và chia sẻ rủi ro hợp đồng cần làm rõ.",
+      "tags": [
+        "vật liệu xây dựng",
+        "chi phí",
+        "nhựa đường",
+        "khảo sát"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (agent web-fetch); nội dung là bản lưu/trích xuất của công cụ, không phải HTML thô.",
+      "accessed": "2026-12-28",
+      "note": "Bản tiếng Anh dịch máy từ bài tiếng Việt gốc; bản lưu của công cụ lấy lúc 2026-12-26 23:40 UTC.",
+      "idea_ids": [
+        "20261228-05-watchlist-chi-bao-gia-thep-dau-vao"
+      ]
+    },
+    {
+      "id": "n-20261228-24-moc-chi-so-chuyen-doi-so",
+      "title": "Bộ Xây dựng xếp thứ 2 về Chỉ số chuyển đổi số năm 2025 trong khối bộ, ngành",
+      "title_vi": "Bộ Xây dựng xếp thứ 2 về Chỉ số chuyển đổi số năm 2025 trong khối bộ, ngành",
+      "source": {
+        "name": "Cổng thông tin Bộ Xây dựng (moc.gov.vn)",
+        "kind": "cơ quan nhà nước"
+      },
+      "url": "https://moc.gov.vn/vn/tin-tuc/1305/98768/bo-xay-dung-xep-thu-2-ve-chi-so-chuyen-doi-so-nam-2025-trong-khoi-bo-nganh.aspx",
+      "published": "2026-12-24",
+      "time_known": false,
+      "date_basis": "Ngày ghi ở danh sách chuyên mục 'Chuyển đổi số' của moc.gov.vn (24/12/2026); không mở được bài",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Chỉ đọc tiêu đề: Bộ Xây dựng được xếp thứ hai về Chỉ số chuyển đổi số năm 2025 trong khối các bộ, ngành. Chưa có thông tin nào khác ngoài tiêu đề.",
+      "why_it_matters": "Tín hiệu về mức độ ưu tiên số hóa của Bộ; chưa đủ nội dung để đánh giá tác động tới mua sắm.",
+      "tags": [
+        "Bộ Xây dựng",
+        "chuyển đổi số",
+        "chỉ số"
+      ],
+      "verification": "chỉ đọc tiêu đề",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Chỉ đọc tiêu đề và ngày trong trang danh sách chuyên mục Chuyển đổi số của moc.gov.vn (không mở bài).",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "ENR: 'AI Construction Payment Startup Miter Raises $40M' (enr.com/articles/64620)",
+      "status": "WebFetch bị chặn PROVENANCE_REQUIRED; chưa đọc. Tin Miter đã đăng ở các ngày trước nên không dùng"
+    },
+    {
+      "source": "The Real Deal Miami: 'Proptech 2.0: how AI and new tech are changing construction' (18/12)",
+      "status": "client_error, không đọc được"
+    },
+    {
+      "source": "CityBiz: 'Buildots Launches Enterprise Platform…' (citybiz.co/?p=939718)",
+      "status": "client_error, không đọc được"
+    },
+    {
+      "source": "Korea Herald: Samsung HR/HE humanoid (10980937); SK Hynix HBM4E (10980844)",
+      "status": "WebFetch bị chặn PROVENANCE_REQUIRED; chưa đọc nên không dùng"
+    },
+    {
+      "source": "Seoul Economic Daily: Nhật duyệt kế hoạch 160 nghìn tỷ yên; M&A Hàn Quốc kỷ lục 2026",
+      "status": "WebFetch bị chặn PROVENANCE_REQUIRED; chưa đọc"
+    },
+    {
+      "source": "AsiaOne (Singapore – vụ lộ dữ liệu NHG), Security Affairs (tấn công AI vào 50+ công ty thanh toán Trung Quốc), ANI (vốn mạo hiểm AI 410 tỷ USD)",
+      "status": "WebFetch bị chặn PROVENANCE_REQUIRED; chưa đọc nên không dùng"
+    },
+    {
+      "source": "vietnam.vn: 'Vật liệu xây dựng trước sức ép cao điểm cuối năm'",
+      "status": "client_error, không đọc được"
+    },
+    {
+      "source": "GitHub diclogic/ai-daily-digest issue #256",
+      "status": "client_error, không đọc được"
+    },
+    {
+      "source": "Tin AI trong xây dựng/BĐS mới trong 7 ngày",
+      "status": "Tuần lễ cuối năm có ít tin mới mở được: chỉ 4 trong 8 tin ai_xd là mới trong 7 ngày (12Build, Zoomlion, tổ hợp AI Hòa Lạc, Federal News Network); 2 tin có nhãn quá 7 ngày (Procore, ConTech Weekly), 2 tin còn lại là tổng hợp 1/12 và bản tin Xinhua 11/12. Nhiều tin Construction Dive (Holman–Dusty, Waabi, Jones Walker) và Buildots/Miter/Benetics đã đăng ở các ngày trước nên bỏ. Tin SoftBank–Daiwa House (22/12), CMA CGM/Cảng Los Angeles, Dezeen, Propmodo, BIM đã đăng ở các ngày trước nên bỏ"
+    }
+  ]
+}
