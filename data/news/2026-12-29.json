@@ -1,0 +1,981 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T08:30:00+07:00",
+  "headline": "AI xây dựng: Arent thêm dự toán AI, EARTHBRAIN chấm điểm thợ lái máy, Trung Quốc khoe công trường thông minh; toàn cầu: Singapore truy tố Megaspeed, Mỹ chip AI thành luật không cần ký; chuỗi cung ứng: tàu Á–Bắc Mỹ đúng giờ chỉ 22,1%, giá thép 2027 dự báo giảm; Việt Nam: dự thảo nghị định Luật Đấu thầu",
+  "digest": [
+    {
+      "title": "AI xây dựng: dự toán, chấm điểm thao tác máy và công trường thông minh",
+      "text": "Arent (Nhật) ra bản web dự toán và quản lý ảnh hiện trường trong GENBA Dock, đọc báo giá nhà thầu phụ và để AI soạn đề xuất chỉnh đơn giá cho người lập dự toán duyệt (theo hãng; chưa bóc khối lượng, giá chưa công bố). EARTHBRAIN (Komatsu nắm 54,5%) ra ứng dụng chấm thao tác đào của máy xúc trên thang 100, miễn phí đến hết 3/2027 (theo hãng). Trung Quốc: CSCEC Cục 3 khánh thành trung tâm xây dựng thông minh ở Trùng Khánh, XCMG trình diễn đội máy không người lái — số liệu phần lớn do doanh nghiệp công bố.",
+      "item_ids": [
+        "n-20261229-02-arent-genba-dock-du-toan-mcp",
+        "n-20261229-03-earthbrain-udemigaki-cham-diem-tho-lai",
+        "n-20261229-04-cscec-chongqing-trung-tam-xay-dung-thong-minh",
+        "n-20261229-05-xcmg-doi-xe-khong-nguoi-lai-bauma-china"
+      ]
+    },
+    {
+      "title": "Mua sắm công tại Việt Nam: dự thảo nghị định hướng dẫn Luật Đấu thầu 2026",
+      "text": "Theo Báo Đấu thầu (28/12), Luật Đấu thầu 2026 hiệu lực từ 1/3/2027; dự thảo nghị định đề xuất nâng hạn mức chào giá và mua sắm trực tuyến từ 2 lên 5 tỷ đồng (gói mua sắm) và từ 5 lên 10 tỷ đồng (gói thuộc dự án), thống nhất mẫu hợp đồng xây lắp; đại biểu nêu bất cập hạn 7 ngày giải quyết kiến nghị. Đây là nội dung dự thảo, cần đối chiếu văn bản chính thức khi ban hành.",
+      "item_ids": [
+        "n-20261229-35-baodauthau-nghi-dinh-dau-thau-hcm"
+      ]
+    },
+    {
+      "title": "Chuỗi cung ứng: tàu đúng giờ xuống thấp, giá thép 2027 dự báo yếu",
+      "text": "WiseTech (qua FreightWaves, 23/12): tuyến Á–Bắc Mỹ rủi ro cao, tàu đến đúng giờ tháng 11 chỉ 22,1%, tuyến Á–Âu 9,6% — chưa phải tuyến vào Việt Nam. Hapag-Lloyd/Maersk (thông cáo hãng) nhắm độ tin cậy lịch tàu trên 90% cho 2027, triển khai dần sau Tết. Mysteel dự báo chỉ số giá thép Trung Quốc 2027 giảm 4,2% (kịch bản cơ sở); giá thép Hòa Phát trong nước ngày 28/12: thép cuộn CB240 14.920 đồng/kg.",
+      "item_ids": [
+        "n-20261229-31-wisetech-asia-na-reliability",
+        "n-20261229-34-gemini-network-2027",
+        "n-20261229-33-mysteel-steel-index-2027",
+        "n-20261229-37-gia-thep-28-12-2026"
+      ]
+    },
+    {
+      "title": "Công nghệ & AI toàn cầu: chip, kiểm soát xuất khẩu và an ninh mạng",
+      "text": "Singapore truy tố Megaspeed về 576 máy chủ chứa chip Nvidia H800 (khoảng 161,8 triệu USD; hãng phủ nhận). Ông Trump đảo ngược: sẽ không ký nhưng để dự luật kiểm soát xuất khẩu chip AI thành luật. Caixin/Reuters: tin tặc dùng AI xâm nhập tài khoản thanh toán bù trừ của hơn 50 công ty thanh toán Trung Quốc. SK hynix nói (theo hãng, qua trang đăng lại) đã sản xuất hàng loạt HBM4E 8 lớp từ 27/12.",
+      "item_ids": [
+        "n-20261229-21-megaspeed-charged",
+        "n-20261229-22-trump-unsigned-chip-law",
+        "n-20261229-23-china-payment-ai-hack",
+        "n-20261229-25-skhynix-hbm4e-mass-production"
+      ]
+    },
+    {
+      "title": "Bộ nhớ và thiết bị: hợp đồng dài hạn 7 năm, giá giao ngay DDR5 giảm nhưng chưa chắc rẻ hơn",
+      "text": "Samsung và SK hynix kéo dài hợp đồng dài hạn chip nhớ lên tới 7 năm (nguồn trong ngành); RDIMM DDR5 32GB giao ngay giảm hơn 43% từ 12/10 đến 21/12 trong khi TrendForce vẫn dự báo giá hợp đồng DRAM phổ thông quý này tăng 10–15% và Micron nói DRAM khan hơn năm 2027–2028. Với bộ phận mua sắm thiết bị CNTT/BMS: không nên kỳ vọng giá bộ nhớ giảm nhanh.",
+      "item_ids": [
+        "n-20261229-39-samsung-skhynix-lta-7-nam",
+        "n-20261229-40-ddr5-spot-giam-hop-dong-tang"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "n-20261229-01-landcros-startup-thang-cuoc",
+      "title": "AI tech winners at Hitachi-Landcros awards",
+      "title_vi": "Ba startup công nghệ AI thắng giải Hitachi-Landcros",
+      "source": {
+        "name": "Construction Briefing",
+        "kind": "báo ngành xây dựng (Anh)"
+      },
+      "url": "https://www.constructionbriefing.com/news/ai-tech-winners-at-hitachi-landcros-awards/8140070.article",
+      "published": "2026-12-23",
+      "time_known": false,
+      "date_basis": "Ngày 23/12/2026 ghi trên trang bài (byline Murray Pollok); không có giờ.",
+      "topic": "ai_xd",
+      "region": "EU",
+      "summary_vi": "Hitachi Construction Machinery (Europe) công bố ba đơn vị thắng cuộc thi Landcros Innovation Studios Europe Challenge 2026: Leasi (Na Uy, AI tối ưu phân bổ và khai thác đội máy từ dữ liệu telematics, thuê và bảo trì), Hive Autonomy (Na Uy, cải tạo xe xúc lật để vận hành không người lái dưới giám sát từ xa) và abaut (Đức, hệ điều hành \"physical AI\" kết hợp máy, camera, cảm biến cho công trường và mỏ đá). Chín đơn vị vào chung kết đã trình bày ngày 3/12 tại Amsterdam trước ban giám khảo gồm Hitachi, Loxam, CRH Ventures, Ferrovial và Leonard (Vinci). Tất cả đơn vị chung kết được xem xét cho dự án thí điểm có trả phí; ba đội thắng được mời trưng bày cùng HCME tại Intermat Paris tháng 4/2027.",
+      "why_it_matters": "Cho thấy các hãng máy lớn đang mở cổng thí điểm cho startup AI về điều phối đội máy và máy tự hành; đây là nguồn ý tưởng cho việc thuê/mua thiết bị thi công. Đây mới là giải thưởng và cam kết xem xét thí điểm, chưa có kết quả triển khai.",
+      "tags": [
+        "Hitachi",
+        "Landcros",
+        "máy tự hành",
+        "telematics",
+        "startup",
+        "đội máy"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (Construction Briefing, 23/12/2026) và đọc nội dung bài; ngày lấy từ trang.",
+      "accessed": "2026-12-29",
+      "note": "Cuộc thi đã được nhắc ở bản tin 7/12 (giai đoạn chung kết); bài này là thông báo đội thắng cuộc."
+    },
+    {
+      "id": "n-20261229-02-arent-genba-dock-du-toan-mcp",
+      "title": "Arent Adds Estimating and Site Photos to GENBA Dock, and Trials AI Access to Its Schedules",
+      "title_vi": "Arent bổ sung dự toán và ảnh hiện trường vào GENBA Dock, thử nghiệm cho trợ lý AI truy cập lịch tiến độ",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "báo/bản tin chuyên về AI xây dựng"
+      },
+      "url": "https://www.constructionindustry.ai/product/arent-genba-dock-estimating-photo-management-procolla-mcp/",
+      "published": "2026-12-28",
+      "time_known": false,
+      "date_basis": "Metadata trang ghi 2026-12-28T00:00:00Z (không có giờ cụ thể); tác giả Hugo Pegley.",
+      "topic": "ai_xd",
+      "region": "JP",
+      "summary_vi": "Arent (Tokyo, niêm yết sàn Growth) ngày 22/12 ra bản web của hai sản phẩm trong dòng GENBA Dock: lập dự toán xây dựng và quản lý ảnh hiện trường công trình dân dụng. Phần dự toán nhập hạng mục dạng CSV theo chuẩn BCS, đọc báo giá nhà thầu phụ (kể cả PDF) để so sánh, AI soạn đề xuất chỉnh đơn giá để người lập dự toán duyệt; chưa có bóc khối lượng, hãng dự kiến có AI bóc tách từ bản vẽ 2D và nhập khối lượng từ mô hình từ 2027. Ngày 24/12, công cụ tiến độ PROCOLLA (phát triển cùng Obayashi) hỗ trợ giao thức MCP để Copilot, ChatGPT, Claude, Gemini hỏi tiến độ theo tuần hoặc việc quá hạn; hiện chỉ đọc, thử nghiệm theo từng khách hàng đăng ký. Hãng nói sẽ ra tám sản phẩm vào mùa xuân 2027 và thời điểm có thể thay đổi; giá chưa công bố.",
+      "why_it_matters": "Dự toán có AI đề xuất đơn giá và so sánh báo giá thầu phụ là hướng liên quan trực tiếp đến đấu thầu, nhưng hiện vẫn thiếu bóc khối lượng và lộ trình còn có thể dời. Điểm đáng theo dõi là mô hình \"AI đề xuất, người duyệt\" và cách các công cụ nối dữ liệu qua MCP.",
+      "tags": [
+        "Nhật Bản",
+        "dự toán",
+        "MCP",
+        "tiến độ",
+        "Arent",
+        "GENBA Dock"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (constructionindustry.ai, 28/12/2026) và đọc nội dung bài; ngày lấy từ trang.",
+      "accessed": "2026-12-29",
+      "note": "Bản tin tổng hợp của một trang độc lập dựa trên thông cáo PR Times của Arent; các tính năng và lộ trình là của hãng."
+    },
+    {
+      "id": "n-20261229-03-earthbrain-udemigaki-cham-diem-tho-lai",
+      "title": "A Komatsu-Backed App Now Grades Excavator Operators Out of 100",
+      "title_vi": "Ứng dụng do Komatsu hậu thuẫn chấm điểm thợ lái máy xúc trên thang 100",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "báo/bản tin chuyên về AI xây dựng"
+      },
+      "url": "https://www.constructionindustry.ai/product/earthbrain-udemigaki-excavator-operator-scoring-app/",
+      "published": "2026-12-28",
+      "time_known": false,
+      "date_basis": "Metadata trang ghi 2026-12-28T00:00:00Z (không có giờ cụ thể).",
+      "topic": "ai_xd",
+      "region": "JP",
+      "summary_vi": "EARTHBRAIN (Tokyo; Komatsu nắm 54,5%) ra mắt Udemigaki, ứng dụng Android chấm điểm thao tác đào của máy xúc trên thang 100, đưa vào hoạt động từ 14/12 theo thông báo ngày 17/12. Máy phải có hệ thống Smart Construction 3D Machine Guidance; sau 100 lần đào ứng dụng cho điểm và phản hồi theo khoảng cách đào, tốc độ tay cần, độ chính xác theo phương đứng và độ dao động giữa các lần. Theo hãng, ứng dụng được phát triển từ dữ liệu chuyển động Komatsu thu từ 30.000 máy. Miễn phí tháng đến hết 3/2027 theo chương trình ra mắt, giá sau đó chưa nêu; điểm số chỉ là tham khảo, phụ thuộc đất và điều kiện thi công, và hiện mới chấm việc đào và xúc.",
+      "why_it_matters": "Chấm điểm thợ lái có thể hỗ trợ đào tạo và đánh giá nhà thầu thi công đất, nhưng điểm phụ thuộc loại đất và máy nên khó so sánh giữa công trường. Cần hỏi nhà thầu về dữ liệu này trước khi dùng làm tiêu chí chọn thầu.",
+      "tags": [
+        "Komatsu",
+        "máy xúc",
+        "đào tạo vận hành",
+        "Smart Construction",
+        "Nhật Bản"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (constructionindustry.ai, 28/12/2026) và đọc nội dung bài; ngày lấy từ trang.",
+      "accessed": "2026-12-29",
+      "note": "Số liệu 30.000 máy và mô tả tính năng là của EARTHBRAIN/Komatsu, bài chưa kiểm chứng độc lập.",
+      "idea_ids": [
+        "20261229-07-phieu-cham-tay-nghe-lai-may-thue-ngoai"
+      ]
+    },
+    {
+      "id": "n-20261229-04-cscec-chongqing-trung-tam-xay-dung-thong-minh",
+      "title": "中建三局重庆智能建造创新中心揭牌  打造智能建造新范式",
+      "title_vi": "Trung tâm đổi mới xây dựng thông minh Trùng Khánh của CSCEC Cục 3 ra mắt, hướng tới mô hình xây dựng thông minh mới",
+      "source": {
+        "name": "Science and Technology Daily (科技日报)",
+        "kind": "báo nhà nước Trung Quốc"
+      },
+      "url": "https://www.stdaily.com/web/gdxw/2026-12/23/content_635028.html",
+      "published": "2026-12-23T20:31:54+08:00",
+      "time_known": true,
+      "date_basis": "Giờ đăng 2026-12-23 20:31:54 ghi trên trang bài (giờ Bắc Kinh).",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Ngày 23/12 tại Trùng Khánh, Trung tâm Đổi mới Xây dựng Thông minh của CSCEC Cục 3 được khánh thành nhân buổi trao đổi quản lý dự án và tham quan chất lượng - an toàn tại dự án tái định cư Thạch Xuyên giai đoạn 2. Tại công trường có cần trục tháp điều khiển từ xa qua 5G, drone tuần tra dùng AI phát hiện nguy cơ, sáu loại robot (phun sơn, lắp tấm ALC, định vị, kiểm tra, vận chuyển vật liệu), bản đồ số công trường và hệ thống quản lý thông minh nối tám mô-đun nghiệp vụ. Bài nêu 44 biện pháp cho \"nhà ở tốt\" và việc quản lý trực tuyến 60 loại công việc nguy hiểm lớn, 18 loại thao tác nguy hiểm; tòa nhà gần như không tiêu thụ năng lượng giảm 60% đến 75% mức tiêu thụ so với thông thường. Bài không trích lời cá nhân nào.",
+      "why_it_matters": "Một nhà thầu quốc doanh Trung Quốc gói công nghệ công trường (robot, drone AI, BIM, cấu kiện đúc sẵn) thành một trung tâm chuẩn hóa; đây là tham chiếu để đặt yêu cầu về công nghệ thi công khi làm việc với tổng thầu. Số liệu hiệu quả đều do phía tổ chức công bố, bài chưa có đánh giá độc lập.",
+      "tags": [
+        "Trung Quốc",
+        "CSCEC",
+        "robot thi công",
+        "drone",
+        "BIM",
+        "5G",
+        "nhà ở"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (stdaily.com, 23/12/2026) và đọc nội dung bài; ngày lấy từ trang.",
+      "accessed": "2026-12-29",
+      "note": "Báo nhà nước đưa tin về sự kiện của doanh nghiệp nhà nước; số liệu tiết kiệm năng lượng là của bên tổ chức."
+    },
+    {
+      "id": "n-20261229-05-xcmg-doi-xe-khong-nguoi-lai-bauma-china",
+      "title": "XCMG showcases driverless fleets and electric machinery in Shanghai",
+      "title_vi": "XCMG trưng bày đội xe không người lái và máy điện tại Thượng Hải",
+      "source": {
+        "name": "China Daily",
+        "kind": "báo nhà nước Trung Quốc (tiếng Anh)"
+      },
+      "url": "https://www.chinadaily.com.cn/a/202612/23/WS6b2b35e7e4b03ebf851a3f3b.html",
+      "published": "2026-12-23",
+      "time_known": false,
+      "date_basis": "Ngày 23/12/2026 ghi trên trang (00:00, byline Yuan Shenggao); không có giờ thật.",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Tại bauma China 2026 (Thượng Hải, 23-27/11), XCMG dựng gian hàng 12.350 m2 với 76 máy chủ lực và 70 cụm linh kiện năng lượng mới/thông minh; theo bài, hơn 80% là mẫu thông minh và hơn 20 máy không người lái. Hãng giới thiệu đội máy không người lái đủ chu trình đào, xúc, vận chuyển, ủi, đầm nén và khu trình diễn gần 2.000 m2; chủ tịch Yang Dongsheng nói AI đang thay đổi máy xây dựng từ nhà máy đến công trường. Bài còn nêu các hợp đồng ký tại triển lãm (cần trục bánh xích cho Đông Nam Á, dự án Saudi, Uzbekistan, Tây Ban Nha, Đông Phi) và mốc máy xúc điện XE380EV thứ 2.000 giao ngày 18/11. Phần lớn số liệu do XCMG công bố.",
+      "why_it_matters": "Máy tự hành cả chu trình đào đắp và máy điện từ Trung Quốc đang được bán ra nhiều thị trường, trong đó có Đông Nam Á, nên đáng đưa vào so sánh khi xem xét thuê/mua thiết bị thi công phần thô. Vẫn cần xem năng suất thực tế và dịch vụ sau bán hàng, vì bài chủ yếu là trưng bày.",
+      "tags": [
+        "XCMG",
+        "bauma China",
+        "máy không người lái",
+        "máy xúc điện",
+        "Trung Quốc",
+        "thiết bị thi công"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (China Daily, 23/12/2026) và đọc nội dung bài; ngày lấy từ trang.",
+      "accessed": "2026-12-29",
+      "note": "Bài đăng ở báo nhà nước, nội dung dựa chủ yếu vào thông tin do XCMG cung cấp; sự kiện xảy ra 23-27/11, bài đăng 23/12."
+    },
+    {
+      "id": "n-20261229-06-drone-do-sau-khao-sat-ben-duoi-nuoc",
+      "title": "Beyond Aerial: Drones Take Construction Surveys Underwater",
+      "title_vi": "Ngoài trên không: drone khảo sát công trình dưới nước",
+      "source": {
+        "name": "For Construction Pros",
+        "kind": "báo ngành thiết bị xây dựng (Mỹ)"
+      },
+      "url": "https://www.forconstructionpros.com/construction-technology/surveying-layout/article/22979683/sph-engineering-underwater-surveys-made-easy-drone-bathymetry-technology",
+      "published": "2026-12-27T12:00:00+00:00",
+      "time_known": true,
+      "date_basis": "Metadata trang ghi 2026-12-27T12:00:00Z; byline Alexey Smirnov, 27/12/2026.",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Bài mô tả cách gắn máy đo sâu hồi âm lên drone để khảo sát hồ điều hòa, đo lớp bùn lắng và dung tích để ước lượng khối lượng nạo vét mà người đo đứng trên bờ. Theo nghiên cứu điển hình do SPH Engineering công bố, công ty tư vấn Urban Systems (Canada) giảm khoảng 75% thời gian hiện trường, việc từng mất một ngày xong trong chưa đầy hai giờ; bài nói đây là kết quả riêng của một đơn vị chứ không phải mức tiết kiệm chung. Dữ liệu xuất DXF cho CAD/GIS, một phần xử lý có AI nhưng vẫn cần người rà soát. Bài nêu giới hạn: cây thủy sinh, chất lỏng ăn mòn, thời lượng bay, và hồ lớn có thể hợp với thuyền hơn.",
+      "why_it_matters": "Khảo sát bằng drone giúp rút ngắn đo đạc ao hồ và hố móng ngập nước trước khi lập dự toán đào, nạo vét. Con số 75% là tuyên bố của nhà cung cấp, cần tự kiểm chứng trước khi dùng làm cơ sở dự toán.",
+      "tags": [
+        "drone",
+        "khảo sát",
+        "bathymetry",
+        "SPH Engineering",
+        "đo đạc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bằng WebFetch (For Construction Pros, 27/12/2026) và đọc nội dung bài; ngày lấy từ trang.",
+      "accessed": "2026-12-29",
+      "note": "Bài có liên kết thương mại với SPH Engineering; mọi số liệu hiệu quả là của nhà cung cấp."
+    },
+    {
+      "id": "n-20261229-07-linarc-ai-2027-du-lieu-ket-noi-va-niem-tin",
+      "title": "Construction AI in 2027: Connected Data and Trust Take Center Stage",
+      "title_vi": "AI xây dựng năm 2027: dữ liệu kết nối và niềm tin là trọng tâm",
+      "source": {
+        "name": "For Construction Pros (tác giả Shanthi Rajan, gắn thẻ Linarc)",
+        "kind": "báo ngành thiết bị xây dựng (Mỹ) - bài ý kiến"
+      },
+      "url": "https://www.forconstructionpros.com/construction-technology/automation-and-ai/article/22979583/linarc-construction-ai-2027-connected-data-drives-trust",
+      "published": "2026-12-24T09:00:00+00:00",
+      "time_known": true,
+      "date_basis": "Metadata trang ghi 2026-12-24T09:00:00Z; byline Shanthi Rajan.",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Tác giả dự báo đến 2027 nhà thầu sẽ muốn AI không chỉ xử lý tài liệu và trả lời câu hỏi mà còn phối hợp hành động giữa các nhóm và các công ty. Ví dụ nêu ra: bản vẽ kết cấu sửa dời tấm liên kết, AI đánh dấu thay đổi nhưng con người vẫn phải xác minh, xưởng phải giữ cấu kiện bị ảnh hưởng và nhóm phải đánh giá tác động chi phí, tiến độ. Bài lập luận cần một nền tảng dữ liệu kết nối với quyền truy cập theo cá nhân và hành động truy vết được, AI phải đưa bằng chứng, thừa nhận mức bất định, và để người chịu trách nhiệm quyết định các việc như lệnh thay đổi, đơn đặt hàng, thay đổi tiến độ. Bài không có số liệu hay khảo sát.",
+      "why_it_matters": "Bài ý kiến nhưng đúng điểm kiểm soát mua sắm: lệnh thay đổi và đơn đặt hàng vẫn cần người duyệt, kèm nhật ký ai duyệt gì. Khi chọn công cụ AI, nên đặt tiêu chí về truy vết và phân quyền.",
+      "tags": [
+        "ý kiến",
+        "dữ liệu kết nối",
+        "AI agent",
+        "lệnh thay đổi",
+        "đơn đặt hàng",
+        "kiểm soát"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "ý kiến",
+      "how_read": "Mở trang bằng WebFetch (For Construction Pros, 24/12/2026) và đọc nội dung bài; ngày lấy từ trang.",
+      "accessed": "2026-12-29",
+      "note": "Bài dự báo của tác giả có gắn thẻ nhà cung cấp Linarc; không phải tin sự kiện."
+    },
+    {
+      "id": "n-20261229-08-revizto-ky-nang-so-va-luc-luong-lao-dong",
+      "title": "The Race to Replace Experience and Build Digital Skills in Construction",
+      "title_vi": "Cuộc đua thay thế kinh nghiệm và xây dựng kỹ năng số trong ngành xây dựng",
+      "source": {
+        "name": "For Construction Pros (tác giả Arman Gukasyan, gắn thẻ Revizto)",
+        "kind": "báo ngành thiết bị xây dựng (Mỹ)"
+      },
+      "url": "https://www.forconstructionpros.com/business/business-services/training-education/article/22979669/revizto-construction-skills-gap-digital-training-for-next-generation",
+      "published": "2026-12-26T13:00:00+00:00",
+      "time_known": true,
+      "date_basis": "Metadata trang ghi 2026-12-26T13:00:00Z; byline Arman Gukasyan.",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Bài cho rằng ngành đối mặt đồng thời lực lượng lao động già đi và nhu cầu kỹ năng số khi AI, BIM lan rộng. Theo NCCER, 41% lao động xây dựng Mỹ sẽ nghỉ hưu đến năm 2031. Theo Báo cáo Thiết kế & Xây dựng số 2026 của Revizto (hơn 2.000 chuyên gia AECO, tám thị trường), 44% doanh nghiệp đang nâng kỹ năng đội ngũ hiện có và 40% dùng tự động hóa để giảm việc thủ công. Chương trình Revizto Academy miễn phí đã cấp hơn 13.500 chứng chỉ; bài kết luận cần kết hợp tuyển người mới, dạy kỹ năng số, chuyển giao tri thức và nâng kỹ năng, và lưu ý chứng chỉ không thay thế kinh nghiệm.",
+      "why_it_matters": "Thiếu nhân lực có kinh nghiệm cộng với yêu cầu BIM/AI ảnh hưởng đến năng lực của nhà thầu mà ta đánh giá khi chọn thầu. Nên xem năng lực đào tạo số của nhà thầu, nhưng nguồn là nhà cung cấp phần mềm nên số liệu khảo sát chỉ mang tính tham khảo.",
+      "tags": [
+        "lao động",
+        "kỹ năng số",
+        "BIM",
+        "Revizto",
+        "khảo sát",
+        "đào tạo"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bằng WebFetch (For Construction Pros, 26/12/2026) và đọc nội dung bài; ngày lấy từ trang.",
+      "accessed": "2026-12-29",
+      "note": "Bài quảng bá báo cáo và chương trình đào tạo của Revizto; số liệu khảo sát là của Revizto, bài chưa có kiểm chứng độc lập."
+    },
+    {
+      "id": "n-20261229-09-octave-attune-apm-asset-twin",
+      "title": "Octave Adds AI Asset Twin Generator to Attune APM",
+      "title_vi": "Octave bổ sung công cụ AI tạo bản sao số tài sản vào Attune APM",
+      "source": {
+        "name": "aec+tech",
+        "kind": "blog tổng hợp tin AEC"
+      },
+      "url": "https://www.aecplustech.com/blog/octave-attune-apm-asset-twin-generator",
+      "published": "2026-12-22",
+      "time_known": false,
+      "date_basis": "Ngày 22/12/2026 ghi trên trang bài; không có giờ.",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Octave Intelligence phát hành phiên bản mới của phần mềm quản lý hiệu suất tài sản Attune APM, có công cụ Asset Twin Generator dùng AI dựng bản sao số của tài sản từ tài liệu hiện có, dữ liệu vận hành và dữ liệu thời gian thực; kỹ sư xem xét từng bản sao trước khi dùng. Theo Octave, bản sao đến bước rà soát trong vài phút thay vì vài tuần và triển khai sau rà soát mất vài giờ thay vì vài tháng trong thử nghiệm sớm; bài ghi rõ đây là kết quả của hãng, chưa kiểm chứng. Nền tảng AI-native dự kiến đầu 2027, giá chưa công bố; bài nêu các câu hỏi mở về định dạng tài liệu hỗ trợ, cách giữ đồng bộ và chi phí.",
+      "why_it_matters": "Hướng liên quan khi bàn giao tài sản: dựng bản sao số từ hồ sơ có sẵn nếu làm được sẽ giảm công sức quản lý vận hành sau bàn giao. Sản phẩm thiên về tài sản công nghiệp và còn nhiều câu hỏi mở nên chỉ nên theo dõi.",
+      "tags": [
+        "digital twin",
+        "bản sao số",
+        "Octave",
+        "APM",
+        "vận hành tài sản"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (aec+tech, 22/12/2026) và đọc nội dung bài; ngày lấy từ trang.",
+      "accessed": "2026-12-29",
+      "note": "Bài tổng hợp của blog độc lập dựa trên thông tin của hãng; số liệu nhanh hơn là của Octave. Sản phẩm thiên về tài sản công nghiệp/nhà máy."
+    },
+    {
+      "id": "n-20261229-10-aec-tech-tu-dong-hoa-thiet-ke-mep",
+      "title": "AI MEP Design Automation Draws Funding and Big Firm Pilots",
+      "title_vi": "Tự động hóa thiết kế MEP bằng AI thu hút vốn và thí điểm tại các hãng lớn",
+      "source": {
+        "name": "aec+tech",
+        "kind": "blog tổng hợp tin AEC"
+      },
+      "url": "https://www.aecplustech.com/blog/ai-mep-design-automation-funding",
+      "published": "2026-12-21",
+      "time_known": false,
+      "date_basis": "Ngày 21/12/2026 ghi trên trang bài; không có giờ.",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Bài tổng hợp cho thấy tự động hóa thiết kế cơ điện (MEP) là một trong những mảng sôi động nhất của phần mềm AEC: AECOM mua startup Na Uy Consigli (giá không công bố; báo Dagens Næringsliv đưa mức định giá 4 tỷ NOK, khoảng 390 triệu USD), Endra (Stockholm) huy động 50 triệu USD vòng A do Andreessen Horowitz dẫn đầu hồi 6/2026, h2x có Arup, WSP, Stantec làm khách hàng, còn Haskell thí điểm Augmenta và HVAKR. Con số \"giảm tới 90% thời gian kỹ thuật\" là tuyên bố của Consigli trước khi bị mua; CEO AECOM Troy Rudd nói công ty đã đi từ hiệu quả sang giành việc nhưng chưa lượng hóa đóng góp của AI. Bài khuyên hỏi về tuân thủ quy chuẩn địa phương, chữ ký kỹ sư và việc kết quả có sửa được trong Revit không.",
+      "why_it_matters": "Thiết kế MEP bằng AI có thể rút ngắn thời gian và cho nhiều phương án để so sánh chi phí trước khi mời thầu. Vì tuyên bố hiệu quả là của nhà cung cấp, cần tự kiểm chứng và làm rõ trách nhiệm ký duyệt.",
+      "tags": [
+        "MEP",
+        "thiết kế tự động",
+        "AECOM",
+        "Endra",
+        "Augmenta",
+        "funding"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (aec+tech, 21/12/2026) và đọc nội dung bài; ngày lấy từ trang.",
+      "accessed": "2026-12-29",
+      "note": "Bài của blog tổng hợp, trích lại nhiều nguồn; các tuyên bố hiệu quả là của nhà cung cấp.",
+      "older_than_7d": true,
+      "older_note": "Đăng ngày 21/12/2026, trước cửa sổ 7 ngày 1 ngày; giữ lại vì là tổng hợp mảng thiết kế MEP có ý nghĩa với chủ đầu tư."
+    },
+    {
+      "id": "n-20261229-11-han-quoc-565-ty-won-robot-xay-dung-chung-nhan",
+      "title": "건설로봇 실증 565억 확정…인증·데이터는 '빈손' 출발[최창민의 국토:AX]",
+      "title_vi": "Hàn Quốc chốt 56,5 tỷ won thí điểm robot xây dựng, nhưng chứng nhận và dữ liệu vẫn bắt đầu từ con số không",
+      "source": {
+        "name": "CBS Nocut News (노컷뉴스)",
+        "kind": "báo Hàn Quốc"
+      },
+      "url": "https://www.nocutnews.co.kr/news/6618888",
+      "published": "2026-12-09T05:00:00+09:00",
+      "time_known": true,
+      "date_basis": "Metadata trang ghi 9/12/2026 05:00 giờ Hàn Quốc; byline Choi Chang-min.",
+      "topic": "ai_xd",
+      "region": "KR",
+      "summary_vi": "Quốc hội Hàn Quốc thông qua ngân sách ngày 2/12, trong đó có 56,5 tỷ won cho dự án \"CO.AX\" (AI vật lý cho xây dựng và vận hành), thấp hơn đề xuất của chính phủ 2 tỷ won. Chương trình 2027-2031 gồm phòng thử nghiệm, hỗ trợ chi phí thử nghiệm (chính phủ chi 70% khi doanh nghiệp thử robot tại công trình công), chứng nhận và hỗ trợ mua thiết bị; năm cơ quan công đã nêu 20 nhu cầu robot như máy xúc điều khiển từ xa, robot đặt/thu cọc tiêu, robot kiểm tra cầu và robot buộc thép nối BIM. Tác giả chỉ ra Bộ Đất đai (MOLIT) sắp có hệ thống chứng nhận AI vật lý xây dựng đầu tiên nhưng hợp đồng nghiên cứu khung chứng nhận có kết quả khoảng tháng 8 năm sau, dữ liệu chuẩn chưa có và trách nhiệm pháp lý khi robot lỗi chưa rõ.",
+      "why_it_matters": "Chính sách Hàn Quốc cho thấy hướng nhà nước tài trợ thí điểm và đặt khung chứng nhận cho robot xây dựng; đây là tham chiếu khi Việt Nam tính đến tiêu chuẩn an toàn và trách nhiệm hợp đồng cho thiết bị tự động. Bài là chuyên mục phân tích có góc nhìn riêng của tác giả.",
+      "tags": [
+        "Hàn Quốc",
+        "robot xây dựng",
+        "chính sách",
+        "chứng nhận",
+        "AI vật lý",
+        "ngân sách"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (nocutnews.co.kr, 9/12/2026) và đọc nội dung bài; ngày lấy từ trang.",
+      "accessed": "2026-12-29",
+      "note": "Chuyên mục phân tích/ý kiến của phóng viên; các phát biểu của chuyên gia là của người được trích.",
+      "older_than_7d": true,
+      "older_note": "Đăng ngày 9/12/2026 (20 ngày trước); giữ lại vì là tin chính sách Hàn Quốc hiếm hoi có nội dung chi tiết, chưa được đăng trước đó."
+    },
+    {
+      "id": "n-20261229-21-megaspeed-charged",
+      "title": "Singapore charges Megaspeed over $161.8M of servers with Nvidia chips",
+      "title_vi": "Singapore truy tố Megaspeed liên quan 161,8 triệu USD máy chủ chứa chip Nvidia",
+      "source": {
+        "name": "The Next Web",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://thenextweb.com/news/singapore-megaspeed-criminal-charges-proceeds-nvidia",
+      "published": "2026-12-28T08:37:00Z",
+      "time_known": true,
+      "date_basis": "Thời điểm cập nhật của trang (bài đăng lần đầu 24/12 11:42 GMT, cập nhật 28/12 08:37 GMT khi cảnh sát nêu chi tiết cáo buộc)",
+      "topic": "ai_toan_cau",
+      "region": "SEA",
+      "summary_vi": "Cảnh sát Singapore cho biết ngày 28/12 đã truy tố Megaspeed International với hai tội danh âm mưu chuyển nhượng trái phép 576 máy chủ chứa chip Nvidia H800, trị giá khoảng 161,8 triệu USD (512 máy Dell trị giá 142,8 triệu USD và 64 máy Asus trị giá 19,04 triệu USD). Đây là cáo buộc hình sự đầu tiên với công ty; mức phạt tối đa 1 triệu SGD mỗi tội hoặc gấp đôi giá trị tài sản phạm pháp nếu cao hơn. Theo bài báo, cáo buộc thuộc luật về lợi ích từ tội phạm chứ không phải luật xuất khẩu của Mỹ và không cáo buộc Megaspeed buôn chip sang Trung Quốc. Megaspeed phủ nhận sai phạm, phiên tòa tiếp theo là 22/2.",
+      "why_it_matters": "Vụ này cho thấy chuỗi cung ứng thiết bị AI đang bị truy vết đến từng nhà trung gian và nhà cung cấp đám mây; với bên mua sắm hạ tầng số, rủi ro tuân thủ của đối tác cho thuê/lưu trữ máy chủ cần được rà soát trong hợp đồng.",
+      "tags": [
+        "Megaspeed",
+        "Nvidia",
+        "Singapore",
+        "kiểm soát xuất khẩu",
+        "buôn lậu chip",
+        "H800"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch, đọc toàn bộ nội dung bài (tiêu đề, bút danh Ana-Maria Stanciuc, mốc đăng/cập nhật, số liệu cáo buộc, lời luật sư Megaspeed).",
+      "accessed": "2026-12-29",
+      "note": "Diễn biến mới của vụ Megaspeed đã đăng ngày 03-16/12: lần đầu Singapore chính thức đưa ra cáo buộc hình sự (28/12). SCMP (25/12) đã báo trước việc truy tố."
+    },
+    {
+      "id": "n-20261229-22-trump-unsigned-chip-law",
+      "title": "Trump says he won't sign chip export control bill but will let it become law",
+      "title_vi": "Trump nói sẽ không ký dự luật kiểm soát xuất khẩu chip nhưng để nó thành luật",
+      "source": {
+        "name": "ABC News",
+        "kind": "hãng tin"
+      },
+      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+      "published": "2026-12-27",
+      "time_known": false,
+      "date_basis": "Mốc hiển thị trên trang: 27/12/2026 20:35 (múi giờ không ghi)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Ngày 27/12, ông Trump cho biết sẽ không ký Đạo luật Hiện đại hóa Kiểm soát Xuất khẩu 2026 nhưng để dự luật thành luật khi không có chữ ký, đảo ngược phát biểu hôm 24/12 rằng ông sẽ ký. Ông viết rằng dự luật \"does serious damage to our relationship with China\", sẽ thúc đẩy Trung Quốc tăng tốc sản xuất chip nội địa và gây hại cho nông dân Mỹ, đồng thời cho rằng luật hiện hành đã đủ thẩm quyền. Theo bài, Thượng viện thông qua dự luật nhất trí và Hạ viện 331-0; dự luật chia chip thành nhóm \"restricted\" (gồm Blackwell, không được cấp phép sang doanh nghiệp Trung Quốc) và \"covered\" (gồm H200, được phép nếu báo trước Quốc hội 15 ngày), đồng thời hạn chế truy cập qua đám mây và yêu cầu theo dõi chip.",
+      "why_it_matters": "Dù không có chữ ký, khung kiểm soát chip vẫn có hiệu lực, nên giá và nguồn cung máy chủ AI cho khu vực ngoài Mỹ-Trung sẽ còn chịu biến động về điều kiện xuất khẩu và truy xuất; bên mua nên đưa điều khoản thay đổi pháp lý và giao hàng vào hợp đồng thiết bị.",
+      "tags": [
+        "Trump",
+        "kiểm soát xuất khẩu",
+        "chip AI",
+        "Nvidia",
+        "Blackwell",
+        "H200",
+        "Trung Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch, đọc toàn bộ nội dung bài của ABC News (bút danh Shafiq Najib, Lalee Ibssa); đối chiếu thêm với bài Yahoo Finance (27/12, 14:15 PST) và Benzinga cùng ngày.",
+      "accessed": "2026-12-29",
+      "note": "Diễn biến mới của sự kiện đã đăng 25-27/12 (Trump nói sẽ ký): ngày 27/12 ông đảo ngược, để dự luật thành luật không cần ký. Yahoo Finance nêu luật có hiệu lực vì thời hạn 10 ngày hết trước khi Quốc hội khóa này kết thúc ngày 3/1/2027."
+    },
+    {
+      "id": "n-20261229-23-china-payment-ai-hack",
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "title_vi": "Tin tặc dùng AI tấn công hơn 50 công ty thanh toán Trung Quốc, theo Caixin",
+      "source": {
+        "name": "Reuters (qua Investing.com)",
+        "kind": "hãng tin"
+      },
+      "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
+      "published": "2026-12-27",
+      "time_known": false,
+      "date_basis": "Mốc hiển thị trên trang: 27/12/2026 00:33, cập nhật 19:36 (múi giờ không ghi)",
+      "topic": "ai_toan_cau",
+      "region": "CN",
+      "summary_vi": "Theo Reuters dẫn Caixin, tin tặc dùng AI đã xâm nhập tài khoản thanh toán bù trừ của hơn 50 công ty thanh toán bên thứ ba ở Trung Quốc. Một công ty mất hàng triệu nhân dân tệ, tương đương hàng trăm nghìn USD theo bài. Đợt tấn công mới nhất xảy ra tối thứ Năm theo nguồn tin ngành của Caixin; Caixin cho biết đây là vụ đầu tiên ở đại lục kể từ khi làn sóng tấn công tài chính có AI hỗ trợ bùng lên từ cuối tháng 9. Cơ quan quản lý tài chính đã cảnh báo các tổ chức tăng cường phòng vệ vào thứ Sáu.",
+      "why_it_matters": "Tấn công tự động bằng AI đang chạm tới hạ tầng thanh toán, nên các nhà phát triển và nhà thầu đang dùng cổng thanh toán, phần mềm quản lý và tài khoản ngân hàng điện tử cần soát lại kiểm soát truy cập, hạn mức chuyển tiền và quy trình xác nhận hai lớp với nhà cung cấp.",
+      "tags": [
+        "an ninh mạng",
+        "tấn công bằng AI",
+        "thanh toán",
+        "Trung Quốc",
+        "Caixin"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch, đọc toàn bộ bài Reuters đăng lại trên Investing.com; đối chiếu bản đăng lại trên The Standard (HK, 27/12 14:39 HKT).",
+      "accessed": "2026-12-29",
+      "note": "Bài ngắn, các chi tiết nhà cung cấp phần mềm bị khai thác không có trong bản đã đọc nên không đưa vào."
+    },
+    {
+      "id": "n-20261229-24-hinton-fda-style-ai",
+      "title": "Geoffrey Hinton warns of a 'very bleak future' if AI risks go unchecked",
+      "title_vi": "Geoffrey Hinton cảnh báo \"tương lai rất ảm đạm\" nếu rủi ro AI không được kiểm soát",
+      "source": {
+        "name": "Periskopi",
+        "kind": "báo điện tử"
+      },
+      "url": "https://periskopi.com/en/2026/12/geoffrey-hinton-warns-bleak-future-risks-unchecked",
+      "published": "2026-12-27T13:48:23Z",
+      "time_known": true,
+      "date_basis": "Siêu dữ liệu của trang (2026-12-27T13:48:23Z)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Trên chương trình đặc biệt \"AI: The Promise & the Peril\" của ABC News, ông Geoffrey Hinton (Nobel Vật lý 2024) nói tương lai sẽ rất ảm đạm nếu rủi ro AI không được kiểm soát đúng cách, nêu tấn công mạng, virus do AI thiết kế, thất nghiệp hàng loạt và khả năng AI vượt kiểm soát. Ông đề xuất quản lý AI như FDA quản lý thuốc, cho rằng các công ty lớn đã chống lại chuẩn mực này, và nói có thể cần một sự cố cỡ Chernobyl để thức tỉnh chính giới. Cùng chương trình, Thượng nghị sĩ Bernie Sanders gọi AI là \"khẩn cấp quốc gia\" và kêu gọi tạm dừng phát triển AI tiên tiến.",
+      "why_it_matters": "Đây là tiếng nói có sức nặng thúc đẩy yêu cầu kiểm định trước khi phát hành AI; nếu xu hướng này thành luật, chi phí tuân thủ và độ trễ ra mắt công cụ AI cho xây dựng/chuỗi cung ứng có thể thay đổi, nhưng hiện mới là kêu gọi chứ chưa phải quy định.",
+      "tags": [
+        "Geoffrey Hinton",
+        "quản lý AI",
+        "an toàn AI",
+        "ABC News",
+        "Bernie Sanders"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch, đọc toàn bộ bài Periskopi (bút danh Zgjim Prebreza); đối chiếu với bản The Bay Area Brief (27/12 10:19 PT) cùng dẫn Anadolu và IBTimes Australia. Trang gốc ABC không mở được (bị chặn).",
+      "accessed": "2026-12-29",
+      "note": "Phát biểu của ông Sanders về \"khẩn cấp quốc gia\" đã có trong bản tin 03/12; điểm mới là phát biểu của Hinton ngày 27/12."
+    },
+    {
+      "id": "n-20261229-25-skhynix-hbm4e-mass-production",
+      "title": "SK hynix starts mass production of eight-layer HBM4E memory",
+      "title_vi": "SK hynix bắt đầu sản xuất hàng loạt bộ nhớ HBM4E 8 lớp",
+      "source": {
+        "name": "AI.info (đăng lại thông cáo SK hynix)",
+        "kind": "trang tổng hợp"
+      },
+      "url": "https://ai.info/news/sk-hynix-hbm4e-eight-layer-mass-production",
+      "published": "2026-12-27T11:43:00Z",
+      "time_known": true,
+      "date_basis": "Siêu dữ liệu của trang (27/12/2026 11:43 UTC)",
+      "topic": "ai_toan_cau",
+      "region": "KR",
+      "summary_vi": "Theo thông cáo của SK hynix do AI.info đăng lại, hãng bắt đầu sản xuất hàng loạt từ 27/12 loại HBM4E 32GB gồm 8 lớp chip DRAM 32Gb xếp chồng, sớm hơn lịch đầu năm sau mà Korea Times từng đưa. Theo hãng, tốc độ trên 16 Gbps mỗi chân và hiệu suất điện năng tốt hơn HBM4 trên 20%; chip DRAM dùng tiến trình 1c (thế hệ 10nm thứ sáu) với đế 12nm và đóng gói Advanced MR-MUF. Hồi tháng 6, hãng đã gửi mẫu bản 12 lớp 48GB.",
+      "why_it_matters": "Bộ nhớ băng thông cao là một nút thắt của máy chủ AI, nên lịch sản xuất hàng loạt sớm hơn có thể ảnh hưởng thời gian giao và giá máy chủ/trung tâm dữ liệu năm 2027; bên mua thiết bị nên theo dõi thêm xác nhận từ khách hàng.",
+      "tags": [
+        "SK hynix",
+        "HBM4E",
+        "bộ nhớ",
+        "chip AI",
+        "Hàn Quốc",
+        "sản xuất hàng loạt"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang AI.info bằng WebFetch và đọc toàn bộ nội dung trang tóm lược thông cáo SK hynix. Thông cáo gốc (news.skhynix.com) và bài Korea Times không mở được (bị chặn), nên các thông số là lời hãng qua trang đăng lại.",
+      "accessed": "2026-12-29",
+      "note": "Nguồn là trang tổng hợp đăng lại thông cáo, chưa đối chiếu với trang gốc của hãng."
+    },
+    {
+      "id": "n-20261229-26-spacex-arizona-appeals",
+      "title": "Four appeals challenge SpaceX's $50bn Arizona permit",
+      "title_vi": "Bốn đơn kháng nghị thách thức giấy phép 50 tỷ USD của SpaceX tại Arizona",
+      "source": {
+        "name": "AI Affairs",
+        "kind": "trang tổng hợp"
+      },
+      "url": "https://www.aiaffairs.com/markets/spacex-arizona-data-centre-four-appeals/",
+      "published": "2026-12-27",
+      "time_known": false,
+      "date_basis": "Ngày đăng hiển thị trên trang: 27/12/2026 21:25 (múi giờ không ghi)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Hạt Cochise (Arizona) xác nhận ngày 24/12 đã nhận bốn đơn kháng nghị với giấy phép khu trung tâm dữ liệu Colossus 3 trị giá 50 tỷ USD của SpaceX gần Willcox: hai cư dân nộp 22/12 và bốn nhóm cùng bảy cư dân nộp 23/12. Ủy ban quy hoạch đã duyệt 747 mẫu Anh ngày 9/12 với 13 điều kiện (7-2), nhưng SpaceX sau đó mở rộng lên 1.351 mẫu và phần đất thêm chưa được duyệt cho trung tâm dữ liệu. Người kháng nghị cho rằng ủy ban không đủ thẩm quyền với dự án mở rộng và việc thông báo công chúng chưa đầy đủ; chủ tịch hội đồng đề xuất xử vào khoảng 15/1/2027. Dự án gồm chín tòa nhà siêu máy tính, nhu cầu điện tới 6 GW và 3,6 tỷ USD hạ tầng điện do SpaceX tự đầu tư.",
+      "why_it_matters": "Với công trình hạ tầng quy mô lớn, rủi ro nằm ở thủ tục quy hoạch, kháng nghị cộng đồng và tiến độ cấp phép chứ không chỉ ở vốn; đây là bài học về việc để dự phòng tiến độ và điều kiện phê duyệt khi lập kế hoạch mua sắm cho dự án nhạy cảm với dân cư.",
+      "tags": [
+        "SpaceX",
+        "Colossus 3",
+        "trung tâm dữ liệu",
+        "Arizona",
+        "cấp phép",
+        "kháng nghị"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang AI Affairs bằng WebFetch và đọc toàn bộ bài (trang tổng hợp dẫn International Business Times 27/12 và Arizona Daily Star 24/12). Bài IBTimes gốc không mở được (bị chặn); đối chiếu một phần với KTAR (23-24/12) về nội dung đơn kháng nghị và quy mô 747 so với 1.351 mẫu.",
+      "accessed": "2026-12-29",
+      "note": "Diễn biến mới của sự kiện đã đăng 11/12 (SpaceX được duyệt phân vùng Colossus 3): nay có bốn đơn kháng nghị và dự kiến phiên xử khoảng 15/1/2027. Nguồn là trang tổng hợp, chưa đọc bản gốc."
+    },
+    {
+      "id": "n-20261229-27-ai-labs-datacentre-outreach-jobs",
+      "title": "AI labs offer up to $295,000 for data centre outreach",
+      "title_vi": "Các phòng thí nghiệm AI trả tới 295.000 USD cho vị trí làm việc với cộng đồng quanh trung tâm dữ liệu",
+      "source": {
+        "name": "AI Affairs",
+        "kind": "trang tổng hợp"
+      },
+      "url": "https://www.aiaffairs.com/news/anthropic-openai-data-centre-community-outreach-jobs/",
+      "published": "2026-12-27",
+      "time_known": false,
+      "date_basis": "Ngày đăng hiển thị trên trang: 27/12/2026 (không có giờ)",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Anthropic đang tuyển quản lý tiếp xúc cộng đồng cho trung tâm dữ liệu với lương 265.000-295.000 USD ở Mỹ và vị trí Head of Community Relations, Compute 405.000-485.000 USD; OpenAI tuyển vị trí tương tự ở Texas và Đông Nam nước Mỹ với 177.000-251.000 USD kèm cổ phần. Bài dẫn Modo Energy: 62% trong 232 dự án trung tâm dữ liệu Mỹ bị dừng, hủy hoặc rút lui từ tháng 1 đến tháng 11/2026 là do cộng đồng phản đối và lệnh cấm tạm thời, với tổng ít nhất 66 GW. Google cũng rút kế hoạch giảm thuế tài sản 80 triệu USD ở Minnesota hồi tháng 10 rồi đề xuất tặng 20 triệu USD cho trường học địa phương vào tháng 12.",
+      "why_it_matters": "Các hãng AI coi chấp thuận của cộng đồng là điều kiện then chốt để xây trung tâm dữ liệu, tức tiến độ xây dựng chịu rủi ro xã hội ngang với rủi ro kỹ thuật; nhà thầu và bộ phận mua sắm nên tính trước chi phí và thời gian cho thủ tục tham vấn địa phương.",
+      "tags": [
+        "trung tâm dữ liệu",
+        "Anthropic",
+        "OpenAI",
+        "phản đối cộng đồng",
+        "Modo Energy",
+        "tuyển dụng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang AI Affairs bằng WebFetch và đọc toàn bộ bài; các bài gốc (IBTimes, Chosun Ilbo, MLQ) không mở được (bị chặn). Số liệu Modo Energy đối chiếu trực tiếp với báo cáo gốc của Modo (4/12): 232 dự án, 62%, ít nhất 66 GW.",
+      "accessed": "2026-12-29",
+      "note": "Mức lương Anthropic đã xuất hiện trong bài Baxtel 7/12; điểm mới là bản tổng hợp 27/12 gồm cả OpenAI, Google và số liệu Modo. Nguồn là trang tổng hợp."
+    },
+    {
+      "id": "n-20261229-28-hk-ai-supply-chain-ipo-rush",
+      "title": "AI Supply Chain Firms Lead Hong Kong's Year-End IPO Rush",
+      "title_vi": "Các công ty chuỗi cung ứng AI dẫn đầu làn sóng IPO cuối năm tại Hồng Kông",
+      "source": {
+        "name": "Emergent News (dẫn Bloomberg)",
+        "kind": "trang tổng hợp"
+      },
+      "url": "https://emergent.sh/news/ai-supply-chain-firms-hong-kong-ipo-rush",
+      "published": "2026-12-28",
+      "time_known": false,
+      "date_basis": "Mốc hiển thị trên trang: 28/12/2026 09:57 (múi giờ không ghi)",
+      "topic": "ai_toan_cau",
+      "region": "CN",
+      "summary_vi": "Theo Bloomberg do Emergent dẫn lại, năm công ty muốn huy động tổng cộng 2,73 tỷ HKD (khoảng 348 triệu USD) trong tuần giao dịch cuối năm 2026 tại Hồng Kông, trong đó XTX Technology (chip nhớ, Thâm Quyến) chào bán tới 708,34 triệu HKD và Hefei Youibot Robotics 562 triệu HKD. Alkaidsemi và Kunlun New Energy Materials lên sàn 29/12, XTX, Youibot và CVA (thiết kế chip AI biên) 30/12; PRM Technology hoãn đợt chào bán. Tổng IPO Hồng Kông năm 2026 đạt 52,8 tỷ USD, cao nhất từ 2010, nhưng chín trong 10 đợt niêm yết lớn nhất đang giao dịch dưới giá chào bán.",
+      "why_it_matters": "Dòng vốn đang dịch sang chip nhớ, robot và chip AI nội địa Trung Quốc, tín hiệu cho thấy chuỗi cung ứng thay thế đang được cấp vốn; tuy nhiên hiệu suất giá sau IPO yếu nhắc rằng nên thận trọng khi đánh giá năng lực tài chính nhà cung cấp mới.",
+      "tags": [
+        "IPO",
+        "Hồng Kông",
+        "chip nhớ",
+        "robot công nghiệp",
+        "chip AI",
+        "Trung Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch và đọc toàn bộ bài tóm lược của Emergent News Desk dẫn Bloomberg. Bài Bloomberg gốc không được mở nên số liệu là lời Bloomberg qua bên trung gian.",
+      "accessed": "2026-12-29",
+      "note": "Nguồn là trang tổng hợp dẫn Bloomberg; quy mô tin nhỏ hơn các mục khác, đặt cuối."
+    },
+    {
+      "id": "n-20261229-31-wisetech-asia-na-reliability",
+      "title": "WiseTech says Asia-North America ocean schedule reliability forecast plunges on capacity cuts",
+      "title_vi": "WiseTech: dự báo độ tin cậy lịch tàu Á – Bắc Mỹ lao dốc do hãng tàu cắt giảm năng lực",
+      "source": {
+        "name": "FreightWaves",
+        "kind": "báo ngành logistics"
+      },
+      "url": "https://www.freightwaves.com/news/wisetech-says-asia-north-america-ocean-schedule-reliability-forecast-plunges-on-capacity-cuts",
+      "published": "2026-12-23",
+      "time_known": false,
+      "date_basis": "Ngày đăng ghi trên trang (23/12/2026), không rõ giờ",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Theo báo cáo triển vọng tháng 12 của WiseTech, tuyến Á – Bắc Mỹ bị xếp mức rủi ro cao về năng lực, tính đúng giờ và thời gian vận chuyển, nguyên nhân là các hãng tàu cắt năng lực chứ không phải do nhu cầu. Tỷ lệ tàu đến đúng giờ tháng 11 giảm còn 22,1% (từ 25,6% của tháng 10); rủi ro bảo đảm chỗ đặt lên 45%, cao hơn mức trung bình lịch sử 43%. Tuyến Á – Âu cũng ở mức rủi ro cao với tỷ lệ đến đúng giờ 9,6% trong tháng 11. Ông Jon Charles (WiseTech) cho rằng việc chọn hãng tàu ảnh hưởng đến lead time và ngày giao hàng.",
+      "why_it_matters": "Với hàng nhập khẩu thiết bị, vật tư hoàn thiện đi các tuyến Á – Âu/Á – Mỹ, lịch tàu kém tin cậy buộc phải cộng thêm thời gian đệm vào kế hoạch giao hàng, nhất là trước kỳ nghỉ Tết 2027. Nên cân nhắc chọn hãng tàu theo độ đúng giờ thay vì chỉ theo giá cước.",
+      "tags": [
+        "cước container",
+        "độ tin cậy lịch tàu",
+        "WiseTech",
+        "Á – Bắc Mỹ",
+        "Á – Âu",
+        "Tết 2027"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bằng WebFetch (bản lưu trữ của trang) và đọc nội dung bài; đối chiếu ngày đăng với thông tin trên trang.",
+      "accessed": "2026-12-29",
+      "idea_ids": [
+        "20261229-06-phieu-dem-lead-time-theo-do-tin-cay-lich-tau"
+      ]
+    },
+    {
+      "id": "n-20261229-32-port-houston-steel-record",
+      "title": "Texas port sets November container record as imports surge 28%",
+      "title_vi": "Cảng Houston lập kỷ lục container tháng 11, lượng thép tăng hơn gấp đôi",
+      "source": {
+        "name": "FreightWaves",
+        "kind": "báo ngành logistics"
+      },
+      "url": "https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28",
+      "published": "2026-12-22",
+      "time_known": false,
+      "date_basis": "Ngày đăng ghi trên trang (22/12/2026), không rõ giờ",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Cảng Houston (Texas) xử lý 379.407 TEU trong tháng 11/2026, mức kỷ lục cho tháng 11 và tăng 13% so với cùng kỳ; container nhập khẩu có hàng tăng 28% lên 183.817 TEU. Tổng khối lượng hàng hóa tăng 21% lên 5,06 triệu tấn, trong đó thép tăng 109% lên 484.699 tấn và cảng cho biết thép đang trên đà năm bận rộn nhất hơn một thập kỷ. CEO cảng Charlie Jenkins nói nhu cầu hàng nhập khẩu tiêu dùng vẫn rất mạnh. Các ủy viên cảng cũng thúc đẩy khoản phí tàu để thu hồi tối đa 737,9 triệu USD chi phí Dự án 11, dự kiến áp dụng từ 1/2028.",
+      "why_it_matters": "Dòng thép nhập vào Mỹ tăng mạnh cho thấy thị trường thép Mỹ đang hút hàng, có thể thắt chặt nguồn cung và đẩy giá thép xuất khẩu từ châu Á. Đây là tín hiệu để theo dõi khi chốt đơn thép và kết cấu thép nhập khẩu.",
+      "tags": [
+        "cảng Houston",
+        "thép",
+        "container",
+        "nhập khẩu Mỹ",
+        "kỷ lục"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (bản lưu trữ của trang) và đọc nội dung bài; đối chiếu ngày đăng với thông tin trên trang.",
+      "accessed": "2026-12-29",
+      "note": "Mô tả meta của trang ghi nhầm 79.407 TEU; số liệu dùng ở đây là 379.407 TEU theo nội dung bài."
+    },
+    {
+      "id": "n-20261229-33-mysteel-steel-index-2027",
+      "title": "CONF: Mysteel forecasts China's steel price index to fall 4.2% in 2027",
+      "title_vi": "Mysteel dự báo chỉ số giá thép Trung Quốc năm 2027 giảm 4,2%",
+      "source": {
+        "name": "Mysteel",
+        "kind": "hãng tin giá thép/kim loại"
+      },
+      "url": "https://www.mysteel.net/news/5154511-conf-mysteel-forecasts-chinas-steel-price-index-to-fall-42-in-2027",
+      "published": "2026-12-23",
+      "time_known": false,
+      "date_basis": "Ngày đăng ghi trên trang (23/12/2026, 16:10; múi giờ không ghi rõ)",
+      "topic": "chuoi_cung_ung",
+      "region": "CN",
+      "summary_vi": "Tại hội nghị thường niên 2027 ở Vô Tích, chuyên gia trưởng Wang Jianhua của Mysteel dự báo chỉ số giá thép carbon tổng hợp bình quân năm 2027 khoảng 3.300 nhân dân tệ/tấn (khoảng 492 USD/tấn) trong kịch bản cơ sở, thấp hơn 4,2% so với 2026. Sản lượng thép thô Trung Quốc dự kiến giảm 1,4%, tiêu thụ biểu kiến giảm ít nhất 1,7% và xuất khẩu giảm khoảng 2%. Theo khảo sát 247 lò cao của Mysteel, chỉ khoảng 10% nhà máy có lãi từ bán thép kể từ giữa tháng 9. Ông Wang cho rằng nguồn cung là biến số lớn nhất và nếu thiếu can thiệp chính sách mạnh hơn thì cung – cầu sẽ tiếp tục yếu.",
+      "why_it_matters": "Dự báo giá thép Trung Quốc đi xuống là cơ sở để cân nhắc không khóa giá dài hạn quá sớm cho thép xây dựng năm 2027, đồng thời theo dõi rủi ro chính sách cắt giảm sản lượng có thể đảo chiều xu hướng. Cần đối chiếu thêm với giá thép trong nước và tỷ giá khi lập dự toán.",
+      "tags": [
+        "thép",
+        "Mysteel",
+        "dự báo 2027",
+        "Trung Quốc",
+        "giá thép"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "ý kiến",
+      "how_read": "Mở trang bằng WebFetch (bản lưu trữ của trang) và đọc nội dung bài; đối chiếu ngày đăng với thông tin trên trang.",
+      "accessed": "2026-12-29",
+      "note": "Là dự báo kịch bản cơ sở của Mysteel, không phải số liệu thực tế."
+    },
+    {
+      "id": "n-20261229-34-gemini-network-2027",
+      "title": "Hapag-Lloyd and Maersk build further resilience into customers' supply chains with updated Gemini network",
+      "title_vi": "Hapag-Lloyd và Maersk cập nhật mạng Gemini cho năm 2027 để tăng độ tin cậy",
+      "source": {
+        "name": "Cyprus Shipping News (đăng lại thông cáo Maersk/Hapag-Lloyd)",
+        "kind": "thông cáo của hãng tàu"
+      },
+      "url": "https://cyprusshippingnews.com/2026/12/22/hapag-lloyd-and-maersk-build-further-resilience-into-customers-supply-chains-with-updated-gemini-network/",
+      "published": "2026-12-22",
+      "time_known": false,
+      "date_basis": "Ngày đăng ghi trên trang (22/12/2026), không rõ giờ",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Hapag-Lloyd và Maersk công bố tối ưu hóa mạng tuyến Đông – Tây (Gemini) cho năm 2027, đặt mục tiêu độ tin cậy lịch tàu trên 90% theo phương pháp Sea-Intelligence. Thay đổi áp dụng cho tuyến Á – Âu, Ấn Độ/Trung Đông – Âu và các tuyến nối; có thêm điểm gọi trực tiếp tại Hồng Kông chiều từ châu Âu sang và các tuyến nối mới từ Hồng Kông. Mạng mới sẽ triển khai dần sau Tết Nguyên đán 2027. Ông Johan Sigsgaard (Maersk) và ông Anders Boenaes (Hapag-Lloyd) cho biết thay đổi dựa trên kinh nghiệm vận hành, với lịch trình gọn hơn và thêm thời gian đệm.",
+      "why_it_matters": "Lịch tàu và điểm gọi cảng sẽ thay đổi sau Tết 2027, nên các lô hàng nhập thiết bị, vật tư từ châu Âu cần được rà lại tuyến và thời gian vận chuyển với hãng tàu/forwarder. Đây là thông cáo của hãng tàu nên mục tiêu độ tin cậy chỉ là cam kết, chưa phải kết quả thực tế.",
+      "tags": [
+        "Gemini",
+        "Maersk",
+        "Hapag-Lloyd",
+        "mạng tuyến 2027",
+        "Á – Âu",
+        "Tết 2027"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bằng WebFetch (bản lưu trữ của trang) và đọc nội dung bài; đối chiếu ngày đăng với thông tin trên trang.",
+      "accessed": "2026-12-29",
+      "idea_ids": [
+        "20261229-06-phieu-dem-lead-time-theo-do-tin-cay-lich-tau"
+      ]
+    },
+    {
+      "id": "n-20261229-39-samsung-skhynix-lta-7-nam",
+      "title": "Samsung, SK hynix Extend Memory Supply Deals to Seven Years",
+      "title_vi": "Samsung, SK hynix kéo dài hợp đồng cung cấp bộ nhớ lên tới bảy năm",
+      "source": {
+        "name": "Seoul Economic Daily (bản tiếng Anh)",
+        "kind": "báo kinh tế Hàn Quốc"
+      },
+      "url": "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years",
+      "published": "2026-12-24T06:30:00+09:00",
+      "time_known": true,
+      "date_basis": "Thời gian đăng trên trang (24/12/2026 06:30 KST)",
+      "topic": "cong_nghe",
+      "region": "KR",
+      "summary_vi": "Theo nguồn trong ngành, Samsung và SK hynix đã kéo dài các hợp đồng dài hạn về chip nhớ từ tối đa 5 năm lên tới 7 năm; Micron cũng kéo dài tương tự. SK hynix đã ký với 14 khách hàng, bảo đảm hơn 50% tổng công suất 2027–2028; Samsung nói hồi tháng 10 đã ký với 10 khách hàng lớn, sản lượng đến 2030 chiếm tới 70% công suất. Cam kết mua của Dell, Super Micro và HPE tính đến cuối tháng 10 là 114,2 tỷ USD, gần gấp 5 lần 23,4 tỷ USD cùng kỳ năm trước. TrendForce dự báo thị trường bộ nhớ ở trạng thái dư cung nhẹ vào năm tới, và một số quan sát cho rằng hợp đồng dài hạn có thể làm chậm đà tăng giá.",
+      "why_it_matters": "Phần lớn công suất bộ nhớ đang bị các hợp đồng dài hạn cho khách hàng AI/trung tâm dữ liệu giữ chỗ, nên thiết bị điện tử, máy tính, thiết bị điều khiển và BMS mua theo lô nhỏ có thể tiếp tục chịu giá cao và lead time dài. Nên đặt hàng sớm và tính dự phòng giá cho các hạng mục thiết bị điện tử trong dự án.",
+      "tags": [
+        "chip nhớ",
+        "DRAM",
+        "hợp đồng dài hạn",
+        "Samsung",
+        "SK hynix",
+        "thiếu hụt linh kiện"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (bản lưu trữ của trang) và đọc nội dung bài; đối chiếu ngày đăng với thông tin trên trang.",
+      "accessed": "2026-12-29",
+      "note": "Một số thông tin dựa trên nguồn trong ngành không nêu tên."
+    },
+    {
+      "id": "n-20261229-40-ddr5-spot-giam-hop-dong-tang",
+      "title": "DDR5 spot prices are falling, but cheaper RAM in 2027 is still no sure thing",
+      "title_vi": "Giá DDR5 giao ngay đang giảm nhưng RAM rẻ hơn trong 2027 vẫn chưa chắc",
+      "source": {
+        "name": "Startup Fortune",
+        "kind": "trang tin công nghệ (tổng hợp số liệu TrendForce)"
+      },
+      "url": "https://startupfortune.com/ddr5-spot-prices-are-falling-but-cheaper-ram-in-2027-is-still-no-sure-thing/",
+      "published": "2026-12-25T01:16:00+05:30",
+      "time_known": true,
+      "date_basis": "Thời gian đăng trên trang (25/12/2026 01:16, +05:30)",
+      "topic": "cong_nghe",
+      "region": "Global",
+      "summary_vi": "Bài ghi nhận RDIMM DDR5 32GB giao ngay giảm hơn 43%, từ 2.185 USD (12/10) xuống 1.235 USD (số liệu ngày 21/12), và chip DDR5 16Gb trung bình 50,17 USD ngày 22/12. Theo bài, giá giao ngay chỉ chiếm khoảng một phần mười giao dịch DRAM; dự báo ngày 1/12 của TrendForce vẫn cho giá hợp đồng DRAM phổ thông tăng 10–15% trong quý này. CEO Micron Sanjay Mehrotra nói trong buổi công bố kết quả 17/12 rằng nguồn cung chưa theo kịp nhu cầu và DRAM sẽ khan hơn trong 2027 và 2028 so với 2026. Theo bài, kịch bản cơ sở của TrendForce chưa có giảm giá bộ nhớ cho PC trước 2028.",
+      "why_it_matters": "Giá giao ngay giảm chưa phản ánh giá hợp đồng mà các nhà sản xuất thiết bị phải trả, nên chưa nên kỳ vọng giá máy tính, thiết bị điện tử giảm sớm trong dự toán 2027. Bài là tổng hợp từ nhiều nguồn thứ cấp nên cần đối chiếu số liệu gốc khi dùng.",
+      "tags": [
+        "DDR5",
+        "giá giao ngay",
+        "giá hợp đồng",
+        "TrendForce",
+        "Micron",
+        "thiết bị điện tử"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng WebFetch (bản lưu trữ của trang) và đọc nội dung bài; đối chiếu ngày đăng với thông tin trên trang.",
+      "accessed": "2026-12-29",
+      "note": "Bài tổng hợp số liệu từ TrendForce, Seoul Economic Daily, The Elec, ETNews; chưa đối chiếu nguồn gốc."
+    },
+    {
+      "id": "n-20261229-35-baodauthau-nghi-dinh-dau-thau-hcm",
+      "title": "Xây dựng Nghị định hướng dẫn Luật Đấu thầu: Bảo đảm cạnh tranh, nâng cao hiệu quả thực thi",
+      "title_vi": "Xây dựng Nghị định hướng dẫn Luật Đấu thầu: Bảo đảm cạnh tranh, nâng cao hiệu quả thực thi",
+      "source": {
+        "name": "Báo Đấu thầu",
+        "kind": "báo chuyên ngành đấu thầu"
+      },
+      "url": "https://baodauthau.vn/xay-dung-nghi-dinh-huong-dan-luat-dau-thau-bao-dam-canh-tranh-nang-cao-hieu-qua-thuc-thi-post216686.html",
+      "published": "2026-12-28T09:53:00+07:00",
+      "time_known": true,
+      "date_basis": "Thời gian đăng trên trang (28/12/2026 09:53, GMT+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Cục Quản lý Đấu thầu (Bộ Tài chính) tổ chức tại TP.HCM hội nghị đầu tiên ở phía Nam lấy ý kiến dự thảo Nghị định chi tiết Luật Đấu thầu về lựa chọn nhà thầu. Theo bài, Luật Đấu thầu 2026 (số 60/2026/QH16) được Quốc hội thông qua ngày 21/11/2026 và có hiệu lực từ 1/3/2027; dự thảo nghị định gồm 13 chương, 117 điều, dự kiến hiệu lực cùng ngày. Ở chào giá và mua sắm trực tuyến, hạn mức gói mua sắm tăng từ 2 tỷ lên 5 tỷ đồng, gói thuộc dự án từ 5 tỷ lên 10 tỷ đồng. Dự thảo cũng thống nhất mẫu hợp đồng gói thầu xây lắp theo luật xây dựng và cho chủ đầu tư quyền chọn mẫu ngay từ bước lập hồ sơ mời thầu; các đại biểu địa phương nêu bất cập thời hạn 7 ngày giải quyết kiến nghị.",
+      "why_it_matters": "Các nhà thầu và chủ đầu tư cần chuẩn bị quy trình nội bộ cho mốc hiệu lực 1/3/2027, đặc biệt việc nâng hạn mức chào giá trực tuyến và thống nhất mẫu hợp đồng xây lắp. Đây vẫn là dự thảo lấy ý kiến nên nội dung có thể thay đổi trước khi ban hành.",
+      "tags": [
+        "Luật Đấu thầu 2026",
+        "nghị định hướng dẫn",
+        "chào giá trực tuyến",
+        "mẫu hợp đồng xây lắp",
+        "Cục Quản lý Đấu thầu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bằng WebFetch (bản lưu trữ của trang) và đọc nội dung bài; đối chiếu ngày đăng với thông tin trên trang.",
+      "accessed": "2026-12-29",
+      "note": "Cùng dự thảo nghị định với bài đã đăng ngày 26/12 nhưng đây là bản tin hội nghị lấy ý kiến tại TP.HCM với nội dung mới (hạn mức chào giá, mẫu hợp đồng, kiến nghị).",
+      "idea_ids": [
+        "20261229-08-bang-chuyen-doi-mua-sam-truoc-luat-dau-thau-2027"
+      ]
+    },
+    {
+      "id": "n-20261229-36-cafef-mbs-xay-dung-thep",
+      "title": "Doanh nghiệp xây dựng phân hóa lợi nhuận, ngành thép dự báo tăng trưởng mạnh",
+      "title_vi": "Doanh nghiệp xây dựng phân hóa lợi nhuận, ngành thép dự báo tăng trưởng mạnh",
+      "source": {
+        "name": "CafeF",
+        "kind": "báo kinh tế – tài chính"
+      },
+      "url": "https://cafef.vn/doanh-nghiep-xay-dung-phan-hoa-loi-nhuan-nganh-thep-du-bao-tang-truong-manh-188261227133441879.chn",
+      "published": "2026-12-27T13:34:00+07:00",
+      "time_known": true,
+      "date_basis": "Thời gian đăng trên trang (27/12/2026 13:34, UTC+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Bài dẫn báo cáo ngành của Chứng khoán MB (MBS) với các con số đều là dự báo. Giải ngân đầu tư công đến 10/12/2026 đạt khoảng 842.000 tỷ đồng, tăng 46% so với cùng kỳ và bằng 87% kế hoạch; MBS kỳ vọng cả năm trên 955.000 tỷ đồng. Về thép, tiêu thụ nội địa quý IV dự kiến tăng 23% lên trên 9 triệu tấn, với giá thép xây dựng khoảng 565 USD/tấn (+9%) và HRC khoảng 550 USD/tấn (+7%). Lợi nhuận doanh nghiệp xây dựng phân hóa: Coteccons dự báo lãi ròng quý IV 300 tỷ đồng (+32%), trong khi Vinaconex cả năm 1.060 tỷ đồng (-71%) do mảng xây lắp yếu và hết lãi thoái vốn.",
+      "why_it_matters": "Đầu tư công tăng tốc và nhu cầu thép tăng cho thấy áp lực cầu lên vật tư xây dựng trong đầu 2027, còn việc lợi nhuận nhà thầu phân hóa gợi ý nên đánh giá kỹ năng lực tài chính và backlog khi chọn nhà thầu chính. Đây là dự báo của một công ty chứng khoán, không phải kết quả thực tế.",
+      "tags": [
+        "MBS",
+        "đầu tư công",
+        "thép xây dựng",
+        "Coteccons",
+        "Vinaconex",
+        "Hòa Phát",
+        "dự báo"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bằng WebFetch (bản lưu trữ của trang) và đọc nội dung bài; đối chiếu ngày đăng với thông tin trên trang.",
+      "accessed": "2026-12-29",
+      "note": "Toàn bộ số liệu quý IV/cả năm là dự báo của MBS; bài ghi nguồn gốc từ markettimes.vn."
+    },
+    {
+      "id": "n-20261229-37-gia-thep-28-12-2026",
+      "title": "Giá thép hôm nay 28/12/2026: Quặng sắt chịu sức ép dư cung năm 2027",
+      "title_vi": "Giá thép hôm nay 28/12/2026: Quặng sắt chịu sức ép dư cung năm 2027",
+      "source": {
+        "name": "Tạp chí Doanh nghiệp và Hội nhập",
+        "kind": "tạp chí kinh tế (dẫn SteelOnline.vn)"
+      },
+      "url": "https://doanhnghiephoinhap.vn/gia-thep-hom-nay-28122026-quang-sat-chiu-suc-ep-du-cung-nam-2027-157756.html",
+      "published": "2026-12-28T09:15:00+07:00",
+      "time_known": true,
+      "date_basis": "Thời gian đăng trên trang (28/12/2026 09:15, +07:00)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Giá thép ngày 28/12/2026 (dẫn SteelOnline.vn): miền Bắc, Hòa Phát thép cuộn CB240 14.920 đồng/kg, thép thanh vằn D10 CB300 14.210 đồng/kg; Việt Đức lần lượt 14.650 và 13.950 đồng/kg. Tại miền Nam, Hòa Phát CB240 14.920 đồng/kg, D10 CB300 14.720 đồng/kg. Trên thị trường quốc tế, quặng sắt DCE 661,5 nhân dân tệ/tấn (+0,53%), SGX 85,35 USD/tấn (-0,47%); bài ghi hai mức khác nhau cho giá thép thanh SHFE nên không dùng số này. Bài tổng hợp dự báo quặng sắt 2027: ING và Fitch cùng hạ về 90 USD/tấn, đồng thuận khoảng 91 USD/tấn, còn Finway cho rằng có thể về vùng 80–85 USD/tấn cuối 2027.",
+      "why_it_matters": "Giá thép trong nước đi ngang trong khi nguyên liệu đầu vào chịu áp lực dư cung cho thấy dư địa thương lượng giá thép xây dựng cho các gói mua sắm đầu 2027. Cần đối chiếu bảng giá đại lý với báo giá nhà máy tại thời điểm ký hợp đồng.",
+      "tags": [
+        "giá thép",
+        "quặng sắt",
+        "Hòa Phát",
+        "thép cuộn",
+        "thép vằn",
+        "dự báo 2027"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "bảng giá tổng hợp",
+      "how_read": "Mở trang bằng WebFetch (bản lưu trữ của trang) và đọc nội dung bài; đối chiếu ngày đăng với thông tin trên trang.",
+      "accessed": "2026-12-29",
+      "note": "Giá ngày 28/12/2026; bài ghi hai mức khác nhau cho giá thép thanh SHFE (2.942 và 3.042 nhân dân tệ/tấn) nên không đưa vào tóm tắt."
+    },
+    {
+      "id": "n-20261229-38-cafef-duong-sat-toc-do-cao",
+      "title": "Siêu dự án đường sắt tốc độ cao 350km/h đi qua 15 tỉnh thành, vốn đầu tư 67 tỷ USD nhận chỉ đạo mới",
+      "title_vi": "Siêu dự án đường sắt tốc độ cao 350km/h đi qua 15 tỉnh thành, vốn đầu tư 67 tỷ USD nhận chỉ đạo mới",
+      "source": {
+        "name": "CafeF",
+        "kind": "báo kinh tế – tài chính"
+      },
+      "url": "https://cafef.vn/sieu-du-an-duong-sat-toc-do-cao-350km-h-di-qua-15-tinh-thanh-von-dau-tu-67-ty-usd-nhan-chi-dao-moi-18826122515345404.chn",
+      "published": "2026-12-25T15:42:00+07:00",
+      "time_known": true,
+      "date_basis": "Thời gian đăng trên trang (25/12/2026 15:42, UTC+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Tại hội nghị tổng kết của Ban QLDA Thăng Long chiều 24/12, Thứ trưởng Bộ Xây dựng Bùi Xuân Dũng yêu cầu đẩy mạnh quyết toán dự án hoàn thành và chỉ đạo tư vấn lập báo cáo nghiên cứu khả thi đường sắt tốc độ cao Bắc – Nam. Tiến độ nêu trong bài: hoàn thành báo cáo đầu kỳ quý IV/2026, trình duyệt tiêu chuẩn, quy chuẩn khảo sát vào tháng 1–2/2027, và nộp báo cáo giữa kỳ vào tháng thứ 13 kể từ ngày ký hợp đồng. Dự án dài khoảng 1.541 km từ ga Ngọc Hồi đến ga Thủ Thiêm, qua 15 tỉnh, thành, tốc độ thiết kế 350 km/h, tổng mức đầu tư sơ bộ khoảng 1,7 triệu tỷ đồng (67 tỷ USD), thực hiện 2025–2035.",
+      "why_it_matters": "Dự án đang ở giai đoạn nghiên cứu khả thi và chuẩn hóa tiêu chuẩn kỹ thuật, nên chưa tạo nhu cầu vật tư tức thời nhưng cho thấy quy mô gói thầu thép, xi măng, cốp pha, thiết bị về sau. Nhà thầu và nhà cung cấp có thể theo dõi sớm các tiêu chuẩn và yêu cầu nội địa hóa.",
+      "tags": [
+        "đường sắt tốc độ cao",
+        "Bộ Xây dựng",
+        "Ban QLDA Thăng Long",
+        "hạ tầng",
+        "báo cáo khả thi"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bằng WebFetch (bản lưu trữ của trang) và đọc nội dung bài; đối chiếu ngày đăng với thông tin trên trang.",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "enr.com/articles/64620 (Miter raises $40M)",
+      "status": "WebFetch bị chặn PROVENANCE_REQUIRED; tin Miter cũng đã đăng ở các ngày trước"
+    },
+    {
+      "source": "forconstructionpros.com PlanRadar study 22979404",
+      "status": "WebFetch bị chặn PROVENANCE_REQUIRED (không đọc được); khảo sát này cũng đã có trong danh sách URL đã dùng"
+    },
+    {
+      "source": "koreancenter.or.kr/news/articleView.html?idxno=1443888 (Korea MOLIT physical AI 2027)",
+      "status": "Trang trả nội dung rỗng, không đọc được"
+    },
+    {
+      "source": "megaproject.com Komatsu OTA excavator updates (23/12)",
+      "status": "Chỉ đọc được đoạn mô tả ngắn bị cắt; bỏ vì quá ít thông tin"
+    },
+    {
+      "source": "Tin Việt Nam trong cửa sổ 22-29/12",
+      "status": "Không tìm thấy bài ai_xd VN nào có ngày trong khoảng và mở được (các kết quả tìm kiếm đều cũ hơn: 4/2026-11/2026)"
+    },
+    {
+      "source": "BBC (Trump says he will not sign bill ...), bbc.co.uk/news/articles/cr4ggw79p2qvo",
+      "status": "không mở được (WebFetch bị chặn), thay bằng ABC/Yahoo/Benzinga"
+    },
+    {
+      "source": "The Guardian (China rare earth exports), theguardian.com/world/2026/dec/23/...",
+      "status": "không mở được (bị chặn); bài 23/12 nên cũng ngoài khung thời gian"
+    },
+    {
+      "source": "MarketScreener/ANI/IBTimes/Chosun/Anadolu/ABC (Hinton)/Epoch (bản sau)/SK hynix newsroom/Korea Times/Fox/TNW Iran/Politico/FT (CDS)/WSJ (Torrez)",
+      "status": "không mở được hoặc paywall; đã dùng nguồn thay thế đọc được hoặc loại"
+    },
+    {
+      "source": "Claude Desktop device-check (Anthropic, 28/12)",
+      "status": "không tìm được bài báo mở được; loại"
+    },
+    {
+      "source": "https://www.logisticsmgmt.com/article/trade_tariffs_and_policy_shifts_set_the_stage_for_another_active_year_for_logistics_in_2027",
+      "status": "không mở được (robots_disallowed)"
+    },
+    {
+      "source": "https://www.constructiondive.com/topic/materials/",
+      "status": "không mở được (từ chối quyền truy cập)"
+    },
+    {
+      "source": "https://www.mysteel.net/news/5154404-global-iron-ore-outlook-darkens-as-supply-surge-tests-producers-pricing-power-and-margins",
+      "status": "chỉ đọc đoạn trích (paywall) - đã loại"
+    }
+  ]
+}
