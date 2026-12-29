@@ -1,0 +1,725 @@
+{
+  "date": "2026-12-30",
+  "headline": "AI xây dựng: Tokyu giảm 30% thời gian nghiệm thu cốt thép bằng AI, Nhật lập consortium AI vật lý; Hàn siết phá dỡ sau vụ sập cầu; cước container Á–Mỹ tăng trước Tết; toàn cầu: CEO AI ra điều trần 9/2, TSMC có thể chi 80 tỷ USD",
+  "generated_at": "2026-12-30T09:30:00+07:00",
+  "digest": [
+    {
+      "title": "AI xây dựng: ví dụ có số đo và hồ sơ thị trường",
+      "text": "Tokyu Construction nói AI nghiệm thu cốt thép kết hợp họp video giảm khoảng 30% thời gian giám sát có mặt (49 điểm đo, một công trình). Nhật lập consortium \"AI vật lý\" cho xây dựng; Gadeokdo (Hàn) chọn 24 hạng mục AI ngay từ thiết kế sân bay; Trường Sa chọn 13 dự án thí điểm. Phần lớn số liệu do doanh nghiệp/cơ quan công bố, chưa kiểm chứng độc lập.",
+      "item_ids": [
+        "n-20261230-01-tokyu-sma-easy",
+        "n-20261230-02-jdsc-physical-ai-mlit",
+        "n-20261230-04-gadeokdo-ai-smart-airport",
+        "n-20261230-05-trung-quoc-truong-sa-13-du-an"
+      ]
+    },
+    {
+      "title": "Mua sắm & đấu thầu: Hàn siết phá dỡ, AI vào khâu tìm nguồn",
+      "text": "Hàn Quốc sau vụ sập cầu vượt Seosomun: nhà thầu phá dỡ phải đạt hạng cao, đổi biện pháp thi công phải được duyệt lại. Sourcerer gọi 5,8 triệu USD cho AI mua hàng xuyên biên giới; Wavecore giới thiệu lớp nối AI với phần mềm cũ. TP.HCM tìm phần mềm quản lý nguồn cung cát, đá, đất đắp cho 20 dự án.",
+      "item_ids": [
+        "n-20261230-17-han-quoc-quy-che-pha-do-sau-sap-cau",
+        "n-20261230-16-sourcerer-seed-5-8-trieu",
+        "n-20261230-03-zizai-ai-phan-mem-cu",
+        "n-20261230-20-tphcm-phan-mem-nguon-cung-vat-lieu"
+      ]
+    },
+    {
+      "title": "Cước container tăng trước Tết, thuế 301 là điểm nóng",
+      "text": "Á–bờ Tây Mỹ khoảng 7.400 USD/FEU (+11% trong hai tuần); Á–Địa Trung Hải tăng khoảng 70% từ giữa tháng 11. Freightos dự báo cước biển 2027 có thể hạ khi dư công suất nhưng rủi ro Hormuz, thuế 301 tháng 2 và Panama vẫn còn. Trung Quốc thu hẹp trợ giá 2027 còn xe điện, cải tạo nhà ở, nồi hơi gas.",
+      "item_ids": [
+        "n-20261230-14-cuoc-tau-chau-a-my-tang-tuan-2",
+        "n-20261230-15-freightos-du-bao-2027",
+        "n-20261230-18-trung-quoc-2027-hai-moi-chinh-sach"
+      ]
+    },
+    {
+      "title": "Việt Nam: vật liệu tăng giá nhẹ, tồn kho bất động sản tăng 37,4%",
+      "text": "Bộ Xây dựng ước sản xuất VLXD năm 2026 tăng 14%; xi măng cơ bản đủ nhưng đất đắp và đá còn thiếu cục bộ. Xi măng Hà Tiên, FICO-YTL và thép cuộn Vinasteel đã tăng giá trong tháng 12. HoREA báo tồn kho bất động sản tăng 37,4%, giá giảm 5–20% tùy phân khúc.",
+      "item_ids": [
+        "n-20261230-22-bo-xay-dung-vlxd-tang-14",
+        "n-20261230-23-xi-mang-thep-tang-gia-cuoi-nam",
+        "n-20261230-21-hiep-hoi-bds-ton-kho-tang-37"
+      ]
+    },
+    {
+      "title": "AI toàn cầu: điều trần tháng 2, TSMC chi 80 tỷ USD, AI rẻ khi dùng nhưng đắt khi xây",
+      "text": "CEO Anthropic, Google, Meta, OpenAI và SpaceX sẽ điều trần ngày 9/2 trước Hạ viện Mỹ. TSMC được cho là sẽ chi 80 tỷ USD vốn đầu tư năm 2027 (tin chưa xác nhận, chờ họp 14/1). TechCrunch dự báo chi phí dùng AI giảm nhưng chi phí xây hạ tầng tăng.",
+      "item_ids": [
+        "n-20261230-09-ceo-ai-ra-tran-quoc-hoi",
+        "n-20261230-10-tsmc-capex-80-ty-usd",
+        "n-20261230-11-ai-re-hon-khi-dung-dat-hon-khi-xay"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "n-20261230-01-tokyu-sma-easy",
+      "title": "AIと遠隔臨場で配筋検査の立会作業時間を約30％削減、東急建設",
+      "title_vi": "Tokyu Construction: AI kiểm tra cốt thép kết hợp họp từ xa giúp giảm khoảng 30% thời gian nghiệm thu tại hiện trường",
+      "source": {
+        "name": "ITmedia BUILT",
+        "kind": "báo công nghệ xây dựng (Nhật)"
+      },
+      "url": "https://built.itmedia.co.jp/bt/articles/2612/28/news072.html",
+      "published": "2026-12-28T19:00:00+09:00",
+      "time_known": true,
+      "date_basis": "Giờ công khai 28/12/2026 19:00 ghi trên trang bài (giờ Nhật).",
+      "topic": "ai_xd",
+      "region": "JP",
+      "summary_vi": "Tokyu Construction công bố kết quả thử nghiệm hệ thống AI kiểm tra cốt thép Sma-Easy tại một công trình xây dựng do Cục Phát triển khu vực Kinki đặt hàng. Người kiểm tra chụp 5 ảnh bằng iPhone/iPad, ảnh được phân tích trên máy chủ để đo đường kính, số lượng và khoảng cách thép rồi trả kết quả đạt/không đạt. Qua 4 đợt thử nghiệm với 49 điểm đo, sai số nằm trong ngưỡng của hướng dẫn thử nghiệm của cơ quan nhà nước; kết hợp họp video giúp giảm khoảng 30% thời gian người giám sát phải có mặt.",
+      "why_it_matters": "Cho thấy một quy trình nghiệm thu thực tế (ảnh + AI + ký duyệt từ xa) đã được đo bằng số liệu. Đây là số liệu do nhà thầu công bố trên một công trình, chưa phải kết quả đại trà; có thể dùng làm mẫu yêu cầu khi đặt hàng giải pháp nghiệm thu cốt thép.",
+      "tags": [
+        "Tokyu Construction",
+        "Sma-Easy",
+        "nghiệm thu cốt thép",
+        "AI thị giác",
+        "họp từ xa"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; ngày giờ lấy từ trang bài.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-02-jdsc-physical-ai-mlit",
+      "title": "JDSC joins MLIT's physical AI consortium for construction",
+      "title_vi": "JDSC tham gia consortium \"AI vật lý trong xây dựng\" do Bộ Đất đai–Hạ tầng Nhật (MLIT) lập ra",
+      "source": {
+        "name": "PR Times (thông cáo của JDSC)",
+        "kind": "thông cáo báo chí (Nhật)"
+      },
+      "url": "https://prtimes.com/main/html/rd/p/000000188.000040467.html",
+      "published": "2026-12-25T10:00:00+09:00",
+      "time_known": true,
+      "date_basis": "Giờ đăng 25/12/2026 10:00 ghi trên trang thông cáo (giờ Nhật).",
+      "topic": "ai_xd",
+      "region": "JP",
+      "summary_vi": "Theo thông cáo của JDSC, Bộ Đất đai–Hạ tầng–Giao thông Nhật (MLIT) công bố chiến lược \"AI vật lý trong xây dựng\" bản giữa kỳ vào tháng 9/2026 và lập consortium vào ngày 1/12/2026 để chuẩn bị chung về dữ liệu, nền tảng phát triển, an toàn, đánh giá và thể chế. JDSC tham gia với tư cách thành viên dự án, dự kiến xem xét hai mảng: tuần tra – ghi chép hiện trường bằng drone/robot bốn chân và vận chuyển vật tư nhỏ. Nội dung thử nghiệm cụ thể chưa được xác định; đây mới là tuyên bố tham gia.",
+      "why_it_matters": "Chính phủ Nhật đang dựng khung chung (dữ liệu, tiêu chuẩn an toàn, đánh giá) cho robot/AI ngoài công trường. Với bên mua, đây là tín hiệu về những tiêu chí đánh giá nhà cung cấp robot công trường sẽ xuất hiện trong vài năm tới; hiện chưa có sản phẩm hay số liệu hiệu quả.",
+      "tags": [
+        "MLIT",
+        "AI vật lý",
+        "consortium",
+        "robot công trường",
+        "Nhật Bản"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn văn thông cáo; thông tin về consortium là do JDSC nêu, chưa đối chiếu trang MLIT.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-03-zizai-ai-phan-mem-cu",
+      "title": "「ZIZAI」を開発、実証で4時間の作業を10分に短縮",
+      "title_vi": "Wavecore (Nhật) ra \"ZIZAI\": lớp kết nối để AI thao tác phần mềm nghiệp vụ cũ, thử nghiệm ở doanh nghiệp xây dựng dân dụng",
+      "source": {
+        "name": "PR Times (thông cáo của Wavecore)",
+        "kind": "thông cáo báo chí (Nhật)"
+      },
+      "url": "https://prtimes.com/main/html/rd/p/000000003.000192720.html",
+      "published": "2026-12-28T10:10:00+09:00",
+      "time_known": true,
+      "date_basis": "Giờ đăng 28/12/2026 10:10 ghi trên trang thông cáo (giờ Nhật).",
+      "topic": "ai_xd",
+      "region": "JP",
+      "summary_vi": "Wavecore, startup từ Đại học Kyushu, giới thiệu ZIZAI – lớp trung gian cho phép AI thao tác phần mềm kế toán, dự toán hoặc hệ thống nội bộ cũ mà không cần API hay tài liệu thiết kế, chỉ cần thao tác mẫu một lần. Công ty cho biết trong một thử nghiệm với doanh nghiệp xây dựng/dân dụng, thời gian xử lý một nghiệp vụ giảm từ khoảng 4 giờ xuống khoảng 10 phút và dựng môi trường thử trong 2 ngày. Mức tiết kiệm khoảng 800.000 yên mỗi năm là ước tính của công ty, chưa có bên thứ ba kiểm chứng.",
+      "why_it_matters": "Đúng nỗi đau của bộ phận mua sắm: dữ liệu nằm trong phần mềm cũ nhập tay. Nhưng đây là thông cáo của nhà phát triển, một thử nghiệm, một doanh nghiệp; cần thử trên quy trình thật và kiểm tra bảo mật trước khi tin vào con số.",
+      "tags": [
+        "Wavecore",
+        "ZIZAI",
+        "phần mềm cũ",
+        "tự động hóa",
+        "AI agent"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn văn thông cáo; số liệu là của doanh nghiệp công bố.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-04-gadeokdo-ai-smart-airport",
+      "title": "가덕도신공항, ‘AI 스마트공항’으로 설계: 과제 24개 선정",
+      "title_vi": "Sân bay Gadeokdo (Hàn Quốc) thiết kế theo hướng \"sân bay AI\": chọn 24 hạng mục, 20 hạng mục đưa vào ngay khi khai thác năm 2035",
+      "source": {
+        "name": "Construction Economy News (Hàn Quốc)",
+        "kind": "báo ngành xây dựng (Hàn Quốc)"
+      },
+      "url": "https://www.cenews.kr/news/articleView.html?idxno=51078",
+      "published": "2026-12-29",
+      "time_known": false,
+      "date_basis": "Bài đăng ngày 29/12/2026 (bài nêu \"ngày 29\" công bố; trang không hiển thị giờ rõ ràng); nhiều báo khác (Yonhap, Segye, Newsis) đưa cùng ngày.",
+      "topic": "ai_xd",
+      "region": "KR",
+      "summary_vi": "Ban quản lý xây dựng sân bay Gadeokdo cho biết đã chọn 24 hạng mục ứng dụng AI ngay từ giai đoạn thiết kế, chia theo 5 hướng: an toàn, an ninh, cải tiến thủ tục, hiệu quả vận hành và hỗ trợ người yếu thế. Trong đó 20 hạng mục sẽ có khi mở cửa năm 2035, 4 hạng mục còn lại triển khai sau tùy kết quả phát triển công nghệ và phân tích chi phí–lợi ích. Ví dụ có dự báo mật độ hành khách, đọc ảnh camera phát hiện rủi ro, robot tuần tra và nhận diện vật lạ trên đường băng.",
+      "why_it_matters": "Cho thấy chủ đầu tư hạ tầng lớn đưa yêu cầu AI vào thiết kế cơ sở hạ tầng (hạ tầng cáp, camera, dữ liệu) thay vì lắp thêm sau; có hệ quả cho gói MEP/ELV. Đây là kế hoạch, chưa có ngân sách hay hợp đồng được nêu trong bài.",
+      "tags": [
+        "sân bay",
+        "Gadeokdo",
+        "AI",
+        "hạ tầng",
+        "Hàn Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn bài; thông tin do ban quản lý công bố, đối chiếu thêm tiêu đề các báo Yonhap/Segye/Newsis cùng ngày (chỉ đọc tiêu đề).",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-05-trung-quoc-truong-sa-13-du-an",
+      "title": "长沙公布13个智能建造示范项目，茶绕高速公路、奥体中心建设等入选",
+      "title_vi": "Trường Sa (Trung Quốc) công bố 13 dự án thí điểm xây dựng thông minh năm 2026, có cao tốc Trà Nhiễu và Trung tâm Olympic",
+      "source": {
+        "name": "Tam Tương Đô Thị Báo (Hunan.ifeng.com)",
+        "kind": "báo địa phương Trung Quốc"
+      },
+      "url": "https://hunan.ifeng.com/c/8zFqWxN646w",
+      "published": "2026-12-29T20:17:00+08:00",
+      "time_known": true,
+      "date_basis": "Giờ đăng 29/12/2026 20:17 ghi trên trang bài (giờ Bắc Kinh).",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Sở Xây dựng thành phố Trường Sa (Hồ Nam) công bố danh sách 13 dự án thí điểm xây dựng thông minh năm 2026 sau khi doanh nghiệp tự đăng ký và được kiểm tra hiện trường. Các dự án gồm công trình hạ tầng đô thị, giao thông và công trình công cộng, trong đó có cao tốc Trà Nhiễu và công trình Trung tâm Olympic. Theo bài, các dự án ứng dụng BIM, nền tảng giám sát công trường, robot xây dựng và tác nhân AI; bài không nêu số liệu hiệu quả cụ thể.",
+      "why_it_matters": "Đây là cơ chế chọn dự án mẫu theo tiêu chí do chính quyền đặt ra; cho thấy hướng chọn công nghệ ở một thị trường xây dựng lớn. Chưa có số liệu chi phí/tiến độ để so sánh.",
+      "tags": [
+        "Trường Sa",
+        "xây dựng thông minh",
+        "BIM",
+        "robot xây dựng",
+        "Trung Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn văn bài; danh sách do cơ quan địa phương công bố.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-06-truong-sa-robot-cong-truong",
+      "title": "2026智能建造产业推进会 6家智能建造企业带着建造机器人集中路演",
+      "title_vi": "Trường Sa tổ chức hội nghị xúc tiến xây dựng thông minh: 6 doanh nghiệp trình diễn robot xây dựng cho chủ đầu tư và nhà thầu",
+      "source": {
+        "name": "Trường Sa Vãn Báo (qua Sohu)",
+        "kind": "báo địa phương Trung Quốc"
+      },
+      "url": "https://m.sohu.com/a/1120205956_392415",
+      "published": "2026-12-26",
+      "time_known": false,
+      "date_basis": "Bài đăng 26/12/2026 16:15 trên trang (múi giờ không ghi); hội nghị diễn ra ngày 24/12.",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Hội nghị xúc tiến công nghiệp xây dựng thông minh 2026 diễn ra ngày 24/12 tại Trường Sa, với 6 doanh nghiệp trình diễn robot cho từng công đoạn: cán phẳng và lát gạch sàn, trát/phun tường, bốc xếp và lắp tấm tường lắp ghép, bay giám sát công trình, đo chuyển vị và buộc cốt thép. Sau phần trình diễn là buổi gặp cung–cầu giữa các doanh nghiệp công nghệ với chủ đầu tư, nhà thầu và đơn vị hoàn thiện. Bài nêu mục tiêu \"tìm bối cảnh, bàn triển khai\" chứ không công bố đơn hàng hay số liệu năng suất.",
+      "why_it_matters": "Cho thấy nhóm robot hoàn thiện/trát/lát đang tìm công trình thí điểm tại Trung Quốc. Với bên mua, hiện mới ở giai đoạn thử nghiệm; cần số liệu năng suất, bảo trì và an toàn trước khi đưa vào hồ sơ mời thầu.",
+      "tags": [
+        "robot xây dựng",
+        "Trường Sa",
+        "trát tường",
+        "lát gạch",
+        "buộc thép"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn văn; ngày lấy từ trang, không có giờ chắc chắn.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-07-hai-nam-bim-ai-benh-vien",
+      "title": "BIM+AI全程护航 海南陵水新医院落成",
+      "title_vi": "Hải Nam: bệnh viện mới ở Lăng Thủy hoàn thành nghiệm thu, dùng BIM kết hợp nền tảng quản lý có AI/IoT",
+      "source": {
+        "name": "Khoa học Công nghệ Nhật báo (stdaily.com)",
+        "kind": "báo nhà nước Trung Quốc"
+      },
+      "url": "https://www.stdaily.com/web/gdxw/2026-12/29/content_637739.html",
+      "published": "2026-12-29",
+      "time_known": false,
+      "date_basis": "Ngày 29/12/2026 11:23 ghi trên trang bài (không rõ múi giờ); bài viết dựa trên thông tin ngày 28/12.",
+      "topic": "ai_xd",
+      "region": "CN",
+      "summary_vi": "Khu bệnh viện mới của huyện Lăng Thủy (Hải Nam), do China Railway Construction Engineering Group thi công, đã qua nghiệm thu hoàn thành. Dự án có tổng diện tích sàn trên 200.000 m², vốn đầu tư khoảng 1,895 tỷ NDT, 800 giường; nhóm thi công dùng BIM toàn chuyên ngành để kiểm tra va chạm, tối ưu đường ống và nền tảng quản trị BIM+GIS+AI+IoT theo dõi tiến độ, chất lượng, chi phí. Bài nêu tỷ lệ nghiệm thu một lần đạt 100%, 5 phương pháp thi công (công pháp) cấp tỉnh và 4 bằng sáng chế; không có số liệu so sánh trước/sau khi dùng AI.",
+      "why_it_matters": "Là ví dụ về hồ sơ \"BIM+AI\" của một nhà thầu lớn nhưng thiên về thành tích; phần AI không được định lượng. Nên xem đây là tín hiệu thị trường, không phải bằng chứng hiệu quả của AI.",
+      "tags": [
+        "BIM",
+        "bệnh viện",
+        "Hải Nam",
+        "nền tảng quản lý",
+        "IoT"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn văn; số liệu do nhà thầu/cơ quan địa phương cung cấp.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-08-equipment-world-2027-predictions",
+      "title": "2027 Construction Technology Predictions: AI, Autonomy and More",
+      "title_vi": "Equipment World: 11 hãng công nghệ dự báo 2027 – ít dừng máy hơn, công trường an toàn hơn, máy thông minh hơn",
+      "source": {
+        "name": "Equipment World",
+        "kind": "báo ngành thiết bị xây dựng (Mỹ)"
+      },
+      "url": "https://www.equipmentworld.com/technology/article/16542222/2027-construction-technology-predictions-ai-autonomy-and-more",
+      "published": "2026-12-29",
+      "time_known": false,
+      "date_basis": "Ngày 29/12/2026 ghi trên trang bài; không có giờ.",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Equipment World tập hợp dự báo công nghệ năm 2027 từ đại diện các hãng như Trimble, Topcon, Leica, Trackunit, Built Robotics, Fleetio, Moog và Stanley Black & Decker. Tiêu đề bài nêu ba chủ đề chính: giảm thời gian dừng máy, công trường an toàn hơn và máy thông minh hơn, kèm AI và tự động hóa. Đây là ý kiến của nhà cung cấp về sản phẩm của chính họ nên cần đọc như dự báo, không phải kết quả đo.",
+      "why_it_matters": "Giúp nhìn nhanh hướng đi của nhà cung cấp thiết bị/định vị cho năm sau (telematics, máy bán tự động) khi lập kế hoạch thuê–mua thiết bị. Không có số liệu độc lập về hiệu quả.",
+      "tags": [
+        "Equipment World",
+        "dự báo 2027",
+        "telematics",
+        "máy tự hành",
+        "an toàn công trường"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "ý kiến",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc phần mở đầu và phần lớn danh sách dự báo (một phần bài); bài do tạp chí tổng hợp ý kiến của các hãng.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-09-ceo-ai-ra-tran-quoc-hoi",
+      "title": "Top AI leaders are set to testify before Congress as security fears grow",
+      "title_vi": "CEO các hãng AI lớn sẽ ra điều trần trước Hạ viện Mỹ ngày 9/2/2027",
+      "source": {
+        "name": "AP (qua PBS NewsHour)",
+        "kind": "hãng tin"
+      },
+      "url": "https://www.pbs.org/newshour/nation/top-ai-leaders-are-set-to-testify-before-congress-as-security-fears-grow",
+      "published": "2026-12-29T16:26:15-05:00",
+      "time_known": true,
+      "date_basis": "Giờ đăng 29/12/2026 16:26 (giờ Washington) ghi trên trang PBS.",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo AP, Dario Amodei (Anthropic), Sundar Pichai (Google), Mark Zuckerberg (Meta), Sam Altman (OpenAI) và Elon Musk (SpaceX) sẽ điều trần ngày 9/2 trước ủy ban Năng lượng và Thương mại Hạ viện do đảng Dân chủ chuẩn bị nắm quyền. Chủ tịch ủy ban dự kiến Frank Pallone nói Quốc hội cần đặt ra \"luật chơi\" có tính ràng buộc cho AI. Đến nay Quốc hội và chính quyền đương nhiệm chưa có ý chí chính trị để thông qua luật AI mới.",
+      "why_it_matters": "Nếu có luật hoặc quy định về an toàn AI, chi phí tuân thủ và điều khoản hợp đồng với nhà cung cấp AI/đám mây sẽ thay đổi. Hiện mới là lịch điều trần, chưa phải quy định.",
+      "tags": [
+        "điều trần",
+        "Quốc hội Mỹ",
+        "quản lý AI",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn bài trên PBS (bản AP).",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-10-tsmc-capex-80-ty-usd",
+      "title": "TSMC will reportedly spend a record $80B on AI capex in 2027",
+      "title_vi": "TSMC được cho là sẽ chi kỷ lục 80 tỷ USD đầu tư vốn năm 2027 cho nhu cầu AI",
+      "source": {
+        "name": "Fortune",
+        "kind": "báo kinh tế"
+      },
+      "url": "https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/",
+      "published": "2026-12-29T14:47:07Z",
+      "time_known": true,
+      "date_basis": "Giờ đăng 29/12/2026 14:47 UTC ghi trên metadata trang.",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "Fortune dẫn Commercial Times (Đài Loan) cho biết TSMC có thể chi khoảng 80 tỷ USD cho đầu tư vốn năm 2027 để xây nhà máy tại Mỹ và Đài Loan. Phân tích của Wedbush cho biết mức này cao hơn đồng thuận 74,3 tỷ USD và cao hơn 38,6% so với đồng thuận 57,7 tỷ USD của năm 2026. TSMC chưa đưa hướng dẫn chính thức; công ty họp báo kết quả kinh doanh vào 14/1, nên con số vẫn là tin chưa được xác nhận.",
+      "why_it_matters": "Chi tiêu vốn của TSMC là chỉ báo cầu chip AI và cầu thiết bị/vật tư xây dựng nhà máy bán dẫn. Con số chưa chính thức nên chỉ dùng như tín hiệu tham khảo.",
+      "tags": [
+        "TSMC",
+        "capex",
+        "chip AI",
+        "Wedbush",
+        "bán dẫn"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn bài; số liệu 80 tỷ USD là tin được báo chí Đài Loan đưa, chưa được TSMC xác nhận.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-11-ai-re-hon-khi-dung-dat-hon-khi-xay",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "title_vi": "AI sẽ rẻ hơn khi dùng nhưng đắt hơn khi xây dựng hạ tầng trong năm 2027",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "published": "2026-12-29T15:45:00Z",
+      "time_known": true,
+      "date_basis": "Giờ đăng 29/12/2026 15:45 UTC ghi trên trang bài.",
+      "topic": "ai_toan_cau",
+      "region": "Global",
+      "summary_vi": "TechCrunch nhận định chi phí dùng AI (theo đơn vị token) sẽ tiếp tục giảm trong khi chi phí xây hạ tầng tăng do thiếu GPU và nguồn vốn vay thắt chặt hơn. Bài dẫn số liệu lượng token tiêu thụ tăng khoảng 89% từ mùa hè trong khi chi tiêu gần như đi ngang, và một khảo sát HFS/Rackspace cho thấy 58% doanh nghiệp báo năng suất tăng, 42% giảm chi phí và 21% tăng doanh thu. Đây là bài phân tích kèm dự báo, không phải số liệu giá chính thức của nhà cung cấp.",
+      "why_it_matters": "Giúp bên mua cân nhắc điều khoản giá theo mức dùng khi ký hợp đồng AI/đám mây: đơn giá có xu hướng giảm nhưng tổng hóa đơn có thể tăng nếu dùng nhiều hơn.",
+      "tags": [
+        "chi phí AI",
+        "token",
+        "hạ tầng AI",
+        "GPU",
+        "dự báo 2027"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "ý kiến",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn bài.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-12-xpeng-robot-hinh-nguoi-loi-hon-xe",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "title_vi": "CEO XPeng: robot hình người có thể sinh lời hơn xe sau 3–4 năm",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published": "2026-12-29T20:15:00Z",
+      "time_known": true,
+      "date_basis": "Giờ đăng 29/12/2026 20:15 UTC ghi trên trang bài.",
+      "topic": "ai_toan_cau",
+      "region": "CN",
+      "summary_vi": "TechCrunch đưa lại phát biểu của CEO XPeng He Xiaopeng rằng robot hình người có thể mang lợi nhuận cao hơn mảng xe trong khoảng 3–4 năm tới. Bài cho biết robot IRON của công ty dự kiến bắt đầu sản xuất hàng loạt từ tháng 1/2027. Đây là dự báo của lãnh đạo doanh nghiệp, chưa có số liệu doanh thu hay giá bán độc lập.",
+      "why_it_matters": "Là tín hiệu rằng robot hình người sẽ cạnh tranh nguồn vốn với xe điện ở các hãng Trung Quốc; ảnh hưởng đến thời điểm robot có thể xuất hiện trên công trường hay nhà máy vẫn chưa rõ.",
+      "tags": [
+        "XPeng",
+        "robot hình người",
+        "IRON",
+        "Trung Quốc",
+        "dự báo"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "ý kiến",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn bài; nội dung là phát biểu của CEO.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-13-jd-sau-trung-tam-toan-cau-tuc-thien",
+      "title": "京东启动“涅槃计划”，在宿迁落地六大全球中心",
+      "title_vi": "JD.com lập 6 trung tâm toàn cầu ở Túc Thiên (Giang Tô) cho \"AI vật lý\" và đào tạo lại nhân viên",
+      "source": {
+        "name": "Thế Kỷ Mới (The Paper)",
+        "kind": "báo Trung Quốc"
+      },
+      "url": "https://www.thepaper.cn/newsDetail_forward_34811253",
+      "published": "2026-12-29T14:34:38Z",
+      "time_known": true,
+      "date_basis": "Giờ đăng 29/12/2026 14:34 UTC ghi trên metadata trang.",
+      "topic": "ai_toan_cau",
+      "region": "CN",
+      "summary_vi": "JD.com cho biết sẽ đặt tại Túc Thiên sáu trung tâm toàn cầu gồm trung tâm điều khiển tác nhân thông minh, trung tâm điều khiển robot, drone, xe không người lái, cộng với trung tâm chăm sóc khách hàng và đào tạo đang chạy. Công ty cho biết đã ký với hơn 120 trường, dự kiến lập 80 cơ sở công nghiệp robot và 10 trung tâm đào tạo/chứng nhận để nhân viên tuyến đầu học kỹ năng như bảo trì robot. Đây là phát biểu và kế hoạch của doanh nghiệp, chưa có số liệu về quy mô đầu tư hay thời hạn.",
+      "why_it_matters": "Cho thấy một nhà bán lẻ/logistics lớn gắn tự động hóa với kế hoạch đào tạo lại nhân sự, ảnh hưởng đến chi phí và năng lực kho vận trong chuỗi cung ứng; nhưng thông tin này chưa có cam kết tài chính cụ thể.",
+      "tags": [
+        "JD.com",
+        "AI vật lý",
+        "robot",
+        "logistics",
+        "đào tạo lại"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc phần quan trọng nhất (đoạn nêu 6 trung tâm và kế hoạch đào tạo) của bài; không đọc các phần còn lại.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-14-cuoc-tau-chau-a-my-tang-tuan-2",
+      "title": "Asia–US West Coast container rates climb for second week on pre-Lunar New Year demand, tariff fears",
+      "title_vi": "Giá cước container Á–Mỹ bờ Tây tăng tuần thứ hai vì nhu cầu trước Tết và lo thuế",
+      "source": {
+        "name": "FreightWaves",
+        "kind": "báo ngành logistics"
+      },
+      "url": "https://www.freightwaves.com/news/asia-us-west-coast-container-rates-climb-for-second-week-on-pre-lunar-new-year-demand-tariff-fears",
+      "published": "2026-12-29",
+      "time_known": false,
+      "date_basis": "Ngày 29/12/2026 ghi trên trang bài; không có giờ chắc chắn.",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "FreightWaves ghi nhận cước Á–bờ Tây Mỹ khoảng 7.400 USD/FEU, tăng khoảng 11% trong hai tuần; bờ Đông khoảng 9.100 USD (+9%); xuyên Đại Tây Dương khoảng 3.200 USD (+25%). Tuyến Á–Địa Trung Hải khoảng 7.450 USD, tăng khoảng 70% từ giữa tháng 11. Bài cho rằng động lực là nhu cầu trước Tết Nguyên đán và việc nhập hàng sớm trước khả năng Mỹ tăng thuế Điều 301 vào tháng 2, trong khi thỏa thuận đình chiến thương mại Mỹ–Trung được kéo dài thêm 6 tháng đến 10/7.",
+      "why_it_matters": "Đây là số liệu giá giao ngay theo tuần; ảnh hưởng đến chi phí nhập khẩu vật tư/thiết bị nội thất, MEP từ Trung Quốc trước Tết. Nên kiểm tra thời điểm chốt cước và điều khoản Incoterms trong các đơn sắp đặt.",
+      "tags": [
+        "cước container",
+        "Á–Mỹ",
+        "Tết Nguyên đán",
+        "thuế Điều 301",
+        "FreightWaves"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn bài.",
+      "accessed": "2026-12-30",
+      "note": "Tin tuần trước (25/12) nói cước tăng 3%; bài này là diễn biến tuần tiếp theo với số liệu mới."
+    },
+    {
+      "id": "n-20261230-15-freightos-du-bao-2027",
+      "title": "Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady",
+      "title_vi": "Freightos dự báo 2027: cước biển có thể hạ khi dư công suất, cước hàng không đi ngang",
+      "source": {
+        "name": "FreightWaves",
+        "kind": "báo ngành logistics"
+      },
+      "url": "https://www.freightwaves.com/news/freightos-2027-forecast-ocean-rates-likely-to-ease-as-overcapacity-looms-air-cargo-holds-steady",
+      "published": "2026-12-21",
+      "time_known": false,
+      "date_basis": "Ngày 21/12/2026 ghi trên trang bài; không có giờ.",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Freightos dự báo cước biển năm 2027 có thể giảm so với mức cao của 2026 khi công suất tàu tăng và tàu quay lại tuyến Biển Đỏ/Suez, trong khi cước hàng không đi ngang. Bài cũng nêu các rủi ro: eo biển Hormuz đóng cửa giữ giá nhiên liệu tàu ở mức cao, khả năng thuế Điều 301 vào tháng 2 và hạn chế ở kênh đào Panama trong nửa đầu 2027 do El Niño. Đây là dự báo của một nền tảng vận tải, mang tính tham khảo.",
+      "why_it_matters": "Hữu ích để lập kế hoạch chi phí vận chuyển cả năm 2027 và quyết định ký hợp đồng cước dài hạn hay mua theo giá giao ngay. Bài đã trên 7 ngày nhưng là dự báo cả năm.",
+      "tags": [
+        "Freightos",
+        "dự báo 2027",
+        "cước biển",
+        "Hormuz",
+        "Panama"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn bài.",
+      "accessed": "2026-12-30",
+      "older_than_7d": true,
+      "older_note": "Đăng 21/12/2026 (9 ngày trước), giữ lại vì là dự báo cả năm 2027 dùng cho lập kế hoạch chi phí vận chuyển."
+    },
+    {
+      "id": "n-20261230-16-sourcerer-seed-5-8-trieu",
+      "title": "Sourcerer raises $5.8M seed to build the autonomous supply chain",
+      "title_vi": "Sourcerer huy động 5,8 triệu USD vòng hạt giống để xây \"chuỗi cung ứng tự động\" bằng tác nhân AI",
+      "source": {
+        "name": "PR Newswire (qua StreetInsider)",
+        "kind": "thông cáo báo chí (Mỹ)"
+      },
+      "url": "https://www.streetinsider.com/PRNewswire/Sourcerer+raises+%245.8M+seed+to+build+the+autonomous+supply+chain/27521712.html",
+      "published": "2026-12-29",
+      "time_known": false,
+      "date_basis": "Thông cáo đề ngày 29/12/2026 (San Francisco); trang không hiển thị giờ.",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Startup Sourcerer (San Francisco) thông báo vòng hạt giống 5,8 triệu USD do a16z speedrun dẫn dắt. Công ty xây hệ thống để các tác nhân AI thực hiện việc mua hàng xuyên biên giới từ tìm nguồn đến vận chuyển, và nói đã phục vụ nhiều khách hàng thuộc Fortune 500 và tăng doanh thu 16 lần trong năm. Các số liệu này do công ty tự công bố, chưa có kiểm chứng độc lập.",
+      "why_it_matters": "Một ví dụ về AI cho khâu tìm nguồn và nhập khẩu; có thể thành đối thủ hoặc đối tác của môi giới/thương mại nhập khẩu. Cần xem sản phẩm và tên khách hàng thật trước khi đánh giá.",
+      "tags": [
+        "Sourcerer",
+        "AI mua hàng",
+        "nhập khẩu",
+        "tìm nguồn",
+        "gọi vốn"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn văn thông cáo.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-17-han-quoc-quy-che-pha-do-sau-sap-cau",
+      "title": "서소문 고가 붕괴 조사결과 및 해체공사 안전 강화 대책",
+      "title_vi": "Hàn Quốc công bố kết quả điều tra vụ sập cầu vượt Seosomun và siết quy định phá dỡ: nhà thầu hạng cao, kiểm tra độc lập, đổi biện pháp phải duyệt lại",
+      "source": {
+        "name": "Etoday (Hàn Quốc)",
+        "kind": "báo kinh tế Hàn Quốc"
+      },
+      "url": "https://www.etoday.co.kr/news/view/2666287",
+      "published": "2026-12-29",
+      "time_known": false,
+      "date_basis": "Ngày 29/12/2026 (công bố của Bộ Đất đai–Hạ tầng–Giao thông Hàn Quốc); đối chiếu với Asia Today, Hankook Ilbo, Segye cùng ngày.",
+      "topic": "chuoi_cung_ung",
+      "region": "KR",
+      "summary_vi": "Bộ Đất đai–Hạ tầng–Giao thông Hàn Quốc công bố kết luận vụ sập cầu vượt Seosomun (Seoul, 26/5/2026, 3 người chết, 3 bị thương): thép dự ứng lực trong dầm biên bị ăn mòn, tiết diện giảm 84–96%, và nhà thầu cùng đơn vị giám sát đã đổi biện pháp phá dỡ mà không hỏi nhà thiết kế hay chủ đầu tư. Biện pháp mới gồm phân loại phá dỡ rủi ro cao có kiểm tra kết cấu độc lập, chỉ nhà thầu hạng nâng cấp được làm phá dỡ theo kế hoạch an toàn, mọi thay đổi biện pháp thi công phải thẩm định lại và được chủ đầu tư phê duyệt, khuyến khích thầu chìa khóa trao tay và đấu thầu hạn chế theo năng lực. Cả nước có 44.101 công trình trên 30 năm tuổi (chiếm 23% đối tượng của luật an toàn công trình).",
+      "why_it_matters": "Mẫu tham khảo cho yêu cầu năng lực nhà thầu phá dỡ/cải tạo công trình cũ và quy trình phê duyệt thay đổi biện pháp thi công. Là chính sách Hàn Quốc; áp dụng ở Việt Nam là giả thuyết.",
+      "tags": [
+        "phá dỡ",
+        "an toàn công trình",
+        "đấu thầu",
+        "năng lực nhà thầu",
+        "Hàn Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn văn Etoday; đối chiếu số liệu chính với Asia Today, Hankook Ilbo, Segye.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-18-trung-quoc-2027-hai-moi-chinh-sach",
+      "title": "2027年国补为啥没有了手机家电",
+      "title_vi": "Trung Quốc 2027: trợ giá đổi cũ lấy mới chỉ còn xe năng lượng mới, cải tạo nhà ở và nồi hơi gas; điện thoại, đồ gia dụng bị loại",
+      "source": {
+        "name": "IT Home",
+        "kind": "báo công nghệ Trung Quốc"
+      },
+      "url": "https://www.ithome.com/1/049/343.htm",
+      "published": "2026-12-29",
+      "time_known": false,
+      "date_basis": "Ngày 29/12/2026 ghi trên trang bài; không rõ giờ.",
+      "topic": "chuoi_cung_ung",
+      "region": "CN",
+      "summary_vi": "Thông báo của Ủy ban Phát triển và Cải cách Quốc gia Trung Quốc và Bộ Tài chính (số 1897, ban hành 28/12) giới hạn trợ giá tiêu dùng 2027 cho ba nhóm: ô tô năng lượng mới, cải tạo nhà ở an toàn/tiết kiệm năng lượng/thân thiện người cao tuổi kèm robot dọn dẹp, và nồi hơi treo tường chạy gas ở miền Bắc. Điện thoại, đồ gia dụng, thiết bị số bị loại; trợ giá xe năng lượng mới là 12% (tối đa 20.000 NDT) khi đổi xe cũ mua mới, 8% khi thay xe, 6% khi mua mới. Chính sách thiết bị cũng hỗ trợ thay thang máy nhà ở và nâng cấp cấp nước ở khu dân cư cũ; tỷ lệ vốn trung ương–địa phương khoảng 9:1.",
+      "why_it_matters": "Ảnh hưởng đến nhu cầu thang máy, thiết bị cấp nước và nhà ở cũ ở Trung Quốc năm 2027 và có thể kéo theo thay đổi giá/xuất khẩu. Cần đọc văn bản gốc trước khi dùng cho quyết định mua.",
+      "tags": [
+        "trợ giá",
+        "Trung Quốc",
+        "thang máy",
+        "năng lượng mới",
+        "chính sách 2027"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn bài IT Home; đối chiếu thêm Eastmoney và STCN cùng ngày.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-19-techcrunch-18-startup-logistics",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "title_vi": "TechCrunch điểm 18 startup logistics và công nghiệp từ vòng Startup Battlefield: AI khôi phục lịch bay, bộ cải tạo xe tự lái, đánh giá ESG, robot",
+      "source": {
+        "name": "TechCrunch",
+        "kind": "báo công nghệ"
+      },
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "published": "2026-12-29T16:00:00Z",
+      "time_known": true,
+      "date_basis": "Giờ đăng 29/12/2026 16:00 UTC ghi trên trang bài.",
+      "topic": "cong_nghe",
+      "region": "US",
+      "summary_vi": "TechCrunch giới thiệu 18 startup logistics và công nghiệp trong vòng Disrupt Startup Battlefield. Các ví dụ gồm AI hỗ trợ khôi phục lịch bay, bộ cải tạo xe để tự lái, đánh giá ESG, công nghệ giúp robot nhận biết không gian và robot làm việc trong ống. Bài là danh sách giới thiệu ngắn, không có số liệu thị trường.",
+      "why_it_matters": "Là danh sách để dò xét nhà cung cấp mới cho logistics/nhà xưởng; nên xem như nguồn gợi ý, không phải xếp hạng chất lượng.",
+      "tags": [
+        "startup",
+        "logistics",
+        "TechCrunch",
+        "robot",
+        "ESG"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc phần mở đầu và các mô tả tóm tắt đầu bài (một phần bài).",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-20-tphcm-phan-mem-nguon-cung-vat-lieu",
+      "title": "TP.HCM tìm phần mềm quản lý nguồn cung vật liệu cho loạt dự án lớn",
+      "title_vi": "TP.HCM tìm phần mềm có sẵn để quản lý cung–cầu cát đá, đất đắp cho các dự án trọng điểm giai đoạn 2027–2029",
+      "source": {
+        "name": "Tuổi Trẻ",
+        "kind": "báo điện tử"
+      },
+      "url": "https://tuoitre.vn/tphcm-tim-phan-mem-quan-ly-nguon-cung-vat-lieu-cho-loat-du-an-lon-100261225092815568.htm",
+      "published": "2026-12-25T09:58:00+07:00",
+      "time_known": true,
+      "date_basis": "Giờ đăng 25/12/2026 09:58 ghi trên trang bài.",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Theo Ban Quản lý dự án đầu tư xây dựng các công trình giao thông TP.HCM, 20 dự án cần điều phối khoảng 1,91 triệu m³ đá xây dựng, 550.000 m³ cát xây dựng, 1,85 triệu m³ cát san lấp và 3,7 triệu m³ đất đắp vào những tháng cuối năm 2026. Sở Xây dựng TP.HCM đã thông báo tìm phần mềm có sẵn trên thị trường để quản lý dữ liệu cung–cầu, theo dõi nguồn gốc vật liệu và cảnh báo thiếu hụt cho giai đoạn 2027–2029. Bài không nêu ngân sách hay đơn vị nhận thầu.",
+      "why_it_matters": "Tín hiệu cầu thật cho phần mềm theo dõi nguồn gốc/tồn kho vật liệu và là cơ sở để các đơn vị mua sắm xem lại cách ghi nhận nguồn mỏ, vận chuyển. Mới ở giai đoạn tìm giải pháp.",
+      "tags": [
+        "TP.HCM",
+        "vật liệu xây dựng",
+        "cát đá",
+        "phần mềm",
+        "hạ tầng giao thông"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn bài.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-21-hiep-hoi-bds-ton-kho-tang-37",
+      "title": "Giá nhà đất đã giảm, tồn kho bất động sản vẫn tăng",
+      "title_vi": "HoREA: giá giảm 5–20% nhưng tồn kho bất động sản vẫn tăng 37,4% so với cùng kỳ",
+      "source": {
+        "name": "CafeF",
+        "kind": "báo kinh tế – tài chính"
+      },
+      "url": "https://cafef.vn/gia-nha-dat-da-giam-ton-kho-bat-dong-san-van-tang-188261229230939534.chn",
+      "published": "2026-12-29T23:09:00+07:00",
+      "time_known": true,
+      "date_basis": "Giờ đăng 29/12/2026 23:09 ghi trên trang bài.",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Theo báo cáo thị trường 2026 của Hiệp hội Bất động sản TP.HCM (HoREA) gửi Thủ tướng và Bộ Xây dựng, tồn kho bất động sản đến cuối năm tăng 37,4% so với cùng kỳ 2025, tổng giá trị khoảng 670.034 tỷ đồng. Giá chung cư giảm trung bình khoảng 5–15%, nhà riêng lẻ trong dự án và đất nền giảm khoảng 10–20% tùy khu vực. Đến 24/12 cả nước đã xử lý 3.783/5.003 dự án vướng mắc tồn đọng, khoảng 76%.",
+      "why_it_matters": "Tồn kho tăng và giá giảm có thể làm chủ đầu tư thận trọng hơn khi mở gói thầu mới; cần theo dõi để lập kế hoạch mua sắm và đàm phán giá với nhà thầu năm 2027.",
+      "tags": [
+        "HoREA",
+        "tồn kho",
+        "bất động sản",
+        "giá nhà",
+        "dự án vướng mắc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn bài; số liệu là của HoREA.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-22-bo-xay-dung-vlxd-tang-14",
+      "title": "Ngành vật liệu xây dựng năm 2026 ước tăng trưởng 14%",
+      "title_vi": "Bộ Xây dựng: sản xuất vật liệu xây dựng 2026 ước tăng 14%, xi măng cơ bản đủ, đất đắp và đá còn thiếu ở một số nơi",
+      "source": {
+        "name": "Vietstock (qua vn.investing.com)",
+        "kind": "báo kinh tế – tài chính"
+      },
+      "url": "https://vn.investing.com/news/economy-news/nganh-vat-lieu-xay-dung-nam-2026-uoc-tang-truong-14-2792786",
+      "published": "2026-12-28T08:46:28Z",
+      "time_known": true,
+      "date_basis": "Giờ đăng 28/12/2026 08:46 UTC ghi trên metadata trang.",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Theo báo cáo tổng kết năm 2026 của Bộ Xây dựng, sản xuất vật liệu xây dựng ước tăng 14% so với cùng kỳ, trong khi hoạt động xây dựng tăng khoảng 14,5% và vận tải, kho bãi khoảng 12%. Các nhà máy sản xuất 125 triệu tấn xi măng và clinker, tiêu thụ 123 triệu tấn, hai phần ba bán trong nước. Xi măng, gạch, kính cơ bản đáp ứng đủ nhu cầu, riêng đất đắp và đá vẫn thiếu cục bộ khi nhiều công trình lớn thi công cùng lúc.",
+      "why_it_matters": "Cho thấy rủi ro cung ứng tập trung ở đất đắp, đá chứ không phải xi măng; nên ưu tiên khóa nguồn mỏ và vận chuyển cho các gói san lấp, hạ tầng năm 2027.",
+      "tags": [
+        "Bộ Xây dựng",
+        "vật liệu xây dựng",
+        "xi măng",
+        "đất đắp",
+        "cát đá"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn bài; số liệu do Bộ Xây dựng công bố.",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "n-20261230-23-xi-mang-thep-tang-gia-cuoi-nam",
+      "title": "Đón sóng xây dựng cuối năm, giá cát, thép, xi măng biến động ra sao?",
+      "title_vi": "Cuối năm giá xi măng, thép cuộn tăng nhẹ: Hà Tiên +50.000 đ/tấn từ 1/12, FICO-YTL +50.000 đ/tấn từ 15/12",
+      "source": {
+        "name": "Thời báo Tài chính Việt Nam",
+        "kind": "báo kinh tế – tài chính"
+      },
+      "url": "https://thoibaotaichinhvietnam.vn/don-song-xay-dung-cuoi-nam-gia-cat-thep-xi-mang-bien-dong-ra-sao-208921-208921.html",
+      "published": "2026-12-24T06:21:18+07:00",
+      "time_known": true,
+      "date_basis": "Giờ đăng 24/12/2026 06:21 ghi trên trang bài.",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Bài ghi nhận xi măng Hà Tiên tăng thêm 50.000 đồng/tấn (đã gồm VAT) từ 1/12 và FICO-YTL tăng thêm 50.000 đồng/tấn từ 15/12, tương đương khoảng 2.500 đồng cho mỗi bao 50 kg. Thép cuộn Vinasteel D6, D8 tăng 100.000 đồng/tấn từ 1/12, sau đó thêm 200.000 đồng/tấn đối với mác CB240-T từ 7/12 (giá chưa gồm VAT). Bài cho rằng giải ngân đầu tư công và nhu cầu sửa nhà dịp Tết khiến mặt bằng giá cao hơn quý III.",
+      "why_it_matters": "Mức tăng không lớn nhưng cộng dồn; nên xem lại điều khoản trượt giá và thời điểm chốt giá trong hợp đồng cung ứng trước Tết.",
+      "tags": [
+        "xi măng",
+        "thép cuộn",
+        "giá vật liệu",
+        "Hà Tiên",
+        "Vinasteel"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "bảng giá tổng hợp",
+      "how_read": "Mở trang bằng Firecrawl scrape (WebFetch không dùng được trong phiên này) và đọc nội dung bài; đọc toàn bài; giá là giá niêm yết của các hãng, không phải giá hợp đồng.",
+      "accessed": "2026-12-30"
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "constructionindustry.ai (Raken MCP, Dozer.ai)",
+      "status": "Đã đọc nhưng bỏ qua: hai sự kiện này đã đăng ở bản tin 24/12 và 26/12 qua nguồn khác"
+    },
+    {
+      "source": "dangcongsan.vn (Bộ Xây dựng: 100% dịch vụ công trực tuyến ứng dụng AI)",
+      "status": "Trang trả 404 khi mở bằng Firecrawl; không dùng"
+    },
+    {
+      "source": "supplychainmanagementreview scmr.com (agentic AI 2027)",
+      "status": "Đọc được phần tóm tắt nhưng không xác định được ngày đăng; không đưa vào"
+    },
+    {
+      "source": "enr.com (Miter raises $40M)",
+      "status": "Đã đăng ở các ngày trước; không lặp lại"
+    },
+    {
+      "source": "Kiểm tra liên kết bằng add_news.py --check-links",
+      "status": "Không chạy được trong môi trường này (proxy chặn); đã mở từng trang bằng Firecrawl scrape để xác nhận ngày và nội dung"
+    }
+  ]
+}
