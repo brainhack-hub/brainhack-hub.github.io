@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30",
-  "latest": "2026-12-30",
+  "updated": "2026-12-31",
+  "latest": "2026-12-31",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2026-12-31",
+      "file": "2026-12-31.json",
+      "headline": "AI dự toán/đấu thầu: Canzone nói giảm 23% thời gian rà phạm vi báo giá thầu phụ; toàn cầu: Google bị lấy mã Gemini 4, NSA cảnh báo mật mã, SK Hynix đặt 6,53 tỷ euro thiết bị ASML; VN: VAT 10% từ 1/1, xi măng tăng giá từ 3/1/2027",
+      "item_count": 25,
+      "topics": {
+        "ai_xd": 9,
+        "chuoi_cung_ung": 5,
+        "cong_nghe": 2,
+        "ai_toan_cau": 6,
+        "vn": 3
+      }
+    },
     {
       "date": "2026-12-30",
       "file": "2026-12-30.json",

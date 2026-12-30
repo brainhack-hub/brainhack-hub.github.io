@@ -1,0 +1,842 @@
+{
+  "date": "2026-12-31",
+  "headline": "AI dự toán/đấu thầu: Canzone nói giảm 23% thời gian rà phạm vi báo giá thầu phụ; toàn cầu: Google bị lấy mã Gemini 4, NSA cảnh báo mật mã, SK Hynix đặt 6,53 tỷ euro thiết bị ASML; VN: VAT 10% từ 1/1, xi măng tăng giá từ 3/1/2027",
+  "generated_at": "2026-12-31T06:13:59+07:00",
+  "digest": [
+    {
+      "title": "AI trong dự toán và đấu thầu: ba công cụ, số liệu do hãng công bố",
+      "text": "Canzone (Canada) nói công cụ AI nội bộ đối chiếu báo giá thầu phụ với phạm vi hồ sơ thầu giúp giảm 23% thời gian rà soát và giảm trung bình 5% khoản dự phòng rủi ro (số tự đo). Estim8 Pro (Mỹ) và Web I Laboratories (Nhật) là thông cáo của hãng, chưa có số liệu độ chính xác độc lập; dự toán viên vẫn là người quyết định.",
+      "item_ids": [
+        "n-20261231-01-canzone-ai-scope-checker",
+        "n-20261231-02-estim8-pro-plan-photo-takeoff",
+        "n-20261231-03-web-i-laboratories-schedule-labour-gaps"
+      ]
+    },
+    {
+      "title": "Toàn cầu — an ninh AI: Google bị lấy mã nguồn Gemini 4, NSA cảnh báo mật mã",
+      "text": "Google cho biết tin tặc lấy mã nguồn hai mô hình Gemini 4 từ môi trường thử nghiệm đám mây, chưa thấy dấu hiệu dữ liệu người dùng bị truy cập; Alphabet báo cáo cơ quan chứng khoán. NSA nêu nhóm thuật toán mật mã (gồm P-256) dễ bị tổn thương trước phát hiện có AI hỗ trợ và kêu gọi chuyển sang mã hóa mạnh hơn.",
+      "item_ids": [
+        "n-20261231-20-google-gemini-4-code-theft",
+        "n-20261231-21-nsa-vulnerable-crypto-algorithms"
+      ]
+    },
+    {
+      "title": "Toàn cầu — chip và vốn AI: SK Hynix, Robbyant, Moore Threads, EU",
+      "text": "SK Hynix mua thiết bị DUV của ASML trị giá 6,53 tỷ euro đến 2028 để mở rộng chip cho trung tâm dữ liệu AI. Robbyant (Ant Group) huy động 6 tỷ nhân dân tệ (định giá theo nguồn ẩn danh), Moore Threads ra siêu nút 256 chip (số liệu hiệu năng do hãng công bố), EU nhận năm hồ sơ cho nhà máy AI 'gigafactory'.",
+      "item_ids": [
+        "n-20261231-22-sk-hynix-asml-duv-order",
+        "n-20261231-24-robbyant-series-a-6bn-yuan",
+        "n-20261231-25-moore-threads-c256-supernode",
+        "n-20261231-23-domyn-italy-eu-ai-gigafactory"
+      ]
+    },
+    {
+      "title": "Vật liệu và chuỗi cung ứng: đầu vào xây dựng Mỹ +11,5%, hạn ngạch thép EU cho Việt Nam tăng",
+      "text": "AGC (Mỹ): chỉ số giá đầu vào xây dựng phi nhà ở tăng 11,5% từ 11/2025 đến 11/2026, gấp hơn ba lần CPI; số liệu Mỹ, không áp trực tiếp cho Việt Nam. EU nâng hạn ngạch thép cuộn cán nóng của Việt Nam lên 460.984 tấn; FMC mở điều tra phí cổng xe tải ở cảng Los Angeles và Long Beach.",
+      "item_ids": [
+        "n-20261231-10-agc-construction-input-costs-11-5",
+        "n-20261231-13-eu-steel-import-quotas-japan-vietnam",
+        "n-20261231-14-fmc-la-long-beach-gate-fees"
+      ]
+    },
+    {
+      "title": "Việt Nam: VAT 10% từ 1/1/2027 và xi măng tăng giá từ 3/1/2027",
+      "text": "Nhóm hàng hóa dịch vụ đang ở 8% trở lại 10% từ 1/1/2027; nhiều nhà máy xi măng tăng giá từ 3/1/2027 (các đơn vị VICEM +70.000 đồng/tấn bao, +100.000 đồng/tấn rời). VACC cho biết đơn giá nhân công trong dự toán chỉ bằng 60–70% mức nhà thầu chi trả. Nên rà điều khoản trượt giá và cơ sở VAT trong báo giá, hợp đồng đầu năm.",
+      "item_ids": [
+        "n-20261231-17-vietnam-restore-10pct-vat-2027",
+        "n-20261231-16-xi-mang-tang-gia-dau-nam-2027",
+        "n-20261231-15-vacc-nha-thau-diem-nghen-2027"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "n-20261231-01-canzone-ai-scope-checker",
+      "title": "Canzone Construction says its in-house AI scope checker cut bid scope review time by 23%",
+      "title_vi": "Canzone Construction cho biết công cụ AI tự xây để kiểm tra phạm vi giúp giảm 23% thời gian rà soát phạm vi khi đấu thầu",
+      "source": {
+        "name": "Construction Metrics",
+        "kind": "trang phân tích số liệu ngành xây dựng (Mỹ)"
+      },
+      "url": "https://www.constructionmetrics.com/2026/12/26/canzone-ai-scope-checker-subcontractor-quotes/",
+      "published": "2026-12-26T06:34:11-05:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time và JSON-LD datePublished của trang bài",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Canzone Construction, tổng thầu thương mại tại Vancouver (Canada), tự xây một công cụ AI đọc hồ sơ mời thầu, bản vẽ và quy cách để gán phạm vi công việc cho từng hạng mục, sau đó đối chiếu báo giá của thầu phụ và đánh dấu phần còn thiếu. Theo lời công ty, thời gian rà soát phạm vi giảm 23% và khoản dự phòng rủi ro giảm trung bình 5%. Bài lưu ý đây là số tự đo của Canzone, chưa công bố số hồ sơ thầu làm cơ sở hay độ chính xác của các cảnh báo, và dự toán viên vẫn là người quyết định cuối cùng.",
+      "why_it_matters": "Đây là kiểu ứng dụng AI sát nhất với công việc của bộ phận mua sắm: cân bằng báo giá thầu phụ (quote leveling) và phát hiện hạng mục không ai báo giá, nơi thường phát sinh khối lượng ngoài hợp đồng. Có thể thử tương tự trên vài gói thầu thật nhưng cần đo giờ rà soát trước/sau để kiểm chứng.",
+      "tags": [
+        "đấu thầu",
+        "dự toán",
+        "quote leveling",
+        "phạm vi công việc",
+        "AI nội bộ",
+        "Canada"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Canzone ở Vancouver (Canada); trường region dùng Global vì danh mục không có Canada. Số liệu 23% và 5% là lời công ty.",
+      "accessed": "2026-12-31",
+      "idea_ids": [
+        "20261231-07-bang-doi-chieu-bao-gia-thau-phu-voi-pham-vi"
+      ]
+    },
+    {
+      "id": "n-20261231-02-estim8-pro-plan-photo-takeoff",
+      "title": "Estim8 Pro turns plan photos and recorded walkthroughs into e-signed proposals for small contractors, from $49 a month",
+      "title_vi": "Estim8 Pro biến ảnh bản vẽ và video khảo sát hiện trạng thành báo giá ký điện tử cho nhà thầu nhỏ, từ 49 USD/tháng",
+      "source": {
+        "name": "Construction Metrics",
+        "kind": "trang phân tích số liệu ngành xây dựng (Mỹ)"
+      },
+      "url": "https://www.constructionmetrics.com/2026/12/29/estim8-pro-plan-photo-takeoff-proposals/",
+      "published": "2026-12-29T06:34:16-05:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time và JSON-LD datePublished của trang bài",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Theo thông cáo ngày 29/12/2026 của DVC Apps (Sarasota, Florida), ứng dụng Estim8 Pro nhận ảnh bản vẽ, file PDF hoặc video khảo sát để lập bảng bóc tách khối lượng kèm giá vật tư, nhân công, rồi chuyển thành báo giá cho chủ nhà ký trên điện thoại. Dự toán viên rà từng dòng và đặt mức lợi nhuận; mặc định theo hãng là 20% chi phí chung – lợi nhuận và 10% dự phòng. Bài nhấn mạnh bằng chứng hiện chỉ là thông cáo và trang web của hãng, chưa có số liệu về độ chính xác hay số khách hàng.",
+      "why_it_matters": "Công cụ nhắm tới nhà thầu dưới 15 nhân sự nên không áp dụng trực tiếp cho dự án chủ đầu tư lớn, nhưng cho thấy hướng bóc khối lượng tự động từ ảnh/PDF đang phổ cập. Khi đánh giá nhà thầu phụ nhỏ dùng loại công cụ này, nên yêu cầu họ chứng minh độ chính xác khối lượng.",
+      "tags": [
+        "bóc tách khối lượng",
+        "dự toán",
+        "báo giá",
+        "nhà thầu nhỏ",
+        "thông cáo hãng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Nội dung dựa trên thông cáo của DVC Apps; chưa có kiểm chứng độc lập.",
+      "accessed": "2026-12-31",
+      "idea_ids": [
+        "20261231-07-bang-doi-chieu-bao-gia-thau-phu-voi-pham-vi"
+      ]
+    },
+    {
+      "id": "n-20261231-03-web-i-laboratories-schedule-labour-gaps",
+      "title": "Web I Laboratories Wants Trade Contractors to Test a Schedule for Labour Gaps Before They Take the Job",
+      "title_vi": "Web I Laboratories muốn nhà thầu chuyên ngành kiểm tra thiếu hụt nhân lực của tiến độ trước khi nhận việc",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "bản tin công nghệ xây dựng độc lập (quốc tế)"
+      },
+      "url": "https://www.constructionindustry.ai/product/web-i-laboratories-ai-schedule-planning-mep-labor-shortage/",
+      "published": "2026-12-29",
+      "time_known": false,
+      "date_basis": "Ngày hiển thị trên trang (Dec 29, 2026); metadata ghi 00:00 UTC nên không rõ giờ đăng",
+      "topic": "ai_xd",
+      "region": "JP",
+      "summary_vi": "Web I Laboratories (Tokyo) công bố ngày 21/12 một dịch vụ AI đọc tiến độ dạng PDF do tổng thầu gửi, dựng tiến độ chi tiết cho điện – cơ và chỉ ra thời điểm thiếu nhân lực. Bộ công cụ gồm bốn phần, trong đó có phần mô phỏng cân bằng nguồn lực và chuẩn bị tư liệu cho quyết định có nhận thầu hay không. Theo hãng, trong một công trình mẫu, AI báo có ngày cần tới 88 thợ điện so với mức tối đa 75 người nhà thầu cung cấp được; san phẳng tiến độ giải quyết thiếu hụt nhưng làm khoảng đệm trước ngày hoàn thành giảm từ 8 xuống 3 ngày.",
+      "why_it_matters": "Thiếu nhân lực chuyên ngành là rủi ro tiến độ mà bên mua sắm thường chỉ thấy muộn. Cách tiếp cận này gợi ý có thể yêu cầu nhà thầu MEP chứng minh năng lực nhân sự theo tiến độ ngay ở giai đoạn đấu thầu, thay vì chỉ cam kết bằng văn bản.",
+      "tags": [
+        "tiến độ",
+        "nhân lực",
+        "MEP",
+        "nhật bản",
+        "đánh giá thầu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Số liệu 88/75 người và 8→3 ngày là từ công trình mẫu trình diễn của hãng.",
+      "accessed": "2026-12-31",
+      "idea_ids": [
+        "20261231-07-bang-doi-chieu-bao-gia-thau-phu-voi-pham-vi"
+      ]
+    },
+    {
+      "id": "n-20261231-04-nsw-housing-innovation-grants",
+      "title": "NSW Housing Innovation Grants: Who Got the $2.1 Million",
+      "title_vi": "Tài trợ đổi mới nhà ở của bang NSW: ai nhận 2,1 triệu USD",
+      "source": {
+        "name": "The Good Builder",
+        "kind": "báo ngành xây dựng (Úc)"
+      },
+      "url": "https://thegoodbuilder.com.au/nsw-is-paying-11-businesses-to-change-how-homes-are-built-and-fixed-see-who-made-the-cut/",
+      "published": "2026-12-30",
+      "time_known": false,
+      "date_basis": "Lấy từ metadata article:published_time (2026-12-30T06:00:44, không ghi múi giờ) và dòng ngày 30 December 2026 trên bài",
+      "topic": "ai_xd",
+      "region": "AU",
+      "summary_vi": "Chính quyền bang NSW chọn 11 doanh nghiệp chia nhau 2,1 triệu đô la tài trợ đổi mới nhà ở, gồm robot kiểm tra mặt đứng, nền tảng AI hỗ trợ quy hoạch và hệ module cao tới 50 tầng. Quỹ Housing Innovation Network 1,8 triệu đô la nhận 74 hồ sơ và duyệt chín doanh nghiệp để thí điểm trong nhà ở công; một đơn vị làm phần mềm minh bạch thanh toán trong chuỗi cung ứng xây dựng. Bài cho rằng danh sách chín bài toán của Homes NSW, như tự động rà soát 300.000–450.000 lệnh công việc mỗi năm, đáng chú ý hơn tên các công ty.",
+      "why_it_matters": "Một chủ đầu tư nhà ở lớn công khai những điểm mất thời gian và tiền (kiểm tra hiện trường chậm, khó kiểm soát claim của nhà thầu) là gợi ý tốt để xác định bài toán đáng áp dụng công nghệ trong quản lý nhà thầu và thanh toán của doanh nghiệp mình.",
+      "tags": [
+        "Úc",
+        "tài trợ",
+        "kiểm soát nhà thầu",
+        "chuỗi cung ứng",
+        "phần mềm quy hoạch",
+        "modular"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Bài ghi đơn vị tiền là '$' (bang NSW, Úc); không quy đổi.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-05-square-yards-octave-ai-workflow-engine",
+      "title": "Square Yards Launches 'Octave' Proprietary AI Workflow Engine",
+      "title_vi": "Square Yards ra mắt 'Octave', công cụ điều phối quy trình AI độc quyền",
+      "source": {
+        "name": "Online Marketplaces",
+        "kind": "báo ngành bất động sản trực tuyến (quốc tế)"
+      },
+      "url": "https://www.onlinemarketplaces.com/articles/square-yards-launches-octave-proprietary-ai-workflow-engine/",
+      "published": "2026-12-28T17:22:10+00:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time và JSON-LD datePublished của trang bài",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Square Yards, nền tảng bất động sản tích hợp lớn nhất Ấn Độ theo bài, công bố Octave, hệ điều hành AI nội bộ chạy nhiều chức năng như bất động sản, dữ liệu, cho thuê, nhân sự. Octave phân loại, ưu tiên công việc và giao cho các mô hình theo độ khó và chi phí, đồng thời giữ chung bộ nhớ giữa ứng dụng, WhatsApp, email và cuộc gọi thoại. Slide của công ty gợi ý AI đã giúp tạo 50 triệu USD doanh thu gộp nhưng chi tiết không được chia sẻ.",
+      "why_it_matters": "Ví dụ về một doanh nghiệp bất động sản tái cấu trúc quy trình nội bộ quanh nhiều tác tử AI (phê duyệt, kiểm toán, báo cáo). Với khối mua sắm, đây là tham chiếu để cân nhắc tự động hóa các bước phê duyệt/đối chiếu lặp lại, song số liệu hiệu quả hiện mới là lời công ty.",
+      "tags": [
+        "Ấn Độ",
+        "bất động sản",
+        "tác tử AI",
+        "quy trình nội bộ",
+        "Square Yards"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Ấn Độ không có trong danh mục region nên ghi Global. Số liệu 50 triệu USD là từ slide của công ty, bài nói chưa có chi tiết.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-06-urban-digital-twin-digital-brain",
+      "title": "Urban Digital Twin: When cities have a \"digital brain\"",
+      "title_vi": "Bản sao số đô thị: khi đô thị có \"bộ não số\"",
+      "source": {
+        "name": "Báo Đầu tư (bản tiếng Anh trên vietnam.vn)",
+        "kind": "báo kinh tế (Việt Nam)"
+      },
+      "url": "https://www.vietnam.vn/en/ban-sao-so-digital-twin-do-thi-khi-do-thi-co-bo-nao-so",
+      "published": "2026-12-29T00:47:00+00:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time của trang bài (đề dòng Báo Đầu tư 29/12/2026)",
+      "topic": "ai_xd",
+      "region": "VN",
+      "summary_vi": "Bài cho biết bản sao số đô thị được xem là phòng thí nghiệm ảo giúp chính quyền thử chính sách trước khi đầu tư. Tại Việt Nam, Quyết định 2116/QĐ-TTg ngày 5/11/2026 đặt mục tiêu 100% thành phố xây cơ sở dữ liệu đô thị dùng chung và thí điểm bản sao số xử lý điểm nóng đến năm 2030. TP.HCM đã kết hợp AI và dữ liệu camera để dự báo giao thông trước 30 phút, còn Hà Nội đã kết nối hơn 50 cơ sở dữ liệu của 15 sở ngành, trên 100 triệu bản ghi và hơn 2.000 camera AI có thể chia sẻ.",
+      "why_it_matters": "Dữ liệu đô thị dùng chung và bản sao số sẽ dần trở thành đầu vào cho quy hoạch, cấp phép và hạ tầng quanh dự án; chủ đầu tư nên theo dõi để chuẩn bị mô hình BIM/GIS tương thích khi làm việc với cơ quan địa phương.",
+      "tags": [
+        "digital twin",
+        "đô thị thông minh",
+        "AI camera",
+        "TP.HCM",
+        "Hà Nội",
+        "chính sách"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính (đã đọc phần chính, không đọc hết các bài liên quan cuối trang)",
+      "note": "Bản đọc là bản tiếng Anh dịch từ bài của Báo Đầu tư.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-07-levven-raises-c656-million",
+      "title": "Levven Raises C$6.56 Million to Take Switch Wiring Out of New Homes",
+      "title_vi": "Levven huy động 6,56 triệu đô la Canada để bỏ dây dẫn công tắc khỏi nhà mới",
+      "source": {
+        "name": "Construction Industry AI",
+        "kind": "bản tin công nghệ xây dựng độc lập (quốc tế)"
+      },
+      "url": "https://www.constructionindustry.ai/funding/levven-6-56m-series-a-wire-free-switching-new-homes/",
+      "published": "2026-12-29",
+      "time_known": false,
+      "date_basis": "Ngày hiển thị trên trang (Dec 29, 2026); metadata ghi 00:00 UTC nên không rõ giờ đăng",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Levven Electronics (Edmonton, Canada) gọi vòng Series A 6,56 triệu đô la Canada do Business Development Bank of Canada dẫn dắt, công bố ngày 21/12. Sản phẩm Switched Right dùng công tắc tường không dây và bộ điều khiển đặt tại từng đèn, quạt, ổ cắm, theo hãng giúp giảm dây đồng, vật tư và giờ công thợ điện cho mỗi căn nhà. Bài cho biết hãng nói gần 8.000 căn nhà mới đã dùng hệ thống này và PulteGroup từng dẫn vòng vốn trước.",
+      "why_it_matters": "Ví dụ về công nghệ giảm khối lượng vật tư và giờ công ngay từ thiết kế (ít đồng, ít thợ điện). Với nhà ở quy mô lớn, các giải pháp kiểu này đáng đưa vào đánh giá giá trị tổng thể khi cân nhắc thay đổi quy cách vật tư MEP.",
+      "tags": [
+        "gọi vốn",
+        "contech",
+        "điện nhà ở",
+        "giảm vật tư",
+        "Canada",
+        "Mỹ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Phần lớn thông tin về hiệu quả là lời hãng. Hãng bán cho Canada và Mỹ; region ghi US.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-08-filteraty-ai-home-renovation-halifax",
+      "title": "Halifax entrepreneurs bet on AI to take the guesswork out of home renovations",
+      "title_vi": "Các nhà khởi nghiệp ở Halifax đặt cược vào AI để bớt phỏng đoán trong cải tạo nhà",
+      "source": {
+        "name": "The Canadian Press (đăng trên Yahoo Finance Canada)",
+        "kind": "hãng tin (Canada)"
+      },
+      "url": "https://ca.finance.yahoo.com/news/halifax-entrepreneurs-bet-ai-guesswork-201255518.html",
+      "published": "2026-12-30T20:12:55+00:00",
+      "time_known": true,
+      "date_basis": "Lấy từ JSON-LD datePublished của trang; dòng ngày trên bài ghi Wed, December 30, 2026 at 3:12 p.m. EST",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Hai sinh viên cao học ở Halifax (Canada) phát triển Filteraty, nền tảng cải tạo nhà dùng AI: chủ nhà chụp ảnh hoặc quay video sự cố như trần dột, hệ thống xác định nguyên nhân có thể, ước tính thời gian và chi phí sửa rồi ghép với nhà thầu phù hợp. Nhóm đã nhận tối đa 120.000 đô la tài trợ nghiên cứu qua Mitacs và dự kiến thử với chủ nhà, nhà thầu để hoàn thiện sản phẩm. Bài cũng nêu AI góp phần làm số startup mới ở Halifax tăng lên 62 trong năm trước.",
+      "why_it_matters": "Mức độ liên quan với dự án quy mô lớn còn thấp, nhưng cho thấy hướng AI ước tính chi phí từ ảnh/video và ghép nhà thầu, tương tự bài toán sàng lọc nhà thầu khi mua sắm. Đáng theo dõi như chỉ báo xu hướng chứ chưa phải giải pháp có thể áp dụng.",
+      "tags": [
+        "AI ước tính chi phí",
+        "cải tạo nhà",
+        "ghép nhà thầu",
+        "Canada",
+        "khởi nghiệp"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Sản phẩm mới ở giai đoạn thử nghiệm; chưa có số liệu hiệu quả. Canada không có trong danh mục region nên ghi Global.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-09-vnr-ai-camera-pilot-railway-safety",
+      "title": "Tai nạn đường sắt giảm mạnh, đề xuất thí điểm camera AI tại 3 thành phố lớn",
+      "title_vi": "Tai nạn đường sắt giảm mạnh, đề xuất thí điểm camera AI tại 3 thành phố lớn",
+      "source": {
+        "name": "Báo Xây dựng",
+        "kind": "báo ngành xây dựng (Việt Nam)"
+      },
+      "url": "https://baoxaydung.vn/tai-nan-duong-sat-giam-manh-de-xuat-thi-diem-camera-ai-tai-3-thanh-pho-lon-192261229175946605.htm",
+      "published": "2026-12-29T19:32:00+07:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time và dòng ngày 29/12/2026, 19:32 trên bài",
+      "topic": "ai_xd",
+      "region": "VN",
+      "summary_vi": "Tại hội nghị sơ kết ngày 29/12, ngành Đường sắt cho biết từ 15/12/2025 đến 14/12/2026 có 63 vụ tai nạn, giảm 35 vụ (35,7%) so với cùng kỳ, và đã xóa bỏ 529 lối đi tự mở. Năm 2027, VNR sẽ xây dựng phương án thí điểm camera ứng dụng AI tại 12 vị trí ở Hà Nội, Đà Nẵng và TP.HCM, đồng thời thử nghiệm đèn vàng mũi tên chỉ hướng tàu cảnh báo trước 3–5 giây tại 3 đường ngang đông phương tiện. VNR cũng đang xây phần mềm quản lý an toàn và số hóa dữ liệu lối đi tự mở.",
+      "why_it_matters": "Cho thấy nhu cầu camera AI giám sát an toàn hạ tầng giao thông đang chuyển từ đề xuất sang thí điểm, có thể mở ra gói thầu thiết bị – phần mềm giám sát và là tham chiếu cho giải pháp an toàn tại công trường/khu đô thị của chủ đầu tư.",
+      "tags": [
+        "camera AI",
+        "an toàn",
+        "đường sắt",
+        "giám sát",
+        "Việt Nam"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Liên quan xây dựng ở mức gián tiếp (an toàn hạ tầng đường sắt); dựa trên thông tin tại hội nghị của VNR và lực lượng công an.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-10-agc-construction-input-costs-11-5",
+      "title": "Construction input costs rise 11.5% from November 2025 to November 2026",
+      "title_vi": "Chi phí đầu vào xây dựng tăng 11,5% từ tháng 11/2025 đến tháng 11/2026",
+      "source": {
+        "name": "Mecklenburg Times (dẫn phân tích của AGC)",
+        "kind": "báo ngành tại địa phương (Mỹ)"
+      },
+      "url": "https://mecktimes.com/news/2026/12/29/construction-input-costs-rise-11-5-from-november-2025-to-november-2026/",
+      "published": "2026-12-29T20:33:23+00:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time và JSON-LD datePublished của trang bài",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Theo phân tích của Hiệp hội Tổng thầu Mỹ (AGC) trên dữ liệu chính phủ, chỉ số giá sản xuất của đầu vào công trình phi nhà ở mới tăng 11,5% từ tháng 11/2025 đến tháng 11/2026, dù dầu diesel, đồng và nhôm đã giảm giá từ tháng 10. Mức tăng này gấp hơn ba lần CPI (3,7%). Giá diesel tăng 78,0% trong 12 tháng, cước vận tải đường bộ tăng 21,5%, sản phẩm thép cán tăng 38,9%, đồng thau/đồng 18,7% và nhôm 16,2%; AGC kêu gọi giảm thuế quan trên vật liệu chủ chốt.",
+      "why_it_matters": "Số liệu cho thấy chi phí vật tư và nhiên liệu vẫn leo thang mạnh so với lạm phát chung dù có nhịp giảm gần đây; khi dựng giá dự phòng và điều khoản trượt giá, cần tách nhóm thép, kim loại màu và vận tải thay vì dùng một hệ số chung. Đây là số liệu của thị trường Mỹ, chỉ dùng làm tham chiếu xu hướng.",
+      "tags": [
+        "giá vật liệu",
+        "thuế quan",
+        "thép",
+        "diesel",
+        "AGC",
+        "Mỹ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Số liệu của thị trường Mỹ, không áp trực tiếp cho Việt Nam.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-11-loadstar-shipping-lines-pricing-power",
+      "title": "How shipping lines turned global disruption into pricing power",
+      "title_vi": "Cách các hãng tàu biến gián đoạn toàn cầu thành sức mạnh định giá",
+      "source": {
+        "name": "The Loadstar",
+        "kind": "báo logistics và vận tải biển (Anh)"
+      },
+      "url": "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power/",
+      "published": "2026-12-29T09:00:38+00:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time và JSON-LD datePublished của trang bài",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Phần hai trong loạt ba bài tổng kết thị trường container 2026 của The Loadstar nhận định các hãng tàu đã biến một xung đột khu vực thành đợt tăng cước toàn cầu. Theo Xeneta, đến 12/8 cước giao ngay Viễn Đông – bờ Đông Mỹ đạt 10.249 USD/container 40 feet, tăng 287% so với cuối tháng 2, còn bờ Tây Mỹ tăng 271% lên 6.965 USD. Đến tháng 10, cước bờ Tây cao hơn 343% so với trước xung đột, và mức tăng dần chuyển vào các hợp đồng dài hạn; bài cũng nêu việc đẩy hàng sớm của các chủ hàng góp phần làm cầu cao hơn.",
+      "why_it_matters": "Bài giải thích vì sao chủ hàng khó đàm phán lại cước ngay cả khi thị trường nguội đi: mức tăng đã đi vào hợp đồng dài hạn. Khi nhập khẩu vật tư (thiết bị MEP, vật liệu hoàn thiện), nên rà điều khoản cước/phụ phí và tránh dồn lô hàng vào cùng mùa cao điểm.",
+      "tags": [
+        "container",
+        "cước biển",
+        "hợp đồng vận tải",
+        "Xeneta",
+        "2026"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính (đọc phần lớn nội dung, chưa đọc hết phần cuối bài)",
+      "note": "Bài phân tích tổng kết; không phải số liệu cước tuần này.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-12-copper-15pct-tariff-new-years",
+      "title": "Freeport Stock Is 36% Off Its High With a 15% Copper Tariff Hanging Over New Year’s",
+      "title_vi": "Cổ phiếu Freeport thấp hơn đỉnh 36% khi thuế đồng 15% treo trên đầu dịp năm mới",
+      "source": {
+        "name": "24/7 Wall St.",
+        "kind": "trang phân tích đầu tư (Mỹ)"
+      },
+      "url": "https://247wallst.com/investing/2026/12/28/freeport-stock-is-36-off-its-high-with-a-15-copper-tariff-hanging-over-new-years/",
+      "published": "2026-12-28T15:12:49+00:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time; dòng ngày trên bài ghi Published December 28, 2026, 10:12am ET",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Bài phân tích cổ phiếu Freeport-McMoRan nêu việc đề xuất thuế 15% với đồng tinh luyện nhập khẩu từ 1/1/2027 vẫn chờ quyết định của Tổng thống, trong khi lệnh thuế 50% với sản phẩm đồng bán thành phẩm đã áp từ 30/7/2025. Đồng London hiện khoảng 11.946 USD/tấn sau khi giảm khoảng 15% trong tháng 11, mức giảm tháng mạnh nhất từ 2011, so với đỉnh 14.875 USD ngày 10/9/2026. Dự báo giá bình quân 2027 chênh lệch lớn, từ 11.750 USD (J.P. Morgan) đến 15.400 USD (Goldman Sachs), và tòa án Chile kéo dài việc đóng mỏ Los Bronces đến 15/1/2027.",
+      "why_it_matters": "Quyết định thuế đồng nhập khẩu và biên độ dự báo rất rộng cho thấy giá dây cáp, thanh cái, ống đồng cho MEP năm 2027 còn nhiều bất định; nên cân nhắc khóa giá theo rổ chỉ số LME/hoặc điều khoản điều chỉnh trong hợp đồng thầu phụ MEP thay vì cố định giá dài hạn.",
+      "tags": [
+        "đồng",
+        "thuế quan",
+        "LME",
+        "MEP",
+        "giá kim loại"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "ý kiến",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính (đọc phần chính về thuế, giá và nguồn cung, chưa đọc hết phần kết quả kinh doanh)",
+      "note": "Bài viết góc nhìn nhà đầu tư vào cổ phiếu; chỉ dùng phần thông tin về thuế và giá đồng.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-13-eu-steel-import-quotas-japan-vietnam",
+      "title": "European Commission revises distribution of steel import quotas, increases allocation for Japan, Vietnam",
+      "title_vi": "Ủy ban châu Âu điều chỉnh phân bổ hạn ngạch nhập khẩu thép, tăng phần của Nhật Bản và Việt Nam",
+      "source": {
+        "name": "EUROMETAL",
+        "kind": "báo ngành thép (châu Âu)"
+      },
+      "url": "https://eurometal.net/european-commission-revises-distribution-of-steel-import-quotas-increases-allocation-for-japan-vietnam/",
+      "published": "2026-12-26T10:32:38+00:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time (bài cập nhật 29/12/2026)",
+      "topic": "chuoi_cung_ung",
+      "region": "EU",
+      "summary_vi": "Một quy định thực thi mới đăng trên Công báo EU ngày 18/12 điều chỉnh việc phân bổ hạn ngạch nhập khẩu thép 18,3 triệu tấn theo Quy định Thép áp dụng từ 1/7/2026. Hạn ngạch thép cuộn cán nóng của Việt Nam tăng từ 414.972 lên 460.984 tấn và thép mạ kẽm nhúng nóng tăng 11,4% lên 523.960 tấn; Nhật Bản cũng được tăng, trong khi hạn ngạch dư của các nước có hiệp định thương mại tự do bị cắt đáng kể. Quy định đã có hiệu lực và không giới hạn thời gian.",
+      "why_it_matters": "Hạn ngạch xuất khẩu thép sang EU của Việt Nam tăng có thể giúp nhà sản xuất trong nước có thêm đầu ra, nhưng cũng có thể làm nguồn thép bán trong nước thay đổi theo hướng cạnh tranh về sản lượng; cần theo dõi giá thép cuộn nóng và mạ kẽm trong quý đầu 2027 khi mua cho kết cấu và hoàn thiện.",
+      "tags": [
+        "thép",
+        "hạn ngạch",
+        "EU",
+        "Việt Nam",
+        "HRC",
+        "thương mại"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Nội dung tác động lên giá thép trong nước là nhận định phân tích, bài không nêu.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-14-fmc-la-long-beach-gate-fees",
+      "title": "FMC opens investigation Into truck appointments, gate fees at Los Angeles and Long Beach ports",
+      "title_vi": "FMC mở điều tra về hẹn lịch xe tải và phí qua cổng tại cảng Los Angeles và Long Beach",
+      "source": {
+        "name": "FreightWaves",
+        "kind": "báo logistics và vận tải (Mỹ)"
+      },
+      "url": "https://www.freightwaves.com/news/fmc-opens-investigation-into-truck-appointments-gate-fees-at-los-angeles-and-long-beach-ports",
+      "published": "2026-12-29T14:44:17+00:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time và JSON-LD datePublished của trang bài",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Ủy ban Hàng hải Liên bang Mỹ (FMC) mở một cuộc điều tra không mang tính xét xử về chính sách tiếp cận cổng và giảm ùn tắc giao thông tại 12 bến container của cảng Los Angeles và Long Beach, gồm phí xe tải phải trả khi vào bến. FMC cho biết dữ liệu hiện có cho thấy bắt buộc đặt lịch hẹn kém hiệu quả hơn cách miễn phí giờ thấp điểm trong việc kéo giảm nhu cầu giờ cao điểm. FMC đang lấy ý kiến công chúng từ đơn vị vận tải nội địa, chủ hàng và các bên liên quan.",
+      "why_it_matters": "Phí cổng và quy tắc hẹn lịch ảnh hưởng chi phí nội địa của hàng nhập qua cảng Mỹ; với doanh nghiệp Việt xuất vật liệu hay nội thất sang Mỹ, đây là tín hiệu cần theo dõi về chi phí cuối chuỗi, dù tác động trực tiếp lên mua sắm trong nước hiện còn hạn chế.",
+      "tags": [
+        "cảng",
+        "phí cổng",
+        "FMC",
+        "logistics",
+        "Mỹ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Tác động đến mua sắm trong nước là gián tiếp.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-15-vacc-nha-thau-diem-nghen-2027",
+      "title": "Nhà thầu xây dựng trước cơ hội lớn và áp lực tháo gỡ điểm nghẽn năm 2027",
+      "title_vi": "Nhà thầu xây dựng trước cơ hội lớn và áp lực tháo gỡ điểm nghẽn năm 2027",
+      "source": {
+        "name": "Báo Xây dựng",
+        "kind": "báo ngành xây dựng (Việt Nam)"
+      },
+      "url": "https://baoxaydung.vn/nha-thau-xay-dung-truoc-co-hoi-lon-va-ap-luc-thao-go-diem-nghen-nam-2027-192261229102655462.htm",
+      "published": "2026-12-29T14:45:00+07:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time và JSON-LD datePublished; byline ghi 29/12/2026, 14:45",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Phỏng vấn Chủ tịch VACC Nguyễn Quốc Hiệp cho biết kế hoạch đầu tư công 5 năm 2026–2031 là 8,22 triệu tỷ đồng, gấp 2,7 lần giai đoạn trước, nhưng theo khảo sát của VACC nhà thầu doanh thu tăng mà lợi nhuận mỏng đi. Nguyên nhân gồm đơn giá dự toán thấp hơn thực tế, trong đó đơn giá nhân công chỉ bằng 60–70% mức nhà thầu chi trả (khoảng 357.000 đồng/công so với 600.000–700.000 đồng/công), nhà thầu phải tự bù 10–50%. Chi phí chung giữ khung 4,4–7,3% hơn 16 năm và chi phí BIM chưa có đầu mục thanh toán trong tiên lượng mời thầu; VACC kiến nghị điều chỉnh đơn giá nhân công, dự toán và xây chương trình quốc gia về công nghệ thi công.",
+      "why_it_matters": "Đơn giá dự toán công thấp hơn thực tế là rủi ro với nhà thầu và có thể lan sang giá chào ở dự án tư nhân khi nhân công khan hiếm. Khi chấm thầu và đàm phán, cần kiểm tra năng lực tài chính nhà thầu, tránh chào giá thấp bất thường và tính trước phần nhân công/BIM trong dự toán.",
+      "tags": [
+        "VACC",
+        "đơn giá",
+        "nhân công",
+        "đầu tư công",
+        "BIM",
+        "nhà thầu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "ý kiến",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Nội dung là phỏng vấn đại diện hiệp hội; số liệu khảo sát là của VACC.",
+      "accessed": "2026-12-31",
+      "idea_ids": [
+        "20261231-08-phu-luc-dieu-chinh-gia-vat-xi-mang"
+      ]
+    },
+    {
+      "id": "n-20261231-16-xi-mang-tang-gia-dau-nam-2027",
+      "title": "Nhiều doanh nghiệp xi măng tăng giá bán từ đầu năm 2027",
+      "title_vi": "Nhiều doanh nghiệp xi măng tăng giá bán từ đầu năm 2027",
+      "source": {
+        "name": "Tạp chí Thương trường",
+        "kind": "tạp chí kinh tế - thương mại (Việt Nam)"
+      },
+      "url": "https://thuongtruong.com.vn/news/nhieu-doanh-nghiep-xi-mang-tang-gia-ban-tu-dau-nam-2027-173858.html",
+      "published": "2026-12-28T07:53:34+07:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time và dòng ngày Thứ hai, 28/12/2026 - 07:53 (GMT+7)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Từ đầu tháng 1/2027, nhiều nhà máy xi măng thông báo tăng giá bán thêm khoảng 63.600–100.000 đồng/tấn, chủ yếu từ 3/1/2027: các đơn vị VICEM tăng 70.000 đồng/tấn xi măng bao và 100.000 đồng/tấn xi măng rời; Thành Thắng tăng 63.600 và 90.900; Xuân Thành tăng 70.000 và 100.000; Đại Dương tăng 80.000 và 100.000. Hà Tiên, Fico-YTL, Hoàng Long đã tăng sớm hơn trong tháng 12/2026. Bài lưu ý cách tính VAT và phạm vi áp dụng khác nhau giữa các thông báo, trong khi tháng 11/2026 sản lượng toàn ngành khoảng 10,48 triệu tấn, giảm 12% so với tháng trước.",
+      "why_it_matters": "Đợt tăng giá đồng loạt đầu năm 2027, kèm VAT khác nhau theo từng thông báo, đòi hỏi cập nhật báo giá, rà soát hợp đồng cung ứng đang chạy và khóa giá/khối lượng cho các gói bê tông sớm. Cần đối chiếu xem giá đã gồm hay chưa gồm VAT trước khi so sánh nhà cung cấp.",
+      "tags": [
+        "xi măng",
+        "giá vật liệu",
+        "VICEM",
+        "đầu 2027",
+        "hợp đồng cung ứng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Có bài tương tự của Báo Đầu tư ngày 25/12/2026 (byline 21:21) với cùng nội dung chính.",
+      "accessed": "2026-12-31",
+      "idea_ids": [
+        "20261231-08-phu-luc-dieu-chinh-gia-vat-xi-mang"
+      ]
+    },
+    {
+      "id": "n-20261231-17-vietnam-restore-10pct-vat-2027",
+      "title": "Vietnam to restore 10% VAT from January 1, 2027",
+      "title_vi": "Việt Nam sẽ khôi phục thuế VAT 10% từ ngày 1/1/2027",
+      "source": {
+        "name": "Tuoi Tre News (đăng lại qua Jiji Press)",
+        "kind": "báo tổng hợp (Việt Nam, bản tiếng Anh)"
+      },
+      "url": "https://jen.jiji.com/partners/tuoitre/2026122622862m/",
+      "published": "2026-12-26T14:32:08+00:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time trên trang Jiji Press (bài đề ngày December 26, 2026)",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Theo bài, hàng hóa và dịch vụ đang được giảm VAT hai điểm phần trăm (từ 10% xuống 8%) sẽ quay lại mức 10% từ 1/1/2027, vì chính sách giảm hiệu lực từ 1/7/2025 đến hết 31/12/2026. Bộ Tài chính, trả lời đề xuất của EuroCham, cho rằng miễn giảm thuế thường là biện pháp ngắn hạn và Luật Thuế GTGT quy định mức thống nhất 10%. Các nhóm không được giảm gồm viễn thông, tài chính, ngân hàng, chứng khoán, bảo hiểm, kinh doanh bất động sản, sản phẩm kim loại và khai khoáng (trừ than); Bộ đề xuất kéo dài một số ưu đãi thuế với xăng dầu đến hết tháng 3/2027.",
+      "why_it_matters": "Hợp đồng vật tư, thiết bị và dịch vụ mua sắm có phần giá chưa gồm VAT hoặc thanh toán sau 1/1/2027 sẽ chịu mức 10% với hàng thuộc diện đang được giảm, nên cần rà điều khoản VAT, thời điểm xuất hóa đơn và ngân sách dự án. Hàng thuộc nhóm loại trừ như sản phẩm kim loại không đổi do không thuộc diện giảm.",
+      "tags": [
+        "VAT",
+        "chính sách thuế",
+        "Bộ Tài chính",
+        "hợp đồng",
+        "2027"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Bản đọc là bản tiếng Anh đăng lại bởi Jiji Press từ Tuoi Tre; tác động hợp đồng là nhận định phân tích của người tổng hợp, cần xác nhận với bộ phận thuế.",
+      "accessed": "2026-12-31",
+      "idea_ids": [
+        "20261231-08-phu-luc-dieu-chinh-gia-vat-xi-mang"
+      ]
+    },
+    {
+      "id": "n-20261231-18-132-year-old-concrete-self-heals",
+      "title": "After More Than a Century, This Concrete Can Still Mend Its Own Cracks",
+      "title_vi": "Sau hơn một thế kỷ, loại bê tông này vẫn có thể tự vá vết nứt",
+      "source": {
+        "name": "ScienceAlert",
+        "kind": "trang tin khoa học - công nghệ (quốc tế)"
+      },
+      "url": "https://www.sciencealert.com/after-more-than-a-century-this-concrete-can-still-mend-its-own-cracks",
+      "published": "2026-12-30T05:00:00+00:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time; trang ghi Tech 30 December 2026",
+      "topic": "cong_nghe",
+      "region": "EU",
+      "summary_vi": "Các nhà nghiên cứu Đại học Libre de Bruxelles (Bỉ) phân tích mẫu bê tông cốt thép từ một tòa án 132 tuổi ở thành phố Verviers và thấy cơ chế tự lành vẫn còn khả năng bịt một phần vết nứt, qua việc kết tủa canxi cacbonat khi nước và CO2 vào vết nứt. Mẫu được cố ý làm nứt rồi ngâm hoặc chu kỳ ướt – khô trong nước biển và nước ngọt 28 ngày. Tuy nhiên bê tông cũ xốp và kém đặc hơn bê tông hiện đại nên khả năng tự lành không đủ để kéo dài tuổi thọ vô hạn; nghiên cứu đăng trên Journal of Cultural Heritage.",
+      "why_it_matters": "Mang tính tham khảo kỹ thuật: bê tông có khả năng tự bịt vết nứt nhỏ nhưng phụ thuộc độ đặc, nên không thay thế được yêu cầu về cấp phối, bảo vệ cốt thép và chống thấm. Có thể dùng làm cơ sở khi cân nhắc phụ gia kết tinh hoặc tự lành trong hạng mục chống thấm tầng hầm.",
+      "tags": [
+        "bê tông",
+        "tự lành",
+        "bê tông cốt thép",
+        "nghiên cứu",
+        "độ bền"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính",
+      "note": "Kết quả từ mẫu phòng thí nghiệm của một nghiên cứu, chưa phải sản phẩm thương mại.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-19-self-healing-epoxy-rebar-coating",
+      "title": "Smart Epoxy Coating Self-Heals Rebar in Marine Environments",
+      "title_vi": "Lớp phủ epoxy thông minh tự lành cho thép thanh trong môi trường biển",
+      "source": {
+        "name": "European Coatings",
+        "kind": "tạp chí ngành sơn - chất phủ (châu Âu)"
+      },
+      "url": "https://www.european-coatings.com/news/coatings-technologies/smart-epoxy-coating-self-heals-rebar-in-marine-environments/",
+      "published": "2026-12-28T15:24:54+01:00",
+      "time_known": true,
+      "date_basis": "Lấy từ metadata article:published_time và JSON-LD datePublished của trang bài",
+      "topic": "cong_nghe",
+      "region": "EU",
+      "summary_vi": "Các nhà nghiên cứu phát triển lớp phủ epoxy tự lành cho thép thanh cốt bê tông, dùng vi nang hai lớp vỏ kích hoạt bởi cả vết nứt cơ học lẫn sự xâm nhập ion clorua. Ở hàm lượng 3,0% khối lượng, lớp phủ đạt hiệu suất sửa chữa 94,54% ở giai đoạn ăn mòn sớm và 27,81% ở giai đoạn muộn. Mục tiêu là bảo vệ bê tông cốt thép ở môi trường biển, nơi ăn mòn do clorua làm giảm tuổi thọ công trình.",
+      "why_it_matters": "Công nghệ mới ở giai đoạn nghiên cứu, chưa có sản phẩm thương mại để mua sắm, nhưng cho thấy hướng nâng tuổi thọ kết cấu ven biển bằng lớp phủ thép; đáng theo dõi nếu dự án ở vùng ven biển cần giải pháp chống ăn mòn.",
+      "tags": [
+        "lớp phủ epoxy",
+        "thép cốt",
+        "ăn mòn",
+        "môi trường biển",
+        "vi nang"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "mở trang bài bằng Firecrawl scrape (markdown + metadata), đọc toàn bộ nội dung chính (đọc phần tóm tắt và phần phương pháp/kết quả đầu, chưa đọc hết)",
+      "note": "Kết quả phòng thí nghiệm; chưa rõ khả năng thương mại hóa.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-20-google-gemini-4-code-theft",
+      "title": "Explainer-What we know about the hack that hit Google's AI models",
+      "title_vi": "Giải thích: những gì đã biết về vụ tấn công nhắm vào các mô hình AI của Google",
+      "source": {
+        "name": "CNA (Reuters)",
+        "kind": "hãng tin quốc tế (Reuters đăng lại trên CNA, Singapore)"
+      },
+      "url": "https://www.channelnewsasia.com/business/explainer-what-we-know-about-hack-hit-googles-ai-models-6743401",
+      "published": "2026-12-30T22:55:28+08:00",
+      "time_known": true,
+      "date_basis": "JSON-LD datePublished của trang CNA (30/12/2026 22:55 giờ Singapore), khớp dòng ngày hiển thị trên bài",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Google cho biết một tin tặc đã đánh cắp mã nguồn của hai mô hình Gemini 4 mới nhất là Hydrogen và Carbon từ môi trường thử nghiệm đám mây, thông qua lỗ hổng liên quan đến thông tin xác thực của một nhân viên, vào dịp Giáng sinh. Theo Google, chưa có dấu hiệu mô hình bị can thiệp hay dữ liệu khách hàng, người dùng, dữ liệu huấn luyện bị truy cập trái phép; Alphabet đã báo cáo vụ việc cho cơ quan quản lý chứng khoán. Các chuyên gia được Reuters trích dẫn gọi đây là vụ đánh cắp công nghệ AI đầu tiên được công bố từ một hãng lớn ở Thung lũng Silicon, và mức độ nghiêm trọng phụ thuộc vào việc bị lấy là mã chạy mô hình hay trọng số mô hình. Trước đó hai ngày, hãng AI Mistral của Pháp cũng báo một sự cố an ninh ở môi trường thử nghiệm, nhưng Reuters chưa xác định hai vụ có liên quan hay không.",
+      "why_it_matters": "Các nền tảng AI và công cụ quản lý dự án, hồ sơ thầu mà đơn vị mua sắm đang cân nhắc đều chạy trên hạ tầng của vài nhà cung cấp lớn, nên sự cố an ninh ở chính các hãng này là rủi ro cần đưa vào đánh giá nhà cung cấp. Nên bổ sung điều khoản thông báo sự cố và kiểm soát dữ liệu khi ký hợp đồng phần mềm AI.",
+      "tags": [
+        "Google",
+        "Gemini",
+        "an ninh mạng",
+        "rò rỉ mã nguồn",
+        "Mistral",
+        "AI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài Reuters đăng lại trên CNA bằng Firecrawl scrape, đọc toàn bộ nội dung; ngày giờ lấy từ JSON-LD (datePublished) và dòng ngày trên trang.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-21-nsa-vulnerable-crypto-algorithms",
+      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+      "title_vi": "Sau nhiều tuần đồn đoán, NSA chỉ rõ các thuật toán mật mã dễ bị tổn thương",
+      "source": {
+        "name": "CNA (Reuters)",
+        "kind": "hãng tin quốc tế (Reuters đăng lại trên CNA, Singapore)"
+      },
+      "url": "https://www.channelnewsasia.com/business/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-6743811",
+      "published": "2026-12-31T06:01:54+08:00",
+      "time_known": true,
+      "date_basis": "JSON-LD datePublished của trang CNA (31/12/2026 06:01 giờ Singapore); nội dung ghi sự kiện ngày 30/12 tại Washington",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Cơ quan An ninh Quốc gia Mỹ (NSA) ngày 30/12 công bố rõ nhóm thuật toán mật mã mà họ cho là dễ bị tổn thương trước các phát hiện mới có hỗ trợ của AI, và kêu gọi các tổ chức nhanh chóng chuyển sang dạng mã hóa mạnh hơn. Danh sách gồm các thuật toán dựa trên đường cong elliptic, trong đó đáng chú ý là P-256 vốn được dùng rộng rãi để mã hóa lưu lượng giữa người dùng và nhiều website, cùng các thuật toán cũ như DSA. Thông báo này nối tiếp tuyên bố ngày 2/12 của NSA về một 'mối đe dọa đáng kể' đối với mã hóa nhưng khi đó chưa nêu tên thuật toán; một quan chức chính quyền cho biết đây không phải dấu hiệu mối đe dọa leo thang mà là thông tin cụ thể hơn để các tổ chức ít nguồn lực hơn xác định ưu tiên.",
+      "why_it_matters": "Mã hóa nằm trong hệ thống camera, kiểm soát ra vào, BMS và nền tảng quản lý dự án đám mây, nên bộ phận mua sắm nên yêu cầu nhà cung cấp cho biết lộ trình thay thế các thuật toán bị nêu tên. Đây là tiêu chí kỹ thuật đáng đưa vào hồ sơ yêu cầu của các gói thiết bị thông minh mới.",
+      "tags": [
+        "NSA",
+        "mật mã",
+        "P-256",
+        "AI an ninh",
+        "tiêu chuẩn mã hóa",
+        "Mỹ"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bài Reuters đăng lại trên CNA bằng Firecrawl scrape, đọc toàn bộ nội dung; ngày giờ lấy từ JSON-LD (datePublished) và dòng ngày trên trang.",
+      "accessed": "2026-12-31",
+      "note": "Bài tường thuật thông báo của cơ quan nhà nước Mỹ (NSA); không đọc văn bản gốc của NSA."
+    },
+    {
+      "id": "n-20261231-22-sk-hynix-asml-duv-order",
+      "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML",
+      "title_vi": "SK Hynix mua thiết bị sản xuất chip DUV trị giá 6,9 tỷ USD từ ASML",
+      "source": {
+        "name": "CNA (Reuters)",
+        "kind": "hãng tin quốc tế (Reuters đăng lại trên CNA, Singapore)"
+      },
+      "url": "https://www.channelnewsasia.com/business/sk-hynix-buy-69-billion-worth-duv-chipmaking-tools-asml-6742796",
+      "published": "2026-12-30T16:11:16+08:00",
+      "time_known": true,
+      "date_basis": "JSON-LD datePublished của trang CNA (30/12/2026 16:11 giờ Singapore)",
+      "topic": "ai_toan_cau",
+      "region": "KR",
+      "summary_vi": "SK Hynix thông báo sẽ mua thiết bị quang khắc DUV của ASML trị giá 6,53 tỷ euro (khoảng 6,94 tỷ USD) trong hai năm để mở rộng năng lực sản xuất đáp ứng nhu cầu chip cho trung tâm dữ liệu AI. Theo hãng, thiết bị sẽ được đưa về dần đến năm 2028 và thanh toán theo từng máy nhận được; nhà máy mới ở Yongin dự kiến mở đầu năm tới. Một nhà phân tích của Omdia ước tính lượng thiết bị này đủ cho công suất khoảng 200.000 tấm wafer mỗi tháng. Hồi tháng 3, SK Hynix đã đặt mua thiết bị EUV của ASML với giá trị được bài mô tả là đơn hàng công bố lớn nhất từ một khách hàng của ASML.",
+      "why_it_matters": "Việc đặt hàng thiết bị trước vài năm cho thấy chuỗi cung ứng chip nhớ phục vụ AI đang bị khóa công suất dài hạn, điều có thể giữ giá linh kiện điện tử cao và kéo dài thời gian giao hàng của thiết bị thông minh, máy chủ dùng trong dự án. Đơn vị mua sắm nên cân nhắc chốt sớm các hạng mục có linh kiện điện tử.",
+      "tags": [
+        "SK Hynix",
+        "ASML",
+        "chip nhớ",
+        "DUV",
+        "trung tâm dữ liệu AI",
+        "Hàn Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài Reuters đăng lại trên CNA bằng Firecrawl scrape, đọc toàn bộ nội dung; ngày giờ lấy từ JSON-LD (datePublished) và dòng ngày trên trang.",
+      "accessed": "2026-12-31",
+      "note": "Thông tin về đơn hàng lấy từ thông báo của SK Hynix theo Reuters."
+    },
+    {
+      "id": "n-20261231-23-domyn-italy-eu-ai-gigafactory",
+      "title": "Domyn leads Italy's bid to host EU AI gigafactory",
+      "title_vi": "Domyn dẫn đầu hồ sơ của Italy đăng cai nhà máy AI 'gigafactory' của EU",
+      "source": {
+        "name": "CNA (Reuters)",
+        "kind": "hãng tin quốc tế (Reuters đăng lại trên CNA, Singapore)"
+      },
+      "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711",
+      "published": "2026-12-31T04:32:45+08:00",
+      "time_known": true,
+      "date_basis": "JSON-LD datePublished của trang CNA (31/12/2026 04:32 giờ Singapore); nội dung đề ngày 30/12 tại Milan",
+      "topic": "ai_toan_cau",
+      "region": "EU",
+      "summary_vi": "Theo một nguồn tin am hiểu, công ty AI Domyn đã nộp hồ sơ của Italy để đăng cai một trong các 'gigafactory' AI mà Liên minh châu Âu dự kiến xây. Ủy ban châu Âu phát động đấu thầu từ tháng 7 nhằm lập bảy nhà máy như vậy, huy động hơn 30 tỷ euro vốn đầu tư, trong đó ít nhất 20 tỷ euro từ khu vực tư nhân. Phát ngôn viên Ủy ban cho biết đã nhận năm hồ sơ từ các liên danh công nghiệp của Đức, Italy, Tây Ban Nha và Bồ Đào Nha. Telecom Italia vốn được kỳ vọng dẫn dắt hồ sơ Italy, nhưng bước rà soát cuối của hội đồng quản trị đã bị hủy do lo ngại về hiệu quả kinh tế.",
+      "why_it_matters": "Các siêu trung tâm tính toán AI ở châu Âu sẽ kéo theo nhu cầu lớn về xây dựng, điện và làm mát, cho thấy xu hướng đầu tư hạ tầng AI đang lan sang nhiều khu vực ngoài Mỹ và Trung Quốc. Với đơn vị mua sắm xây dựng, đây là tín hiệu về nhu cầu vật tư và thiết bị cơ điện cho nhà xưởng dữ liệu trên thị trường toàn cầu.",
+      "tags": [
+        "EU",
+        "AI gigafactory",
+        "Domyn",
+        "Italy",
+        "hạ tầng AI",
+        "trung tâm dữ liệu"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài Reuters đăng lại trên CNA bằng Firecrawl scrape, đọc toàn bộ nội dung; ngày giờ lấy từ JSON-LD (datePublished) và dòng ngày trên trang.",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "n-20261231-24-robbyant-series-a-6bn-yuan",
+      "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+      "title_vi": "Robbyant, hãng AI do Ant Group sáng lập, huy động 840 triệu USD ở vòng gọi vốn mới",
+      "source": {
+        "name": "Reuters",
+        "kind": "hãng tin quốc tế"
+      },
+      "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
+      "published": "2026-12-29T02:04:34Z",
+      "time_known": true,
+      "date_basis": "JSON-LD datePublished của trang Reuters (29/12/2026 02:04 UTC); dòng ngày trên trang ghi 29/12/2026",
+      "topic": "ai_toan_cau",
+      "region": "CN",
+      "summary_vi": "Robbyant, công ty AI robot do Ant Group sáng lập, cho biết đã huy động 6 tỷ nhân dân tệ (khoảng 840 triệu USD) ở vòng Series A, với hơn 20 nhà đầu tư chiến lược và tài chính nhưng không công bố danh tính. Hai nguồn tin nói Lens Technology, Legend Capital, Primavera Capital Group và Cathay Capital nằm trong số đó, và định giá sau vòng vượt 20 tỷ nhân dân tệ, trong khi công ty không xác nhận định giá. Theo Robbyant, nguồn vốn chủ yếu dùng để phát triển mô hình nền tảng bản địa cho robot (embodied) và đẩy nhanh việc đưa vào ứng dụng thương mại.",
+      "why_it_matters": "Dòng vốn lớn vào robot đa dụng cho thấy robot thi công và vận hành công trình có thể được thương mại hóa nhanh hơn dự kiến, nhất là từ các nhà cung cấp Trung Quốc. Bộ phận mua sắm nên theo dõi để chuẩn bị tiêu chí đánh giá thiết bị robot khi có chào giá.",
+      "tags": [
+        "Robbyant",
+        "Ant Group",
+        "robot hình người",
+        "gọi vốn",
+        "embodied AI",
+        "Trung Quốc"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang Reuters bằng Firecrawl scrape, đọc toàn bộ bài; ngày giờ lấy từ JSON-LD (datePublished).",
+      "accessed": "2026-12-31",
+      "note": "Định giá trên 20 tỷ nhân dân tệ là theo hai nguồn tin ẩn danh của Reuters, công ty không xác nhận."
+    },
+    {
+      "id": "n-20261231-25-moore-threads-c256-supernode",
+      "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+      "title_vi": "Moore Threads nhắm vào khoảng cách sức mạnh tính toán Mỹ - Trung bằng hệ thống AI 256 chip mới",
+      "source": {
+        "name": "South China Morning Post",
+        "kind": "báo (Hồng Kông)"
+      },
+      "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+      "published": "2026-12-29T19:30:25+08:00",
+      "time_known": true,
+      "date_basis": "meta article:published_time của trang SCMP (29/12/2026 19:30 giờ Hồng Kông), khớp dòng 'Published' trên bài",
+      "topic": "ai_toan_cau",
+      "region": "CN",
+      "summary_vi": "Tại hội nghị nhà phát triển thường niên ở Bắc Kinh ngày 29/12, hãng GPU Moore Threads giới thiệu chip AI thế hệ mới MTT S6000 và 'siêu nút' MTT C256 nối 256 chip, thiết kế để huấn luyện mô hình 10 nghìn tỷ tham số. Theo hãng, S6000 có sức mạnh tính toán AI gấp ba chip tiền nhiệm và C256 vượt mức 'đẳng cấp quốc tế' 6%, đặt nền móng cho cụm 100.000 chip; hãng cũng ra mắt GPU suy luận MTT T1000 và cụm MTT C32. CEO Zhang Jianzhong nói khoảng cách sức mạnh tính toán Trung - Mỹ là bảy trên một và nhấn mạnh dự án 'Lushan' xây chuỗi cung ứng nội địa, trong bối cảnh Mỹ siết kiểm soát tiếp cận chip tiên tiến.",
+      "why_it_matters": "Cuộc đua chip nội địa của Trung Quốc có thể thay đổi nguồn cung và giá thiết bị tính toán trong trung hạn, ảnh hưởng đến các dự án trung tâm dữ liệu và hạ tầng số mà đơn vị mua sắm có thể tham gia. Cần theo dõi tác động của kiểm soát xuất khẩu lên lịch giao hàng thiết bị.",
+      "tags": [
+        "Moore Threads",
+        "GPU",
+        "chip AI",
+        "Trung Quốc",
+        "kiểm soát xuất khẩu",
+        "siêu nút"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang SCMP bằng Firecrawl scrape, đọc toàn bộ bài (2 phút đọc); ngày giờ lấy từ meta article:published_time.",
+      "accessed": "2026-12-31",
+      "note": "Các số liệu hiệu năng là tuyên bố của hãng, chưa được kiểm chứng độc lập."
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "https://www.enr.com/topics/technology (và curl tới enr.com, supplychaindive.com)",
+      "status": "trang chuyên mục 404; curl qua proxy bị chặn 403 (miền không nằm trong danh sách cho phép); chỉ đọc được qua Firecrawl"
+    },
+    {
+      "source": "WebFetch tới các URL baoxaydung.vn (nha-thau-xay-dung..., bat-dong-san-29-12..., tai-nan-duong-sat...)",
+      "status": "WebFetch trả PROVENANCE_REQUIRED; đã mở lại bằng Firecrawl scrape thành công"
+    },
+    {
+      "source": "constructiondive.com/topic/technology và supplychaindive.com/topic/procurement (trang chuyên mục)",
+      "status": "bản lưu cũ, chỉ có bài đến 23-24/12/2026; không dùng để tìm tin mới hơn"
+    },
+    {
+      "source": "https://www.constructionowners.com/press-release/arkansas-contractor-launches-free-bid-lab-... (Buildr Suites Bid Lab)",
+      "status": "đọc được sau khi tìm lại URL, nhưng bỏ vì không liên quan AI/chuỗi cung ứng đủ mạnh"
+    },
+    {
+      "source": "https://theindependentai.com/news/2026-12-30 (trang tổng hợp, chỉ dùng để tìm tin)",
+      "status": "client_error, không tải được"
+    },
+    {
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "status": "mở được nhưng bị paywall sau vài đoạn đầu (đọc một phần), đã loại"
+    },
+    {
+      "source": "Kiểm link bằng script (--check-links)",
+      "status": "Không chạy được trong môi trường này vì proxy chặn phần lớn miền; các trang đã được tác tử nghiên cứu phụ mở bằng Firecrawl scrape, ngày đăng lấy từ trang bài"
+    },
+    {
+      "source": "Tin cong_nghe ngách từ nhóm AI toàn cầu",
+      "status": "Không tìm được tin ngách đủ đáng chú ý ngoài hai bài vật liệu tự lành; không thêm cho đủ số"
+    }
+  ]
+}
