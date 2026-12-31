@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31",
-  "latest": "2026-12-31",
+  "updated": "2027-01-01",
+  "latest": "2027-01-01",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2027-01-01",
+      "file": "2027-01-01.json",
+      "headline": "AI mua sắm và công trường: Coupa agent tự xác nhận PO, Trimble–Volvo, robot hình người Nhật; Việt Nam: VACC nói lao động chỉ đáp ứng 50–60%, VAT xăng dầu 10%, Hòa Phát dự kiến tăng giá HRC; toàn cầu: Grok 5 beta, Lầu Năm Góc ký hợp đồng AI không đấu thầu với SpaceX",
+      "item_count": 29,
+      "topics": {
+        "ai_xd": 9,
+        "chuoi_cung_ung": 6,
+        "cong_nghe": 2,
+        "ai_toan_cau": 8,
+        "vn": 4
+      }
+    },
     {
       "date": "2026-12-31",
       "file": "2026-12-31.json",

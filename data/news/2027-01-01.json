@@ -1,0 +1,1022 @@
+{
+  "date": "2027-01-01",
+  "headline": "AI mua sắm và công trường: Coupa agent tự xác nhận PO, Trimble–Volvo, robot hình người Nhật; Việt Nam: VACC nói lao động chỉ đáp ứng 50–60%, VAT xăng dầu 10%, Hòa Phát dự kiến tăng giá HRC; toàn cầu: Grok 5 beta, Lầu Năm Góc ký hợp đồng AI không đấu thầu với SpaceX",
+  "generated_at": "2027-01-01T07:00:00+07:00",
+  "digest": [
+    {
+      "title": "AI trong mua sắm và công trường: Coupa, Trimble–Volvo, robot hình người của Nhật (thông tin do hãng công bố)",
+      "text": "Theo hãng, Coupa ra mắt AI agent tự xác nhận PO với nhà cung cấp, xử lý tail-spend từ tiếp nhận đến trao thầu và kiểm tuân thủ chính sách ngay tại giỏ hàng. SketchUp 2027 tích hợp Trimble Assist, Volvo CE đưa Trimble Earthworks vào máy tính bảng Co-Pilot của máy đào F Series, và Nishimatsu cùng Donut Robotics thử robot hình người ngồi vào máy đào. Tất cả là tin từ hãng hoặc đối tác, chưa có kiểm chứng độc lập về hiệu quả.",
+      "item_ids": [
+        "n-20270101-01-coupa-ai-agents-acting",
+        "n-20270101-02-sketchup-2027-trimble-assist",
+        "n-20270101-06-volvo-trimble-earthworks-copilot",
+        "n-20270101-03-japan-humanoid-excavator-robots"
+      ]
+    },
+    {
+      "title": "Nhân lực và đơn giá nhân công: VACC nói lao động chỉ đáp ứng 50–60% nhu cầu",
+      "text": "Chủ tịch VACC cho biết lao động xây dựng chỉ đáp ứng 50–60% nhu cầu và đơn giá nhân công trong dự toán dự án công khoảng 357.000 đồng/ngày, thấp hơn thực tế 600.000–700.000 đồng. VnExpress ghi nhận lương thợ chính ở TP.HCM tăng khoảng 20% lên 600.000–650.000 đồng/ngày mà nhiều nhà thầu vẫn thiếu người. Bộ Xây dựng cũng ban hành kế hoạch chuyển đổi số 2026–2030 đẩy BIM và AI trong dịch vụ công.",
+      "item_ids": [
+        "n-20270101-19-vacc-nhan-luc-don-gia-du-toan",
+        "n-20270101-20-vnexpress-thieu-tho-cong-truong",
+        "n-20270101-08-bxd-ke-hoach-chuyen-doi-so-2026-2030"
+      ]
+    },
+    {
+      "title": "Vật tư và chi phí đầu 2027: thép HRC, xăng dầu, đồng, CBAM của Anh, vận tải đa phương thức",
+      "text": "Theo SMM, Hòa Phát dự kiến tăng giá HRC khoảng 200 đồng/kg trong đợt tháng 1/2027 nhưng khách lớn đã tồn kho nên mức tăng có thể chưa được chấp nhận ngay. VAT xăng dầu quay lại 10% từ 1/1/2027, Bộ Tài chính ước giá tăng khoảng 1.900 đồng/lít xăng và 2.400 đồng/lít diesel. Kitco cho rằng cung đồng 2027 vẫn căng và các tổ chức dự báo cán cân khác nhau; CBAM của Anh bắt đầu 1/1/2027 (nguồn là blog tổng hợp, cần đối chiếu gov.uk); Nghị định 461/2026 về vận tải đa phương thức có hiệu lực 15/2/2027.",
+      "item_ids": [
+        "n-20270101-15-smm-hoa-phat-hrc-thang-1",
+        "n-20270101-18-xang-dau-vat-10-tu-1-1-2027",
+        "n-20270101-12-kitco-copper-outlook-2027",
+        "n-20270101-14-uk-cbam-starts-1-jan-2027",
+        "n-20270101-17-nghi-dinh-461-van-tai-da-phuong-thuc"
+      ]
+    },
+    {
+      "title": "Công trường cạnh tranh điện và thiết bị với trung tâm dữ liệu AI",
+      "text": "ENR cho biết chi tiêu xây trung tâm dữ liệu ở Mỹ tăng 94% so với cùng kỳ tháng 10/2026 trong khi các hạng mục phi nhà ở khác giảm 3,7%, và một nhà thầu điện đã bán trước công suất dây chuyền mô-đun 12–18 tháng. Xcel Energy ký hợp đồng điện 20 năm với một hyperscaler, đầu tư thêm khoảng 8 tỷ USD và hỗ trợ bởi khoảng 4.400 MW công suất mới. Với bộ phận mua sắm, đây là tín hiệu nên hỏi sớm thời gian giao thiết bị điện (nhận định của người soạn).",
+      "item_ids": [
+        "n-20270101-13-enr-ai-boom-reinvented-construction",
+        "n-20270101-55-xcel-ai-datacenter-power"
+      ]
+    },
+    {
+      "title": "Công nghệ và AI toàn cầu: Grok 5 beta, quan hệ SpaceX–Anthropic, hợp đồng không đấu thầu của Lầu Năm Góc, thiết bị chip Trung Quốc",
+      "text": "SpaceXSI mở bản beta Grok 5 (theo hãng 1,8 nghìn tỷ tham số; Artificial Analysis chấm 60 điểm, thấp hơn Opus 5.6, Fable 5.2 và GPT-6.3). Reuters dẫn NYT nói SpaceX dùng mô hình Anthropic để cải thiện Grok hơn một năm, Musk bác cách mô tả đó. Lầu Năm Góc ký với SpaceX thỏa thuận AI không đấu thầu trần khoảng 2,84 tỷ USD, còn Reuters cho thấy nhà máy chip Trung Quốc vẫn phụ thuộc thiết bị nước ngoài khi luật kiểm soát xuất khẩu của Mỹ sắp có hiệu lực. Tin Oracle vay tới 15,7 tỷ USD từ Broadcom để mua chip OpenAI chưa được Reuters xác minh.",
+      "item_ids": [
+        "n-20270101-50-grok5-beta",
+        "n-20270101-51-musk-anthropic-distillation",
+        "n-20270101-54-pentagon-spacex-no-bid-ai",
+        "n-20270101-52-china-chip-equipment-reliance",
+        "n-20270101-53-oracle-broadcom-openai-jalapeno"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "n-20270101-01-coupa-ai-agents-acting",
+      "title": "Coupa Moves AI Agents from Advising to Acting",
+      "title_vi": "Coupa chuyển AI agent từ vai trò tư vấn sang hành động",
+      "source": {
+        "name": "Supply & Demand Chain Executive",
+        "kind": "Tạp chí điện tử về chuỗi cung ứng, đăng lại thông tin từ nhà cung cấp phần mềm"
+      },
+      "url": "https://www.sdcexec.com/software-technology/ai-ar/news/22980629/coupa-coupa-moves-ai-agents-from-advising-to-acting",
+      "published": "2026-12-29T20:00:00+00:00",
+      "time_known": true,
+      "date_basis": "article:published_time và JSON-LD trên trang bài (Dec 29, 2026)",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Coupa công bố bản phát hành mới đưa các AI agent vào mua sắm, tài chính và vật tư/chuỗi cung ứng trực tiếp, hoạt động trong các giới hạn (guardrail) do khách hàng đặt. Theo hãng, gói tính năng gồm trợ lý kiểm tra tuân thủ chính sách ngay tại giỏ hàng, xử lý tài liệu tới 150 trang (trước đây 30 trang), tự dựng bản nháp chiến lược nhóm hàng, tự động xác nhận PO với nhà cung cấp và chỉ chuyển ngoại lệ cho người mua. Agent đàm phán tự động xử lý tail-spend từ tiếp nhận tới trao thầu (so chào giá với giá tham chiếu, chạy các vòng mặc cả), cùng agent duyệt lô thanh toán và agent hỏi đáp hợp đồng.",
+      "why_it_matters": "Đây là dấu hiệu AI trong mua sắm chuyển từ gợi ý sang tự thực thi, nên cần xem trước khung phân quyền, nhật ký kiểm toán và ngưỡng chi tiêu được phép tự động. Với mua sắm xây dựng, phần đáng thử trước là tail-spend, xác nhận PO và hỏi đáp hợp đồng, trước khi đụng tới các gói thầu lớn.",
+      "tags": [
+        "mua sắm",
+        "AI agent",
+        "Coupa",
+        "tail-spend",
+        "đàm phán tự động",
+        "PO",
+        "hợp đồng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "thông cáo/blog nhà cung cấp",
+      "how_read": "Mở trang bài trên sdcexec.com và đọc toàn bộ phần key takeaways (Firecrawl scrape).",
+      "accessed": "2027-01-01",
+      "note": "Toàn bộ tính năng là thông tin do Coupa công bố (theo hãng); bài không có đánh giá độc lập hay số liệu triển khai thực tế."
+    },
+    {
+      "id": "n-20270101-02-sketchup-2027-trimble-assist",
+      "title": "SketchUp 2027: Major Innovation Leaps Unveiled at Basecamp",
+      "title_vi": "SketchUp 2027: các bước nhảy đổi mới được công bố tại Basecamp",
+      "source": {
+        "name": "Architosh",
+        "kind": "Tạp chí công nghệ kiến trúc, thiết kế và dựng hình 3D"
+      },
+      "url": "https://architosh.com/2026/12/sketchup-2027-major-innovation-leaps-unveiled-at-basecamp/",
+      "published": "2026-12-30T15:50:40+00:00",
+      "time_known": true,
+      "date_basis": "article:published_time và JSON-LD trên trang bài",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Bài tường thuật phiên 3D Basecamp, diễn ra song song hội nghị Trimble Dimensions 2026 (9-11/11/2026 tại Las Vegas). Theo Trimble, SketchUp Claude Connector ra mắt tháng 5/2026 đã có 55.000 người dùng và 380.000 mô hình được tạo; trong SketchUp 2027 kết nối AI này được tích hợp thẳng vào ứng dụng với tên Trimble Assist. Hãng cũng giới thiệu bản xem trước JavaScript API cho lập trình viên và AI agent viết tiện ích mở rộng, nâng Ruby API lên 2.3, và Trimble Connect Design Hub (đang ở dạng truy cập sớm) gom nhắn tin với khách, duyệt mô hình 3D, quản lý tệp vào một hồ sơ dự án.",
+      "why_it_matters": "Trimble đang nối thiết kế (SketchUp) với dữ liệu hiện trường và điều khiển máy qua Trimble Connect, và mở nền tảng cho AI agent bên thứ ba. Khi chọn công cụ thiết kế/BIM cho các dự án mới, nên hỏi nhà cung cấp về khả năng xuất dữ liệu, tích hợp MCP và quyền kiểm soát dữ liệu dự án.",
+      "tags": [
+        "SketchUp",
+        "Trimble",
+        "AI thiết kế",
+        "MCP",
+        "Claude",
+        "Trimble Connect",
+        "BIM"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài trên architosh.com, đọc phần đầu tới mục SketchUp 2027 (khoảng hai phần ba bài).",
+      "accessed": "2027-01-01",
+      "note": "Các con số người dùng/mô hình là số liệu do Trimble nêu trong keynote (theo hãng). Bài đăng ngày 30/12 nhưng tường thuật sự kiện từ tháng 11/2026."
+    },
+    {
+      "id": "n-20270101-03-japan-humanoid-excavator-robots",
+      "title": "Japan Tests Robots for Excavator Operations",
+      "title_vi": "Nhật Bản thử nghiệm robot vận hành máy đào",
+      "source": {
+        "name": "Constro Facilitator",
+        "kind": "Trang tin xây dựng và hạ tầng (Ấn Độ)"
+      },
+      "url": "https://constrofacilitator.com/japan-tests-robots-for-excavator-operations/",
+      "published": "2026-12-26T16:00:56+05:30",
+      "time_known": true,
+      "date_basis": "article:published_time trên trang bài",
+      "topic": "ai_xd",
+      "region": "JP",
+      "summary_vi": "Nishimatsu Construction ký liên minh vốn và kinh doanh với Donut Robotics (21/12/2026) để phát triển robot hình người có thể ngồi vào máy đào thông thường, thao tác bằng cần điều khiển dành cho người và xúc đất lên xe ben. Kế hoạch: kiểm chứng việc ra vào buồng lái trong năm tài chính 2026, dùng robot tuần tra/kiểm tra công trường từ đầu năm tài chính 2027, thử máy đào tự hành trong năm tài chính 2027 và công bố kết quả khoảng cuối 2027. Bài còn nêu SoftBank và Daiwa House hợp tác làm robot hình người cho việc lắp sàn nâng, huấn luyện trong môi trường ảo dựng từ dữ liệu quét 3D.",
+      "why_it_matters": "Đây là hướng thay người vận hành mà không phải cải tạo máy sẵn có, nên có thể ảnh hưởng tới cách mua/thuê máy và cách đánh giá nhà thầu thiết bị trong vài năm tới. Hiện mới ở giai đoạn thử nghiệm có hạn định, cần theo dõi kết quả thay vì đưa vào kế hoạch mua sắm.",
+      "tags": [
+        "robot hình người",
+        "máy đào",
+        "Nhật Bản",
+        "Nishimatsu",
+        "Donut Robotics",
+        "vật lý AI",
+        "thiếu lao động"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài trên constrofacilitator.com, đọc từ đầu tới phần SoftBank - Daiwa House. (đọc một phần bài, chưa đọc toàn văn)",
+      "accessed": "2027-01-01",
+      "note": "Bài do một trang tin ngành tổng hợp, không có phát biểu độc lập từ các bên; mốc thời gian là kế hoạch, chưa có kết quả thử nghiệm.",
+      "idea_ids": [
+        "20270101-04-ban-tin-robot-cong-truong-trung-quoc"
+      ]
+    },
+    {
+      "id": "n-20270101-04-enr-ai-reps-quality-manager",
+      "title": "AI Can Do the Reps, Who's Training the Next Senior Quality Manager?",
+      "title_vi": "AI làm được phần việc lặp, vậy ai đào tạo quản lý chất lượng cấp cao kế tiếp?",
+      "source": {
+        "name": "Engineering News-Record (ENR)",
+        "kind": "Tạp chí xây dựng Mỹ, chuyên mục ý kiến (Viewpoint)"
+      },
+      "url": "https://www.enr.com/articles/64632-ai-can-do-the-reps-whos-training-the-next-senior-quality-manager",
+      "published": "2026-12-31T12:51:36-05:00",
+      "time_known": true,
+      "date_basis": "JSON-LD datePublished trên trang bài",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Tác giả là CTO một công ty tư vấn MEP BIM/VDC tại Austin, cho rằng khi chatbot AI kết nối trực tiếp với phần mềm dựng 3D, nhiều tác vụ BIM/VDC thủ công đang mờ dần. Nhóm ông thử AI cho phân tích tài liệu, dựng mô hình, phát hiện xung đột và kiểm soát chất lượng bản vẽ thi công, nhưng cần người giàu kinh nghiệm hiệu chỉnh nhiều vòng; ví dụ một dự án phối hợp MEP có hơn 1.800 xung đột và khoảng 200 câu hỏi cần nhà thầu thống nhất. Lo ngại chính là khi việc của người mới do AI nhận, sau này sẽ thiếu người đủ kinh nghiệm để kiểm chứng kết quả của AI.",
+      "why_it_matters": "Với chủ đầu tư, rủi ro không nằm ở tốc độ của AI mà ở việc ai chịu trách nhiệm quyết định xung đột nào thành RFI. Khi đánh giá tư vấn BIM/VDC có dùng AI, nên hỏi về quy trình kiểm chứng và cách họ duy trì đội ngũ có kinh nghiệm.",
+      "tags": [
+        "BIM",
+        "VDC",
+        "AI",
+        "phát hiện xung đột",
+        "RFI",
+        "nhân lực",
+        "MEP"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "ý kiến",
+      "how_read": "Mở trang bài trên enr.com và đọc toàn văn bài viết ý kiến.",
+      "accessed": "2027-01-01",
+      "note": "Bài ý kiến của một nhà cung cấp dịch vụ VDC, ví dụ số liệu xung đột là của chính tác giả."
+    },
+    {
+      "id": "n-20270101-05-oracle-5-construction-tech-shifts-2027",
+      "title": "How AI Will Transform Construction in 2027 (5 Construction Tech Shifts Redefining AI in 2027)",
+      "title_vi": "AI sẽ thay đổi ngành xây dựng năm 2027 như thế nào (5 dịch chuyển công nghệ)",
+      "source": {
+        "name": "For Construction Pros",
+        "kind": "Tạp chí và cổng tin thiết bị, công nghệ xây dựng Mỹ"
+      },
+      "url": "https://www.forconstructionpros.com/business/business-services/coaching-consulting/article/22979690/oracle-construction-and-engineering-how-ai-will-transform-construction-in-2027",
+      "published": "2026-12-30T20:00:00+00:00",
+      "time_known": true,
+      "date_basis": "article:published_time và JSON-LD trên trang bài",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Bài do Ryan Kunisch của Oracle Construction and Engineering viết, dự báo ngành chuyển từ nhiều công cụ AI đơn lẻ sang AI tích hợp trong hệ thống sẵn có. Năm dịch chuyển gồm: giảm bớt phần mềm thay vì mua thêm; AI hoạt động ở khoảng giữa các hệ thống (lịch tiến độ, nhật ký công trường, hợp đồng) để chỉ ra hệ quả trễ tiến độ lên pháp lý và tài chính; dùng quy trình submittal, phê duyệt, nhật ký kiểm toán làm rào chắn cho AI; coi AI agent như thầu phụ với phạm vi rõ ràng và quyết định cuối thuộc về con người; và mở rộng theo dõi dự án ra ngoài công trường, gồm chuỗi cung ứng và thời gian chờ tiện ích.",
+      "why_it_matters": "Quan điểm này thực chất là tiêu chí chọn mua phần mềm: ưu tiên AI nằm trong nền tảng đang dùng, có phân quyền và nhật ký kiểm toán. Điểm về theo dõi chuỗi cung ứng và lead time ngoài công trường trùng với nhu cầu của bộ phận mua sắm, nhưng đây là dự báo từ một nhà cung cấp.",
+      "tags": [
+        "AI xây dựng",
+        "Oracle",
+        "dự báo 2027",
+        "tích hợp hệ thống",
+        "AI agent",
+        "quản trị dự án",
+        "chuỗi cung ứng"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "ý kiến",
+      "how_read": "Mở trang bài trên forconstructionpros.com, đọc từ phần mở đầu tới mục thứ tư (khoảng 80% bài).",
+      "accessed": "2027-01-01",
+      "note": "Bài do nhân sự của Oracle viết (nội dung nhà cung cấp, quan điểm chủ quan); không có số liệu độc lập."
+    },
+    {
+      "id": "n-20270101-06-volvo-trimble-earthworks-copilot",
+      "title": "Volvo's Next-Gen Excavators to Integrate Trimble Earthworks in Co-Pilot Tablet",
+      "title_vi": "Máy đào thế hệ mới của Volvo tích hợp Trimble Earthworks vào màn hình Co-Pilot",
+      "source": {
+        "name": "Equipment World",
+        "kind": "Tạp chí thiết bị xây dựng Mỹ"
+      },
+      "url": "https://www.equipmentworld.com/equipment-controls/machine-control/article/16582177/volvo-to-integrate-trimble-earthworks-into-excavators",
+      "published": "2026-12-28T17:00:00+00:00",
+      "time_known": true,
+      "date_basis": "article:published_time và JSON-LD trên trang bài",
+      "topic": "ai_xd",
+      "region": "Global",
+      "summary_vi": "Volvo CE và Trimble hợp tác đưa điều khiển cao độ Trimble Earthworks thẳng vào máy tính bảng Co-Pilot trên dòng máy đào F Series thế hệ mới; dự kiến bắt đầu sản xuất trong quý I/2027. Theo hai hãng, hệ thống dẫn hướng 3D theo thời gian thực giúp đạt cao độ nhanh hơn, giảm làm lại và giảm kiểm tra cao độ thủ công, đồng thời không cần phần cứng bên thứ ba lắp thêm. Bài cho rằng sẽ còn thêm các thỏa thuận tương tự của Trimble với hãng máy, sau khi Trimble bán mảng vận tải và logistics.",
+      "why_it_matters": "Máy tích hợp sẵn điều khiển 3D làm thay đổi cách viết yêu cầu kỹ thuật khi thuê/mua máy đào và thầu phụ san lấp: mô hình 3D, dữ liệu ca máy và hỗ trợ sau bán hàng sẽ nằm trong gói. Cần hỏi rõ phạm vi bảo hành và quyền dữ liệu khi hệ thống nằm cùng nhà cung cấp.",
+      "tags": [
+        "máy đào",
+        "Volvo CE",
+        "Trimble Earthworks",
+        "điều khiển máy 3D",
+        "san lấp",
+        "thiết bị thi công"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài trên equipmentworld.com và đọc toàn văn (Firecrawl scrape).",
+      "accessed": "2027-01-01",
+      "note": "Lợi ích về giảm làm lại và vật liệu thừa là phát biểu của hai hãng (theo hãng); bài dựa trên thông cáo, chưa có số liệu thực địa."
+    },
+    {
+      "id": "n-20270101-07-housingwire-slab-to-ridge-microfactory",
+      "title": "3 engineers bet their microfactories will cut build-cycle times, costs",
+      "title_vi": "Ba kỹ sư cược rằng nhà máy vi mô sẽ rút ngắn chu kỳ xây và giảm chi phí",
+      "source": {
+        "name": "HousingWire (The Builder's Daily)",
+        "kind": "Trang tin nhà ở và xây dựng nhà ở Mỹ (một phần bài chỉ dành cho hội viên)"
+      },
+      "url": "https://www.housingwire.com/articles/slab-to-ridge-industrialized-construction/",
+      "published": "2026-12-30T15:06:09-05:00",
+      "time_known": true,
+      "date_basis": "JSON-LD datePublished và cXenseParse:publishtime trên trang bài",
+      "topic": "ai_xd",
+      "region": "US",
+      "summary_vi": "Slab to Ridge, công ty do ba kỹ sư sáng lập, ra mắt mô hình xây dựng công nghiệp hóa nằm giữa tấm panel hóa và nhà mô-đun hoàn chỉnh. Theo mô hình của nhóm sáng lập, cách làm này rút ngắn khoảng bảy tuần tiến độ và tiết kiệm ít nhất 5.000 USD mỗi căn nhờ giảm chi phí giữ vốn và chi phí chung. Phần còn lại của bài bị khóa cho hội viên nên không đọc được chi tiết về kỹ thuật hay khách hàng.",
+      "why_it_matters": "Mô hình công nghiệp hóa trung gian (panel/vi mô nhà máy) là hướng đáng xem cho nhà ở quy mô lớn vì tác động trực tiếp tới tiến độ và chi phí chung. Số liệu hiện chỉ là mô hình tính toán của người sáng lập, chưa có dự án đối chứng.",
+      "tags": [
+        "tiền chế",
+        "nhà máy vi mô",
+        "xây dựng công nghiệp hóa",
+        "nhà ở",
+        "tiến độ",
+        "chi phí chung"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Đọc phần tóm tắt và phần mở đầu hiển thị công khai; phần còn lại bị chặn bởi paywall. (đọc một phần bài, chưa đọc toàn văn)",
+      "accessed": "2027-01-01",
+      "note": "Bài bị paywall, chỉ đọc được phần mở đầu và tóm tắt; con số tiết kiệm là dự báo của nhóm sáng lập, chưa kiểm chứng."
+    },
+    {
+      "id": "n-20270101-08-bxd-ke-hoach-chuyen-doi-so-2026-2030",
+      "title": "Bộ Xây dựng đặt mục tiêu 100% dịch vụ công trực tuyến toàn trình ứng dụng AI",
+      "title_vi": "Bộ Xây dựng đặt mục tiêu 100% dịch vụ công trực tuyến toàn trình ứng dụng AI",
+      "source": {
+        "name": "Báo Hànộimới",
+        "kind": "Báo của Thành ủy/UBND Hà Nội"
+      },
+      "url": "https://hanoimoi.vn/bo-xay-dung-dat-muc-tieu-100-dich-vu-cong-truc-tuyen-toan-trinh-ung-dung-ai-2581773112.htm",
+      "published": "2026-12-30T09:19:00+07:00",
+      "time_known": true,
+      "date_basis": "article:published_time và JSON-LD datePublished trên trang bài",
+      "topic": "ai_xd",
+      "region": "VN",
+      "summary_vi": "Bộ Xây dựng vừa ban hành Kế hoạch chuyển đổi số giai đoạn 2026-2030, định hướng đến 2045. Đến năm 2027, 100% thủ tục hành chính đủ điều kiện được thực hiện trực tuyến toàn trình; giai đoạn 2028-2030, 100% dịch vụ công trực tuyến toàn trình có ứng dụng AI ở ít nhất một khâu. Kế hoạch giao nhiệm vụ số hóa toàn bộ vòng đời công trình, đẩy mạnh BIM và từng bước hình thành bản sao số cho công trình, đô thị, hạ tầng trọng điểm, đồng thời hoàn thiện cơ sở dữ liệu quốc gia về hoạt động xây dựng cùng 10 cơ sở dữ liệu chuyên ngành và triển khai trợ lý AI công vụ.",
+      "why_it_matters": "Định hướng này cho thấy dữ liệu hồ sơ, BIM và cơ sở dữ liệu quốc gia sẽ dần là chuẩn bắt buộc trong thủ tục xây dựng. Chủ đầu tư nên chuẩn bị sớm việc chuẩn hóa dữ liệu mô hình và hồ sơ để không bị động khi các yêu cầu số hóa được cụ thể hóa bằng văn bản.",
+      "tags": [
+        "chuyển đổi số",
+        "Bộ Xây dựng",
+        "BIM",
+        "bản sao số",
+        "dịch vụ công",
+        "AI",
+        "cơ sở dữ liệu xây dựng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bài trên hanoimoi.vn và đọc toàn văn.",
+      "accessed": "2027-01-01",
+      "note": "Bài tóm lược kế hoạch của Bộ Xây dựng; chưa đối chiếu với toàn văn quyết định. Các mục tiêu là định hướng, chưa phải quy định bắt buộc cho chủ đầu tư."
+    },
+    {
+      "id": "n-20270101-09-ha-noi-ai-dieu-hanh-giao-thong",
+      "title": "Xây dựng giao thông thông minh nhờ công nghệ AI: Bước chuyển từ giám sát sang quản trị chủ động",
+      "title_vi": "Xây dựng giao thông thông minh nhờ công nghệ AI: từ giám sát sang quản trị chủ động",
+      "source": {
+        "name": "Báo Hànộimới",
+        "kind": "Báo của Thành ủy/UBND Hà Nội"
+      },
+      "url": "https://hanoimoi.vn/xay-dung-giao-thong-thong-minh-nho-cong-nghe-ai-buoc-chuyen-tu-giam-sat-sang-quan-tri-chu-dong-2581772502.htm",
+      "published": "2026-12-25T17:30:00+07:00",
+      "time_known": true,
+      "date_basis": "article:published_time và JSON-LD datePublished trên trang bài",
+      "topic": "ai_xd",
+      "region": "VN",
+      "summary_vi": "Tại tọa đàm về ứng dụng AI trong điều hành giao thông Thủ đô, đại diện Sở Xây dựng Hà Nội cho biết ngành định hướng dùng AI trên bốn trụ cột: dữ liệu camera AI để đánh giá ùn tắc và điểm xung đột; phát hiện sự cố mặt đường như ổ gà, hố sụt, sai lệch biển báo, vạch sơn phục vụ bảo trì hạ tầng; cung cấp thông tin lộ trình cho người dân; và tiếp nhận phản ánh qua ứng dụng iHanoi. Hà Nội đã có thẻ vé điện tử nối xe buýt với đường sắt đô thị, định vị GPS xe buýt và bản đồ số hóa kết cấu hạ tầng giao thông chia sẻ với cảnh sát giao thông.",
+      "why_it_matters": "Hạ tầng dữ liệu và camera AI do Sở Xây dựng vận hành sẽ ảnh hưởng tới cách quản lý thi công, đóng làn và bảo trì đường tại Hà Nội, nên nhà thầu và chủ đầu tư dự án trong đô thị cần tính tới yêu cầu giám sát bằng công nghệ. Đây chủ yếu là tọa đàm định hướng, chưa phải quy định mới.",
+      "tags": [
+        "Hà Nội",
+        "camera AI",
+        "giao thông thông minh",
+        "bảo trì hạ tầng",
+        "dữ liệu số",
+        "Sở Xây dựng"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài trên hanoimoi.vn, đọc từ đầu tới phần phòng ngừa vi phạm. (đọc một phần bài, chưa đọc toàn văn)",
+      "accessed": "2027-01-01",
+      "note": "Bài tường thuật tọa đàm do cơ quan báo chí Hà Nội tổ chức; liên quan xây dựng ở mảng giao thông đô thị hơn là công trình nhà."
+    },
+    {
+      "id": "n-20270101-12-kitco-copper-outlook-2027",
+      "title": "2027 copper market outlook",
+      "title_vi": "Triển vọng thị trường đồng 2027",
+      "source": {
+        "name": "Kitco News",
+        "kind": "Trang tin kim loại quý và hàng hóa, loạt dự báo 2027"
+      },
+      "url": "https://www.kitco.com/news/article/2026-12-29/2027-copper-market-outlook",
+      "published": "2026-12-29T10:14:57-05:00",
+      "time_known": true,
+      "date_basis": "article:published_time và JSON-LD datePublished trên trang bài",
+      "topic": "chuoi_cung_ung",
+      "region": "Global",
+      "summary_vi": "Kitco cho rằng đồng vào 2027 với nguồn cung tinh quặng căng, tồn kho đồng tinh luyện lớn tại Mỹ và dự báo phục hồi phụ thuộc việc các mỏ như Grasberg, Kamoa-Kakula đi đúng tiến độ. Giá đồng đạt kỷ lục 6,75 USD/lb trong 2026 nhưng chưa kéo theo dự án mới vì chi phí đầu tư tăng. ICSG dự báo dư thừa đồng tinh luyện khoảng 368.000 tấn năm 2027, Cochilco 215.000 tấn, trong khi ING dự báo thiếu hụt 12.000 tấn; chênh lệch nhỏ nên một vài sự cố mỏ có thể đảo cán cân. Bất động sản Trung Quốc vẫn kéo cầu, còn đơn hàng lưới điện và thiết bị điện đỡ tiêu thụ.",
+      "why_it_matters": "Đồng là vật tư chính của cáp điện, thanh cái và thiết bị MEP, nên bài giúp hiệu chỉnh kỳ vọng giá: thị trường được mô tả là sát cân bằng nên giá dễ nhạy với sự cố mỏ và chính sách thuế của Mỹ. Với gói MEP lớn, nên cân nhắc cơ chế điều chỉnh giá theo chỉ số LME thay vì giá cố định kéo dài.",
+      "tags": [
+        "đồng",
+        "copper",
+        "cáp điện",
+        "MEP",
+        "ICSG",
+        "giá kim loại",
+        "dự báo 2027"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài trên kitco.com, đọc từ đầu tới phần tồn kho Mỹ (khoảng 70% bài).",
+      "accessed": "2027-01-01",
+      "note": "Đây là bài thuộc loạt Outlook do Kitco bảo trợ bởi nhà tài trợ khai khoáng; tổng hợp ý kiến chuyên gia, không phải dự báo giá cụ thể.",
+      "idea_ids": [
+        "20270101-01-the-chot-gia-dong-cap-theo-lme"
+      ]
+    },
+    {
+      "id": "n-20270101-13-enr-ai-boom-reinvented-construction",
+      "title": "How the AI Boom Reinvented the Construction Business",
+      "title_vi": "Làn sóng AI đã tái định hình ngành xây dựng như thế nào",
+      "source": {
+        "name": "Engineering News-Record (ENR)",
+        "kind": "Tạp chí xây dựng Mỹ, bài tổng kết năm 2026"
+      },
+      "url": "https://www.enr.com/articles/64625-how-the-ai-boom-reinvented-the-construction-business",
+      "published": "2026-12-28T09:53:09-05:00",
+      "time_known": true,
+      "date_basis": "JSON-LD datePublished trên trang bài",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Bài tổng kết của ENR cho thấy thị trường xây dựng Mỹ phân hóa: chi tiêu xây trung tâm dữ liệu tăng 94% so với cùng kỳ tháng 10/2026 trong khi các hạng mục phi nhà ở khác giảm 3,7%, và tổng chi tiêu xây dựng giảm 2,8%. Thất nghiệp ngành xuống 3,2% và lương tăng 5,2%. Ở khâu mua sắm, nhà thầu điện Inglett & Stubbs bán trước công suất dây chuyền mô-đun 12-18 tháng và đổi lịch giao cần báo trước 6-8 tháng, trong khi thế hệ chip Nvidia ra mỗi 6-9 tháng; Mesa Solutions tăng 50% công suất máy phát đến mùa hè 2027 vì máy phát hoàn chỉnh là điểm nghẽn. Bài còn nêu thời gian giao máy biến áp lớn tới 128 tuần.",
+      "why_it_matters": "Cạnh tranh nhân lực và thiết bị điện từ làn sóng trung tâm dữ liệu có thể đẩy lead time và giá máy biến áp, máy phát, tủ điện lên toàn cầu, trong đó có các dự án tại Việt Nam. Bộ phận mua sắm nên đặt sớm các thiết bị điện chủ chốt và xác nhận lịch sản xuất bằng văn bản.",
+      "tags": [
+        "thiết bị điện",
+        "máy biến áp",
+        "máy phát",
+        "lead time",
+        "tiền chế mô-đun",
+        "trung tâm dữ liệu",
+        "nhân lực"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài trên enr.com, đọc từ đầu tới đầu mục Energy Infrastructure. (đọc một phần bài, chưa đọc toàn văn)",
+      "accessed": "2027-01-01",
+      "note": "Bài dùng số liệu Mỹ (ABC, AGC, BLS, MSI); các con số lead time là kinh nghiệm báo cáo của từng công ty, không phải trung bình toàn ngành."
+    },
+    {
+      "id": "n-20270101-14-uk-cbam-starts-1-jan-2027",
+      "title": "UK CBAM Starts 1 January 2027 With a £50k Import Threshold",
+      "title_vi": "Thuế biên giới carbon của Anh (CBAM) bắt đầu từ 1/1/2027 với ngưỡng nhập khẩu 50.000 bảng",
+      "source": {
+        "name": "JournalArta",
+        "kind": "Trang tin kinh tế tổng hợp (không phải cơ quan nhà nước)"
+      },
+      "url": "https://journalarta.com/en/2026/12/31/uk-cbam-starts-1-january-2027-50000-threshold-q1-rates/",
+      "published": "2026-12-31T13:21:10+00:00",
+      "time_known": true,
+      "date_basis": "article:published_time và JSON-LD datePublished trên trang bài",
+      "topic": "chuoi_cung_ung",
+      "region": "EU",
+      "summary_vi": "Cơ chế điều chỉnh biên giới carbon (CBAM) của Anh áp dụng từ 1/1/2027 cho nhập khẩu nhôm, xi măng, phân bón, hydro, sắt thép. Ngưỡng đăng ký là 50.000 bảng giá trị hàng chịu thuế trong 12 tháng trước hoặc 30 ngày tới; trong 2027 chỉ tính phát thải trực tiếp. Theo bài, mức thuế quý I/2027 là 9,36 bảng/tCO2e với xi măng, 10,33 bảng với sắt thép, 10,43 bảng với nhôm. Doanh nghiệp phát sinh nghĩa vụ trong 2027 đăng ký trước 31/1/2028 và nộp tờ khai đầu tiên trước 31/5/2028.",
+      "why_it_matters": "Doanh nghiệp xuất khẩu thép, xi măng, nhôm sang Anh sẽ bị yêu cầu dữ liệu phát thải từ nhà cung cấp, nên giá chào và hợp đồng cần quy định rõ bên chịu chi phí CBAM. Đây cũng là báo hiệu để theo dõi mức độ minh bạch phát thải của nhà cung cấp vật liệu trong nước.",
+      "tags": [
+        "CBAM",
+        "thép",
+        "xi măng",
+        "nhôm",
+        "carbon",
+        "nhập khẩu Anh",
+        "tuân thủ"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài trên journalarta.com, đọc phần tóm tắt, bảng mức thuế và các mốc đăng ký. (đọc một phần bài, chưa đọc toàn văn)",
+      "accessed": "2027-01-01",
+      "note": "Nguồn là trang tổng hợp, chưa đối chiếu với gov.uk/HMRC; mức thuế được báo cáo bởi các nguồn khác từ ngày 18/12. Cần kiểm tra văn bản HMRC trước khi dùng cho hợp đồng."
+    },
+    {
+      "id": "n-20270101-15-smm-hoa-phat-hrc-thang-1",
+      "title": "SMM Thép | Giá HRC nhập khẩu tăng tạo dư địa cho Hòa Phát nâng giá tháng 1",
+      "title_vi": "SMM Thép: giá HRC nhập khẩu tăng tạo dư địa cho Hòa Phát nâng giá tháng 1",
+      "source": {
+        "name": "SMM (Shanghai Metals Market)",
+        "kind": "Cổng dữ liệu và phân tích kim loại, bản tiếng Việt"
+      },
+      "url": "https://news.metal.com/vn/newscontent/K4PVLOI2XJUAL253XBTSIFF6SPQUQAQW4XTKWNQ-smm-th%C3%A9p-gi%C3%A1-hrc-nh%E1%BA%ADp-kh%E1%BA%A9u-t%C4%83ng-t%E1%BA%A1o-d%C6%B0-%C4%91%E1%BB%8Ba-cho-h%C3%B2a-ph%C3%A1t-n%C3%A2ng-gi%C3%A1-th%C3%A1ng-1",
+      "published": "2026-12-28T18:05:00+08:00",
+      "time_known": true,
+      "date_basis": "Dòng 'Đã xuất bản: Dec 28, 2026 18:05 (GMT+8)' và JSON-LD datePublished trên trang bài",
+      "topic": "chuoi_cung_ung",
+      "region": "VN",
+      "summary_vi": "SMM cho biết Hòa Phát dự kiến tăng giá chào bán thép cuộn cán nóng (HRC) khoảng 200 đồng/kg trong đợt tháng 1/2027, sau hai tháng giữ 14.410-14.440 đồng/kg chưa gồm VAT. Động lực là giá HRC nhập khẩu tăng: HRC Trung Quốc nhích 8-10 USD/tấn, còn Krakatau Steel chào 30.000 tấn ở 538-539 USD/tấn CFR. Hàng nội địa cũng có lợi thế khi thị phần HRC trong nước tăng từ 9,6% năm 2024 lên 40,4% trong chín tháng 2026. Tuy nhiên đa số khách lớn đã tồn kho và giao dịch thưa dịp lễ nên mức tăng có thể chưa được chấp nhận ngay.",
+      "why_it_matters": "Thép cán nóng là đầu vào của kết cấu thép và tôn, nên đợt tăng nhẹ đầu năm là tín hiệu để rà các hợp đồng đã chốt giá. Nên theo dõi xem nhà máy có thực sự áp mức tăng sau kỳ nghỉ, và tận dụng giai đoạn khách lớn đã đủ hàng để đàm phán.",
+      "tags": [
+        "thép HRC",
+        "Hòa Phát",
+        "giá thép",
+        "nhập khẩu thép",
+        "Indonesia",
+        "tháng 1/2027"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "bảng giá tổng hợp",
+      "how_read": "Mở trang SMM tiếng Việt và đọc toàn bộ đoạn nội dung chính.",
+      "accessed": "2027-01-01",
+      "note": "SMM nêu dữ liệu chỉ mang tính tham khảo, không phải khuyến nghị; đây là dự kiến/kỳ vọng thị trường chứ chưa phải thông báo chính thức của Hòa Phát."
+    },
+    {
+      "id": "n-20270101-10-freightwaves-cfo-freight-costs-2027",
+      "title": "Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027",
+      "title_vi": "Chi phí vận tải trở thành mối đe dọa biên lợi nhuận hàng đầu, CFO dự kiến tăng giá 4% năm 2027",
+      "source": {
+        "name": "FreightWaves",
+        "kind": "Trang tin vận tải và logistics Mỹ"
+      },
+      "url": "https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027",
+      "published": "2026-12-28T19:37:27+00:00",
+      "time_known": true,
+      "date_basis": "article:published_time và JSON-LD datePublished trên trang bài",
+      "topic": "chuoi_cung_ung",
+      "region": "US",
+      "summary_vi": "Bài tổng hợp các khảo sát cuối 2026 của giới CFO Mỹ: khảo sát tháng 11 của Manufacturers Alliance (24 CFO) cho thấy 58% xếp vận tải/logistics vào nhóm áp lực biên lợi nhuận hàng đầu, 54% nêu năng lượng, và 46% nêu thép, nhôm, đồng kể cả thuế Section 232; áp lực thuế quan giảm còn 58% từ 82%. Khảo sát Duke và Fed Richmond/Atlanta (488 giám đốc) cho biết mức tăng giá dự kiến trung vị là 4% trong 2027, và chủ tịch Fed Richmond nhắc tới nhiên liệu, vận tải, vật liệu xây dựng và thép. Một khảo sát khác của Ship4wd cho thấy phí vận chuyển đã vượt thuế quan trở thành lo ngại số một.",
+      "why_it_matters": "Dù số liệu là của Mỹ, xu hướng chi phí vận tải và nhiên liệu quay lại làm áp lực giá có thể lan sang giá hàng nhập khẩu, thiết bị và vật tư mà ta mua từ chuỗi toàn cầu. Khi đàm phán hợp đồng 2027, nên tách rõ điều khoản trượt giá nhiên liệu/cước biển khỏi giá hàng.",
+      "tags": [
+        "cước vận tải",
+        "nhiên liệu",
+        "CFO",
+        "lạm phát",
+        "giá thép nhôm đồng",
+        "tăng giá 2027",
+        "logistics"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "khảo sát/báo cáo",
+      "how_read": "Mở trang bài trên freightwaves.com và đọc toàn văn.",
+      "accessed": "2027-01-01",
+      "note": "Tổng hợp từ nhiều khảo sát Mỹ với mẫu nhỏ (một khảo sát chỉ 24 CFO); không đo trực tiếp thị trường Việt Nam."
+    },
+    {
+      "id": "n-20270101-17-nghi-dinh-461-van-tai-da-phuong-thuc",
+      "title": "Quy định mới về vận tải đa phương thức từ năm 2027",
+      "title_vi": "Quy định mới về vận tải đa phương thức từ năm 2027 (Nghị định 461/2026/NĐ-CP)",
+      "source": {
+        "name": "Báo Hải Phòng (TTXVN)",
+        "kind": "Báo địa phương, đăng lại tin Thông tấn xã Việt Nam"
+      },
+      "url": "https://baohaiphong.vn/quy-dinh-moi-ve-van-tai-da-phuong-thuc-tu-nam-2027-562283.html",
+      "published": "2026-12-30T15:38:01+07:00",
+      "time_known": true,
+      "date_basis": "JSON-LD datePublished và article:published_time trên trang bài",
+      "topic": "chuoi_cung_ung",
+      "region": "VN",
+      "summary_vi": "Nghị định 461/2026/NĐ-CP, ký ngày 29/12/2026 và có hiệu lực từ 15/2/2027, sửa đổi Nghị định 87/2009 về vận tải đa phương thức. Nghị định bổ sung chính sách phát triển hạ tầng kết nối: cảng biển, cảng thủy nội địa, cảng hàng không, ga đường sắt, cảng cạn và trung tâm logistics được coi là hạ tầng kết nối các phương thức vận tải, nhà đầu tư vào hạ tầng này được hưởng ưu đãi tín dụng và thuế theo luật. Bộ Xây dựng là cơ quan quản lý thống nhất và đầu mối theo Hiệp định khung ASEAN về vận tải đa phương thức.",
+      "why_it_matters": "Quy định giúp thúc đẩy cảng cạn, trung tâm logistics và kết nối đa phương thức, có thể cải thiện cước và thời gian vận chuyển vật liệu nặng về trung tâm đô thị về dài hạn. Nên theo dõi hướng dẫn chi tiết và các dự án hạ tầng kết nối gần các công trường lớn của doanh nghiệp.",
+      "tags": [
+        "vận tải đa phương thức",
+        "nghị định mới",
+        "logistics",
+        "cảng cạn",
+        "hiệu lực 2027",
+        "Bộ Xây dựng"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bài trên baohaiphong.vn, đọc phần mở đầu và các điều được sửa đổi. (đọc một phần bài, chưa đọc toàn văn)",
+      "accessed": "2027-01-01",
+      "note": "Bài tóm lược do TTXVN, chưa đối chiếu toàn văn nghị định; phần về chứng từ điện tử nêu ở đoạn sapo chưa đọc chi tiết."
+    },
+    {
+      "id": "n-20270101-18-xang-dau-vat-10-tu-1-1-2027",
+      "title": "Xăng dầu chịu thuế VAT 10% từ ngày 1/1/2027",
+      "title_vi": "Xăng dầu chịu thuế VAT 10% từ ngày 1/1/2027",
+      "source": {
+        "name": "VnExpress",
+        "kind": "Báo điện tử tổng hợp lớn của Việt Nam, mục Kinh doanh"
+      },
+      "url": "https://vnexpress.net/xang-dau-chiu-thue-vat-10-tu-ngay-1-1-2027-5162303.html",
+      "published": "2026-12-31T14:21:49+07:00",
+      "time_known": true,
+      "date_basis": "pubdate và JSON-LD datePublished trên trang bài",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Theo Nghị quyết 54 ký ngày 31/12, thuế VAT với xăng, dầu diesel, dầu hỏa, dầu mazut và nhiên liệu bay quay lại mức chung 10% từ 1/1/2027 sau thời gian miễn từ 27/3 đến 31/12/2026. Thuế bảo vệ môi trường 0 đồng, thuế nhập khẩu ưu đãi 0% được giữ đến hết 31/3/2027; thuế tiêu thụ đặc biệt 0% với xăng dự kiến giữ đến hết quý I. Bộ Tài chính ước tính áp lại VAT có thể làm giá tăng khoảng 1.900 đồng/lít xăng và 2.400 đồng/lít diesel, và doanh nghiệp mua xăng dầu cho sản xuất kinh doanh được kê khai khấu trừ VAT đầu vào.",
+      "why_it_matters": "Diesel là chi phí đáng kể của máy thi công và vận chuyển vật liệu, nhưng nhà thầu chịu VAT được khấu trừ nên tác động giá thực tế phụ thuộc vào cách hợp đồng tính phụ phí nhiên liệu. Nên rà điều khoản trượt giá nhiên liệu và thông báo cho thầu phụ về thay đổi thuế từ 1/1/2027.",
+      "tags": [
+        "VAT",
+        "xăng dầu",
+        "diesel",
+        "thuế 2027",
+        "chi phí vận tải",
+        "Nghị quyết 54",
+        "trượt giá"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bài trên vnexpress.net và đọc toàn bộ phần nội dung chính.",
+      "accessed": "2027-01-01",
+      "note": "Khác với tin VAT chung đã đăng trước đó, bài này riêng về xăng dầu. Mức tăng giá là ước tính của Bộ Tài chính, giá thực tế phụ thuộc diễn biến kỳ điều hành."
+    },
+    {
+      "id": "n-20270101-19-vacc-nhan-luc-don-gia-du-toan",
+      "title": "Chủ tịch VACC Nguyễn Quốc Hiệp: Nguồn nhân lực xây dựng chỉ đáp ứng 50-60% nhu cầu trước làn sóng đầu tư công",
+      "title_vi": "Chủ tịch VACC: nhân lực xây dựng chỉ đáp ứng 50-60% nhu cầu trước làn sóng đầu tư công",
+      "source": {
+        "name": "Vietstock",
+        "kind": "Cổng thông tin tài chính, chứng khoán và kinh tế"
+      },
+      "url": "https://vietstock.vn/2026/12/chu-tich-vacc-nguyen-quoc-hiep-nguon-nhan-luc-xay-dung-chi-dap-ung-50-60-nhu-cau-truoc-lan-song-dau-tu-cong-768-1528617.htm",
+      "published": "2026-12-29T10:19:42+07:00",
+      "time_known": true,
+      "date_basis": "article:published_time và JSON-LD datePublished trên trang bài",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Tại hội nghị tổng kết 2026 của Bộ Xây dựng, Chủ tịch VACC cho biết khối lượng việc năm 2026 ước tăng hơn 50% so với 2025, nhưng lao động hiện có chỉ đáp ứng 50-60% nhu cầu. Theo hiệp hội, đơn giá nhân công trong dự toán dự án công khoảng 357.000 đồng/ngày, thấp hơn mức thực tế 600.000-700.000 đồng, và giá nhiều vật liệu rời do địa phương công bố thấp hơn thực tế từ 10% đến 50%, nên nhà thầu phải tự bù. VACC kiến nghị nâng chi phí chung và thu nhập chịu thuế tính trước, cùng chương trình quốc gia 2027-2035 về công nghệ thi công. Bộ Xây dựng nêu giải ngân đạt gần 72% kế hoạch đến 26/12 và lý do chậm gồm gián đoạn chuỗi cung ứng, thiếu cục bộ đất đắp và đá.",
+      "why_it_matters": "Khoảng cách giữa đơn giá dự toán và giá thị trường là rủi ro thầu trực tiếp với dự án công và là cơ sở để các nhà thầu đòi điều chỉnh giá hoặc từ chối gói thầu. Với chủ đầu tư tư nhân, đây cũng là tín hiệu về áp lực giá nhân công và vật liệu rời 2027 khi nhiều dự án hạ tầng cùng triển khai.",
+      "tags": [
+        "VACC",
+        "dự toán",
+        "đơn giá nhân công",
+        "vật liệu rời",
+        "đầu tư công",
+        "thiếu lao động",
+        "giải ngân"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "ý kiến",
+      "how_read": "Mở trang bài trên vietstock.vn, đọc đoạn tham luận VACC và phần về giải ngân của Bộ Xây dựng.",
+      "accessed": "2027-01-01",
+      "note": "Số liệu là tham luận của hiệp hội nhà thầu, có yếu tố vận động chính sách; chưa đối chiếu với số liệu độc lập.",
+      "idea_ids": [
+        "20270101-03-bang-cong-nhat-tho-nghe-theo-tuan"
+      ]
+    },
+    {
+      "id": "n-20270101-20-vnexpress-thieu-tho-cong-truong",
+      "title": "Văn phòng giảm nhân sự, công trường tăng lương vẫn thiếu thợ",
+      "title_vi": "Văn phòng giảm nhân sự, công trường tăng lương vẫn thiếu thợ",
+      "source": {
+        "name": "VnExpress",
+        "kind": "Báo điện tử tổng hợp lớn của Việt Nam, mục Kinh doanh"
+      },
+      "url": "https://vnexpress.net/van-phong-giam-nhan-su-cong-truong-tang-luong-van-thieu-tho-5159369.html",
+      "published": "2026-12-30T06:30:00+07:00",
+      "time_known": true,
+      "date_basis": "pubdate và JSON-LD datePublished trên trang bài",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Bài phản ánh lệch pha lao động tại TP.HCM: nhiều vị trí văn phòng bị cắt giảm do tự động hóa và AI, trong khi công trường vẫn thiếu người. Một nhà thầu ở Bình Chánh cần 30-40 người cho dự án mới nhưng chỉ có khoảng 20; lương thợ chính tăng khoảng 20% lên 600.000-650.000 đồng/ngày, thợ phụ 450.000-480.000 đồng mà vẫn không tuyển đủ. Một doanh nghiệp xây dựng ba lần tăng đãi ngộ vẫn thiếu 4-5 kỹ sư, có vị trí đăng tuyển cả năm chưa được lấp. Theo báo cáo của Joboko, nhu cầu tuyển ngành xây dựng tăng 21% trong 10 tháng đầu 2026 so với cùng kỳ.",
+      "why_it_matters": "Thiếu thợ và kỹ sư làm tăng giá nhân công thầu phụ và rủi ro chậm tiến độ, nhất là khi nhiều dự án lớn khởi công cùng lúc. Khi lập kế hoạch 2027 nên đưa năng lực nhân sự và đơn giá nhân công thực tế vào tiêu chí chọn thầu thay vì chỉ so giá thấp nhất.",
+      "tags": [
+        "thiếu lao động",
+        "nhân công xây dựng",
+        "TP.HCM",
+        "lương thợ",
+        "nhà thầu",
+        "AI và việc làm"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài trên vnexpress.net, đọc phần đầu và toàn bộ phần công trường thiếu người.",
+      "accessed": "2027-01-01",
+      "note": "Dựa trên một số trường hợp nhà thầu cụ thể và báo cáo tuyển dụng, không phải điều tra toàn thị trường.",
+      "idea_ids": [
+        "20270101-03-bang-cong-nhat-tho-nghe-theo-tuan"
+      ]
+    },
+    {
+      "id": "n-20270101-22-ke-hoach-thi-hanh-luat-kinh-doanh-bat-dong-san",
+      "title": "Triển khai thi hành kịp thời Luật Kinh doanh bất động sản",
+      "title_vi": "Triển khai thi hành kịp thời Luật Kinh doanh bất động sản",
+      "source": {
+        "name": "Báo Xây dựng",
+        "kind": "Báo của Bộ Xây dựng"
+      },
+      "url": "https://baoxaydung.vn/trien-khai-thi-hanh-kip-thoi-luat-kinh-doanh-bat-dong-san-192261231193652239.htm",
+      "published": "2026-12-31T19:57:00+07:00",
+      "time_known": true,
+      "date_basis": "article:published_time và JSON-LD datePublished trên trang bài",
+      "topic": "vn",
+      "region": "VN",
+      "summary_vi": "Phó Thủ tướng Thường trực Phạm Gia Túc ký Quyết định 2630/QĐ-TTg ngày 29/12/2026 ban hành kế hoạch triển khai Luật Kinh doanh bất động sản số 48/2026/QH16, được Quốc hội thông qua ngày 21/11/2026 và có hiệu lực từ 1/7/2027. Bộ Xây dựng chủ trì soạn nghị định và thông tư hướng dẫn về điều kiện kinh doanh, công khai thông tin, loại bất động sản đưa vào kinh doanh và giao dịch; Ngân hàng Nhà nước soạn thông tư về bảo lãnh khi bán, cho thuê mua nhà hình thành trong tương lai. Hoạt động tuyên truyền triển khai từ quý II/2027.",
+      "why_it_matters": "Với chủ đầu tư bất động sản, thời gian tới là giai đoạn chờ các văn bản hướng dẫn, nhất là bảo lãnh nhà hình thành trong tương lai và điều kiện công khai thông tin, vì chúng ảnh hưởng tới mô hình bán hàng và dòng tiền. Cần theo dõi dự thảo nghị định/thông tư của Bộ Xây dựng để chuẩn bị điều chỉnh quy trình pháp lý.",
+      "tags": [
+        "Luật Kinh doanh bất động sản",
+        "hiệu lực 1/7/2027",
+        "Bộ Xây dựng",
+        "bảo lãnh nhà hình thành trong tương lai",
+        "chính sách",
+        "bất động sản"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "văn bản/sự kiện cơ quan nhà nước",
+      "how_read": "Mở trang bài trên baoxaydung.vn, đọc phần quyết định và nhiệm vụ soạn văn bản hướng dẫn. (đọc một phần bài, chưa đọc toàn văn)",
+      "accessed": "2027-01-01",
+      "note": "Bài tóm lược kế hoạch; chưa đọc toàn văn Quyết định 2630/QĐ-TTg."
+    },
+    {
+      "id": "n-20270101-50-grok5-beta",
+      "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+      "title_vi": "SpaceXSI mở bản beta Grok 5, tuyên bố dẫn đầu ở các bài kiểm tra kỹ thuật của SpaceX và Tesla",
+      "source": {
+        "name": "SiliconANGLE",
+        "kind": "Báo công nghệ độc lập (Mỹ); đối chiếu với bài giới thiệu chính thức của hãng"
+      },
+      "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+      "published": "2026-12-31T22:35:14+00:00",
+      "time_known": true,
+      "date_basis": "Giờ đăng trong metadata trang SiliconANGLE (22:35 UTC, 31/12/2026); blog chính thức spacexsi.com/news/grok-5 ghi ngày 2026-12-31.",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "SpaceXSI, đơn vị AI của Elon Musk (trước là xAI), mở bản beta Grok 5, mô hình 1,8 nghìn tỷ tham số dạng looped transformer; theo hãng, mô hình được huấn luyện trên 100 nghìn tỷ token trong 11 ngày với 220.000 GPU Nvidia. Theo hãng, Grok 5 đạt 85,3% ở TeslaBench so với 82,7% của Claude Opus 5.6, còn đánh giá độc lập của Artificial Analysis cho 60 điểm, cao hơn Gemini 4 Neon (59) nhưng thấp hơn GPT-6.3 Astra (61), Claude Fable 5.2 (62) và Opus 5.6 (65). Chính bảng số liệu của hãng cũng cho thấy Opus 5.6 vẫn dẫn ở HLE-Diamond và Terminal-Bench 4.1. Giá API là 2 USD đầu vào và 6 USD đầu ra mỗi triệu token, giảm 50% trong thời gian beta; model card đầy đủ sẽ công bố sau.",
+      "why_it_matters": "Khoảng cách giữa xAI và hai phòng thí nghiệm dẫn đầu thu hẹp đáng kể trên một chỉ số độc lập, đồng thời áp lực cạnh tranh về chi phí trên mỗi tác vụ tăng lên. Phần lớn lợi thế được nêu dựa trên benchmark do chính hãng thiết kế nên cần chờ model card và kiểm chứng bên ngoài.",
+      "tags": [
+        "grok-5",
+        "spacexsi",
+        "xai",
+        "mô hình biên giới",
+        "benchmark",
+        "giá API",
+        "anthropic",
+        "openai"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Firecrawl scrape trang SiliconANGLE và trang giới thiệu chính thức spacexsi.com/news/grok-5 (đọc phần văn bản, bảng benchmark, giá).",
+      "accessed": "2027-01-01",
+      "note": "Hãng và Musk là nguồn của phần lớn số liệu; chỉ số Artificial Analysis là đánh giá bên ngoài do SiliconANGLE dẫn lại (chưa mở trực tiếp trang Artificial Analysis)."
+    },
+    {
+      "id": "n-20270101-51-musk-anthropic-distillation",
+      "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+      "title_vi": "Musk nói ông đã cắt quyền dùng Anthropic tại SpaceX và Tesla vì tranh chấp 'dữ liệu nhiễm'",
+      "source": {
+        "name": "Reuters",
+        "kind": "Hãng tin quốc tế (Reuters), dẫn lại báo cáo của New York Times"
+      },
+      "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+      "published": "2026-12-30T16:54:16+00:00",
+      "time_known": true,
+      "date_basis": "datePublished trong JSON-LD của trang Reuters (30/12/2026 16:54 UTC; cập nhật 19:48 UTC).",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo báo cáo New York Times được Reuters dẫn lại, kỹ sư SpaceX đã dùng mô hình của Anthropic để cải thiện Grok suốt hơn một năm; sau khi Anthropic phản ánh, SpaceX tạm dừng quyền truy cập Claude của nhân viên, và nhân viên Tesla cũng mất quyền truy cập cùng thời điểm. Musk phản bác trên X rằng ông tạm ngắt truy cập vì tranh chấp 'dữ liệu nhiễm', đã khôi phục sau vài ngày, và Tesla vừa ký thỏa thuận dài hạn dùng công nghệ Anthropic. Reuters lưu ý hai bên vừa cạnh tranh vừa phụ thuộc nhau: SpaceX có hợp đồng trị giá tới 120,5 tỷ USD cung cấp điện toán đám mây cho Anthropic đến 2029. Cổ phiếu SpaceX giảm hơn 3%, Anthropic tăng khoảng 1%; Anthropic không phản hồi yêu cầu bình luận.",
+      "why_it_matters": "Vụ việc đặt ra câu hỏi về việc thực thi điều khoản cấm 'chưng cất' mô hình của đối thủ, vốn phổ biến nhưng bị đa số hãng cấm. Nó cũng cho thấy mức phụ thuộc chéo giữa các đối thủ ở tầng điện toán. Hai bên đưa ra hai phiên bản khác nhau và chưa có phản hồi từ Anthropic.",
+      "tags": [
+        "anthropic",
+        "spacex",
+        "grok",
+        "distillation",
+        "điều khoản dịch vụ",
+        "tesla",
+        "điện toán đám mây"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Firecrawl scrape trang Reuters (đọc toàn bộ thân bài).",
+      "accessed": "2027-01-01",
+      "note": "Liên quan sự kiện Grok 5 (n-...-50) nhưng là sự kiện khác. Bài gốc NYT (30/12) không mở được do giới hạn truy cập; chỉ dùng qua Reuters."
+    },
+    {
+      "id": "n-20270101-52-china-chip-equipment-reliance",
+      "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show",
+      "title_vi": "ĐỘC QUYỀN: Trung Quốc vẫn phụ thuộc thiết bị sản xuất chip nước ngoài khi các hạn chế mới của Mỹ cận kề, theo hồ sơ",
+      "source": {
+        "name": "Reuters",
+        "kind": "Hãng tin quốc tế (Reuters), bài điều tra độc quyền"
+      },
+      "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+      "published": "2026-12-31T02:15:19+00:00",
+      "time_known": true,
+      "date_basis": "datePublished trong JSON-LD của trang Reuters (31/12/2026 02:15 UTC; cập nhật 07:55 UTC).",
+      "topic": "ai_toan_cau",
+      "region": "CN",
+      "summary_vi": "Reuters rà soát hơn 50 hồ sơ doanh nghiệp Trung Quốc chưa từng công bố và kết luận các nhà máy chip nước này vẫn phụ thuộc nhiều vào máy móc và chuyên môn kỹ thuật nước ngoài, ngay khi Đạo luật Hiện đại hóa Kiểm soát Xuất khẩu của Mỹ, dự kiến thành luật ngày 1/1, sắp có hiệu lực. Đạo luật gồm điều khoản MATCH nhắm vào cả việc bán thiết bị chip tiên tiến sang Trung Quốc lẫn bán lại và bảo trì máy đã lắp đặt, và cho Washington 150 ngày để ban hành quy định về thiết bị. Một máy quang khắc ASML tại công ty con của SMIC được thẩm định chi phí thay thế 821 triệu nhân dân tệ (123 triệu USD), cao hơn khoảng 60% giá sổ sách; Shanghai Jita đặt 5 máy của Tokyo Electron ngày 27/11; SemiAnalysis dự báo Trung Quốc chỉ làm được 5 máy quang khắc ngâm nội địa trong năm nay.",
+      "why_it_matters": "Việc siết dịch vụ và bảo trì, không chỉ bán máy mới, có thể làm giảm số chip dùng được và trì hoãn mở rộng công suất của Trung Quốc, qua đó ảnh hưởng cuộc đua AI. Đồng thời nó tác động lên đơn hàng của ASML, Tokyo Electron và cả chuỗi cung ứng thiết bị bán dẫn toàn cầu.",
+      "tags": [
+        "bán dẫn",
+        "ASML",
+        "SMIC",
+        "Tokyo Electron",
+        "kiểm soát xuất khẩu",
+        "MATCH Act",
+        "quang khắc",
+        "chuỗi cung ứng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Firecrawl scrape trang Reuters (đọc toàn bộ thân bài).",
+      "accessed": "2027-01-01",
+      "note": "Bối cảnh đạo luật kiểm soát xuất khẩu đã có tin 29/12 (Trump không ký nhưng để thành luật); đây là phát hiện mới từ hồ sơ doanh nghiệp, không phải cùng sự kiện."
+    },
+    {
+      "id": "n-20270101-53-oracle-broadcom-openai-jalapeno",
+      "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+      "title_vi": "Oracle vay tới 16 tỷ USD để mua chip Jalapeño của OpenAI, theo The Information",
+      "source": {
+        "name": "Reuters",
+        "kind": "Hãng tin quốc tế (Reuters), dẫn lại The Information"
+      },
+      "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
+      "published": "2026-12-30T02:51:07+00:00",
+      "time_known": true,
+      "date_basis": "datePublished trong JSON-LD của trang Reuters (30/12/2026 02:51 UTC, tức tối 29/12 giờ Mỹ; cập nhật 30/12).",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Theo The Information do Reuters dẫn lại, Oracle đã thu xếp vay gần 16 tỷ USD từ Broadcom, tối đa 15,7 tỷ USD, để mua chip suy luận tùy biến Jalapeño do OpenAI thiết kế cùng Broadcom; đây là thỏa thuận tài trợ đầu tiên kiểu này cho OpenAI. Cấu trúc có thể để Oracle sở hữu chip rồi cho OpenAI thuê lại, và tổng giá trị mua có thể vượt số tiền vay. Reuters chưa thể xác minh độc lập, Oracle từ chối bình luận. Oracle đã nêu khoản vay tối đa 15,7 tỷ USD trong hồ sơ đầu tháng nhưng không nêu nhà cung cấp, còn Broadcom cũng công bố khoản vay cùng quy mô cho một khách hàng giấu tên.",
+      "why_it_matters": "Nhà cung cấp chip trực tiếp cho khách vay để mua chip của mình cho thấy chi phí hạ tầng AI đang được dàn xếp bằng các cấu trúc tài chính phức tạp, đặt thêm câu hỏi về rủi ro vốn. Đây cũng là tín hiệu OpenAI ngày càng dựa vào chip tự thiết kế cùng Broadcom.",
+      "tags": [
+        "oracle",
+        "broadcom",
+        "openai",
+        "jalapeño",
+        "chip suy luận",
+        "tài trợ hạ tầng AI",
+        "cho thuê chip"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Firecrawl scrape trang Reuters (bài ngắn, đọc toàn bộ).",
+      "accessed": "2027-01-01",
+      "note": "Tin dựa trên nguồn ẩn danh của The Information, Reuters chưa xác minh; bài gốc The Information là bài trả phí nên không mở. Mốc đăng sát ngưỡng 72 giờ."
+    },
+    {
+      "id": "n-20270101-54-pentagon-spacex-no-bid-ai",
+      "title": "DoD Gave SpaceX $2.84B No-Bid Deal Days Before Naming Elon Musk to New War Panel",
+      "title_vi": "Bộ Quốc phòng Mỹ trao cho SpaceX thỏa thuận 2,84 tỷ USD không đấu thầu, vài ngày trước khi đưa Musk vào hội đồng nghiên cứu chiến tranh",
+      "source": {
+        "name": "Military.com",
+        "kind": "Báo chuyên về quốc phòng (Mỹ), dựa trên phát hiện của nhóm giám sát Midas Project"
+      },
+      "url": "https://www.military.com/dod-gave-spacex-2-84b-no-bid-deal-days-before-naming-elon-musk-to-new-war-panel",
+      "published": "2026-12-31T14:45:31+00:00",
+      "time_known": true,
+      "date_basis": "datePublished trong JSON-LD (31/12/2026 14:45 UTC; trang ghi 9:45 AM EST).",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Văn phòng AI của Lầu Năm Góc ký ngày 22/9 một thỏa thuận không đấu thầu với SpaceX trị giá tối đa khoảng 2,84 tỷ USD, nếu thực hiện hết các quyền chọn đến 29/4/2031; thỏa thuận không được công bố, mới giải ngân 20 triệu USD và giá trị hiện hành là 915 triệu USD đến 4/2028. Hồ sơ công khai không nói rõ Lầu Năm Góc mua gì, chỉ ghi là mua thử nghiệm theo điều luật mà NDAA 2026 đã mở rộng và miễn các yêu cầu cạnh tranh thông thường. Một quan chức Lầu Năm Góc nói văn phòng đã làm việc với nhiều nhà cung cấp trước khi trao, còn Military.com nhấn mạnh hồ sơ không chứng minh liên hệ với việc Musk được chọn đồng lãnh đạo hội đồng Project Meridian. Thanh tra Bộ Quốc phòng đã mở kiểm toán về cách trao hợp đồng từ 20/11.",
+      "why_it_matters": "Đây là ví dụ về mua sắm AI công theo cơ chế 'thử nghiệm' ngoài đấu thầu cạnh tranh, với trần giá trị rất lớn so với phần đã cam kết. Vụ việc nêu bật các vấn đề minh bạch, phạm vi hợp đồng và giám sát đáng tham chiếu cho mua sắm công công nghệ.",
+      "tags": [
+        "pentagon",
+        "spacex",
+        "mua sắm công",
+        "hợp đồng không đấu thầu",
+        "NDAA 2026",
+        "AI quốc phòng",
+        "Midas Project",
+        "minh bạch"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Firecrawl scrape trang Military.com (đọc gần hết thân bài; phần cuối chỉ là bối cảnh vụ kiện).",
+      "accessed": "2027-01-01",
+      "note": "Thỏa thuận ký 22/9 nhưng mới được đưa tin 30–31/12; Midas Project là bên báo cáo đầu tiên (chưa mở báo cáo gốc). Một bài khác trên Yahoo cũng đưa tin."
+    },
+    {
+      "id": "n-20270101-55-xcel-ai-datacenter-power",
+      "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+      "title_vi": "Xcel Energy ký thỏa thuận cấp điện cho trung tâm dữ liệu AI của một hyperscaler, đầu tư thêm 8 tỷ USD",
+      "source": {
+        "name": "Reuters",
+        "kind": "Hãng tin quốc tế (Reuters), dựa trên hồ sơ của công ty gửi cơ quan quản lý"
+      },
+      "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
+      "published": "2026-12-31T11:36:28+00:00",
+      "time_known": true,
+      "date_basis": "datePublished trong JSON-LD của trang Reuters (31/12/2026 11:36 UTC; cập nhật 16:31 UTC).",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Công ty điện lực Mỹ Xcel Energy cho biết trong hồ sơ nộp ngày 31/12 rằng đã ký thỏa thuận dịch vụ điện 20 năm với một hyperscaler không nêu tên cho một trung tâm dữ liệu AI, kèm vốn đầu tư tăng thêm khoảng 8 tỷ USD. Thỏa thuận được hậu thuẫn bởi khoảng 4.400 MW công suất phát mới, gồm 3.000 MW thuộc sở hữu công ty và 1.400 MW mua qua hợp đồng mua điện. Xcel dự kiến xin phê duyệt quản lý cho thỏa thuận và các nguồn phát điện liên quan trong năm 2027. Reuters nêu thêm NRG cho biết sẽ cấp khoảng 1 GW cho một hyperscaler ở Texas, gắn với dự án phát điện 3,2 tỷ USD.",
+      "why_it_matters": "Điện đang trở thành ràng buộc và khoản chi chính của hạ tầng AI. Các hợp đồng dài hạn gắn trung tâm dữ liệu với đầu tư nguồn điện mới, kéo theo nhu cầu thiết bị lưới điện, vật tư và thi công.",
+      "tags": [
+        "xcel energy",
+        "trung tâm dữ liệu AI",
+        "hyperscaler",
+        "điện năng",
+        "hợp đồng 20 năm",
+        "NRG",
+        "hạ tầng"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Firecrawl scrape trang Reuters (bài ngắn, đọc toàn bộ).",
+      "accessed": "2027-01-01",
+      "note": "Hyperscaler không được nêu tên. Bài Bloomberg cùng chủ đề chưa mở."
+    },
+    {
+      "id": "n-20270101-56-virginia-ai-cyber-emergency",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "title_vi": "Virginia ban bố tình trạng khẩn cấp vì các cuộc tấn công mạng dùng AI leo thang",
+      "source": {
+        "name": "BleepingComputer",
+        "kind": "Báo chuyên về an ninh mạng (Mỹ)"
+      },
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "published": "2026-12-31T15:56:54-05:00",
+      "time_known": true,
+      "date_basis": "datePublished trong JSON-LD (31/12/2026 15:56 giờ miền Đông Mỹ).",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Thống đốc Virginia Abigail Spanberger ngày 31/12 ban bố tình trạng khẩn cấp 45 ngày trước các cuộc tấn công mạng nhắm vào cơ quan tiểu bang được AI tiếp sức, cho phép chi tới 12 triệu USD khẩn cấp và huy động Vệ binh Quốc gia hỗ trợ an ninh mạng. Sắc lệnh nêu các vụ tấn công hệ thống thất nghiệp, một đợt tấn công liên quan .NET vào tám hệ thống của bốn cơ quan và một nhà thầu, cùng các vụ ngày 24–25/12 vào Sở Dịch vụ Xã hội. Các cơ quan được phép bỏ qua quy trình mua sắm thông thường để mua dịch vụ và công nghệ an ninh mạng nhanh hơn. BleepingComputer cho biết Virginia ít nhất là bang thứ năm trong tháng này tuyên bố khẩn cấp tương tự, sau Maryland, Missouri, Kansas và Wyoming.",
+      "why_it_matters": "Chính quyền cấp bang bắt đầu coi tấn công mạng do tác tử AI là tình huống khẩn cấp công cộng, kéo theo ngoại lệ về mua sắm khẩn cấp và nhu cầu chi tiêu an ninh mạng. Đây là tín hiệu về tốc độ tấn công tự động đang vượt năng lực ứng phó hiện có.",
+      "tags": [
+        "an ninh mạng",
+        "tấn công do AI",
+        "tình trạng khẩn cấp",
+        "Virginia",
+        "mua sắm khẩn cấp",
+        "ARTEX",
+        "Vệ binh Quốc gia"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Firecrawl scrape trang BleepingComputer (đọc toàn bộ thân bài).",
+      "accessed": "2027-01-01",
+      "note": "Số liệu về ARTEX/Cairn, FBI và Cloudflare là BleepingComputer dẫn lại, chưa mở trực tiếp nguồn gốc."
+    },
+    {
+      "id": "n-20270101-57-new-york-raise-act-effective",
+      "title": "New NY laws regulating AI, social media for kids and health care to take effect in 2027",
+      "title_vi": "New York: các luật mới điều chỉnh AI, mạng xã hội cho trẻ em và y tế có hiệu lực từ 2027",
+      "source": {
+        "name": "WNYT NewsChannel 13",
+        "kind": "Đài truyền hình địa phương (Albany, New York)"
+      },
+      "url": "https://www.wnyt.com/top-stories/new-ny-laws-regulating-ai-social-media-for-kids-and-health-care-to-take-effect-in-2027/",
+      "published": "2026-12-31T19:34:21+00:00",
+      "time_known": true,
+      "date_basis": "article:published_time trong metadata trang WNYT (31/12/2026 19:34 UTC).",
+      "topic": "ai_toan_cau",
+      "region": "US",
+      "summary_vi": "Thống đốc New York Kathy Hochul công bố gói luật có hiệu lực từ 2027; trong đó RAISE Act yêu cầu các nhà phát triển AI lớn nhất đăng ký với bang trước 1/1/2027 và tuân thủ quy tắc minh bạch, an toàn và báo cáo sự cố. Văn phòng DIGIT đã mở cổng RAISE từ tháng 11/2026. Cùng gói có SAFE for Kids Act hiệu lực 25/1/2027, hạn chế nguồn cấp thuật toán cá nhân hóa và thông báo ban đêm cho người dưới 18 tuổi nếu không có sự đồng ý của phụ huynh, và lệnh tạm hoãn 5 năm đồ chơi AI gắn chatbot kết nối internet từ 22/2/2027. Theo MLQ.ai trích NY1, 4 trong 6 hãng AI lớn đã đăng ký, 2 hãng còn lại đang làm thủ tục và Anthropic là hãng duy nhất được văn phòng thống đốc nêu tên.",
+      "why_it_matters": "Nghĩa vụ đăng ký, công bố khung an toàn và báo cáo sự cố bắt đầu áp dụng với các hãng AI lớn ngay đầu năm, cho thấy quản lý AI ở Mỹ đang đi theo luật từng bang. Hãng hoạt động tại New York cần chuẩn bị tuân thủ ngay.",
+      "tags": [
+        "RAISE Act",
+        "New York",
+        "quản lý AI",
+        "an toàn mô hình biên giới",
+        "DIGIT",
+        "SAFE for Kids",
+        "đồ chơi AI"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Firecrawl scrape trang WNYT (đọc toàn bộ); đối chiếu chi tiết số hãng đã đăng ký từ mlq.ai (trang do newsroom AI của MLQ viết, chỉ dùng bổ sung).",
+      "accessed": "2027-01-01",
+      "note": "Thông tin '4/6 hãng đã đăng ký' là qua MLQ.ai trích NY1, chưa mở trực tiếp NY1/DFS."
+    },
+    {
+      "id": "n-20270101-23-cosmon-argus-ai-engineering-agent",
+      "title": "One more AI engineering platform to close out 2026",
+      "title_vi": "Thêm một nền tảng AI kỹ thuật khép lại năm 2026",
+      "source": {
+        "name": "Engineering.com",
+        "kind": "Trang tin kỹ thuật, thiết kế và mô phỏng"
+      },
+      "url": "https://www.engineering.com/one-more-ai-engineering-platform-to-close-out-2026/",
+      "published": "2026-12-29T16:07:37+00:00",
+      "time_known": true,
+      "date_basis": "article:published_time và JSON-LD datePublished trên trang bài",
+      "topic": "cong_nghe",
+      "region": "Global",
+      "summary_vi": "Startup Cosmon giới thiệu Argus, AI agent cho kỹ thuật phần cứng, có thể tạo mô hình CAD tham số, chạy mô phỏng đa vật lý, lập bản vẽ và rà soát thiết kế, theo lời CEO. Argus tích hợp với nhiều phần mềm như Solidworks, Siemens NX, Catia, Creo, Inventor, Fusion, Onshape, Ansys, Comsol và Teamcenter, và cho lưu các quy trình lặp lại thành skill hoặc workflow. Hãng dự kiến ra mắt giao diện Hub vào đầu năm sau. Tác giả nhắc đây là một trong nhiều startup cùng mục tiêu như Leo AI, Bananaz, Encube.",
+      "why_it_matters": "Bức tranh cho thấy AI agent đang lan sang thiết kế cơ khí và nhà máy sản xuất thiết bị, nên nhà cung cấp thiết bị MEP có thể rút ngắn chu kỳ thiết kế và bản vẽ chế tạo trong thời gian tới. Hiện các công cụ này còn mới, các tuyên bố về độ phủ là lời của hãng.",
+      "tags": [
+        "AI agent",
+        "CAD",
+        "mô phỏng",
+        "thiết kế kỹ thuật",
+        "Cosmon",
+        "PLM"
+      ],
+      "verification": "đọc một phần",
+      "source_type": "tin độc lập",
+      "how_read": "Mở trang bài trên engineering.com và đọc phần giới thiệu Argus, các tích hợp và kế hoạch Hub. (đọc một phần bài, chưa đọc toàn văn)",
+      "accessed": "2027-01-01",
+      "note": "Mô tả năng lực là lời của Cosmon (theo hãng); tác giả không có số liệu kiểm chứng. Liên quan gián tiếp tới xây dựng."
+    },
+    {
+      "id": "n-20270101-58-glibc-26-year-old-root-flaw",
+      "title": "Researchers Discover 26-Year-Old glibc Flaw Allowing Root Access on Linux",
+      "title_vi": "Phát hiện lỗ hổng glibc tồn tại 26 năm cho phép chiếm quyền root trên Linux",
+      "source": {
+        "name": "Petri IT Knowledgebase",
+        "kind": "Trang tin quản trị hệ thống/IT (Mỹ)"
+      },
+      "url": "https://petri.com/glibc-flaw-root-access-linux/",
+      "published": "2026-12-31T08:25:32-05:00",
+      "time_known": true,
+      "date_basis": "Thời gian đăng trong metadata trang Petri (31/12/2026 08:25 giờ miền Đông Mỹ).",
+      "topic": "cong_nghe",
+      "region": "Global",
+      "summary_vi": "Nhà nghiên cứu của Wakefield dùng tác tử AI khảo sát cách glibc xử lý mã hóa ký tự và phát hiện lỗ hổng tồn tại 26 năm (CVE-2026-136270, biệt danh glib*hit) cho phép người dùng cục bộ không đặc quyền leo lên root trên Debian, Ubuntu, RHEL, Fedora, Amazon Linux và Arch. Lỗi nằm ở cách xử lý biến môi trường OUTPUT_CHARSET khi chạy các chương trình đặc quyền như su hay sudo; Alpine không bị ảnh hưởng, và máy chủ Ubuntu tối giản hoặc đa số container không có gói ngôn ngữ cũng không bị. Đây là lỗi leo thang cục bộ, không tự cấp quyền truy cập từ xa. Dự án glibc đã phát hành bản vá ngày 8/12; quản trị viên nên cập nhật, ưu tiên máy chủ dùng chung và máy trạm của lập trình viên.",
+      "why_it_matters": "Ví dụ cho thấy tác tử AI đã bắt đầu tìm ra lỗi sâu trong mã nguồn rất cũ. Với tổ chức vận hành Linux, ý nghĩa thực tế là phải vá glibc sớm ở nơi nhiều người dùng chung hệ thống.",
+      "tags": [
+        "glibc",
+        "Linux",
+        "CVE-2026-136270",
+        "leo thang đặc quyền",
+        "lỗ hổng",
+        "tác tử AI",
+        "vá lỗi"
+      ],
+      "verification": "đọc đầy đủ",
+      "source_type": "tin độc lập",
+      "how_read": "Firecrawl scrape trang Petri (đọc toàn bộ thân bài).",
+      "accessed": "2027-01-01",
+      "note": "Chưa mở thông báo gốc của Wakefield hay trang CVE/SUSE; chi tiết kỹ thuật là Petri tường thuật."
+    }
+  ],
+  "unreachable": [
+    {
+      "source": "https://www.equipmentworld.com/rss (RSS)",
+      "status": "404, dùng trang bài trực tiếp thay thế"
+    },
+    {
+      "source": "https://www.theconstructionindex.co.uk/rss/news (RSS)",
+      "status": "404, không đọc được"
+    },
+    {
+      "source": "https://www.logisticsmgmt.com/rss/articles (RSS Logistics Management)",
+      "status": "trả về trang rỗng, không đọc được nguồn này"
+    },
+    {
+      "source": "https://aecmag.com/feed/ (AEC Magazine)",
+      "status": "nguồn cấp dữ liệu cũ, mục mới nhất ngày 9/12/2026, không có bài trong 7 ngày"
+    },
+    {
+      "source": "HousingWire (bài Slab to Ridge)",
+      "status": "paywall, chỉ đọc được phần tóm tắt và mở đầu"
+    },
+    {
+      "source": "Reuters, Autodesk, Procore, Bentley newsroom, VIR, Tuổi Trẻ, Vietnam Logistics Review",
+      "status": "không tìm được bài mới trong 7 ngày qua công cụ tìm kiếm (Firecrawl news kém hiệu quả); không thử mở trực tiếp trang chủ"
+    },
+    {
+      "source": "Firecrawl news search (sources=news)",
+      "status": "trả kết quả nhiễu/không phân biệt ngày, chủ yếu dùng RSS và trang chuyên mục"
+    },
+    {
+      "source": "NYT (How Elon Musk Copied Anthropic's A.I. and Got Caught)",
+      "status": "không mở được/giới hạn truy cập; dùng bản Reuters"
+    },
+    {
+      "source": "The Information (Oracle/Jalapeño; Intel/Rosaic)",
+      "status": "bài trả phí, không mở; dùng Reuters và Electronics Weekly"
+    },
+    {
+      "source": "cio.economictimes.indiatimes.com (Oracle/Jalapeño)",
+      "status": "HTTP 404"
+    },
+    {
+      "source": "Bloomberg (Xcel hyperscaler deal)",
+      "status": "chỉ thấy tiêu đề trong kết quả tìm kiếm, không mở"
+    },
+    {
+      "source": "Reuters Anthropic exclusive (unsuccessful hacking attempts) / Microsoft AI chief 2027 predictions",
+      "status": "chỉ thấy tiêu đề trong mục Read Next, không mở; bỏ qua"
+    },
+    {
+      "source": "Yonhap/Korea Times, SCMP, Xinhua, The Verge, TechCrunch (bài riêng lẻ)",
+      "status": "không truy vấn riêng được bài phù hợp trong cửa sổ 72h; chỉ thấy tiêu đề/đoạn trích nên không dùng"
+    },
+    {
+      "source": "Chipone STAR IPO (shattered.io), Pudu Robotics $150M (unite.ai, bài do agent AI viết)",
+      "status": "đã mở nhưng loại vì nguồn thứ cấp chất lượng thấp; chưa tìm được bản Reuters/công bố gốc"
+    }
+  ]
+}
