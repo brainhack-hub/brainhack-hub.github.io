@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01",
-  "latest": "2027-01-01",
+  "updated": "2027-01-02",
+  "latest": "2027-01-02",
   "topics": [
     {
       "id": "ai_xd",
@@ -68,6 +68,19 @@
     "chỉ đọc tiêu đề"
   ],
   "days": [
+    {
+      "date": "2027-01-02",
+      "file": "2027-01-02.json",
+      "headline": "AI xây dựng: máy xúc tự lái Bedrock trên công trường Mỹ, khảo sát AI trong cabin, kế hoạch số 2026–2030 của Bộ Xây dựng; chuỗi cung ứng: thủy lôi Biển Đỏ, Peru khẩn cấp điện, mốc thuế Mỹ; Việt Nam: xi măng tăng, GTGT 10%; toàn cầu: River AI, OpenAI cân nhắc nhà máy wafer, Qwen-Image-3.5",
+      "item_count": 23,
+      "topics": {
+        "ai_xd": 8,
+        "chuoi_cung_ung": 4,
+        "cong_nghe": 0,
+        "ai_toan_cau": 5,
+        "vn": 6
+      }
+    },
     {
       "date": "2027-01-01",
       "file": "2027-01-01.json",

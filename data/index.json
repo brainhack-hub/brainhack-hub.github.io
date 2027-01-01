@@ -1,7 +1,19 @@
 {
-  "updated": "2027-01-01",
-  "latest": "2027-01-01",
+  "updated": "2027-01-02",
+  "latest": "2027-01-02",
   "days": [
+    {
+      "date": "2027-01-02",
+      "file": "2027-01-02.json",
+      "headline": "Trung Quốc: AI ‘tự tay làm phần mềm’ và gala AI lên bảng hot, Mỹ nâng thuế xe Canada lên 35%; Mỹ: Section 301 và hưu chiến Mỹ–Trung sắp tới hạn; Việt Nam: xi măng tăng giá, GTGT về 10%, El Niño cảnh báo từ Peru",
+      "idea_count": 8,
+      "trend_count": 8,
+      "keyword_count": 30,
+      "top": {
+        "title": "Xưởng ‘phần mềm may đo’ giá cố định làm bằng AI: công cụ một trang cho bộ phận mua sắm, nhà thầu phụ và chủ shop (bảng so sánh báo giá, bot nhắc hạn, mẫu phiếu) — giao trong 7 ngày",
+        "total_score": 6.66
+      }
+    },
     {
       "date": "2027-01-01",
       "file": "2027-01-01.json",
